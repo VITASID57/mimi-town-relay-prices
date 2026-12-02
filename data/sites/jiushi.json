@@ -1,45 +1,49 @@
 {
- "checkedAt": "2026-12-01",
+ "checkedAt": "2026-12-02",
  "recharge": {
   "rate": 1,
   "known": true
  },
  "offers": {
-  "gemini-4-argon": {
+  "claude-sonnet-5-thinking": {
+   "mode": "call",
+   "perCall": 0.09,
+   "group": "default"
+  },
+  "claude-opus-4-6": {
    "mode": "token",
-   "input": 5.6,
-   "output": 28,
+   "input": 4,
+   "output": 20,
    "group": "default"
   },
-  "claude-opus-5": {
+  "claude-opus-4-7": {
    "mode": "call",
-   "perCall": 0.05,
+   "perCall": 0.16,
    "group": "default"
   },
-  "gpt-5-6-sol": {
-   "mode": "token",
-   "input": 1.25,
-   "output": 7.5,
-   "group": "default"
-  },
-  "glm-5-3-flash": {
+  "claude-sonnet-5": {
    "mode": "call",
-   "perCall": 0.02,
+   "perCall": 0.09,
    "group": "default"
   },
-  "gpt-5-4": {
+  "claude-opus-4-6-thinking": {
    "mode": "call",
-   "perCall": 0.04,
+   "perCall": 0.16,
    "group": "default"
   },
-  "gpt-5-5": {
+  "gemini-4-hydrogen": {
    "mode": "call",
-   "perCall": 0.045,
+   "perCall": 0.025,
    "group": "default"
   },
-  "claude-opus-4-8-thinking": {
+  "gemini-4-neon-search": {
    "mode": "call",
-   "perCall": 0.05,
+   "perCall": 0.09,
+   "group": "default"
+  },
+  "claude-opus-4-1": {
+   "mode": "call",
+   "perCall": 0.63,
    "group": "default"
   },
   "claude-opus-5-5-thinking": {
@@ -48,84 +52,55 @@
    "output": 16,
    "group": "default"
   },
-  "gpt-6-astra": {
-   "mode": "token",
-   "input": 2.5,
-   "output": 12.5,
-   "group": "default"
-  },
-  "gemini-4-neon-search": {
-   "mode": "call",
-   "perCall": 0.09,
-   "group": "default"
-  },
-  "glm-5-2": {
+  "gemini-4-neon": {
    "mode": "call",
    "perCall": 0.05,
    "group": "default"
   },
-  "claude-opus-4-8-thinking-max": {
+  "glm-5-3-flash": {
    "mode": "call",
-   "perCall": 2.85,
+   "perCall": 0.02,
    "group": "default"
   },
-  "claude-opus-5-thinking": {
+  "claude-opus-4-7-thinking": {
    "mode": "call",
-   "perCall": 0.05,
+   "perCall": 0.16,
    "group": "default"
   },
-  "claude-opus-4-6": {
+  "gpt-5-6-sol": {
    "mode": "token",
-   "input": 2.5,
-   "output": 12.5,
+   "input": 1.25,
+   "output": 7.5,
    "group": "default"
   },
-  "gemini-4-carbon": {
-   "mode": "token",
-   "input": 5.6,
-   "output": 28,
-   "group": "default"
-  },
-  "claude-opus-4-6-thinking": {
-   "mode": "token",
-   "input": 2.5,
-   "output": 12.5,
+  "claude-opus-4-8-thinking": {
+   "mode": "call",
+   "perCall": 0.16,
    "group": "default"
   },
   "claude-opus-4-5": {
    "mode": "call",
-   "perCall": 0.05,
+   "perCall": 0.16,
    "group": "default"
   },
-  "gemini-4-hydrogen": {
+  "gemini-4-carbon-search": {
    "mode": "call",
-   "perCall": 0.025,
-   "group": "default"
-  },
-  "gemini-2-5-pro-search": {
-   "mode": "call",
-   "perCall": 0.085,
-   "group": "default"
-  },
-  "claude-opus-5-5": {
-   "mode": "token",
-   "input": 3.2,
-   "output": 16,
-   "group": "default"
-  },
-  "claude-opus-4-7": {
-   "mode": "call",
-   "perCall": 0.05,
+   "perCall": 0.09,
    "group": "default"
   },
   "claude-opus-4-8": {
    "mode": "call",
-   "perCall": 0.05,
+   "perCall": 0.16,
    "group": "default"
   },
-  "claude-opus-4-1": {
+  "gemini-4-argon-search": {
    "mode": "call",
-   "perCall": 0.63,
+   "perCall": 0.09,
+   "group": "default"
+  },
+  "claude-opus-5": {
+   "mode": "call",
+   "perCall": 0.16,
    "group": "default"
   },
   "gemini-3-8-flash": {
@@ -134,50 +109,10 @@
    "output": 2.25,
    "group": "default"
   },
-  "gemini-4-neon": {
-   "mode": "call",
-   "perCall": 0.05,
-   "group": "default"
-  },
-  "claude-opus-4-6-thinking-max": {
-   "mode": "call",
-   "perCall": 2.85,
-   "group": "default"
-  },
-  "claude-opus-4-7-thinking": {
-   "mode": "call",
-   "perCall": 0.05,
-   "group": "default"
-  },
-  "claude-sonnet-4-6": {
-   "mode": "call",
-   "perCall": 0.03,
-   "group": "default"
-  },
-  "claude-opus-5-5-thinking-max": {
-   "mode": "call",
-   "perCall": 2.85,
-   "group": "default"
-  },
-  "gemini-3-1-pro-preview": {
+  "gpt-6-astra": {
    "mode": "token",
-   "input": 5.6,
-   "output": 33,
-   "group": "default"
-  },
-  "gemini-4-carbon-search": {
-   "mode": "call",
-   "perCall": 0.09,
-   "group": "default"
-  },
-  "claude-sonnet-5": {
-   "mode": "call",
-   "perCall": 0.03,
-   "group": "default"
-  },
-  "claude-sonnet-5-thinking": {
-   "mode": "call",
-   "perCall": 0.03,
+   "input": 2.5,
+   "output": 12.5,
    "group": "default"
   },
   "gpt-6-sol": {
@@ -186,14 +121,71 @@
    "output": 2.5,
    "group": "default"
   },
-  "gemini-4-argon-search": {
+  "gemini-4-carbon": {
    "mode": "call",
    "perCall": 0.09,
    "group": "default"
   },
-  "gemini-4-hydrogen-search": {
+  "claude-opus-5-thinking": {
    "mode": "call",
-   "perCall": 0.08,
+   "perCall": 0.16,
+   "group": "default"
+  },
+  "claude-opus-4-8-thinking-max": {
+   "mode": "call",
+   "perCall": 2.85,
+   "group": "default"
+  },
+  "gemini-4-argon": {
+   "mode": "call",
+   "perCall": 0.09,
+   "group": "default"
+  },
+  "deepseek-v4-pro-0813": {
+   "mode": "call",
+   "perCall": 0.06,
+   "group": "default"
+  },
+  "gpt-5-4": {
+   "mode": "call",
+   "perCall": 0.04,
+   "group": "default"
+  },
+  "gemini-3-1-pro-preview": {
+   "mode": "token",
+   "input": 5.6,
+   "output": 33,
+   "group": "default"
+  },
+  "claude-opus-5-5": {
+   "mode": "token",
+   "input": 3.2,
+   "output": 16,
+   "group": "default"
+  },
+  "gemini-2-5-pro": {
+   "mode": "call",
+   "perCall": 0.055,
+   "group": "default"
+  },
+  "gpt-5-5": {
+   "mode": "call",
+   "perCall": 0.045,
+   "group": "default"
+  },
+  "claude-opus-4-5-thinking": {
+   "mode": "call",
+   "perCall": 0.16,
+   "group": "default"
+  },
+  "claude-sonnet-4-5-thinking": {
+   "mode": "call",
+   "perCall": 0.04,
+   "group": "default"
+  },
+  "glm-5-2": {
+   "mode": "call",
+   "perCall": 0.05,
    "group": "default"
   },
   "deepseek-v4-flash-0731": {
@@ -201,14 +193,19 @@
    "perCall": 0.046,
    "group": "default"
   },
-  "deepseek‑v4-1‑flash": {
+  "claude-opus-5-5-thinking-max": {
    "mode": "call",
-   "perCall": 0.04,
+   "perCall": 2.85,
    "group": "default"
   },
-  "claude-sonnet-4-5": {
+  "claude-sonnet-4-6": {
    "mode": "call",
-   "perCall": 0.04,
+   "perCall": 0.09,
+   "group": "default"
+  },
+  "gemini-3-1-pro-preview-search": {
+   "mode": "call",
+   "perCall": 0.085,
    "group": "default"
   },
   "gpt-6-1-sol": {
@@ -217,29 +214,29 @@
    "output": 2.5,
    "group": "default"
   },
+  "deepseek‑v4-1‑flash": {
+   "mode": "call",
+   "perCall": 0.04,
+   "group": "default"
+  },
+  "gemini-4-hydrogen-search": {
+   "mode": "call",
+   "perCall": 0.08,
+   "group": "default"
+  },
+  "gemini-2-5-pro-search": {
+   "mode": "call",
+   "perCall": 0.085,
+   "group": "default"
+  },
   "kimi-k3": {
    "mode": "call",
    "perCall": 0.06,
    "group": "default"
   },
-  "claude-sonnet-4-5-thinking": {
+  "claude-sonnet-4-5": {
    "mode": "call",
    "perCall": 0.04,
-   "group": "default"
-  },
-  "claude-opus-4-5-thinking": {
-   "mode": "call",
-   "perCall": 0.05,
-   "group": "default"
-  },
-  "gemini-2-5-pro": {
-   "mode": "call",
-   "perCall": 0.055,
-   "group": "default"
-  },
-  "deepseek-v4-pro-0813": {
-   "mode": "call",
-   "perCall": 0.06,
    "group": "default"
   },
   "glm-5-3": {
@@ -247,14 +244,14 @@
    "perCall": 0.06,
    "group": "default"
   },
-  "gemini-3-1-pro-preview-search": {
+  "gemini-3-8-flash-search": {
    "mode": "call",
    "perCall": 0.085,
    "group": "default"
   },
-  "gemini-3-8-flash-search": {
+  "claude-opus-4-6-thinking-max": {
    "mode": "call",
-   "perCall": 0.085,
+   "perCall": 2.85,
    "group": "default"
   }
  }
