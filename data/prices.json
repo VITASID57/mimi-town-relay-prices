@@ -1,9 +1,9 @@
 {
  "schemaVersion": 1,
- "generatedAt": "2026-12-02T15:32:11.192Z",
+ "generatedAt": "2026-12-03T20:07:38.428Z",
  "unit": "元 / 百万 token；按次模型为元 / 次",
  "fx": {
-  "usdCny": 6.6774,
+  "usdCny": 6.675,
   "source": "open.er-api.com"
  },
  "officialSource": "OpenRouter 公开价目（官方原价）",
@@ -12,19 +12,19 @@
    "id": "ckff",
    "name": "小鸡农场",
    "url": "https://api.68886868.xyz",
-   "checkedAt": "2026-12-02",
+   "checkedAt": "2026-12-03",
    "stale": false,
    "recharge": {
     "rate": 1,
     "known": true
    },
-   "modelCount": 52
+   "modelCount": 55
   },
   {
    "id": "dzzi",
    "name": "大肘子",
    "url": "https://api.dzzi.ai",
-   "checkedAt": "2026-12-02",
+   "checkedAt": "2026-12-03",
    "stale": false,
    "recharge": {
     "rate": 1,
@@ -36,7 +36,7 @@
    "id": "gemai",
    "name": "哈基米",
    "url": "https://api2.gemai.cc",
-   "checkedAt": "2026-12-02",
+   "checkedAt": "2026-12-03",
    "stale": false,
    "recharge": {
     "rate": 1,
@@ -48,7 +48,7 @@
    "id": "ekan8",
    "name": "Ekan8",
    "url": "https://api.ekan8.com",
-   "checkedAt": "2026-12-02",
+   "checkedAt": "2026-12-03",
    "stale": false,
    "recharge": {
     "rate": 1,
@@ -60,19 +60,19 @@
    "id": "qiyiguo",
    "name": "奇异果",
    "url": "https://api.qiyiguo.uk",
-   "checkedAt": "2026-12-02",
+   "checkedAt": "2026-12-03",
    "stale": false,
    "recharge": {
     "rate": 1,
     "known": true
    },
-   "modelCount": 55
+   "modelCount": 57
   },
   {
    "id": "msuicode",
    "name": "满穗",
    "url": "https://www.msuicode.com",
-   "checkedAt": "2026-12-02",
+   "checkedAt": "2026-12-03",
    "stale": false,
    "recharge": {
     "rate": 1,
@@ -84,19 +84,19 @@
    "id": "camel",
    "name": "Camel",
    "url": "https://api.camel-hub.com",
-   "checkedAt": "2026-12-02",
+   "checkedAt": "2026-12-03",
    "stale": false,
    "recharge": {
     "rate": 0.8,
     "known": true
    },
-   "modelCount": 280
+   "modelCount": 269
   },
   {
    "id": "jiushi",
    "name": "玖时",
    "url": "https://api.jiushi.xin",
-   "checkedAt": "2026-12-02",
+   "checkedAt": "2026-12-03",
    "stale": false,
    "recharge": {
     "rate": 1,
@@ -108,7 +108,7 @@
    "id": "dawclaude",
    "name": "DawClaudeCode",
    "url": "https://dawclaudecode.com",
-   "checkedAt": "2026-12-02",
+   "checkedAt": "2026-12-03",
    "stale": false,
    "recharge": {
     "rate": 1,
@@ -120,31 +120,31 @@
    "id": "fate86",
    "name": "Fate86",
    "url": "https://api.fate86.cn",
-   "checkedAt": "2026-12-02",
+   "checkedAt": "2026-12-03",
    "stale": false,
    "recharge": {
     "rate": 1,
     "known": true
    },
-   "modelCount": 41
+   "modelCount": 38
   },
   {
    "id": "jixiang",
    "name": "即享",
    "url": "http://api.jixiangai.xyz",
-   "checkedAt": "2026-12-02",
+   "checkedAt": "2026-12-03",
    "stale": false,
    "recharge": {
     "rate": 7.3,
     "known": true
    },
-   "modelCount": 66
+   "modelCount": 59
   },
   {
    "id": "juziqishui",
    "name": "橘子汽水",
    "url": "https://juziqishui.net",
-   "checkedAt": "2026-12-02",
+   "checkedAt": "2026-12-03",
    "stale": false,
    "recharge": {
     "rate": 7.3,
@@ -156,7 +156,7 @@
    "id": "kbq",
    "name": "KBQ",
    "url": "https://api.kbq.de5.net",
-   "checkedAt": "2026-12-02",
+   "checkedAt": "2026-12-03",
    "stale": false,
    "recharge": {
     "rate": 1,
@@ -168,7 +168,7 @@
    "id": "luckylunch",
    "name": "幸运午餐",
    "url": "https://luckylunch.cc",
-   "checkedAt": "2026-12-02",
+   "checkedAt": "2026-12-03",
    "stale": false,
    "recharge": {
     "rate": 1,
@@ -180,7 +180,7 @@
    "id": "qwqtao",
    "name": "QWQTao",
    "url": "https://newapi.qwqtao.one",
-   "checkedAt": "2026-12-02",
+   "checkedAt": "2026-12-03",
    "stale": false,
    "recharge": {
     "rate": 1,
@@ -192,7 +192,7 @@
    "id": "rua",
    "name": "RuaChat",
    "url": "https://api.rua.chat",
-   "checkedAt": "2026-12-02",
+   "checkedAt": "2026-12-03",
    "stale": false,
    "recharge": {
     "rate": 1,
@@ -204,67 +204,67 @@
    "id": "shufulei",
    "name": "舒芙蕾",
    "url": "https://shufulei.net",
-   "checkedAt": "2026-12-02",
+   "checkedAt": "2026-12-03",
    "stale": false,
    "recharge": {
     "rate": 7.3,
     "known": true
    },
-   "modelCount": 30
+   "modelCount": 29
   },
   {
    "id": "spritnest",
    "name": "SpritNest",
    "url": "https://spritnest.com",
-   "checkedAt": "2026-12-02",
+   "checkedAt": "2026-12-03",
    "stale": false,
    "recharge": {
     "rate": 0.2,
     "known": true
    },
-   "modelCount": 12
+   "modelCount": 9
   },
   {
    "id": "tghan",
    "name": "小雨云",
    "url": "https://api.tghan.xyz",
-   "checkedAt": "2026-12-02",
+   "checkedAt": "2026-12-03",
    "stale": false,
    "recharge": {
     "rate": 7.3,
     "known": true
    },
-   "modelCount": 37
+   "modelCount": 35
   },
   {
    "id": "uu6",
    "name": "转转",
    "url": "https://api.uu6.top",
-   "checkedAt": "2026-12-02",
+   "checkedAt": "2026-12-03",
    "stale": false,
    "recharge": {
     "rate": 0.1,
     "known": true
    },
-   "modelCount": 26
+   "modelCount": 32
   },
   {
    "id": "xfx",
    "name": "幸福巷",
    "url": "https://new.xfxai.top",
-   "checkedAt": "2026-12-02",
+   "checkedAt": "2026-12-03",
    "stale": false,
    "recharge": {
     "rate": 1,
     "known": false
    },
-   "modelCount": 33
+   "modelCount": 35
   },
   {
    "id": "zhailian",
    "name": "宅恋",
    "url": "https://az.zlapi.pro",
-   "checkedAt": "2026-12-02",
+   "checkedAt": "2026-12-03",
    "stale": false,
    "recharge": {
     "rate": 1,
@@ -276,7 +276,7 @@
    "id": "zhiyun",
    "name": "织云",
    "url": "https://zhiyunapi.cc",
-   "checkedAt": "2026-12-02",
+   "checkedAt": "2026-12-03",
    "stale": false,
    "recharge": {
     "rate": 1,
@@ -288,7 +288,7 @@
    "id": "ebutterfly",
    "name": "电子蝴蝶",
    "url": "https://api.ebutterfly.cc",
-   "checkedAt": "2026-12-02",
+   "checkedAt": "2026-12-03",
    "stale": false,
    "recharge": {
     "rate": 1,
@@ -343,8 +343,8 @@
     "name": "GPT-5.6 Sol",
     "inputUsd": 5,
     "outputUsd": 30,
-    "input": 33.387,
-    "output": 200.322
+    "input": 33.375,
+    "output": 200.25
    },
    "offers": [
     {
@@ -412,14 +412,6 @@
      "ratio": 0.09
     },
     {
-     "site": "jixiang",
-     "mode": "token",
-     "input": 5.84,
-     "output": 29.2,
-     "group": "GPT-pro（按量codex渠道Pro兜底98%缓）",
-     "ratio": 0.17
-    },
-    {
      "site": "uu6",
      "mode": "token",
      "input": 6,
@@ -465,7 +457,7 @@
      "input": 350,
      "output": 2100,
      "group": "default（默认分组）",
-     "ratio": 10.48
+     "ratio": 10.49
     },
     {
      "site": "ekan8",
@@ -489,8 +481,8 @@
     "name": "GPT-6.1 Sol",
     "inputUsd": 2,
     "outputUsd": 10,
-    "input": 13.3548,
-    "output": 66.774
+    "input": 13.35,
+    "output": 66.75
    },
    "offers": [
     {
@@ -522,16 +514,8 @@
      "mode": "token",
      "input": 1.2,
      "output": 6,
-     "group": "codex专用（codex专用）",
+     "group": "雪椰芯（官方正向哈基米，稳定好吃）",
      "ratio": 0.09
-    },
-    {
-     "site": "jixiang",
-     "mode": "token",
-     "input": 2.92,
-     "output": 14.6,
-     "group": "GPT-pro（按量codex渠道Pro兜底98%缓）",
-     "ratio": 0.22
     },
     {
      "site": "uu6",
@@ -579,7 +563,7 @@
      "input": 22.5,
      "output": 45,
      "group": "codex（Gpt Pro Codex，抗官方降智）",
-     "ratio": 1.68
+     "ratio": 1.69
     },
     {
      "site": "xfx",
@@ -593,8 +577,8 @@
      "site": "kbq",
      "mode": "token",
      "input": 75,
-     "output": 75,
-     "group": "default（默认分组）",
+     "output": 150,
+     "group": "GPT-pro（gpt-pro分组）",
      "ratio": 5.62
     },
     {
@@ -611,7 +595,7 @@
      "input": 140,
      "output": 700,
      "group": "default（默认分组）",
-     "ratio": 10.48
+     "ratio": 10.49
     },
     {
      "site": "dzzi",
@@ -637,8 +621,8 @@
     "name": "GPT-6 Astra",
     "inputUsd": 10,
     "outputUsd": 50,
-    "input": 66.774,
-    "output": 333.87
+    "input": 66.75,
+    "output": 333.75
    },
    "offers": [
     {
@@ -662,7 +646,7 @@
      "mode": "token",
      "input": 2,
      "output": 10,
-     "group": "GPT-pro（gpt-pro分组）",
+     "group": "default（默认分组）",
      "ratio": 0.03
     },
     {
@@ -702,7 +686,7 @@
      "mode": "token",
      "input": 6,
      "output": 30,
-     "group": "codex专用（codex专用）",
+     "group": "雪椰芯（官方正向哈基米，稳定好吃）",
      "ratio": 0.09
     },
     {
@@ -728,14 +712,6 @@
      "output": 22.5,
      "group": "OpenAI（OpenAI分组）",
      "ratio": 0.17
-    },
-    {
-     "site": "jixiang",
-     "mode": "token",
-     "input": 14.6,
-     "output": 73,
-     "group": "GPT-pro（按量codex渠道Pro兜底98%缓）",
-     "ratio": 0.22
     },
     {
      "site": "dawclaude",
@@ -775,7 +751,7 @@
      "input": 700,
      "output": 3500,
      "group": "default（默认分组）",
-     "ratio": 10.48
+     "ratio": 10.49
     }
    ]
   },
@@ -787,8 +763,8 @@
     "name": "GPT-5.6 Terra",
     "inputUsd": 2,
     "outputUsd": 12,
-    "input": 13.3548,
-    "output": 80.1288
+    "input": 13.35,
+    "output": 80.1
    },
    "offers": [
     {
@@ -836,16 +812,8 @@
      "mode": "token",
      "input": 1.5,
      "output": 9,
-     "group": "雪椰芯（官方正向哈基米，稳定好吃）",
+     "group": "codex专用（codex专用）",
      "ratio": 0.11
-    },
-    {
-     "site": "jixiang",
-     "mode": "token",
-     "input": 2.92,
-     "output": 17.52,
-     "group": "GPT-pro（按量codex渠道Pro兜底98%缓）",
-     "ratio": 0.22
     },
     {
      "site": "uu6",
@@ -869,7 +837,7 @@
      "input": 22.5,
      "output": 135,
      "group": "codex（Gpt Pro Codex，抗官方降智）",
-     "ratio": 1.68
+     "ratio": 1.69
     },
     {
      "site": "xfx",
@@ -901,147 +869,13 @@
      "input": 175,
      "output": 1050,
      "group": "default（默认分组）",
-     "ratio": 13.1
+     "ratio": 13.11
     },
     {
      "site": "dzzi",
      "mode": "token",
      "input": 225,
      "output": 1350,
-     "group": "按量（官方Vertex渠道）",
-     "ratio": 16.85
-    }
-   ]
-  },
-  {
-   "key": "gpt-6-sol",
-   "vendor": "GPT",
-   "name": "GPT-6 Sol",
-   "official": {
-    "name": "GPT-6 Sol",
-    "inputUsd": 2,
-    "outputUsd": 10,
-    "input": 13.3548,
-    "output": 66.774
-   },
-   "offers": [
-    {
-     "site": "jiushi",
-     "mode": "token",
-     "input": 0.5,
-     "output": 2.5,
-     "group": "default",
-     "ratio": 0.04
-    },
-    {
-     "site": "camel",
-     "mode": "token",
-     "input": 1.04,
-     "output": 2.08,
-     "group": "特惠codex（特惠gpt分组0.65x，稳定性一般）",
-     "ratio": 0.08
-    },
-    {
-     "site": "qiyiguo",
-     "mode": "token",
-     "input": 1.2,
-     "output": 6,
-     "group": "codex专用（codex专用）",
-     "ratio": 0.09
-    },
-    {
-     "site": "jixiang",
-     "mode": "token",
-     "input": 2.92,
-     "output": 14.6,
-     "group": "GPT-pro（按量codex渠道Pro兜底98%缓）",
-     "ratio": 0.22
-    },
-    {
-     "site": "uu6",
-     "mode": "token",
-     "input": 6,
-     "output": 12,
-     "group": "ChatGPT-纯Pro自有池（不降智！超高缓存！充值倍率0.1 * 分组倍率 = 实际倍率）",
-     "ratio": 0.45
-    },
-    {
-     "site": "rua",
-     "mode": "token",
-     "input": 6.75,
-     "output": 13.5,
-     "group": "GPT（没有luna）",
-     "ratio": 0.51
-    },
-    {
-     "site": "ckff",
-     "mode": "token",
-     "input": 9.75,
-     "output": 19.5,
-     "group": "codex-plus（codex-plus分组）",
-     "ratio": 0.73
-    },
-    {
-     "site": "qwqtao",
-     "mode": "token",
-     "input": 11.25,
-     "output": 22.5,
-     "group": "OpenAI（OpenAI分组）",
-     "ratio": 0.84
-    },
-    {
-     "site": "fate86",
-     "mode": "token",
-     "input": 15,
-     "output": 30,
-     "group": "OpenAI（GPT分组）",
-     "ratio": 1.12
-    },
-    {
-     "site": "msuicode",
-     "mode": "token",
-     "input": 22.5,
-     "output": 45,
-     "group": "codex（Gpt Pro Codex，抗官方降智）",
-     "ratio": 1.68
-    },
-    {
-     "site": "dawclaude",
-     "mode": "token",
-     "input": 37.5,
-     "output": 75,
-     "group": "codex（codex【99%不降智】【优先codex 20x，兜底codex team】【開放三方調度】）",
-     "ratio": 2.81
-    },
-    {
-     "site": "kbq",
-     "mode": "token",
-     "input": 75,
-     "output": 75,
-     "group": "default（默认分组）",
-     "ratio": 5.62
-    },
-    {
-     "site": "zhiyun",
-     "mode": "token",
-     "input": 75,
-     "output": 75,
-     "group": "default（默认分组）",
-     "ratio": 5.62
-    },
-    {
-     "site": "gemai",
-     "mode": "token",
-     "input": 140,
-     "output": 700,
-     "group": "default（默认分组）",
-     "ratio": 10.48
-    },
-    {
-     "site": "dzzi",
-     "mode": "token",
-     "input": 225,
-     "output": 450,
      "group": "按量（官方Vertex渠道）",
      "ratio": 16.85
     }
@@ -1055,8 +889,8 @@
     "name": "GPT-6.2 Sol",
     "inputUsd": 2,
     "outputUsd": 10,
-    "input": 13.3548,
-    "output": 66.774
+    "input": 13.35,
+    "output": 66.75
    },
    "offers": [
     {
@@ -1064,7 +898,7 @@
      "mode": "token",
      "input": 0.16,
      "output": 0.8,
-     "group": "default（旧分组，别选，后面要删）",
+     "group": "ChatGPT-纯Pro自有池（不降智！超高缓存！充值倍率0.1 * 分组倍率 = 实际倍率）",
      "ratio": 0.01
     },
     {
@@ -1129,7 +963,7 @@
      "input": 22.5,
      "output": 45,
      "group": "codex（Gpt Pro Codex，抗官方降智）",
-     "ratio": 1.68
+     "ratio": 1.69
     },
     {
      "site": "xfx",
@@ -1143,7 +977,7 @@
      "site": "kbq",
      "mode": "token",
      "input": 75,
-     "output": 75,
+     "output": 150,
      "group": "default（默认分组）",
      "ratio": 5.62
     },
@@ -1153,7 +987,7 @@
      "input": 140,
      "output": 700,
      "group": "default（默认分组）",
-     "ratio": 10.48
+     "ratio": 10.49
     },
     {
      "site": "dzzi",
@@ -1172,6 +1006,132 @@
    ]
   },
   {
+   "key": "gpt-6-sol",
+   "vendor": "GPT",
+   "name": "GPT-6 Sol",
+   "official": {
+    "name": "GPT-6 Sol",
+    "inputUsd": 2,
+    "outputUsd": 10,
+    "input": 13.35,
+    "output": 66.75
+   },
+   "offers": [
+    {
+     "site": "jiushi",
+     "mode": "token",
+     "input": 0.5,
+     "output": 2.5,
+     "group": "default",
+     "ratio": 0.04
+    },
+    {
+     "site": "camel",
+     "mode": "token",
+     "input": 1.04,
+     "output": 2.08,
+     "group": "特惠codex（特惠gpt分组0.65x，稳定性一般）",
+     "ratio": 0.08
+    },
+    {
+     "site": "qiyiguo",
+     "mode": "token",
+     "input": 1.2,
+     "output": 6,
+     "group": "codex专用（codex专用）",
+     "ratio": 0.09
+    },
+    {
+     "site": "uu6",
+     "mode": "token",
+     "input": 6,
+     "output": 12,
+     "group": "ChatGPT-纯Pro自有池（不降智！超高缓存！充值倍率0.1 * 分组倍率 = 实际倍率）",
+     "ratio": 0.45
+    },
+    {
+     "site": "rua",
+     "mode": "token",
+     "input": 6.75,
+     "output": 13.5,
+     "group": "GPT（没有luna）",
+     "ratio": 0.51
+    },
+    {
+     "site": "ckff",
+     "mode": "token",
+     "input": 9.75,
+     "output": 19.5,
+     "group": "codex-plus（codex-plus分组）",
+     "ratio": 0.73
+    },
+    {
+     "site": "qwqtao",
+     "mode": "token",
+     "input": 11.25,
+     "output": 22.5,
+     "group": "OpenAI（OpenAI分组）",
+     "ratio": 0.84
+    },
+    {
+     "site": "fate86",
+     "mode": "token",
+     "input": 15,
+     "output": 30,
+     "group": "OpenAI（GPT分组）",
+     "ratio": 1.12
+    },
+    {
+     "site": "msuicode",
+     "mode": "token",
+     "input": 22.5,
+     "output": 45,
+     "group": "codex（Gpt Pro Codex，抗官方降智）",
+     "ratio": 1.69
+    },
+    {
+     "site": "dawclaude",
+     "mode": "token",
+     "input": 37.5,
+     "output": 75,
+     "group": "codex（codex【99%不降智】【优先codex 20x，兜底codex team】【開放三方調度】）",
+     "ratio": 2.81
+    },
+    {
+     "site": "kbq",
+     "mode": "token",
+     "input": 75,
+     "output": 75,
+     "group": "default（默认分组）",
+     "ratio": 5.62
+    },
+    {
+     "site": "zhiyun",
+     "mode": "token",
+     "input": 75,
+     "output": 75,
+     "group": "default（默认分组）",
+     "ratio": 5.62
+    },
+    {
+     "site": "gemai",
+     "mode": "token",
+     "input": 140,
+     "output": 700,
+     "group": "default（默认分组）",
+     "ratio": 10.49
+    },
+    {
+     "site": "dzzi",
+     "mode": "token",
+     "input": 225,
+     "output": 450,
+     "group": "按量（官方Vertex渠道）",
+     "ratio": 16.85
+    }
+   ]
+  },
+  {
    "key": "gpt-6-2-astra",
    "vendor": "GPT",
    "name": "GPT-6.2 Astra",
@@ -1179,8 +1139,8 @@
     "name": "GPT-6.2 Astra",
     "inputUsd": 8,
     "outputUsd": 40,
-    "input": 53.4192,
-    "output": 267.096
+    "input": 53.4,
+    "output": 267
    },
    "offers": [
     {
@@ -1236,7 +1196,7 @@
      "mode": "token",
      "input": 4.8,
      "output": 24,
-     "group": "default（默认分组，所有模型都在这里）",
+     "group": "codex专用（codex专用）",
      "ratio": 0.09
     },
     {
@@ -1259,7 +1219,7 @@
      "site": "kbq",
      "mode": "token",
      "input": 75,
-     "output": 75,
+     "output": 150,
      "group": "default（默认分组）",
      "ratio": 1.4
     },
@@ -1285,7 +1245,7 @@
      "input": 560,
      "output": 2800,
      "group": "default（默认分组）",
-     "ratio": 10.48
+     "ratio": 10.49
     }
    ]
   },
@@ -1297,8 +1257,8 @@
     "name": "GPT-5.5",
     "inputUsd": 5,
     "outputUsd": 30,
-    "input": 33.387,
-    "output": 200.322
+    "input": 33.375,
+    "output": 200.25
    },
    "offers": [
     {
@@ -1331,7 +1291,7 @@
      "input": 350,
      "output": 2800,
      "group": "default（默认分组）",
-     "ratio": 10.48
+     "ratio": 10.49
     },
     {
      "site": "zhailian",
@@ -1379,8 +1339,8 @@
     "name": "GPT-6.1 Terra",
     "inputUsd": 1,
     "outputUsd": 5,
-    "input": 6.6774,
-    "output": 33.387
+    "input": 6.675,
+    "output": 33.375
    },
    "offers": [
     {
@@ -1397,7 +1357,7 @@
      "input": 11.25,
      "output": 22.5,
      "group": "OpenAI（OpenAI分组）",
-     "ratio": 1.68
+     "ratio": 1.69
     },
     {
      "site": "msuicode",
@@ -1421,7 +1381,7 @@
      "input": 70,
      "output": 350,
      "group": "default（默认分组）",
-     "ratio": 10.48
+     "ratio": 10.49
     },
     {
      "site": "dzzi",
@@ -1429,7 +1389,7 @@
      "input": 75,
      "output": 150,
      "group": "default（默认按次分组，小白一般选这个即可）",
-     "ratio": 11.23
+     "ratio": 11.24
     },
     {
      "site": "kbq",
@@ -1437,7 +1397,7 @@
      "input": 75,
      "output": 150,
      "group": "default（默认分组）",
-     "ratio": 11.23
+     "ratio": 11.24
     }
    ]
   },
@@ -1449,8 +1409,8 @@
     "name": "GPT-5.4",
     "inputUsd": 2.5,
     "outputUsd": 15,
-    "input": 16.6935,
-    "output": 100.161
+    "input": 16.6875,
+    "output": 100.125
    },
    "offers": [
     {
@@ -1503,8 +1463,8 @@
     "name": "GPT-6 Luna",
     "inputUsd": 0.1,
     "outputUsd": 0.5,
-    "input": 0.6677,
-    "output": 3.3387
+    "input": 0.6675,
+    "output": 3.3375
    },
    "offers": [
     {
@@ -1529,7 +1489,7 @@
      "input": 48,
      "output": 96,
      "group": "CC2GPT（不用改任何设置，Claude系列映射到GPT上，全新玩法）",
-     "ratio": 71.89
+     "ratio": 71.91
     },
     {
      "site": "dzzi",
@@ -1537,7 +1497,7 @@
      "input": 225,
      "output": 450,
      "group": "按量（官方Vertex渠道）",
-     "ratio": 336.98
+     "ratio": 337.08
     },
     {
      "site": "ekan8",
@@ -1561,8 +1521,8 @@
     "name": "GPT-4o (2024-11-20)",
     "inputUsd": 2.5,
     "outputUsd": 10,
-    "input": 16.6935,
-    "output": 66.774
+    "input": 16.6875,
+    "output": 66.75
    },
    "offers": [
     {
@@ -1607,8 +1567,8 @@
     "name": "GPT-4o-mini",
     "inputUsd": 0.15,
     "outputUsd": 0.6,
-    "input": 1.0016,
-    "output": 4.0064
+    "input": 1.0013,
+    "output": 4.005
    },
    "offers": [
     {
@@ -1633,7 +1593,7 @@
      "input": 75,
      "output": 75,
      "group": "default（默认分组）",
-     "ratio": 74.88
+     "ratio": 74.9
     },
     {
      "site": "dzzi",
@@ -1641,7 +1601,7 @@
      "input": 225,
      "output": 900,
      "group": "按量（官方Vertex渠道）",
-     "ratio": 224.64
+     "ratio": 224.71
     }
    ]
   },
@@ -1653,8 +1613,8 @@
     "name": "GPT-5.6 Luna",
     "inputUsd": 0.2,
     "outputUsd": 1.2,
-    "input": 1.3355,
-    "output": 8.0129
+    "input": 1.335,
+    "output": 8.01
    },
    "offers": [
     {
@@ -1687,7 +1647,7 @@
      "input": 11.25,
      "output": 67.5,
      "group": "OpenAI（OpenAI分组）",
-     "ratio": 8.42
+     "ratio": 8.43
     }
    ]
   },
@@ -1726,8 +1686,8 @@
     "name": "GPT-4.1",
     "inputUsd": 2,
     "outputUsd": 8,
-    "input": 13.3548,
-    "output": 53.4192
+    "input": 13.35,
+    "output": 53.4
    },
    "offers": [
     {
@@ -1756,8 +1716,8 @@
     "name": "GPT-4.1 Mini",
     "inputUsd": 0.4,
     "outputUsd": 1.6,
-    "input": 2.671,
-    "output": 10.6838
+    "input": 2.67,
+    "output": 10.68
    },
    "offers": [
     {
@@ -1774,7 +1734,7 @@
      "input": 225,
      "output": 450,
      "group": "按量（官方Vertex渠道）",
-     "ratio": 84.24
+     "ratio": 84.27
     }
    ]
   },
@@ -1786,8 +1746,8 @@
     "name": "GPT-5",
     "inputUsd": 1.25,
     "outputUsd": 10,
-    "input": 8.3468,
-    "output": 66.774
+    "input": 8.3438,
+    "output": 66.75
    },
    "offers": [
     {
@@ -1816,8 +1776,8 @@
     "name": "GPT-5.1",
     "inputUsd": 1.25,
     "outputUsd": 10,
-    "input": 8.3468,
-    "output": 66.774
+    "input": 8.3438,
+    "output": 66.75
    },
    "offers": [
     {
@@ -1846,8 +1806,8 @@
     "name": "GPT-5.4 Mini",
     "inputUsd": 0.75,
     "outputUsd": 4.5,
-    "input": 5.0081,
-    "output": 30.0483
+    "input": 5.0063,
+    "output": 30.0375
    },
    "offers": [
     {
@@ -1864,7 +1824,7 @@
      "input": 225,
      "output": 1350,
      "group": "按量（官方Vertex渠道）",
-     "ratio": 44.93
+     "ratio": 44.94
     }
    ]
   },
@@ -1876,8 +1836,8 @@
     "name": "GPT-5.4 Nano",
     "inputUsd": 0.2,
     "outputUsd": 1.25,
-    "input": 1.3355,
-    "output": 8.3468
+    "input": 1.335,
+    "output": 8.3438
    },
    "offers": [
     {
@@ -1894,7 +1854,7 @@
      "input": 225,
      "output": 1406.25,
      "group": "按量（官方Vertex渠道）",
-     "ratio": 168.48
+     "ratio": 168.54
     }
    ]
   },
@@ -1906,8 +1866,8 @@
     "name": "gpt-oss-120b",
     "inputUsd": 0.03,
     "outputUsd": 0.187,
-    "input": 0.2003,
-    "output": 1.2487
+    "input": 0.2002,
+    "output": 1.2482
    },
    "offers": [
     {
@@ -1936,8 +1896,8 @@
     "name": "GPT-3.5 Turbo (older v0613)",
     "inputUsd": 1,
     "outputUsd": 2,
-    "input": 6.6774,
-    "output": 13.3548
+    "input": 6.675,
+    "output": 13.35
    },
    "offers": [
     {
@@ -1958,8 +1918,8 @@
     "name": "GPT-3.5 Turbo 16k",
     "inputUsd": 3,
     "outputUsd": 4,
-    "input": 20.0322,
-    "output": 26.7096
+    "input": 20.025,
+    "output": 26.7
    },
    "offers": [
     {
@@ -1980,8 +1940,8 @@
     "name": "GPT-4",
     "inputUsd": 30,
     "outputUsd": 60,
-    "input": 200.322,
-    "output": 400.644
+    "input": 200.25,
+    "output": 400.5
    },
    "offers": [
     {
@@ -2002,8 +1962,8 @@
     "name": "GPT-4.1 Nano",
     "inputUsd": 0.1,
     "outputUsd": 0.4,
-    "input": 0.6677,
-    "output": 2.671
+    "input": 0.6675,
+    "output": 2.67
    },
    "offers": [
     {
@@ -2024,8 +1984,8 @@
     "name": "GPT-5.1-Codex",
     "inputUsd": 1.25,
     "outputUsd": 10,
-    "input": 8.3468,
-    "output": 66.774
+    "input": 8.3438,
+    "output": 66.75
    },
    "offers": [
     {
@@ -2046,8 +2006,8 @@
     "name": "GPT-5.1-Codex-Max",
     "inputUsd": 1.25,
     "outputUsd": 10,
-    "input": 8.3468,
-    "output": 66.774
+    "input": 8.3438,
+    "output": 66.75
    },
    "offers": [
     {
@@ -2068,8 +2028,8 @@
     "name": "GPT-5.1-Codex-Mini",
     "inputUsd": 0.25,
     "outputUsd": 2,
-    "input": 1.6694,
-    "output": 13.3548
+    "input": 1.6688,
+    "output": 13.35
    },
    "offers": [
     {
@@ -2090,8 +2050,8 @@
     "name": "GPT-5.2",
     "inputUsd": 1.75,
     "outputUsd": 14,
-    "input": 11.6855,
-    "output": 93.4836
+    "input": 11.6813,
+    "output": 93.45
    },
    "offers": [
     {
@@ -2112,8 +2072,8 @@
     "name": "GPT-5.2 Chat",
     "inputUsd": 1.75,
     "outputUsd": 14,
-    "input": 11.6855,
-    "output": 93.4836
+    "input": 11.6813,
+    "output": 93.45
    },
    "offers": [
     {
@@ -2134,8 +2094,8 @@
     "name": "GPT-5.2-Codex",
     "inputUsd": 1.75,
     "outputUsd": 14,
-    "input": 11.6855,
-    "output": 93.4836
+    "input": 11.6813,
+    "output": 93.45
    },
    "offers": [
     {
@@ -2156,8 +2116,8 @@
     "name": "GPT-5.2 Pro",
     "inputUsd": 21,
     "outputUsd": 168,
-    "input": 140.2254,
-    "output": 1121.8032
+    "input": 140.175,
+    "output": 1121.4
    },
    "offers": [
     {
@@ -2178,8 +2138,8 @@
     "name": "GPT-5.3-Codex",
     "inputUsd": 1.75,
     "outputUsd": 14,
-    "input": 11.6855,
-    "output": 93.4836
+    "input": 11.6813,
+    "output": 93.45
    },
    "offers": [
     {
@@ -2200,8 +2160,8 @@
     "name": "GPT-5.4 Pro",
     "inputUsd": 30,
     "outputUsd": 180,
-    "input": 200.322,
-    "output": 1201.932
+    "input": 200.25,
+    "output": 1201.5
    },
    "offers": [
     {
@@ -2222,8 +2182,8 @@
     "name": "GPT-5.5 Pro",
     "inputUsd": 30,
     "outputUsd": 180,
-    "input": 200.322,
-    "output": 1201.932
+    "input": 200.25,
+    "output": 1201.5
    },
    "offers": [
     {
@@ -2237,72 +2197,6 @@
    ]
   },
   {
-   "key": "gpt-5-6-luna-pro",
-   "vendor": "GPT",
-   "name": "GPT-5.6 Luna Pro",
-   "official": {
-    "name": "GPT-5.6 Luna Pro",
-    "inputUsd": 0.2,
-    "outputUsd": 1.2,
-    "input": 1.3355,
-    "output": 8.0129
-   },
-   "offers": [
-    {
-     "site": "camel",
-     "mode": "token",
-     "input": 300,
-     "output": 2400,
-     "group": "OFC（高质量稳定分组，价格较高）",
-     "ratio": 224.63
-    }
-   ]
-  },
-  {
-   "key": "gpt-5-6-sol-pro",
-   "vendor": "GPT",
-   "name": "GPT-5.6 Sol Pro",
-   "official": {
-    "name": "GPT-5.6 Sol Pro",
-    "inputUsd": 5,
-    "outputUsd": 30,
-    "input": 33.387,
-    "output": 200.322
-   },
-   "offers": [
-    {
-     "site": "camel",
-     "mode": "token",
-     "input": 300,
-     "output": 2400,
-     "group": "OFC（高质量稳定分组，价格较高）",
-     "ratio": 8.99
-    }
-   ]
-  },
-  {
-   "key": "gpt-5-6-terra-pro",
-   "vendor": "GPT",
-   "name": "GPT-5.6 Terra Pro",
-   "official": {
-    "name": "GPT-5.6 Terra Pro",
-    "inputUsd": 2,
-    "outputUsd": 12,
-    "input": 13.3548,
-    "output": 80.1288
-   },
-   "offers": [
-    {
-     "site": "camel",
-     "mode": "token",
-     "input": 300,
-     "output": 2400,
-     "group": "OFC（高质量稳定分组，价格较高）",
-     "ratio": 22.46
-    }
-   ]
-  },
-  {
    "key": "gpt-5-mini",
    "vendor": "GPT",
    "name": "GPT-5 Mini",
@@ -2310,8 +2204,8 @@
     "name": "GPT-5 Mini",
     "inputUsd": 0.25,
     "outputUsd": 2,
-    "input": 1.6694,
-    "output": 13.3548
+    "input": 1.6688,
+    "output": 13.35
    },
    "offers": [
     {
@@ -2332,8 +2226,8 @@
     "name": "GPT-5 Nano",
     "inputUsd": 0.05,
     "outputUsd": 0.4,
-    "input": 0.3339,
-    "output": 2.671
+    "input": 0.3337,
+    "output": 2.67
    },
    "offers": [
     {
@@ -2354,8 +2248,8 @@
     "name": "GPT-5 Pro",
     "inputUsd": 15,
     "outputUsd": 120,
-    "input": 100.161,
-    "output": 801.288
+    "input": 100.125,
+    "output": 801
    },
    "offers": [
     {
@@ -2376,8 +2270,8 @@
     "name": "GPT Chat Latest",
     "inputUsd": 5,
     "outputUsd": 30,
-    "input": 33.387,
-    "output": 200.322
+    "input": 33.375,
+    "output": 200.25
    },
    "offers": [
     {
@@ -2398,8 +2292,8 @@
     "name": "o3",
     "inputUsd": 2,
     "outputUsd": 8,
-    "input": 13.3548,
-    "output": 53.4192
+    "input": 13.35,
+    "output": 53.4
    },
    "offers": [
     {
@@ -2420,8 +2314,8 @@
     "name": "Claude Opus 4.6",
     "inputUsd": 5,
     "outputUsd": 25,
-    "input": 33.387,
-    "output": 166.935
+    "input": 33.375,
+    "output": 166.875
    },
    "offers": [
     {
@@ -2577,14 +2471,6 @@
      "ratio": 2.95
     },
     {
-     "site": "xfx",
-     "mode": "token",
-     "input": 125,
-     "output": 625,
-     "group": "default（只包含文本模型）",
-     "ratio": 3.74
-    },
-    {
      "site": "zhiyun",
      "mode": "token",
      "input": 175,
@@ -2593,12 +2479,20 @@
      "ratio": 5.24
     },
     {
+     "site": "xfx",
+     "mode": "token",
+     "input": 250,
+     "output": 1250,
+     "group": "default（只包含文本模型）",
+     "ratio": 7.49
+    },
+    {
      "site": "gemai",
      "mode": "token",
      "input": 600,
      "output": 3000,
      "group": "default（默认分组）",
-     "ratio": 17.97
+     "ratio": 17.98
     }
    ]
   },
@@ -2610,8 +2504,8 @@
     "name": "Claude Opus 5.5",
     "inputUsd": 4,
     "outputUsd": 20,
-    "input": 26.7096,
-    "output": 133.548
+    "input": 26.7,
+    "output": 133.5
    },
    "offers": [
     {
@@ -2759,12 +2653,20 @@
      "ratio": 5.99
     },
     {
+     "site": "xfx",
+     "mode": "token",
+     "input": 250,
+     "output": 1250,
+     "group": "default（只包含文本模型）",
+     "ratio": 9.36
+    },
+    {
      "site": "gemai",
      "mode": "token",
      "input": 600,
      "output": 3000,
      "group": "default（默认分组）",
-     "ratio": 22.46
+     "ratio": 22.47
     },
     {
      "site": "shufulei",
@@ -2777,12 +2679,6 @@
      "mode": "call",
      "perCall": 2.409,
      "group": "default（默认分组）"
-    },
-    {
-     "site": "xfx",
-     "mode": "call",
-     "perCall": 8,
-     "group": "default（只包含文本模型）"
     }
    ]
   },
@@ -2794,8 +2690,8 @@
     "name": "Claude Opus 5",
     "inputUsd": 5,
     "outputUsd": 25,
-    "input": 33.387,
-    "output": 166.935
+    "input": 33.375,
+    "output": 166.875
    },
    "offers": [
     {
@@ -2924,7 +2820,7 @@
      "input": 600,
      "output": 3000,
      "group": "default（默认分组）",
-     "ratio": 17.97
+     "ratio": 17.98
     },
     {
      "site": "luckylunch",
@@ -2935,7 +2831,7 @@
     {
      "site": "jiushi",
      "mode": "call",
-     "perCall": 0.16,
+     "perCall": 0.155,
      "group": "default"
     },
     {
@@ -2960,8 +2856,8 @@
     "name": "Claude Opus 4.8",
     "inputUsd": 5,
     "outputUsd": 25,
-    "input": 33.387,
-    "output": 166.935
+    "input": 33.375,
+    "output": 166.875
    },
    "offers": [
     {
@@ -3025,7 +2921,7 @@
      "mode": "token",
      "input": 14.6,
      "output": 73,
-     "group": "claude-俄罗斯cc（按量老外渠道有少掺集中在opus5以上）",
+     "group": "claude-kiro（按量kiro渠道官方缓存，注意kiro5/5.5审核严格）",
      "ratio": 0.44
     },
     {
@@ -3098,12 +2994,12 @@
      "input": 600,
      "output": 3000,
      "group": "default（默认分组）",
-     "ratio": 17.97
+     "ratio": 17.98
     },
     {
      "site": "jiushi",
      "mode": "call",
-     "perCall": 0.16,
+     "perCall": 0.155,
      "group": "default"
     },
     {
@@ -3122,8 +3018,8 @@
     "name": "Claude Opus 4.7",
     "inputUsd": 5,
     "outputUsd": 25,
-    "input": 33.387,
-    "output": 166.935
+    "input": 33.375,
+    "output": 166.875
    },
    "offers": [
     {
@@ -3260,12 +3156,12 @@
      "input": 600,
      "output": 3000,
      "group": "default（默认分组）",
-     "ratio": 17.97
+     "ratio": 17.98
     },
     {
      "site": "jiushi",
      "mode": "call",
-     "perCall": 0.16,
+     "perCall": 0.155,
      "group": "default"
     }
    ]
@@ -3278,8 +3174,8 @@
     "name": "Claude Sonnet 4.6",
     "inputUsd": 3,
     "outputUsd": 15,
-    "input": 20.0322,
-    "output": 100.161
+    "input": 20.025,
+    "output": 100.125
    },
    "offers": [
     {
@@ -3319,7 +3215,7 @@
      "mode": "token",
      "input": 1.11,
      "output": 5.55,
-     "group": "机械信使（🦋按量Claude：按量kiro，带缓存）",
+     "group": "default（🦋包含站内全部模型）",
      "ratio": 0.06
     },
     {
@@ -3416,400 +3312,13 @@
      "input": 360,
      "output": 1800,
      "group": "default（默认分组）",
-     "ratio": 17.97
+     "ratio": 17.98
     },
     {
      "site": "jiushi",
      "mode": "call",
      "perCall": 0.09,
      "group": "default"
-    }
-   ]
-  },
-  {
-   "key": "claude-opus-4-6-thinking",
-   "vendor": "Claude",
-   "name": "claude-opus-4-6-thinking",
-   "official": null,
-   "offers": [
-    {
-     "site": "ebutterfly",
-     "mode": "token",
-     "input": 1.85,
-     "output": 9.25,
-     "group": "default（🦋包含站内全部模型）"
-    },
-    {
-     "site": "camel",
-     "mode": "token",
-     "input": 2,
-     "output": 10,
-     "group": "RE（经济体验分组，不保缓存）"
-    },
-    {
-     "site": "uu6",
-     "mode": "token",
-     "input": 3.5,
-     "output": 17.5,
-     "group": "claude高缓存（充值倍率0.1 * 分组倍率 = 实际倍率）"
-    },
-    {
-     "site": "spritnest",
-     "mode": "token",
-     "input": 6,
-     "output": 30,
-     "group": "cc_stable（claudecode稳定分组，2倍计价）"
-    },
-    {
-     "site": "qiyiguo",
-     "mode": "token",
-     "input": 8,
-     "output": 40,
-     "group": "胭脂莓（备用高价小克渠道）"
-    },
-    {
-     "site": "jixiang",
-     "mode": "token",
-     "input": 14.6,
-     "output": 73,
-     "group": "claude-kiro（按量kiro渠道官方缓存，注意kiro5/5.5审核严格）"
-    },
-    {
-     "site": "kbq",
-     "mode": "token",
-     "input": 75,
-     "output": 375,
-     "group": "default（默认分组）"
-    },
-    {
-     "site": "xfx",
-     "mode": "token",
-     "input": 125,
-     "output": 625,
-     "group": "default（只包含文本模型）"
-    },
-    {
-     "site": "zhiyun",
-     "mode": "token",
-     "input": 175,
-     "output": 875,
-     "group": "default（默认分组）"
-    },
-    {
-     "site": "luckylunch",
-     "mode": "call",
-     "perCall": 0.08,
-     "group": "default（默认分组）"
-    },
-    {
-     "site": "jiushi",
-     "mode": "call",
-     "perCall": 0.16,
-     "group": "default"
-    },
-    {
-     "site": "dzzi",
-     "mode": "call",
-     "perCall": 0.3,
-     "group": "default（默认按次分组，小白一般选这个即可）"
-    },
-    {
-     "site": "zhailian",
-     "mode": "call",
-     "perCall": 0.3,
-     "group": "claude（小克[按次]）"
-    },
-    {
-     "site": "shufulei",
-     "mode": "call",
-     "perCall": 1.752,
-     "group": "default（请选我~）"
-    },
-    {
-     "site": "juziqishui",
-     "mode": "call",
-     "perCall": 2.409,
-     "group": "default（默认分组）"
-    },
-    {
-     "site": "gemai",
-     "mode": "call",
-     "perCall": 14,
-     "group": "default（默认分组）"
-    }
-   ]
-  },
-  {
-   "key": "claude-sonnet-5",
-   "vendor": "Claude",
-   "name": "Claude Sonnet 5",
-   "official": {
-    "name": "Claude Sonnet 5",
-    "inputUsd": 2,
-    "outputUsd": 10,
-    "input": 13.3548,
-    "output": 66.774
-   },
-   "offers": [
-    {
-     "site": "rua",
-     "mode": "token",
-     "input": 0.12,
-     "output": 0.6,
-     "group": "低价小克（低价小克看这里，渠道来源：各种逆向，反代。都这个价了，也要求不了太多。只保证连通性。）",
-     "ratio": 0.01
-    },
-    {
-     "site": "zhailian",
-     "mode": "token",
-     "input": 0.6,
-     "output": 3,
-     "group": "潜溪kiro按量（kiro渠道claude）",
-     "ratio": 0.04
-    },
-    {
-     "site": "ebutterfly",
-     "mode": "token",
-     "input": 0.74,
-     "output": 3.7,
-     "group": "机械信使（🦋按量Claude：按量kiro，带缓存）",
-     "ratio": 0.06
-    },
-    {
-     "site": "camel",
-     "mode": "token",
-     "input": 0.96,
-     "output": 4.8,
-     "group": "特惠cc（特惠Claude，有缓存）",
-     "ratio": 0.07
-    },
-    {
-     "site": "uu6",
-     "mode": "token",
-     "input": 2.1,
-     "output": 10.5,
-     "group": "claude高缓存（充值倍率0.1 * 分组倍率 = 实际倍率）",
-     "ratio": 0.16
-    },
-    {
-     "site": "qiyiguo",
-     "mode": "token",
-     "input": 4.8,
-     "output": 24,
-     "group": "claude code专用（claude code专用 其他客户端不可用）",
-     "ratio": 0.36
-    },
-    {
-     "site": "jixiang",
-     "mode": "token",
-     "input": 8.76,
-     "output": 43.8,
-     "group": "claude-kiro（按量kiro渠道官方缓存，注意kiro5/5.5审核严格）",
-     "ratio": 0.66
-    },
-    {
-     "site": "dzzi",
-     "mode": "token",
-     "input": 16,
-     "output": 80,
-     "group": "Anthropic（Anthropic官KEY）",
-     "ratio": 1.2
-    },
-    {
-     "site": "dawclaude",
-     "mode": "token",
-     "input": 22.5,
-     "output": 22.5,
-     "group": "cc-tehui（cc【KiroPower混合線、Kiro Pro】【智力一般】【開放三方調度】）",
-     "ratio": 1.68
-    },
-    {
-     "site": "qwqtao",
-     "mode": "token",
-     "input": 30,
-     "output": 30,
-     "group": "Claude（特价）（特价分组(awsq/kiro/官转/反重力/Vertex/逆向  )）",
-     "ratio": 2.25
-    },
-    {
-     "site": "msuicode",
-     "mode": "token",
-     "input": 37.5,
-     "output": 37.5,
-     "group": "claude（按量的kiro claude稳定聪明）",
-     "ratio": 2.81
-    },
-    {
-     "site": "juziqishui",
-     "mode": "token",
-     "input": 59.13,
-     "output": 295.65,
-     "group": "莫吉托ccmax按量（莫吉托ccmax按量）",
-     "ratio": 4.43
-    },
-    {
-     "site": "kbq",
-     "mode": "token",
-     "input": 75,
-     "output": 75,
-     "group": "default（默认分组）",
-     "ratio": 5.62
-    },
-    {
-     "site": "gemai",
-     "mode": "token",
-     "input": 360,
-     "output": 1800,
-     "group": "default（默认分组）",
-     "ratio": 26.96
-    },
-    {
-     "site": "zhiyun",
-     "mode": "token",
-     "input": 450,
-     "output": 2250,
-     "group": "default（默认分组）",
-     "ratio": 33.7
-    },
-    {
-     "site": "jiushi",
-     "mode": "call",
-     "perCall": 0.09,
-     "group": "default"
-    }
-   ]
-  },
-  {
-   "key": "claude-fable-5",
-   "vendor": "Claude",
-   "name": "Claude Fable 5",
-   "official": {
-    "name": "Claude Fable 5",
-    "inputUsd": 10,
-    "outputUsd": 50,
-    "input": 66.774,
-    "output": 333.87
-   },
-   "offers": [
-    {
-     "site": "ckff",
-     "mode": "token",
-     "input": 0.6,
-     "output": 0.6,
-     "group": "default（默认分组）",
-     "ratio": 0.01
-    },
-    {
-     "site": "rua",
-     "mode": "token",
-     "input": 0.6,
-     "output": 3,
-     "group": "低价小克（低价小克看这里，渠道来源：各种逆向，反代。都这个价了，也要求不了太多。只保证连通性。）",
-     "ratio": 0.01
-    },
-    {
-     "site": "zhailian",
-     "mode": "token",
-     "input": 3,
-     "output": 15,
-     "group": "潜溪kiro按量（kiro渠道claude）",
-     "ratio": 0.04
-    },
-    {
-     "site": "camel",
-     "mode": "token",
-     "input": 3.2,
-     "output": 16,
-     "group": "特惠cc（特惠Claude，有缓存）",
-     "ratio": 0.05
-    },
-    {
-     "site": "ebutterfly",
-     "mode": "token",
-     "input": 14,
-     "output": 70,
-     "group": "default（🦋包含站内全部模型）",
-     "ratio": 0.21
-    },
-    {
-     "site": "kbq",
-     "mode": "token",
-     "input": 15,
-     "output": 75,
-     "group": "default（默认分组）",
-     "ratio": 0.22
-    },
-    {
-     "site": "qiyiguo",
-     "mode": "token",
-     "input": 16,
-     "output": 80,
-     "group": "claude code专用（claude code专用 其他客户端不可用）",
-     "ratio": 0.24
-    },
-    {
-     "site": "tghan",
-     "mode": "token",
-     "input": 25.55,
-     "output": 127.75,
-     "group": "default（默认分组）",
-     "ratio": 0.38
-    },
-    {
-     "site": "qwqtao",
-     "mode": "token",
-     "input": 30,
-     "output": 30,
-     "group": "Claude（特价）（特价分组(awsq/kiro/官转/反重力/Vertex/逆向  )）",
-     "ratio": 0.45
-    },
-    {
-     "site": "msuicode",
-     "mode": "token",
-     "input": 37.5,
-     "output": 37.5,
-     "group": "claude（按量的kiro claude稳定聪明）",
-     "ratio": 0.56
-    },
-    {
-     "site": "dzzi",
-     "mode": "token",
-     "input": 40,
-     "output": 200,
-     "group": "按量克",
-     "ratio": 0.6
-    },
-    {
-     "site": "jixiang",
-     "mode": "token",
-     "input": 58.4,
-     "output": 292,
-     "group": "claude-ccweb（按量claude满血网页版，带缓存）",
-     "ratio": 0.87
-    },
-    {
-     "site": "dawclaude",
-     "mode": "token",
-     "input": 187.5,
-     "output": 187.5,
-     "group": "cc（cc【ClaudeMax 20x、Claude Team】【禁止三方調度】）",
-     "ratio": 2.81
-    },
-    {
-     "site": "gemai",
-     "mode": "token",
-     "input": 1200,
-     "output": 6000,
-     "group": "default（默认分组）",
-     "ratio": 17.97
-    },
-    {
-     "site": "zhiyun",
-     "mode": "token",
-     "input": 1500,
-     "output": 7500,
-     "group": "default（默认分组）",
-     "ratio": 22.46
     }
    ]
   },
@@ -3821,8 +3330,8 @@
     "name": "Claude Fable 5.1",
     "inputUsd": 10,
     "outputUsd": 50,
-    "input": 66.774,
-    "output": 333.87
+    "input": 66.75,
+    "output": 333.75
    },
    "offers": [
     {
@@ -3878,7 +3387,7 @@
      "mode": "token",
      "input": 16,
      "output": 80,
-     "group": "胭脂莓（备用高价小克渠道）",
+     "group": "claude code专用（claude code专用 其他客户端不可用）",
      "ratio": 0.24
     },
     {
@@ -3918,7 +3427,7 @@
      "mode": "token",
      "input": 187.5,
      "output": 187.5,
-     "group": "cc（cc【ClaudeMax 20x、Claude Team】【禁止三方調度】）",
+     "group": "default（cc【ClaudeMax 20x、Claude Team】【禁止三方調度】）",
      "ratio": 2.81
     },
     {
@@ -3930,18 +3439,300 @@
      "ratio": 4.49
     },
     {
+     "site": "xfx",
+     "mode": "token",
+     "input": 500,
+     "output": 2500,
+     "group": "default（只包含文本模型）",
+     "ratio": 7.49
+    },
+    {
      "site": "zhiyun",
      "mode": "token",
      "input": 1500,
      "output": 7500,
      "group": "default（默认分组）",
-     "ratio": 22.46
+     "ratio": 22.47
     },
     {
      "site": "gemai",
      "mode": "call",
      "perCall": 40,
      "group": "default（默认分组）"
+    }
+   ]
+  },
+  {
+   "key": "claude-sonnet-5",
+   "vendor": "Claude",
+   "name": "Claude Sonnet 5",
+   "official": {
+    "name": "Claude Sonnet 5",
+    "inputUsd": 2,
+    "outputUsd": 10,
+    "input": 13.35,
+    "output": 66.75
+   },
+   "offers": [
+    {
+     "site": "rua",
+     "mode": "token",
+     "input": 0.12,
+     "output": 0.6,
+     "group": "低价小克（低价小克看这里，渠道来源：各种逆向，反代。都这个价了，也要求不了太多。只保证连通性。）",
+     "ratio": 0.01
+    },
+    {
+     "site": "zhailian",
+     "mode": "token",
+     "input": 0.6,
+     "output": 3,
+     "group": "潜溪kiro按量（kiro渠道claude）",
+     "ratio": 0.04
+    },
+    {
+     "site": "ebutterfly",
+     "mode": "token",
+     "input": 0.74,
+     "output": 3.7,
+     "group": "default（🦋包含站内全部模型）",
+     "ratio": 0.06
+    },
+    {
+     "site": "camel",
+     "mode": "token",
+     "input": 0.96,
+     "output": 4.8,
+     "group": "特惠cc（特惠Claude，有缓存）",
+     "ratio": 0.07
+    },
+    {
+     "site": "uu6",
+     "mode": "token",
+     "input": 2.1,
+     "output": 10.5,
+     "group": "claude高缓存（充值倍率0.1 * 分组倍率 = 实际倍率）",
+     "ratio": 0.16
+    },
+    {
+     "site": "qiyiguo",
+     "mode": "token",
+     "input": 4.8,
+     "output": 24,
+     "group": "claude code专用（claude code专用 其他客户端不可用）",
+     "ratio": 0.36
+    },
+    {
+     "site": "jixiang",
+     "mode": "token",
+     "input": 8.76,
+     "output": 43.8,
+     "group": "claude-kiro（按量kiro渠道官方缓存，注意kiro5/5.5审核严格）",
+     "ratio": 0.66
+    },
+    {
+     "site": "dzzi",
+     "mode": "token",
+     "input": 16,
+     "output": 80,
+     "group": "Anthropic（Anthropic官KEY）",
+     "ratio": 1.2
+    },
+    {
+     "site": "dawclaude",
+     "mode": "token",
+     "input": 22.5,
+     "output": 22.5,
+     "group": "cc-tehui（cc【KiroPower混合線、Kiro Pro】【智力一般】【開放三方調度】）",
+     "ratio": 1.69
+    },
+    {
+     "site": "qwqtao",
+     "mode": "token",
+     "input": 30,
+     "output": 30,
+     "group": "Claude（特价）（特价分组(awsq/kiro/官转/反重力/Vertex/逆向  )）",
+     "ratio": 2.25
+    },
+    {
+     "site": "msuicode",
+     "mode": "token",
+     "input": 37.5,
+     "output": 37.5,
+     "group": "claude（按量的kiro claude稳定聪明）",
+     "ratio": 2.81
+    },
+    {
+     "site": "juziqishui",
+     "mode": "token",
+     "input": 59.13,
+     "output": 295.65,
+     "group": "莫吉托ccmax按量（莫吉托ccmax按量）",
+     "ratio": 4.43
+    },
+    {
+     "site": "kbq",
+     "mode": "token",
+     "input": 75,
+     "output": 75,
+     "group": "default（默认分组）",
+     "ratio": 5.62
+    },
+    {
+     "site": "gemai",
+     "mode": "token",
+     "input": 360,
+     "output": 1800,
+     "group": "default（默认分组）",
+     "ratio": 26.97
+    },
+    {
+     "site": "zhiyun",
+     "mode": "token",
+     "input": 450,
+     "output": 2250,
+     "group": "default（默认分组）",
+     "ratio": 33.71
+    },
+    {
+     "site": "jiushi",
+     "mode": "call",
+     "perCall": 0.09,
+     "group": "default"
+    }
+   ]
+  },
+  {
+   "key": "claude-fable-5",
+   "vendor": "Claude",
+   "name": "Claude Fable 5",
+   "official": {
+    "name": "Claude Fable 5",
+    "inputUsd": 10,
+    "outputUsd": 50,
+    "input": 66.75,
+    "output": 333.75
+   },
+   "offers": [
+    {
+     "site": "ckff",
+     "mode": "token",
+     "input": 0.6,
+     "output": 0.6,
+     "group": "default（默认分组）",
+     "ratio": 0.01
+    },
+    {
+     "site": "rua",
+     "mode": "token",
+     "input": 0.6,
+     "output": 3,
+     "group": "低价小克（低价小克看这里，渠道来源：各种逆向，反代。都这个价了，也要求不了太多。只保证连通性。）",
+     "ratio": 0.01
+    },
+    {
+     "site": "zhailian",
+     "mode": "token",
+     "input": 3,
+     "output": 15,
+     "group": "潜溪kiro按量（kiro渠道claude）",
+     "ratio": 0.04
+    },
+    {
+     "site": "camel",
+     "mode": "token",
+     "input": 3.2,
+     "output": 16,
+     "group": "特惠cc（特惠Claude，有缓存）",
+     "ratio": 0.05
+    },
+    {
+     "site": "ebutterfly",
+     "mode": "token",
+     "input": 14,
+     "output": 70,
+     "group": "蝴蝶人偶（🦋按量Claude：CCMAX号池）",
+     "ratio": 0.21
+    },
+    {
+     "site": "kbq",
+     "mode": "token",
+     "input": 15,
+     "output": 75,
+     "group": "default（默认分组）",
+     "ratio": 0.22
+    },
+    {
+     "site": "qiyiguo",
+     "mode": "token",
+     "input": 16,
+     "output": 80,
+     "group": "胭脂莓（备用高价小克渠道）",
+     "ratio": 0.24
+    },
+    {
+     "site": "tghan",
+     "mode": "token",
+     "input": 25.55,
+     "output": 127.75,
+     "group": "default（默认分组）",
+     "ratio": 0.38
+    },
+    {
+     "site": "qwqtao",
+     "mode": "token",
+     "input": 30,
+     "output": 30,
+     "group": "Claude（特价）（特价分组(awsq/kiro/官转/反重力/Vertex/逆向  )）",
+     "ratio": 0.45
+    },
+    {
+     "site": "msuicode",
+     "mode": "token",
+     "input": 37.5,
+     "output": 37.5,
+     "group": "claude（按量的kiro claude稳定聪明）",
+     "ratio": 0.56
+    },
+    {
+     "site": "dzzi",
+     "mode": "token",
+     "input": 40,
+     "output": 200,
+     "group": "按量克",
+     "ratio": 0.6
+    },
+    {
+     "site": "jixiang",
+     "mode": "token",
+     "input": 58.4,
+     "output": 292,
+     "group": "claude-ccweb（按量claude满血网页版，带缓存）",
+     "ratio": 0.87
+    },
+    {
+     "site": "dawclaude",
+     "mode": "token",
+     "input": 187.5,
+     "output": 187.5,
+     "group": "default（cc【ClaudeMax 20x、Claude Team】【禁止三方調度】）",
+     "ratio": 2.81
+    },
+    {
+     "site": "gemai",
+     "mode": "token",
+     "input": 1200,
+     "output": 6000,
+     "group": "default（默认分组）",
+     "ratio": 17.98
+    },
+    {
+     "site": "zhiyun",
+     "mode": "token",
+     "input": 1500,
+     "output": 7500,
+     "group": "default（默认分组）",
+     "ratio": 22.47
     }
    ]
   },
@@ -3953,8 +3744,8 @@
     "name": "Claude Opus 4.5",
     "inputUsd": 5,
     "outputUsd": 25,
-    "input": 33.387,
-    "output": 166.935
+    "input": 33.375,
+    "output": 166.875
    },
    "offers": [
     {
@@ -3988,6 +3779,14 @@
      "output": 9.25,
      "group": "default（🦋包含站内全部模型）",
      "ratio": 0.06
+    },
+    {
+     "site": "qiyiguo",
+     "mode": "token",
+     "input": 8,
+     "output": 40,
+     "group": "claude code专用（claude code专用 其他客户端不可用）",
+     "ratio": 0.24
     },
     {
      "site": "jixiang",
@@ -4051,26 +3850,124 @@
      "input": 600,
      "output": 3000,
      "group": "default（默认分组）",
-     "ratio": 17.97
-    },
-    {
-     "site": "qiyiguo",
-     "mode": "token",
-     "input": 750,
-     "output": 3750,
-     "group": "蜜露柑（测试分组，勿选）",
-     "ratio": 22.46
+     "ratio": 17.98
     },
     {
      "site": "jiushi",
      "mode": "call",
-     "perCall": 0.16,
+     "perCall": 0.155,
      "group": "default"
     },
     {
      "site": "juziqishui",
      "mode": "call",
      "perCall": 6.5408,
+     "group": "default（默认分组）"
+    }
+   ]
+  },
+  {
+   "key": "claude-opus-4-6-thinking",
+   "vendor": "Claude",
+   "name": "claude-opus-4-6-thinking",
+   "official": null,
+   "offers": [
+    {
+     "site": "ebutterfly",
+     "mode": "token",
+     "input": 1.85,
+     "output": 9.25,
+     "group": "default（🦋包含站内全部模型）"
+    },
+    {
+     "site": "camel",
+     "mode": "token",
+     "input": 2,
+     "output": 10,
+     "group": "RE（经济体验分组，不保缓存）"
+    },
+    {
+     "site": "uu6",
+     "mode": "token",
+     "input": 3.5,
+     "output": 17.5,
+     "group": "claude高缓存（充值倍率0.1 * 分组倍率 = 实际倍率）"
+    },
+    {
+     "site": "spritnest",
+     "mode": "token",
+     "input": 6,
+     "output": 30,
+     "group": "cc_stable（claudecode稳定分组，2倍计价）"
+    },
+    {
+     "site": "qiyiguo",
+     "mode": "token",
+     "input": 8,
+     "output": 40,
+     "group": "claude code专用（claude code专用 其他客户端不可用）"
+    },
+    {
+     "site": "jixiang",
+     "mode": "token",
+     "input": 14.6,
+     "output": 73,
+     "group": "claude-kiro（按量kiro渠道官方缓存，注意kiro5/5.5审核严格）"
+    },
+    {
+     "site": "kbq",
+     "mode": "token",
+     "input": 75,
+     "output": 375,
+     "group": "default（默认分组）"
+    },
+    {
+     "site": "zhiyun",
+     "mode": "token",
+     "input": 175,
+     "output": 875,
+     "group": "default（默认分组）"
+    },
+    {
+     "site": "luckylunch",
+     "mode": "call",
+     "perCall": 0.08,
+     "group": "default（默认分组）"
+    },
+    {
+     "site": "jiushi",
+     "mode": "call",
+     "perCall": 0.155,
+     "group": "default"
+    },
+    {
+     "site": "dzzi",
+     "mode": "call",
+     "perCall": 0.3,
+     "group": "default（默认按次分组，小白一般选这个即可）"
+    },
+    {
+     "site": "zhailian",
+     "mode": "call",
+     "perCall": 0.3,
+     "group": "claude（小克[按次]）"
+    },
+    {
+     "site": "shufulei",
+     "mode": "call",
+     "perCall": 1.752,
+     "group": "default（请选我~）"
+    },
+    {
+     "site": "juziqishui",
+     "mode": "call",
+     "perCall": 2.409,
+     "group": "default（默认分组）"
+    },
+    {
+     "site": "gemai",
+     "mode": "call",
+     "perCall": 14,
      "group": "default（默认分组）"
     }
    ]
@@ -4083,8 +3980,8 @@
     "name": "Claude Fable 5.2",
     "inputUsd": 8,
     "outputUsd": 40,
-    "input": 53.4192,
-    "output": 267.096
+    "input": 53.4,
+    "output": 267
    },
    "offers": [
     {
@@ -4116,7 +4013,7 @@
      "mode": "token",
      "input": 12.8,
      "output": 64,
-     "group": "胭脂莓（备用高价小克渠道）",
+     "group": "claude code专用（claude code专用 其他客户端不可用）",
      "ratio": 0.24
     },
     {
@@ -4168,12 +4065,20 @@
      "ratio": 5.62
     },
     {
+     "site": "xfx",
+     "mode": "token",
+     "input": 500,
+     "output": 2500,
+     "group": "default（只包含文本模型）",
+     "ratio": 9.36
+    },
+    {
      "site": "zhiyun",
      "mode": "token",
      "input": 1200,
      "output": 6000,
      "group": "default（默认分组）",
-     "ratio": 22.46
+     "ratio": 22.47
     },
     {
      "site": "tghan",
@@ -4197,8 +4102,8 @@
     "name": "Claude Haiku 4.5",
     "inputUsd": 1,
     "outputUsd": 5,
-    "input": 6.6774,
-    "output": 33.387
+    "input": 6.675,
+    "output": 33.375
    },
    "offers": [
     {
@@ -4287,7 +4192,7 @@
      "input": 75,
      "output": 375,
      "group": "default（默认分组）",
-     "ratio": 11.23
+     "ratio": 11.24
     },
     {
      "site": "gemai",
@@ -4295,7 +4200,7 @@
      "input": 120,
      "output": 600,
      "group": "default（默认分组）",
-     "ratio": 17.97
+     "ratio": 17.98
     },
     {
      "site": "msuicode",
@@ -4332,7 +4237,7 @@
      "mode": "token",
      "input": 7,
      "output": 35,
-     "group": "蝴蝶人偶（🦋按量Claude：CCMAX号池）"
+     "group": "default（🦋包含站内全部模型）"
     },
     {
      "site": "qiyiguo",
@@ -4358,7 +4263,7 @@
     {
      "site": "jiushi",
      "mode": "call",
-     "perCall": 0.16,
+     "perCall": 0.155,
      "group": "default"
     },
     {
@@ -4450,7 +4355,7 @@
     {
      "site": "jiushi",
      "mode": "call",
-     "perCall": 0.16,
+     "perCall": 0.155,
      "group": "default"
     },
     {
@@ -4542,7 +4447,7 @@
     {
      "site": "jiushi",
      "mode": "call",
-     "perCall": 0.16,
+     "perCall": 0.155,
      "group": "default"
     },
     {
@@ -4555,7 +4460,7 @@
      "site": "zhailian",
      "mode": "call",
      "perCall": 0.3,
-     "group": "claude（小克[按次]）"
+     "group": "default（二藤宏嵩分组[所有按次模型]）"
     },
     {
      "site": "shufulei",
@@ -4591,8 +4496,8 @@
     "name": "Claude Sonnet 5.5",
     "inputUsd": 2,
     "outputUsd": 10,
-    "input": 13.3548,
-    "output": 66.774
+    "input": 13.35,
+    "output": 66.75
    },
    "offers": [
     {
@@ -4665,7 +4570,7 @@
      "input": 22.5,
      "output": 22.5,
      "group": "cc-tehui（cc【KiroPower混合線、Kiro Pro】【智力一般】【開放三方調度】）",
-     "ratio": 1.68
+     "ratio": 1.69
     },
     {
      "site": "qwqtao",
@@ -4697,7 +4602,7 @@
      "input": 600,
      "output": 600,
      "group": "Anthropic（Anthropic官KEY）",
-     "ratio": 44.93
+     "ratio": 44.94
     }
    ]
   },
@@ -4726,7 +4631,7 @@
      "mode": "token",
      "input": 5.6,
      "output": 28,
-     "group": "default（🦋包含站内全部模型）"
+     "group": "蝴蝶人偶（🦋按量Claude：CCMAX号池）"
     },
     {
      "site": "kbq",
@@ -4794,8 +4699,8 @@
     "name": "Claude Sonnet 4.5",
     "inputUsd": 3,
     "outputUsd": 15,
-    "input": 20.0322,
-    "output": 100.161
+    "input": 20.025,
+    "output": 100.125
    },
    "offers": [
     {
@@ -4821,6 +4726,14 @@
      "output": 3.6,
      "group": "特惠cc（特惠Claude，有缓存）",
      "ratio": 0.04
+    },
+    {
+     "site": "qiyiguo",
+     "mode": "token",
+     "input": 4.8,
+     "output": 24,
+     "group": "claude code专用（claude code专用 其他客户端不可用）",
+     "ratio": 0.24
     },
     {
      "site": "jixiang",
@@ -4852,7 +4765,7 @@
      "input": 75,
      "output": 375,
      "group": "default（默认分组）",
-     "ratio": 3.74
+     "ratio": 3.75
     },
     {
      "site": "gemai",
@@ -4860,15 +4773,7 @@
      "input": 360,
      "output": 1800,
      "group": "default（默认分组）",
-     "ratio": 17.97
-    },
-    {
-     "site": "qiyiguo",
-     "mode": "token",
-     "input": 750,
-     "output": 3750,
-     "group": "蜜露柑（测试分组，勿选）",
-     "ratio": 37.44
+     "ratio": 17.98
     },
     {
      "site": "jiushi",
@@ -4898,8 +4803,8 @@
     "name": "Claude Haiku 5.5",
     "inputUsd": 0.1,
     "outputUsd": 0.5,
-    "input": 0.6677,
-    "output": 3.3387
+    "input": 0.6675,
+    "output": 3.3375
    },
    "offers": [
     {
@@ -4940,7 +4845,7 @@
      "input": 30,
      "output": 30,
      "group": "Claude（特价）（特价分组(awsq/kiro/官转/反重力/Vertex/逆向  )）",
-     "ratio": 44.93
+     "ratio": 44.94
     },
     {
      "site": "rua",
@@ -4948,7 +4853,7 @@
      "input": 37.5,
      "output": 37.5,
      "group": "AWS（AWS渠道claude）",
-     "ratio": 56.16
+     "ratio": 56.18
     },
     {
      "site": "kbq",
@@ -4956,7 +4861,7 @@
      "input": 75,
      "output": 75,
      "group": "default（默认分组）",
-     "ratio": 112.33
+     "ratio": 112.36
     },
     {
      "site": "msuicode",
@@ -4964,15 +4869,15 @@
      "input": 112.5,
      "output": 112.5,
      "group": "cc2（cc max普通分组，不限客户端）",
-     "ratio": 168.49
+     "ratio": 168.54
     },
     {
      "site": "dawclaude",
      "mode": "token",
      "input": 187.5,
      "output": 187.5,
-     "group": "cc（cc【ClaudeMax 20x、Claude Team】【禁止三方調度】）",
-     "ratio": 280.81
+     "group": "default（cc【ClaudeMax 20x、Claude Team】【禁止三方調度】）",
+     "ratio": 280.9
     },
     {
      "site": "jixiang",
@@ -4980,7 +4885,7 @@
      "input": 219,
      "output": 219,
      "group": "claude-kiro（按量kiro渠道官方缓存，注意kiro5/5.5审核严格）",
-     "ratio": 327.99
+     "ratio": 328.09
     },
     {
      "site": "dzzi",
@@ -5015,7 +4920,7 @@
      "mode": "token",
      "input": 4.8,
      "output": 24,
-     "group": "胭脂莓（备用高价小克渠道）"
+     "group": "claude code专用（claude code专用 其他客户端不可用）"
     },
     {
      "site": "kbq",
@@ -5040,7 +4945,7 @@
      "site": "zhailian",
      "mode": "call",
      "perCall": 0.2,
-     "group": "default（二藤宏嵩分组[所有按次模型]）"
+     "group": "claude（小克[按次]）"
     },
     {
      "site": "jixiang",
@@ -5160,7 +5065,7 @@
     {
      "site": "jiushi",
      "mode": "call",
-     "perCall": 0.16,
+     "perCall": 0.155,
      "group": "default"
     },
     {
@@ -5172,37 +5077,37 @@
    ]
   },
   {
-   "key": "claude-fable-5-1-thinking",
+   "key": "claude-opus-4-5-20251101-thinking",
    "vendor": "Claude",
-   "name": "claude-fable-5-1-thinking",
+   "name": "claude-opus-4-5-20251101-thinking",
    "official": null,
    "offers": [
     {
+     "site": "camel",
+     "mode": "token",
+     "input": 2,
+     "output": 10,
+     "group": "RE（经济体验分组，不保缓存）"
+    },
+    {
      "site": "qiyiguo",
      "mode": "token",
-     "input": 16,
-     "output": 80,
+     "input": 8,
+     "output": 40,
      "group": "claude code专用（claude code专用 其他客户端不可用）"
     },
     {
-     "site": "jixiang",
+     "site": "gemai",
      "mode": "token",
-     "input": 43.8,
-     "output": 219,
-     "group": "claude-kiro（按量kiro渠道官方缓存，注意kiro5/5.5审核严格）"
-    },
-    {
-     "site": "kbq",
-     "mode": "token",
-     "input": 75,
-     "output": 75,
+     "input": 600,
+     "output": 3000,
      "group": "default（默认分组）"
     },
     {
-     "site": "dzzi",
+     "site": "zhiyun",
      "mode": "call",
-     "perCall": 1.2,
-     "group": "default（默认按次分组，小白一般选这个即可）"
+     "perCall": 20,
+     "group": "default（默认分组）"
     }
    ]
   },
@@ -5276,6 +5181,34 @@
    ]
   },
   {
+   "key": "claude-fable-5-1-thinking",
+   "vendor": "Claude",
+   "name": "claude-fable-5-1-thinking",
+   "official": null,
+   "offers": [
+    {
+     "site": "qiyiguo",
+     "mode": "token",
+     "input": 16,
+     "output": 80,
+     "group": "claude code专用（claude code专用 其他客户端不可用）"
+    },
+    {
+     "site": "kbq",
+     "mode": "token",
+     "input": 75,
+     "output": 75,
+     "group": "default（默认分组）"
+    },
+    {
+     "site": "dzzi",
+     "mode": "call",
+     "perCall": 1.2,
+     "group": "default（默认按次分组，小白一般选这个即可）"
+    }
+   ]
+  },
+  {
    "key": "claude-haiku-4-5-thinking",
    "vendor": "Claude",
    "name": "claude-haiku-4-5-thinking",
@@ -5312,8 +5245,8 @@
     "name": "Claude Opus 4.1",
     "inputUsd": 15,
     "outputUsd": 75,
-    "input": 100.161,
-    "output": 500.805
+    "input": 100.125,
+    "output": 500.625
    },
    "offers": [
     {
@@ -5341,29 +5274,29 @@
    ]
   },
   {
-   "key": "claude-opus-4-5-20251101-thinking",
+   "key": "claude-sonnet-4-5-20250929-thinking",
    "vendor": "Claude",
-   "name": "claude-opus-4-5-20251101-thinking",
+   "name": "claude-sonnet-4-5-20250929-thinking",
    "official": null,
    "offers": [
     {
      "site": "camel",
      "mode": "token",
-     "input": 2,
-     "output": 10,
+     "input": 1.2,
+     "output": 6,
      "group": "RE（经济体验分组，不保缓存）"
     },
     {
-     "site": "gemai",
+     "site": "qiyiguo",
      "mode": "token",
-     "input": 600,
-     "output": 3000,
-     "group": "default（默认分组）"
+     "input": 4.8,
+     "output": 24,
+     "group": "胭脂莓（备用高价小克渠道）"
     },
     {
-     "site": "zhiyun",
+     "site": "gemai",
      "mode": "call",
-     "perCall": 20,
+     "perCall": 13,
      "group": "default（默认分组）"
     }
    ]
@@ -5376,10 +5309,18 @@
     "name": "Gemini 3.8 Flash",
     "inputUsd": 0.825,
     "outputUsd": 4.125,
-    "input": 5.5089,
-    "output": 27.5443
+    "input": 5.5069,
+    "output": 27.5344
    },
    "offers": [
+    {
+     "site": "uu6",
+     "mode": "token",
+     "input": 0.015,
+     "output": 0.075,
+     "group": "Gemini按次（每次请求收2分钱（充值倍率0.1 * 分组倍率 0.2 = 0.02元））",
+     "ratio": 0
+    },
     {
      "site": "rua",
      "mode": "token",
@@ -5425,16 +5366,8 @@
      "mode": "token",
      "input": 0.6,
      "output": 3,
-     "group": "default（全模型，高可用，不保缓存）",
+     "group": "Gemini（Gemini专用）",
      "ratio": 0.11
-    },
-    {
-     "site": "spritnest",
-     "mode": "token",
-     "input": 1,
-     "output": 2,
-     "group": "cc_stable（claudecode稳定分组，2倍计价）",
-     "ratio": 0.18
     },
     {
      "site": "dawclaude",
@@ -5466,7 +5399,7 @@
      "input": 22.5,
      "output": 90,
      "group": "Gemini（特价）（特价分组（企业CLI/官转/反重力/Vertex））",
-     "ratio": 4.08
+     "ratio": 4.09
     },
     {
      "site": "kbq",
@@ -5474,7 +5407,7 @@
      "input": 75,
      "output": 75,
      "group": "default（默认分组）",
-     "ratio": 13.61
+     "ratio": 13.62
     },
     {
      "site": "dzzi",
@@ -5482,7 +5415,7 @@
      "input": 225,
      "output": 225,
      "group": "按量（官方Vertex渠道）",
-     "ratio": 40.84
+     "ratio": 40.86
     },
     {
      "site": "gemai",
@@ -5490,7 +5423,7 @@
      "input": 450,
      "output": 2250,
      "group": "default（默认分组）",
-     "ratio": 81.69
+     "ratio": 81.72
     },
     {
      "site": "ekan8",
@@ -5520,7 +5453,7 @@
      "site": "xfx",
      "mode": "call",
      "perCall": 0.5,
-     "group": "vip（包含文本和生图模型）"
+     "group": "default（只包含文本模型）"
     },
     {
      "site": "zhiyun",
@@ -5538,8 +5471,8 @@
     "name": "Gemini 4 Carbon",
     "inputUsd": 4,
     "outputUsd": 20,
-    "input": 26.7096,
-    "output": 133.548
+    "input": 26.7,
+    "output": 133.5
    },
    "offers": [
     {
@@ -5604,7 +5537,7 @@
      "input": 225,
      "output": 225,
      "group": "按量（官方Vertex渠道）",
-     "ratio": 8.42
+     "ratio": 8.43
     },
     {
      "site": "dawclaude",
@@ -5612,7 +5545,7 @@
      "input": 225,
      "output": 900,
      "group": "gemini（gemini【Gemini Ultra】【開放三方調度】）",
-     "ratio": 8.42
+     "ratio": 8.43
     },
     {
      "site": "gemai",
@@ -5620,7 +5553,7 @@
      "input": 1200,
      "output": 6000,
      "group": "default（默认分组）",
-     "ratio": 44.93
+     "ratio": 44.94
     },
     {
      "site": "jiushi",
@@ -5692,8 +5625,8 @@
     "name": "Gemini 4 Hydrogen",
     "inputUsd": 1.5,
     "outputUsd": 7.5,
-    "input": 10.0161,
-    "output": 50.0805
+    "input": 10.0125,
+    "output": 50.0625
    },
    "offers": [
     {
@@ -5737,6 +5670,14 @@
      "ratio": 0.12
     },
     {
+     "site": "uu6",
+     "mode": "token",
+     "input": 1.5,
+     "output": 6,
+     "group": "Gemini按次（每次请求收2分钱（充值倍率0.1 * 分组倍率 0.2 = 0.02元））",
+     "ratio": 0.15
+    },
+    {
      "site": "jixiang",
      "mode": "token",
      "input": 16.425,
@@ -5758,7 +5699,7 @@
      "input": 225,
      "output": 225,
      "group": "按量（官方Vertex渠道）",
-     "ratio": 22.46
+     "ratio": 22.47
     },
     {
      "site": "dawclaude",
@@ -5766,7 +5707,7 @@
      "input": 225,
      "output": 900,
      "group": "gemini（gemini【Gemini Ultra】【開放三方調度】）",
-     "ratio": 22.46
+     "ratio": 22.47
     },
     {
      "site": "gemai",
@@ -5774,7 +5715,7 @@
      "input": 900,
      "output": 4500,
      "group": "default（默认分组）",
-     "ratio": 89.86
+     "ratio": 89.89
     },
     {
      "site": "zhailian",
@@ -5807,12 +5748,6 @@
      "group": "default（默认分组）"
     },
     {
-     "site": "tghan",
-     "mode": "call",
-     "perCall": 0.292,
-     "group": "default（默认分组）"
-    },
-    {
      "site": "juziqishui",
      "mode": "call",
      "perCall": 0.3285,
@@ -5839,158 +5774,6 @@
    ]
   },
   {
-   "key": "gemini-4-neon",
-   "vendor": "Gemini",
-   "name": "Gemini 4 Neon",
-   "official": {
-    "name": "Gemini 4 Neon",
-    "inputUsd": 3,
-    "outputUsd": 15,
-    "input": 20.0322,
-    "output": 100.161
-   },
-   "offers": [
-    {
-     "site": "qwqtao",
-     "mode": "token",
-     "input": 0.9,
-     "output": 4.5,
-     "group": "Gemini（特价）（特价分组（企业CLI/官转/反重力/Vertex））",
-     "ratio": 0.04
-    },
-    {
-     "site": "rua",
-     "mode": "token",
-     "input": 1.5,
-     "output": 7.5,
-     "group": "Gemini-4-专用分组（全Ultra，gemini4系列，比普通分组的稳定）",
-     "ratio": 0.07
-    },
-    {
-     "site": "ebutterfly",
-     "mode": "token",
-     "input": 2.16,
-     "output": 10.8,
-     "group": "default（🦋包含站内全部模型）",
-     "ratio": 0.11
-    },
-    {
-     "site": "camel",
-     "mode": "token",
-     "input": 2.4,
-     "output": 12,
-     "group": "default（全模型，高可用，不保缓存）",
-     "ratio": 0.12
-    },
-    {
-     "site": "msuicode",
-     "mode": "token",
-     "input": 9,
-     "output": 45,
-     "group": "t3-vertex-企业（Google ai studio混vertex gemini）",
-     "ratio": 0.45
-    },
-    {
-     "site": "kbq",
-     "mode": "token",
-     "input": 75,
-     "output": 75,
-     "group": "default（默认分组）",
-     "ratio": 3.74
-    },
-    {
-     "site": "dzzi",
-     "mode": "token",
-     "input": 225,
-     "output": 225,
-     "group": "按量（官方Vertex渠道）",
-     "ratio": 11.23
-    },
-    {
-     "site": "dawclaude",
-     "mode": "token",
-     "input": 225,
-     "output": 900,
-     "group": "gemini（gemini【Gemini Ultra】【開放三方調度】）",
-     "ratio": 11.23
-    },
-    {
-     "site": "gemai",
-     "mode": "token",
-     "input": 1800,
-     "output": 9000,
-     "group": "default（默认分组）",
-     "ratio": 89.86
-    },
-    {
-     "site": "jiushi",
-     "mode": "call",
-     "perCall": 0.05,
-     "group": "default"
-    },
-    {
-     "site": "luckylunch",
-     "mode": "call",
-     "perCall": 0.08,
-     "group": "default（默认分组）"
-    },
-    {
-     "site": "zhailian",
-     "mode": "call",
-     "perCall": 0.08,
-     "group": "default（二藤宏嵩分组[所有按次模型]）"
-    },
-    {
-     "site": "jixiang",
-     "mode": "call",
-     "perCall": 0.146,
-     "group": "default（默认分组按次齐全）"
-    },
-    {
-     "site": "ekan8",
-     "mode": "call",
-     "perCall": 0.15,
-     "group": "default（默认分组）"
-    },
-    {
-     "site": "qiyiguo",
-     "mode": "call",
-     "perCall": 0.16,
-     "group": "default（默认分组，所有模型都在这里）"
-    },
-    {
-     "site": "shufulei",
-     "mode": "call",
-     "perCall": 0.438,
-     "group": "default（请选我~）"
-    },
-    {
-     "site": "tghan",
-     "mode": "call",
-     "perCall": 0.511,
-     "group": "default（默认分组）"
-    },
-    {
-     "site": "juziqishui",
-     "mode": "call",
-     "perCall": 0.584,
-     "group": "default（默认分组）"
-    },
-    {
-     "site": "xfx",
-     "mode": "call",
-     "perCall": 2,
-     "group": "default（只包含文本模型）"
-    },
-    {
-     "site": "zhiyun",
-     "mode": "call",
-     "perCall": 8,
-     "group": "default（默认分组）"
-    }
-   ]
-  },
-  {
    "key": "gemini-3-1-pro-preview",
    "vendor": "Gemini",
    "name": "Gemini 3.1 Pro Preview",
@@ -5998,8 +5781,8 @@
     "name": "Gemini 3.1 Pro Preview",
     "inputUsd": 2,
     "outputUsd": 12,
-    "input": 13.3548,
-    "output": 80.1288
+    "input": 13.35,
+    "output": 80.1
    },
    "offers": [
     {
@@ -6064,7 +5847,7 @@
      "input": 22.5,
      "output": 90,
      "group": "Gemini（特价）（特价分组（企业CLI/官转/反重力/Vertex））",
-     "ratio": 1.68
+     "ratio": 1.69
     },
     {
      "site": "shufulei",
@@ -6102,7 +5885,7 @@
      "site": "ebutterfly",
      "mode": "call",
      "perCall": 0.035,
-     "group": "default（🦋包含站内全部模型）"
+     "group": "所有按次（🦋所有按次计费模型）"
     },
     {
      "site": "luckylunch",
@@ -6150,8 +5933,8 @@
     "name": "Gemini 4 Argon",
     "inputUsd": 4,
     "outputUsd": 20,
-    "input": 26.7096,
-    "output": 133.548
+    "input": 26.7,
+    "output": 133.5
    },
    "offers": [
     {
@@ -6167,7 +5950,7 @@
      "mode": "token",
      "input": 2.88,
      "output": 14.4,
-     "group": "default（🦋包含站内全部模型）",
+     "group": "仿生玫瑰（🦋按量Gemini：anti和gcp）",
      "ratio": 0.11
     },
     {
@@ -6175,7 +5958,7 @@
      "mode": "token",
      "input": 3.2,
      "output": 16,
-     "group": "default（全模型，高可用，不保缓存）",
+     "group": "9GuanG（酒馆用户专用·1.0倍率）",
      "ratio": 0.12
     },
     {
@@ -6232,7 +6015,7 @@
      "input": 225,
      "output": 225,
      "group": "按量（官方Vertex渠道）",
-     "ratio": 8.42
+     "ratio": 8.43
     },
     {
      "site": "zhiyun",
@@ -6248,7 +6031,7 @@
      "input": 1200,
      "output": 6000,
      "group": "default（默认分组）",
-     "ratio": 44.93
+     "ratio": 44.94
     },
     {
      "site": "ekan8",
@@ -6295,6 +6078,152 @@
    ]
   },
   {
+   "key": "gemini-4-neon",
+   "vendor": "Gemini",
+   "name": "Gemini 4 Neon",
+   "official": {
+    "name": "Gemini 4 Neon",
+    "inputUsd": 3,
+    "outputUsd": 15,
+    "input": 20.025,
+    "output": 100.125
+   },
+   "offers": [
+    {
+     "site": "qwqtao",
+     "mode": "token",
+     "input": 0.9,
+     "output": 4.5,
+     "group": "Gemini（特价）（特价分组（企业CLI/官转/反重力/Vertex））",
+     "ratio": 0.04
+    },
+    {
+     "site": "rua",
+     "mode": "token",
+     "input": 1.5,
+     "output": 7.5,
+     "group": "Gemini-4-专用分组（全Ultra，gemini4系列，比普通分组的稳定）",
+     "ratio": 0.07
+    },
+    {
+     "site": "ebutterfly",
+     "mode": "token",
+     "input": 2.16,
+     "output": 10.8,
+     "group": "仿生玫瑰（🦋按量Gemini：anti和gcp）",
+     "ratio": 0.11
+    },
+    {
+     "site": "camel",
+     "mode": "token",
+     "input": 2.4,
+     "output": 12,
+     "group": "default（全模型，高可用，不保缓存）",
+     "ratio": 0.12
+    },
+    {
+     "site": "msuicode",
+     "mode": "token",
+     "input": 9,
+     "output": 45,
+     "group": "t3-vertex-企业（Google ai studio混vertex gemini）",
+     "ratio": 0.45
+    },
+    {
+     "site": "kbq",
+     "mode": "token",
+     "input": 75,
+     "output": 75,
+     "group": "default（默认分组）",
+     "ratio": 3.75
+    },
+    {
+     "site": "dzzi",
+     "mode": "token",
+     "input": 225,
+     "output": 225,
+     "group": "按量（官方Vertex渠道）",
+     "ratio": 11.24
+    },
+    {
+     "site": "dawclaude",
+     "mode": "token",
+     "input": 225,
+     "output": 900,
+     "group": "gemini（gemini【Gemini Ultra】【開放三方調度】）",
+     "ratio": 11.24
+    },
+    {
+     "site": "gemai",
+     "mode": "token",
+     "input": 1800,
+     "output": 9000,
+     "group": "default（默认分组）",
+     "ratio": 89.89
+    },
+    {
+     "site": "jiushi",
+     "mode": "call",
+     "perCall": 0.05,
+     "group": "default"
+    },
+    {
+     "site": "luckylunch",
+     "mode": "call",
+     "perCall": 0.08,
+     "group": "default（默认分组）"
+    },
+    {
+     "site": "zhailian",
+     "mode": "call",
+     "perCall": 0.08,
+     "group": "default（二藤宏嵩分组[所有按次模型]）"
+    },
+    {
+     "site": "jixiang",
+     "mode": "call",
+     "perCall": 0.146,
+     "group": "default（默认分组按次齐全）"
+    },
+    {
+     "site": "ekan8",
+     "mode": "call",
+     "perCall": 0.15,
+     "group": "default（默认分组）"
+    },
+    {
+     "site": "qiyiguo",
+     "mode": "call",
+     "perCall": 0.16,
+     "group": "珊瑚柚（倍率1，备用分组，没有特殊情况勿选）"
+    },
+    {
+     "site": "shufulei",
+     "mode": "call",
+     "perCall": 0.438,
+     "group": "default（请选我~）"
+    },
+    {
+     "site": "juziqishui",
+     "mode": "call",
+     "perCall": 0.584,
+     "group": "default（默认分组）"
+    },
+    {
+     "site": "xfx",
+     "mode": "call",
+     "perCall": 2,
+     "group": "default（只包含文本模型）"
+    },
+    {
+     "site": "zhiyun",
+     "mode": "call",
+     "perCall": 8,
+     "group": "default（默认分组）"
+    }
+   ]
+  },
+  {
    "key": "gemini-2-5-pro",
    "vendor": "Gemini",
    "name": "gemini-2-5-pro",
@@ -6310,9 +6239,9 @@
     {
      "site": "camel",
      "mode": "token",
-     "input": 1,
-     "output": 8,
-     "group": "Gemini（Gemini专用）"
+     "input": 5,
+     "output": 40,
+     "group": "OFC（高质量稳定分组，价格较高）"
     },
     {
      "site": "tghan",
@@ -6376,13 +6305,13 @@
      "site": "ebutterfly",
      "mode": "call",
      "perCall": 0.1,
-     "group": "所有按次（🦋所有按次计费模型）"
+     "group": "default（🦋包含站内全部模型）"
     },
     {
      "site": "jixiang",
      "mode": "call",
      "perCall": 0.438,
-     "group": "default（默认分组按次齐全）"
+     "group": "frequency（按次分组具体查看模型广场）"
     },
     {
      "site": "juziqishui",
@@ -6394,7 +6323,7 @@
      "site": "xfx",
      "mode": "call",
      "perCall": 3,
-     "group": "vip（包含文本和生图模型）"
+     "group": "default（只包含文本模型）"
     },
     {
      "site": "zhiyun",
@@ -6412,8 +6341,8 @@
     "name": "Gemini 3 Flash Preview",
     "inputUsd": 0.5,
     "outputUsd": 3,
-    "input": 3.3387,
-    "output": 20.0322
+    "input": 3.3375,
+    "output": 20.025
    },
    "offers": [
     {
@@ -6429,7 +6358,7 @@
      "mode": "token",
      "input": 0.4,
      "output": 2.4,
-     "group": "default（全模型，高可用，不保缓存）",
+     "group": "Gemini（Gemini专用）",
      "ratio": 0.12
     },
     {
@@ -6470,7 +6399,7 @@
      "input": 300,
      "output": 1800,
      "group": "default（默认分组）",
-     "ratio": 89.86
+     "ratio": 89.89
     },
     {
      "site": "ekan8",
@@ -6488,7 +6417,7 @@
      "site": "qiyiguo",
      "mode": "call",
      "perCall": 0.03,
-     "group": "default（默认分组，所有模型都在这里）"
+     "group": "雪椰芯（官方正向哈基米，稳定好吃）"
     },
     {
      "site": "tghan",
@@ -6517,6 +6446,106 @@
    ]
   },
   {
+   "key": "gemini-3-1-flash-lite",
+   "vendor": "Gemini",
+   "name": "Gemini 3.1 Flash Lite",
+   "official": {
+    "name": "Gemini 3.1 Flash Lite",
+    "inputUsd": 0.25,
+    "outputUsd": 1.5,
+    "input": 1.6688,
+    "output": 10.0125
+   },
+   "offers": [
+    {
+     "site": "rua",
+     "mode": "token",
+     "input": 0.075,
+     "output": 0.45,
+     "group": "Gemini-按量（24小时稳定）",
+     "ratio": 0.04
+    },
+    {
+     "site": "ckff",
+     "mode": "token",
+     "input": 0.0875,
+     "output": 0.525,
+     "group": "antigravity-gemini-ext（antigravity-gemini-ext）",
+     "ratio": 0.05
+    },
+    {
+     "site": "camel",
+     "mode": "token",
+     "input": 0.2,
+     "output": 1.2,
+     "group": "Gemini（Gemini专用）",
+     "ratio": 0.12
+    },
+    {
+     "site": "msuicode",
+     "mode": "token",
+     "input": 0.75,
+     "output": 4.5,
+     "group": "t3-vertex-企业（Google ai studio混vertex gemini）",
+     "ratio": 0.45
+    },
+    {
+     "site": "jixiang",
+     "mode": "token",
+     "input": 2.7375,
+     "output": 16.425,
+     "group": "gemini-vex（按量Google Vertex直连满血Gemini）",
+     "ratio": 1.64
+    },
+    {
+     "site": "qwqtao",
+     "mode": "token",
+     "input": 22.5,
+     "output": 90,
+     "group": "Gemini（特价）（特价分组（企业CLI/官转/反重力/Vertex））",
+     "ratio": 13.48
+    },
+    {
+     "site": "kbq",
+     "mode": "token",
+     "input": 75,
+     "output": 75,
+     "group": "default（默认分组）",
+     "ratio": 44.94
+    },
+    {
+     "site": "dzzi",
+     "mode": "call",
+     "perCall": 0.002,
+     "group": "default（默认按次分组，小白一般选这个即可）"
+    },
+    {
+     "site": "qiyiguo",
+     "mode": "call",
+     "perCall": 0.01,
+     "group": "default（默认分组，所有模型都在这里）"
+    },
+    {
+     "site": "uu6",
+     "mode": "call",
+     "perCall": 0.02,
+     "group": "Gemini按次（每次请求收2分钱（充值倍率0.1 * 分组倍率 0.2 = 0.02元））"
+    },
+    {
+     "site": "juziqishui",
+     "mode": "call",
+     "perCall": 0.1679,
+     "group": "default（默认分组）"
+    },
+    {
+     "site": "zhiyun",
+     "mode": "call",
+     "perCall": 1,
+     "group": "default（默认分组）"
+    }
+   ]
+  },
+  {
    "key": "gemini-3-5-flash",
    "vendor": "Gemini",
    "name": "Gemini 3.5 Flash",
@@ -6524,8 +6553,8 @@
     "name": "Gemini 3.5 Flash",
     "inputUsd": 1.5,
     "outputUsd": 9,
-    "input": 10.0161,
-    "output": 60.0966
+    "input": 10.0125,
+    "output": 60.075
    },
    "offers": [
     {
@@ -6577,20 +6606,12 @@
      "ratio": 2.25
     },
     {
-     "site": "kbq",
-     "mode": "token",
-     "input": 75,
-     "output": 75,
-     "group": "default（默认分组）",
-     "ratio": 7.49
-    },
-    {
      "site": "gemai",
      "mode": "token",
      "input": 900,
      "output": 5400,
      "group": "default（默认分组）",
-     "ratio": 89.86
+     "ratio": 89.89
     },
     {
      "site": "ekan8",
@@ -6602,7 +6623,7 @@
      "site": "zhailian",
      "mode": "call",
      "perCall": 0.03,
-     "group": "default（二藤宏嵩分组[所有按次模型]）"
+     "group": "gemini（哈基米[按次]）"
     },
     {
      "site": "tghan",
@@ -6625,108 +6646,6 @@
    ]
   },
   {
-   "key": "gemini-3-1-flash-lite",
-   "vendor": "Gemini",
-   "name": "Gemini 3.1 Flash Lite",
-   "official": {
-    "name": "Gemini 3.1 Flash Lite",
-    "inputUsd": 0.25,
-    "outputUsd": 1.5,
-    "input": 1.6694,
-    "output": 10.0161
-   },
-   "offers": [
-    {
-     "site": "rua",
-     "mode": "token",
-     "input": 0.075,
-     "output": 0.45,
-     "group": "Gemini-按量（24小时稳定）",
-     "ratio": 0.04
-    },
-    {
-     "site": "ckff",
-     "mode": "token",
-     "input": 0.0875,
-     "output": 0.525,
-     "group": "antigravity-gemini-ext（antigravity-gemini-ext）",
-     "ratio": 0.05
-    },
-    {
-     "site": "camel",
-     "mode": "token",
-     "input": 0.2,
-     "output": 1.2,
-     "group": "default（全模型，高可用，不保缓存）",
-     "ratio": 0.12
-    },
-    {
-     "site": "spritnest",
-     "mode": "token",
-     "input": 0.6,
-     "output": 2.4,
-     "group": "cc_stable（claudecode稳定分组，2倍计价）",
-     "ratio": 0.36
-    },
-    {
-     "site": "msuicode",
-     "mode": "token",
-     "input": 0.75,
-     "output": 4.5,
-     "group": "t3-vertex-企业（Google ai studio混vertex gemini）",
-     "ratio": 0.45
-    },
-    {
-     "site": "jixiang",
-     "mode": "token",
-     "input": 2.7375,
-     "output": 16.425,
-     "group": "gemini-vex（按量Google Vertex直连满血Gemini）",
-     "ratio": 1.64
-    },
-    {
-     "site": "qwqtao",
-     "mode": "token",
-     "input": 22.5,
-     "output": 90,
-     "group": "Gemini（特价）（特价分组（企业CLI/官转/反重力/Vertex））",
-     "ratio": 13.48
-    },
-    {
-     "site": "kbq",
-     "mode": "token",
-     "input": 75,
-     "output": 75,
-     "group": "default（默认分组）",
-     "ratio": 44.93
-    },
-    {
-     "site": "dzzi",
-     "mode": "call",
-     "perCall": 0.002,
-     "group": "default（默认按次分组，小白一般选这个即可）"
-    },
-    {
-     "site": "qiyiguo",
-     "mode": "call",
-     "perCall": 0.01,
-     "group": "default（默认分组，所有模型都在这里）"
-    },
-    {
-     "site": "juziqishui",
-     "mode": "call",
-     "perCall": 0.1679,
-     "group": "default（默认分组）"
-    },
-    {
-     "site": "zhiyun",
-     "mode": "call",
-     "perCall": 1,
-     "group": "default（默认分组）"
-    }
-   ]
-  },
-  {
    "key": "gemini-3-6-flash",
    "vendor": "Gemini",
    "name": "Gemini 3.6 Flash",
@@ -6734,8 +6653,8 @@
     "name": "Gemini 3.6 Flash",
     "inputUsd": 0.75,
     "outputUsd": 3.75,
-    "input": 5.0081,
-    "output": 25.0402
+    "input": 5.0063,
+    "output": 25.0313
    },
    "offers": [
     {
@@ -6751,7 +6670,7 @@
      "mode": "token",
      "input": 0.6,
      "output": 3,
-     "group": "default（全模型，高可用，不保缓存）",
+     "group": "Gemini（Gemini专用）",
      "ratio": 0.12
     },
     {
@@ -6800,7 +6719,7 @@
      "input": 225,
      "output": 225,
      "group": "按量（官方Vertex渠道）",
-     "ratio": 44.93
+     "ratio": 44.94
     },
     {
      "site": "gemai",
@@ -6808,7 +6727,7 @@
      "input": 900,
      "output": 4500,
      "group": "default（默认分组）",
-     "ratio": 179.71
+     "ratio": 179.77
     },
     {
      "site": "qiyiguo",
@@ -6838,8 +6757,8 @@
     "name": "Gemini 3.7 Flash",
     "inputUsd": 0.75,
     "outputUsd": 3.75,
-    "input": 5.0081,
-    "output": 25.0402
+    "input": 5.0063,
+    "output": 25.0313
    },
    "offers": [
     {
@@ -6855,7 +6774,7 @@
      "mode": "token",
      "input": 0.6,
      "output": 3,
-     "group": "default（全模型，高可用，不保缓存）",
+     "group": "Gemini（Gemini专用）",
      "ratio": 0.12
     },
     {
@@ -6912,7 +6831,7 @@
      "input": 225,
      "output": 225,
      "group": "按量（官方Vertex渠道）",
-     "ratio": 44.93
+     "ratio": 44.94
     },
     {
      "site": "gemai",
@@ -6920,7 +6839,7 @@
      "input": 450,
      "output": 2250,
      "group": "default（默认分组）",
-     "ratio": 89.85
+     "ratio": 89.89
     },
     {
      "site": "ebutterfly",
@@ -6944,8 +6863,8 @@
     "name": "Gemini 3.5 Flash Lite",
     "inputUsd": 0.3,
     "outputUsd": 2.5,
-    "input": 2.0032,
-    "output": 16.6935
+    "input": 2.0025,
+    "output": 16.6875
    },
    "offers": [
     {
@@ -6957,14 +6876,6 @@
      "ratio": 0.04
     },
     {
-     "site": "camel",
-     "mode": "token",
-     "input": 0.24,
-     "output": 2,
-     "group": "9GuanG（酒馆用户专用·1.0倍率）",
-     "ratio": 0.12
-    },
-    {
      "site": "msuicode",
      "mode": "token",
      "input": 0.9,
@@ -6973,12 +6884,12 @@
      "ratio": 0.45
     },
     {
-     "site": "spritnest",
+     "site": "camel",
      "mode": "token",
-     "input": 2,
-     "output": 4,
-     "group": "cc_stable（claudecode稳定分组，2倍计价）",
-     "ratio": 1
+     "input": 1.2,
+     "output": 10,
+     "group": "OFC（高质量稳定分组，价格较高）",
+     "ratio": 0.6
     },
     {
      "site": "jixiang",
@@ -6994,7 +6905,7 @@
      "input": 75,
      "output": 75,
      "group": "default（默认分组）",
-     "ratio": 37.44
+     "ratio": 37.45
     },
     {
      "site": "gemai",
@@ -7002,7 +6913,7 @@
      "input": 402,
      "output": 3350,
      "group": "default（默认分组）",
-     "ratio": 200.68
+     "ratio": 200.75
     },
     {
      "site": "dzzi",
@@ -7014,54 +6925,13 @@
      "site": "qiyiguo",
      "mode": "call",
      "perCall": 0.01,
-     "group": "雪椰芯（官方正向哈基米，稳定好吃）"
-    }
-   ]
-  },
-  {
-   "key": "gemini-2-5-flash",
-   "vendor": "Gemini",
-   "name": "gemini-2-5-flash",
-   "official": null,
-   "offers": [
-    {
-     "site": "camel",
-     "mode": "token",
-     "input": 0.24,
-     "output": 2,
-     "group": "default（全模型，高可用，不保缓存）"
+     "group": "default（默认分组，所有模型都在这里）"
     },
     {
-     "site": "rua",
-     "mode": "token",
-     "input": 0.3,
-     "output": 0.75,
-     "group": "Gemini-按量（24小时稳定）"
-    },
-    {
-     "site": "gemai",
-     "mode": "token",
-     "input": 180,
-     "output": 1500,
-     "group": "default（默认分组）"
-    },
-    {
-     "site": "tghan",
+     "site": "uu6",
      "mode": "call",
-     "perCall": 0.0365,
-     "group": "default（默认分组）"
-    },
-    {
-     "site": "shufulei",
-     "mode": "call",
-     "perCall": 0.146,
-     "group": "default（请选我~）"
-    },
-    {
-     "site": "juziqishui",
-     "mode": "call",
-     "perCall": 0.3285,
-     "group": "default（默认分组）"
+     "perCall": 0.02,
+     "group": "Gemini按次（每次请求收2分钱（充值倍率0.1 * 分组倍率 0.2 = 0.02元））"
     }
    ]
   },
@@ -7113,49 +6983,18 @@
    ]
   },
   {
-   "key": "gemini-3-1-pro-preview-search",
-   "vendor": "Gemini",
-   "name": "gemini-3-1-pro-preview-search",
-   "official": null,
-   "offers": [
-    {
-     "site": "luckylunch",
-     "mode": "call",
-     "perCall": 0.055,
-     "group": "default（默认分组）"
-    },
-    {
-     "site": "ekan8",
-     "mode": "call",
-     "perCall": 0.065,
-     "group": "default（默认分组）"
-    },
-    {
-     "site": "jiushi",
-     "mode": "call",
-     "perCall": 0.085,
-     "group": "default"
-    },
-    {
-     "site": "jixiang",
-     "mode": "call",
-     "perCall": 0.438,
-     "group": "default（默认分组按次齐全）"
-    },
-    {
-     "site": "juziqishui",
-     "mode": "call",
-     "perCall": 0.6643,
-     "group": "default（默认分组）"
-    }
-   ]
-  },
-  {
    "key": "gemini-3-8-flash-high",
    "vendor": "Gemini",
    "name": "gemini-3-8-flash-high",
    "official": null,
    "offers": [
+    {
+     "site": "kbq",
+     "mode": "token",
+     "input": 0.225,
+     "output": 1.125,
+     "group": "default（默认分组）"
+    },
     {
      "site": "camel",
      "mode": "token",
@@ -7190,6 +7029,85 @@
    ]
   },
   {
+   "key": "gemini-2-5-flash",
+   "vendor": "Gemini",
+   "name": "gemini-2-5-flash",
+   "official": null,
+   "offers": [
+    {
+     "site": "camel",
+     "mode": "token",
+     "input": 0.24,
+     "output": 2,
+     "group": "9GuanG（酒馆用户专用·1.0倍率）"
+    },
+    {
+     "site": "rua",
+     "mode": "token",
+     "input": 0.3,
+     "output": 0.75,
+     "group": "Gemini-按量（24小时稳定）"
+    },
+    {
+     "site": "gemai",
+     "mode": "token",
+     "input": 180,
+     "output": 1500,
+     "group": "default（默认分组）"
+    },
+    {
+     "site": "tghan",
+     "mode": "call",
+     "perCall": 0.0365,
+     "group": "default（默认分组）"
+    },
+    {
+     "site": "juziqishui",
+     "mode": "call",
+     "perCall": 0.3285,
+     "group": "default（默认分组）"
+    }
+   ]
+  },
+  {
+   "key": "gemini-3-1-pro-preview-search",
+   "vendor": "Gemini",
+   "name": "gemini-3-1-pro-preview-search",
+   "official": null,
+   "offers": [
+    {
+     "site": "luckylunch",
+     "mode": "call",
+     "perCall": 0.055,
+     "group": "default（默认分组）"
+    },
+    {
+     "site": "ekan8",
+     "mode": "call",
+     "perCall": 0.065,
+     "group": "default（默认分组）"
+    },
+    {
+     "site": "jiushi",
+     "mode": "call",
+     "perCall": 0.085,
+     "group": "default"
+    },
+    {
+     "site": "jixiang",
+     "mode": "call",
+     "perCall": 0.438,
+     "group": "frequency（按次分组具体查看模型广场）"
+    },
+    {
+     "site": "juziqishui",
+     "mode": "call",
+     "perCall": 0.6643,
+     "group": "default（默认分组）"
+    }
+   ]
+  },
+  {
    "key": "gemini-3-flash",
    "vendor": "Gemini",
    "name": "gemini-3-flash",
@@ -7214,7 +7132,7 @@
      "mode": "token",
      "input": 0.4,
      "output": 2.4,
-     "group": "default（全模型，高可用，不保缓存）"
+     "group": "Gemini（Gemini专用）"
     },
     {
      "site": "zhiyun",
@@ -7239,9 +7157,9 @@
     {
      "site": "camel",
      "mode": "token",
-     "input": 1.6,
-     "output": 9.6,
-     "group": "9GuanG（酒馆用户专用·1.0倍率）"
+     "input": 8,
+     "output": 48,
+     "group": "OFC（高质量稳定分组，价格较高）"
     },
     {
      "site": "gemai",
@@ -7292,7 +7210,7 @@
      "site": "qiyiguo",
      "mode": "call",
      "perCall": 0.16,
-     "group": "default（默认分组，所有模型都在这里）"
+     "group": "雪椰芯（官方正向哈基米，稳定好吃）"
     },
     {
      "site": "jixiang",
@@ -7316,8 +7234,8 @@
     "name": "Nano Banana 2.1",
     "inputUsd": 1.5,
     "outputUsd": 7.5,
-    "input": 10.0161,
-    "output": 50.0805
+    "input": 10.0125,
+    "output": 50.0625
    },
    "offers": [
     {
@@ -7334,7 +7252,7 @@
      "input": 195,
      "output": 780,
      "group": "nano-banana（谷歌官渠生图，稳定渠道）",
-     "ratio": 19.47
+     "ratio": 19.48
     },
     {
      "site": "dzzi",
@@ -7406,7 +7324,7 @@
      "mode": "token",
      "input": 0.6,
      "output": 3,
-     "group": "9GuanG（酒馆用户专用·1.0倍率）"
+     "group": "Gemini（Gemini专用）"
     },
     {
      "site": "zhailian",
@@ -7462,8 +7380,8 @@
     "name": "Gemini 2.5 Flash Lite",
     "inputUsd": 0.1,
     "outputUsd": 0.4,
-    "input": 0.6677,
-    "output": 2.671
+    "input": 0.6675,
+    "output": 2.67
    },
    "offers": [
     {
@@ -7479,7 +7397,7 @@
      "mode": "token",
      "input": 0.08,
      "output": 0.32,
-     "group": "9GuanG（酒馆用户专用·1.0倍率）",
+     "group": "Gemini（Gemini专用）",
      "ratio": 0.12
     },
     {
@@ -7488,7 +7406,7 @@
      "input": 134,
      "output": 536,
      "group": "default（默认分组）",
-     "ratio": 200.69
+     "ratio": 200.75
     }
    ]
   },
@@ -7509,69 +7427,13 @@
      "site": "fate86",
      "mode": "call",
      "perCall": 0.025,
-     "group": "default（默认分组）"
+     "group": "次卡模型（按次计费分组）"
     },
     {
      "site": "tghan",
      "mode": "call",
      "perCall": 0.2628,
      "group": "default（默认分组）"
-    }
-   ]
-  },
-  {
-   "key": "gemini-4-argon-low",
-   "vendor": "Gemini",
-   "name": "gemini-4-argon-low",
-   "official": null,
-   "offers": [
-    {
-     "site": "camel",
-     "mode": "token",
-     "input": 60,
-     "output": 240,
-     "group": "Gemini（Gemini专用）"
-    },
-    {
-     "site": "dzzi",
-     "mode": "token",
-     "input": 225,
-     "output": 225,
-     "group": "按量（官方Vertex渠道）"
-    },
-    {
-     "site": "zhailian",
-     "mode": "call",
-     "perCall": 0.04,
-     "group": "default（二藤宏嵩分组[所有按次模型]）"
-    }
-   ]
-  },
-  {
-   "key": "gemini-4-carbon-low",
-   "vendor": "Gemini",
-   "name": "gemini-4-carbon-low",
-   "official": null,
-   "offers": [
-    {
-     "site": "camel",
-     "mode": "token",
-     "input": 60,
-     "output": 240,
-     "group": "default（全模型，高可用，不保缓存）"
-    },
-    {
-     "site": "dzzi",
-     "mode": "token",
-     "input": 225,
-     "output": 225,
-     "group": "按量（官方Vertex渠道）"
-    },
-    {
-     "site": "zhailian",
-     "mode": "call",
-     "perCall": 0.03,
-     "group": "default（二藤宏嵩分组[所有按次模型]）"
     }
    ]
   },
@@ -7602,6 +7464,34 @@
    ]
   },
   {
+   "key": "gemini-4-hydrogen-xhigh",
+   "vendor": "Gemini",
+   "name": "gemini-4-hydrogen-xhigh",
+   "official": null,
+   "offers": [
+    {
+     "site": "camel",
+     "mode": "token",
+     "input": 60,
+     "output": 240,
+     "group": "Gemini（Gemini专用）"
+    },
+    {
+     "site": "dzzi",
+     "mode": "token",
+     "input": 225,
+     "output": 225,
+     "group": "按量（官方Vertex渠道）"
+    },
+    {
+     "site": "ekan8",
+     "mode": "call",
+     "perCall": 0.06,
+     "group": "default（默认分组）"
+    }
+   ]
+  },
+  {
    "key": "gemini-3-1-flash-lite-preview",
    "vendor": "Gemini",
    "name": "Gemini 3.1 Flash Lite Preview",
@@ -7609,8 +7499,8 @@
     "name": "Gemini 3.1 Flash Lite Preview",
     "inputUsd": 0.25,
     "outputUsd": 1.5,
-    "input": 1.6694,
-    "output": 10.0161
+    "input": 1.6688,
+    "output": 10.0125
    },
    "offers": [
     {
@@ -7631,8 +7521,8 @@
     "name": "Grok 4.5",
     "inputUsd": 2,
     "outputUsd": 6,
-    "input": 13.3548,
-    "output": 40.0644
+    "input": 13.35,
+    "output": 40.05
    },
    "offers": [
     {
@@ -7668,22 +7558,6 @@
      "ratio": 0.12
     },
     {
-     "site": "fate86",
-     "mode": "token",
-     "input": 15,
-     "output": 15,
-     "group": "grok-heavy（gork-heavy订阅）",
-     "ratio": 1.12
-    },
-    {
-     "site": "xfx",
-     "mode": "token",
-     "input": 30,
-     "output": 90,
-     "group": "default（只包含文本模型）",
-     "ratio": 2.25
-    },
-    {
      "site": "zhailian",
      "mode": "call",
      "perCall": 0.02,
@@ -7714,6 +7588,12 @@
      "group": "default（请选我~）"
     },
     {
+     "site": "xfx",
+     "mode": "call",
+     "perCall": 1,
+     "group": "default（只包含文本模型）"
+    },
+    {
      "site": "zhiyun",
      "mode": "call",
      "perCall": 3,
@@ -7735,8 +7615,8 @@
     "name": "Grok 4.6",
     "inputUsd": 2,
     "outputUsd": 6,
-    "input": 13.3548,
-    "output": 40.0644
+    "input": 13.35,
+    "output": 40.05
    },
    "offers": [
     {
@@ -7780,22 +7660,6 @@
      "ratio": 0.12
     },
     {
-     "site": "fate86",
-     "mode": "token",
-     "input": 15,
-     "output": 15,
-     "group": "grok-heavy（gork-heavy订阅）",
-     "ratio": 1.12
-    },
-    {
-     "site": "xfx",
-     "mode": "token",
-     "input": 30,
-     "output": 90,
-     "group": "default（只包含文本模型）",
-     "ratio": 2.25
-    },
-    {
      "site": "dzzi",
      "mode": "call",
      "perCall": 0.05,
@@ -7806,6 +7670,12 @@
      "mode": "call",
      "perCall": 0.06,
      "group": "default（默认分组，所有模型都在这里）"
+    },
+    {
+     "site": "xfx",
+     "mode": "call",
+     "perCall": 1.5,
+     "group": "default（只包含文本模型）"
     },
     {
      "site": "zhiyun",
@@ -7829,8 +7699,8 @@
     "name": "Grok 4.7",
     "inputUsd": 2,
     "outputUsd": 6,
-    "input": 13.3548,
-    "output": 40.0644
+    "input": 13.35,
+    "output": 40.05
    },
    "offers": [
     {
@@ -7848,14 +7718,6 @@
      "output": 1.6,
      "group": "default（全模型，高可用，不保缓存）",
      "ratio": 0.12
-    },
-    {
-     "site": "fate86",
-     "mode": "token",
-     "input": 15,
-     "output": 15,
-     "group": "grok-heavy（gork-heavy订阅）",
-     "ratio": 1.12
     },
     {
      "site": "xfx",
@@ -7941,8 +7803,8 @@
     "name": "Grok 4.3",
     "inputUsd": 1.25,
     "outputUsd": 2.5,
-    "input": 8.3468,
-    "output": 16.6935
+    "input": 8.3438,
+    "output": 16.6875
    },
    "offers": [
     {
@@ -8009,10 +7871,10 @@
    "name": "DeepSeek V4.1 Flash",
    "official": {
     "name": "DeepSeek V4.1 Flash",
-    "inputUsd": 0.051,
+    "inputUsd": 0.0505,
     "outputUsd": 0.48,
-    "input": 0.3405,
-    "output": 3.2052
+    "input": 0.3371,
+    "output": 3.204
    },
    "offers": [
     {
@@ -8021,7 +7883,7 @@
      "input": 0.8,
      "output": 3.2,
      "group": "default（全模型，高可用，不保缓存）",
-     "ratio": 2.35
+     "ratio": 2.37
     },
     {
      "site": "rua",
@@ -8029,7 +7891,7 @@
      "input": 0.8,
      "output": 3.2,
      "group": "薄甲系列（内置破甲实则0甲，理论空预设就能出，因要素过多此分组无任何补偿，别做违法的事情，别做违法的事情，别做违法的事情。）",
-     "ratio": 2.35
+     "ratio": 2.37
     },
     {
      "site": "kbq",
@@ -8037,7 +7899,7 @@
      "input": 0.9,
      "output": 2.7,
      "group": "default（默认分组）",
-     "ratio": 2.64
+     "ratio": 2.67
     },
     {
      "site": "qwqtao",
@@ -8045,7 +7907,7 @@
      "input": 22.5,
      "output": 22.5,
      "group": "百炼（阿里云百炼（有外审 🈲nsfw）qwen/ glm/ deepseek/ MiniMax/ kimi）",
-     "ratio": 66.08
+     "ratio": 66.75
     },
     {
      "site": "xfx",
@@ -8053,7 +7915,7 @@
      "input": 25,
      "output": 100,
      "group": "default（只包含文本模型）",
-     "ratio": 73.42
+     "ratio": 74.16
     },
     {
      "site": "msuicode",
@@ -8061,7 +7923,7 @@
      "input": 26.25,
      "output": 26.25,
      "group": "国模通用（国模通用分组，官方3.5折）",
-     "ratio": 77.09
+     "ratio": 77.87
     },
     {
      "site": "dawclaude",
@@ -8069,7 +7931,7 @@
      "input": 57,
      "output": 57,
      "group": "国模-特惠（国产【DeepSeek V4.1 Flash 系列】【自部署满血 + 大厂合作兜底】【官方价 0.76 倍】）",
-     "ratio": 167.4
+     "ratio": 169.09
     },
     {
      "site": "qiyiguo",
@@ -8077,7 +7939,7 @@
      "input": 75,
      "output": 75,
      "group": "default（默认分组，所有模型都在这里）",
-     "ratio": 220.26
+     "ratio": 222.49
     },
     {
      "site": "ckff",
@@ -8085,7 +7947,7 @@
      "input": 112.5,
      "output": 112.5,
      "group": "国模2（国模 2）",
-     "ratio": 330.4
+     "ratio": 333.73
     },
     {
      "site": "gemai",
@@ -8093,7 +7955,7 @@
      "input": 200,
      "output": 800,
      "group": "default（默认分组）",
-     "ratio": 587.37
+     "ratio": 593.3
     },
     {
      "site": "zhailian",
@@ -8133,10 +7995,10 @@
    "name": "DeepSeek V4 Flash 0423",
    "official": {
     "name": "DeepSeek V4 Flash 0423",
-    "inputUsd": 0.12,
-    "outputUsd": 0.17,
-    "input": 0.8013,
-    "output": 1.1352
+    "inputUsd": 0.09,
+    "outputUsd": 0.18,
+    "input": 0.6008,
+    "output": 1.2015
    },
    "offers": [
     {
@@ -8145,7 +8007,7 @@
      "input": 0.1575,
      "output": 0.63,
      "group": "国模-标准（国产【GLM-5.3、DeepSeek V4 Flash / Pro、Kimi K2.7 Code】【自部署满血 + 大厂合作兜底】【官方价 1.05 倍】）",
-     "ratio": 0.2
+     "ratio": 0.26
     },
     {
      "site": "kbq",
@@ -8153,15 +8015,15 @@
      "input": 0.6938,
      "output": 2.0813,
      "group": "default（默认分组）",
-     "ratio": 0.87
+     "ratio": 1.15
     },
     {
      "site": "camel",
      "mode": "token",
      "input": 1.2,
      "output": 3.6,
-     "group": "CN（国产模型专用分组）",
-     "ratio": 1.5
+     "group": "default（全模型，高可用，不保缓存）",
+     "ratio": 2
     },
     {
      "site": "msuicode",
@@ -8169,7 +8031,7 @@
      "input": 26.25,
      "output": 26.25,
      "group": "国模通用（国模通用分组，官方3.5折）",
-     "ratio": 32.76
+     "ratio": 43.69
     },
     {
      "site": "qwqtao",
@@ -8177,7 +8039,7 @@
      "input": 37.5,
      "output": 37.5,
      "group": "SiliconFlow（硅基流动  glm/ deepseek/ MiniMax/ kimi）",
-     "ratio": 46.8
+     "ratio": 62.42
     },
     {
      "site": "gemai",
@@ -8185,7 +8047,7 @@
      "input": 100,
      "output": 200,
      "group": "default（默认分组）",
-     "ratio": 124.8
+     "ratio": 166.44
     },
     {
      "site": "rua",
@@ -8227,7 +8089,7 @@
      "site": "xfx",
      "mode": "call",
      "perCall": 1,
-     "group": "vip（包含文本和生图模型）"
+     "group": "default（只包含文本模型）"
     },
     {
      "site": "zhiyun",
@@ -8243,10 +8105,10 @@
    "name": "DeepSeek V4 Pro 0423",
    "official": {
     "name": "DeepSeek V4 Pro 0423",
-    "inputUsd": 0.8146,
-    "outputUsd": 1.5581,
-    "input": 5.4393,
-    "output": 10.4041
+    "inputUsd": 0.6947,
+    "outputUsd": 1.544,
+    "input": 4.6373,
+    "output": 10.3062
    },
    "offers": [
     {
@@ -8255,7 +8117,7 @@
      "input": 2.0813,
      "output": 6.2437,
      "group": "default（默认分组）",
-     "ratio": 0.38
+     "ratio": 0.45
     },
     {
      "site": "camel",
@@ -8263,7 +8125,7 @@
      "input": 3.6,
      "output": 10.8,
      "group": "default（全模型，高可用，不保缓存）",
-     "ratio": 0.66
+     "ratio": 0.78
     },
     {
      "site": "rua",
@@ -8271,7 +8133,7 @@
      "input": 4.5,
      "output": 13.5,
      "group": "国模（自部署已更新，Deepseek速度可达190t/s，缓存99%）",
-     "ratio": 0.83
+     "ratio": 0.97
     },
     {
      "site": "qwqtao",
@@ -8279,7 +8141,7 @@
      "input": 22.5,
      "output": 22.5,
      "group": "百炼（阿里云百炼（有外审 🈲nsfw）qwen/ glm/ deepseek/ MiniMax/ kimi）",
-     "ratio": 4.14
+     "ratio": 4.85
     },
     {
      "site": "msuicode",
@@ -8287,7 +8149,7 @@
      "input": 26.25,
      "output": 26.25,
      "group": "国模通用（国模通用分组，官方3.5折）",
-     "ratio": 4.83
+     "ratio": 5.66
     },
     {
      "site": "gemai",
@@ -8295,13 +8157,13 @@
      "input": 800,
      "output": 1200,
      "group": "default（默认分组）",
-     "ratio": 147.08
+     "ratio": 172.51
     },
     {
      "site": "zhailian",
      "mode": "call",
      "perCall": 0.02,
-     "group": "国模按次分组（国产模型所有按次分组）"
+     "group": "default（二藤宏嵩分组[所有按次模型]）"
     },
     {
      "site": "ekan8",
@@ -8341,10 +8203,10 @@
    "name": "DeepSeek V4 Pro 0813",
    "official": {
     "name": "DeepSeek V4 Pro 0813",
-    "inputUsd": 0.111,
-    "outputUsd": 4.3,
-    "input": 0.7412,
-    "output": 28.7128
+    "inputUsd": 0.1188,
+    "outputUsd": 4.4,
+    "input": 0.793,
+    "output": 29.37
    },
    "offers": [
     {
@@ -8361,7 +8223,7 @@
      "input": 0.54,
      "output": 0.54,
      "group": "default（默认分组）",
-     "ratio": 0.73
+     "ratio": 0.68
     },
     {
      "site": "camel",
@@ -8369,7 +8231,7 @@
      "input": 3.6,
      "output": 10.8,
      "group": "default（全模型，高可用，不保缓存）",
-     "ratio": 4.86
+     "ratio": 4.54
     },
     {
      "site": "dawclaude",
@@ -8377,7 +8239,7 @@
      "input": 4.5,
      "output": 13.5,
      "group": "国模-标准（国产【GLM-5.3、DeepSeek V4 Flash / Pro、Kimi K2.7 Code】【自部署满血 + 大厂合作兜底】【官方价 1.05 倍】）",
-     "ratio": 6.07
+     "ratio": 5.67
     },
     {
      "site": "rua",
@@ -8385,7 +8247,7 @@
      "input": 4.5,
      "output": 13.5,
      "group": "国模（自部署已更新，Deepseek速度可达190t/s，缓存99%）",
-     "ratio": 6.07
+     "ratio": 5.67
     },
     {
      "site": "qwqtao",
@@ -8393,7 +8255,7 @@
      "input": 22.5,
      "output": 22.5,
      "group": "百炼（阿里云百炼（有外审 🈲nsfw）qwen/ glm/ deepseek/ MiniMax/ kimi）",
-     "ratio": 30.36
+     "ratio": 28.37
     },
     {
      "site": "jiushi",
@@ -8417,8 +8279,8 @@
     "name": "DeepSeek V3.2",
     "inputUsd": 0.26,
     "outputUsd": 0.38,
-    "input": 1.7361,
-    "output": 2.5374
+    "input": 1.7355,
+    "output": 2.5365
    },
    "offers": [
     {
@@ -8451,7 +8313,7 @@
      "input": 200,
      "output": 300,
      "group": "default（默认分组）",
-     "ratio": 115.2
+     "ratio": 115.24
     },
     {
      "site": "ckff",
@@ -8463,7 +8325,7 @@
      "site": "zhailian",
      "mode": "call",
      "perCall": 0.01,
-     "group": "国模按次分组（国产模型所有按次分组）"
+     "group": "default（二藤宏嵩分组[所有按次模型]）"
     },
     {
      "site": "tghan",
@@ -8482,7 +8344,7 @@
     "inputUsd": 0.02,
     "outputUsd": 0.2,
     "input": 0.1335,
-    "output": 1.3355
+    "output": 1.335
    },
    "offers": [
     {
@@ -8506,7 +8368,7 @@
      "mode": "token",
      "input": 25,
      "output": 100,
-     "group": "vip（包含文本和生图模型）",
+     "group": "default（只包含文本模型）",
      "ratio": 187.27
     },
     {
@@ -8549,10 +8411,10 @@
    "name": "DeepSeek V4 Flash 0731",
    "official": {
     "name": "DeepSeek V4 Flash 0731",
-    "inputUsd": 0.0456,
-    "outputUsd": 0.27,
-    "input": 0.3045,
-    "output": 1.8029
+    "inputUsd": 0.13,
+    "outputUsd": 0.23,
+    "input": 0.8678,
+    "output": 1.5352
    },
    "offers": [
     {
@@ -8561,7 +8423,7 @@
      "input": 0.055,
      "output": 0.055,
      "group": "限时公益（羊毛渠道，不定时限量供应）",
-     "ratio": 0.18
+     "ratio": 0.06
     },
     {
      "site": "kbq",
@@ -8569,15 +8431,15 @@
      "input": 0.97,
      "output": 2.905,
      "group": "default（默认分组）",
-     "ratio": 3.19
+     "ratio": 1.12
     },
     {
      "site": "camel",
      "mode": "token",
      "input": 1.2,
      "output": 3.6,
-     "group": "default（全模型，高可用，不保缓存）",
-     "ratio": 3.94
+     "group": "CN（国产模型专用分组）",
+     "ratio": 1.38
     },
     {
      "site": "rua",
@@ -8585,7 +8447,7 @@
      "input": 1.5,
      "output": 4.5,
      "group": "国模（自部署已更新，Deepseek速度可达190t/s，缓存99%）",
-     "ratio": 4.93
+     "ratio": 1.73
     },
     {
      "site": "qwqtao",
@@ -8593,7 +8455,7 @@
      "input": 22.5,
      "output": 22.5,
      "group": "百炼（阿里云百炼（有外审 🈲nsfw）qwen/ glm/ deepseek/ MiniMax/ kimi）",
-     "ratio": 73.89
+     "ratio": 25.93
     },
     {
      "site": "dzzi",
@@ -8672,8 +8534,8 @@
     "name": "DeepSeek V3.2 Exp",
     "inputUsd": 0.27,
     "outputUsd": 0.41,
-    "input": 1.8029,
-    "output": 2.7377
+    "input": 1.8023,
+    "output": 2.7367
    },
    "offers": [
     {
@@ -8700,8 +8562,8 @@
     "name": "DeepSeek V3",
     "inputUsd": 0.2574,
     "outputUsd": 1.0287,
-    "input": 1.7188,
-    "output": 6.869
+    "input": 1.7181,
+    "output": 6.8666
    },
    "offers": [
     {
@@ -8721,9 +8583,9 @@
    "official": {
     "name": "R1 0528",
     "inputUsd": 0.5,
-    "outputUsd": 2.18,
-    "input": 3.3387,
-    "output": 14.5567
+    "outputUsd": 2.15,
+    "input": 3.3375,
+    "output": 14.3513
    },
    "offers": [
     {
@@ -8732,7 +8594,7 @@
      "input": 12,
      "output": 48,
      "group": "OFC（高质量稳定分组，价格较高）",
-     "ratio": 3.59
+     "ratio": 3.6
     }
    ]
   },
@@ -8744,8 +8606,8 @@
     "name": "DeepSeek V4 Flash Vision Exp",
     "inputUsd": 0.2156,
     "outputUsd": 0.6468,
-    "input": 1.4396,
-    "output": 4.3189
+    "input": 1.4391,
+    "output": 4.3174
    },
    "offers": [
     {
@@ -8766,8 +8628,8 @@
     "name": "Kimi K3",
     "inputUsd": 0.192,
     "outputUsd": 16,
-    "input": 1.2821,
-    "output": 106.8384
+    "input": 1.2816,
+    "output": 106.8
    },
    "offers": [
     {
@@ -8824,7 +8686,7 @@
      "input": 22.5,
      "output": 22.5,
      "group": "百炼（阿里云百炼（有外审 🈲nsfw）qwen/ glm/ deepseek/ MiniMax/ kimi）",
-     "ratio": 17.55
+     "ratio": 17.56
     },
     {
      "site": "gemai",
@@ -8832,7 +8694,7 @@
      "input": 2000,
      "output": 10000,
      "group": "default（默认分组）",
-     "ratio": 1559.94
+     "ratio": 1560.55
     },
     {
      "site": "luckylunch",
@@ -8862,8 +8724,8 @@
     "name": "Kimi K2.7 Code",
     "inputUsd": 0.63,
     "outputUsd": 3.5,
-    "input": 4.2068,
-    "output": 23.3709
+    "input": 4.2052,
+    "output": 23.3625
    },
    "offers": [
     {
@@ -8920,7 +8782,7 @@
      "input": 650,
      "output": 2700,
      "group": "default（默认分组）",
-     "ratio": 154.51
+     "ratio": 154.57
     }
    ]
   },
@@ -8932,8 +8794,8 @@
     "name": "Kimi K3.1 Pro",
     "inputUsd": 0.253,
     "outputUsd": 8.8,
-    "input": 1.6894,
-    "output": 58.7611
+    "input": 1.6888,
+    "output": 58.74
    },
    "offers": [
     {
@@ -8941,7 +8803,7 @@
      "mode": "token",
      "input": 10.4,
      "output": 54.4,
-     "group": "CN（国产模型专用分组）",
+     "group": "default（全模型，高可用，不保缓存）",
      "ratio": 6.16
     },
     {
@@ -8966,7 +8828,7 @@
      "input": 75,
      "output": 75,
      "group": "default（默认分组）",
-     "ratio": 44.39
+     "ratio": 44.41
     },
     {
      "site": "dzzi",
@@ -8994,10 +8856,10 @@
    "name": "Kimi K2.5",
    "official": {
     "name": "Kimi K2.5",
-    "inputUsd": 0.6,
-    "outputUsd": 3,
-    "input": 4.0064,
-    "output": 20.0322
+    "inputUsd": 0.5,
+    "outputUsd": 2.5,
+    "input": 3.3375,
+    "output": 16.6875
    },
    "offers": [
     {
@@ -9006,7 +8868,7 @@
      "input": 2.4,
      "output": 12.6,
      "group": "CN（国产模型专用分组）",
-     "ratio": 0.6
+     "ratio": 0.72
     },
     {
      "site": "qwqtao",
@@ -9014,7 +8876,7 @@
      "input": 30,
      "output": 30,
      "group": "Moonshot（Moonshot官渠）",
-     "ratio": 7.49
+     "ratio": 8.99
     },
     {
      "site": "zhiyun",
@@ -9022,7 +8884,7 @@
      "input": 100,
      "output": 500,
      "group": "default（默认分组）",
-     "ratio": 24.96
+     "ratio": 29.96
     },
     {
      "site": "gemai",
@@ -9030,7 +8892,7 @@
      "input": 400,
      "output": 2100,
      "group": "default（默认分组）",
-     "ratio": 99.84
+     "ratio": 119.85
     },
     {
      "site": "ckff",
@@ -9048,8 +8910,8 @@
     "name": "Kimi K2.6",
     "inputUsd": 0.65,
     "outputUsd": 3.41,
-    "input": 4.3403,
-    "output": 22.7699
+    "input": 4.3388,
+    "output": 22.7618
    },
    "offers": [
     {
@@ -9066,7 +8928,7 @@
      "input": 22.5,
      "output": 22.5,
      "group": "百炼（阿里云百炼（有外审 🈲nsfw）qwen/ glm/ deepseek/ MiniMax/ kimi）",
-     "ratio": 5.18
+     "ratio": 5.19
     },
     {
      "site": "gemai",
@@ -9074,7 +8936,7 @@
      "input": 650,
      "output": 2700,
      "group": "default（默认分组）",
-     "ratio": 149.76
+     "ratio": 149.81
     },
     {
      "site": "rua",
@@ -9096,10 +8958,10 @@
    "name": "GLM 5.3",
    "official": {
     "name": "GLM 5.3",
-    "inputUsd": 0.0699,
+    "inputUsd": 0.0697,
     "outputUsd": 1.4,
-    "input": 0.4668,
-    "output": 9.3484
+    "input": 0.4652,
+    "output": 9.345
    },
    "offers": [
     {
@@ -9108,7 +8970,7 @@
      "input": 1.5217,
      "output": 4.7826,
      "group": "国模-标准（国产【GLM-5.3、DeepSeek V4 Flash / Pro、Kimi K2.7 Code】【自部署满血 + 大厂合作兜底】【官方价 1.05 倍】）",
-     "ratio": 3.26
+     "ratio": 3.27
     },
     {
      "site": "kbq",
@@ -9116,7 +8978,7 @@
      "input": 1.6,
      "output": 5.6,
      "group": "default（默认分组）",
-     "ratio": 3.43
+     "ratio": 3.44
     },
     {
      "site": "msuicode",
@@ -9124,7 +8986,7 @@
      "input": 2.8,
      "output": 9.8,
      "group": "国模通用（国模通用分组，官方3.5折）",
-     "ratio": 6
+     "ratio": 6.02
     },
     {
      "site": "rua",
@@ -9132,7 +8994,7 @@
      "input": 4,
      "output": 14,
      "group": "国模（自部署已更新，Deepseek速度可达190t/s，缓存99%）",
-     "ratio": 8.57
+     "ratio": 8.6
     },
     {
      "site": "camel",
@@ -9140,7 +9002,7 @@
      "input": 6.4,
      "output": 22.4,
      "group": "default（全模型，高可用，不保缓存）",
-     "ratio": 13.71
+     "ratio": 13.76
     },
     {
      "site": "qwqtao",
@@ -9148,7 +9010,7 @@
      "input": 22.5,
      "output": 22.5,
      "group": "Zhipu（智谱官渠（有外审 🈲nsfw））",
-     "ratio": 48.2
+     "ratio": 48.37
     },
     {
      "site": "gemai",
@@ -9156,13 +9018,13 @@
      "input": 800,
      "output": 2800,
      "group": "default（默认分组）",
-     "ratio": 1713.8
+     "ratio": 1719.69
     },
     {
      "site": "qiyiguo",
      "mode": "call",
      "perCall": 0.06,
-     "group": "珊瑚柚（倍率1，备用分组，没有特殊情况勿选）"
+     "group": "default（默认分组，所有模型都在这里）"
     },
     {
      "site": "jiushi",
@@ -9211,7 +9073,7 @@
     "inputUsd": 0.007,
     "outputUsd": 5.8,
     "input": 0.0467,
-    "output": 38.7289
+    "output": 38.715
    },
    "offers": [
     {
@@ -9292,7 +9154,7 @@
      "site": "qiyiguo",
      "mode": "call",
      "perCall": 0.06,
-     "group": "default（默认分组，所有模型都在这里）"
+     "group": "珊瑚柚（倍率1，备用分组，没有特殊情况勿选）"
     },
     {
      "site": "xfx",
@@ -9316,8 +9178,8 @@
     "name": "GLM 5.3 Flash",
     "inputUsd": 0.15,
     "outputUsd": 0.5,
-    "input": 1.0016,
-    "output": 3.3387
+    "input": 1.0013,
+    "output": 3.3375
    },
    "offers": [
     {
@@ -9373,7 +9235,7 @@
      "mode": "token",
      "input": 12.5,
      "output": 43.75,
-     "group": "vip（包含文本和生图模型）",
+     "group": "default（只包含文本模型）",
      "ratio": 12.48
     },
     {
@@ -9382,7 +9244,7 @@
      "input": 22.5,
      "output": 22.5,
      "group": "Zhipu（智谱官渠（有外审 🈲nsfw））",
-     "ratio": 22.46
+     "ratio": 22.47
     },
     {
      "site": "gemai",
@@ -9390,7 +9252,7 @@
      "input": 80,
      "output": 280,
      "group": "default（默认分组）",
-     "ratio": 79.87
+     "ratio": 79.9
     },
     {
      "site": "jiushi",
@@ -9426,8 +9288,8 @@
     "name": "GLM 5.1",
     "inputUsd": 1.4,
     "outputUsd": 4.4,
-    "input": 9.3484,
-    "output": 29.3806
+    "input": 9.345,
+    "output": 29.37
    },
    "offers": [
     {
@@ -9468,7 +9330,7 @@
      "input": 600,
      "output": 2400,
      "group": "default（默认分组）",
-     "ratio": 64.18
+     "ratio": 64.21
     },
     {
      "site": "qiyiguo",
@@ -9498,8 +9360,8 @@
     "name": "GLM 5.4",
     "inputUsd": 1.4,
     "outputUsd": 4.4,
-    "input": 9.3484,
-    "output": 29.3806
+    "input": 9.345,
+    "output": 29.37
    },
    "offers": [
     {
@@ -9540,8 +9402,8 @@
     "name": "GLM 5",
     "inputUsd": 1,
     "outputUsd": 3.2,
-    "input": 6.6774,
-    "output": 21.3677
+    "input": 6.675,
+    "output": 21.36
    },
    "offers": [
     {
@@ -9576,8 +9438,8 @@
     "name": "GLM 4.6",
     "inputUsd": 0.5,
     "outputUsd": 2,
-    "input": 3.3387,
-    "output": 13.3548
+    "input": 3.3375,
+    "output": 13.35
    },
    "offers": [
     {
@@ -9604,8 +9466,8 @@
     "name": "GLM 4.7",
     "inputUsd": 0.4,
     "outputUsd": 1.75,
-    "input": 2.671,
-    "output": 11.6855
+    "input": 2.67,
+    "output": 11.6813
    },
    "offers": [
     {
@@ -9632,8 +9494,8 @@
     "name": "GLM 5.3 FlashX",
     "inputUsd": 0.37,
     "outputUsd": 1.25,
-    "input": 2.4706,
-    "output": 8.3468
+    "input": 2.4698,
+    "output": 8.3438
    },
    "offers": [
     {
@@ -9650,7 +9512,7 @@
      "input": 75,
      "output": 75,
      "group": "default（默认分组）",
-     "ratio": 30.36
+     "ratio": 30.37
     }
    ]
   },
@@ -9662,8 +9524,8 @@
     "name": "GLM 4.5",
     "inputUsd": 0.6,
     "outputUsd": 2.2,
-    "input": 4.0064,
-    "output": 14.6903
+    "input": 4.005,
+    "output": 14.685
    },
    "offers": [
     {
@@ -9684,8 +9546,8 @@
     "name": "GLM 4.7 Flash",
     "inputUsd": 0.0605,
     "outputUsd": 0.4,
-    "input": 0.404,
-    "output": 2.671
+    "input": 0.4038,
+    "output": 2.67
    },
    "offers": [
     {
@@ -9704,8 +9566,8 @@
     "name": "Qwen3.7 Max",
     "inputUsd": 1.475,
     "outputUsd": 4.425,
-    "input": 9.8492,
-    "output": 29.5475
+    "input": 9.8456,
+    "output": 29.5369
    },
    "offers": [
     {
@@ -9730,7 +9592,7 @@
      "input": 22.5,
      "output": 22.5,
      "group": "百炼（阿里云百炼（有外审 🈲nsfw）qwen/ glm/ deepseek/ MiniMax/ kimi）",
-     "ratio": 2.28
+     "ratio": 2.29
     },
     {
      "site": "camel",
@@ -9746,7 +9608,7 @@
      "input": 1200,
      "output": 3600,
      "group": "default（默认分组）",
-     "ratio": 121.84
+     "ratio": 121.88
     },
     {
      "site": "rua",
@@ -9780,7 +9642,7 @@
      "mode": "token",
      "input": 9.6,
      "output": 28.8,
-     "group": "CN（国产模型专用分组）"
+     "group": "default（全模型，高可用，不保缓存）"
     },
     {
      "site": "qwqtao",
@@ -9818,8 +9680,8 @@
     "name": "Qwen3.7 Plus",
     "inputUsd": 0.32,
     "outputUsd": 1.28,
-    "input": 2.1368,
-    "output": 8.5471
+    "input": 2.136,
+    "output": 8.544
    },
    "offers": [
     {
@@ -9852,7 +9714,7 @@
      "input": 60,
      "output": 60,
      "group": "default（全模型，高可用，不保缓存）",
-     "ratio": 28.08
+     "ratio": 28.09
     },
     {
      "site": "rua",
@@ -9870,8 +9732,8 @@
     "name": "Qwen3.8 Flash",
     "inputUsd": 0.15,
     "outputUsd": 0.47,
-    "input": 1.0016,
-    "output": 3.1384
+    "input": 1.0013,
+    "output": 3.1373
    },
    "offers": [
     {
@@ -9906,8 +9768,8 @@
     "name": "Qwen3.6 Flash",
     "inputUsd": 0.1875,
     "outputUsd": 1.125,
-    "input": 1.252,
-    "output": 7.5121
+    "input": 1.2516,
+    "output": 7.5094
    },
    "offers": [
     {
@@ -9923,8 +9785,8 @@
      "mode": "token",
      "input": 60,
      "output": 60,
-     "group": "default（全模型，高可用，不保缓存）",
-     "ratio": 47.92
+     "group": "CN（国产模型专用分组）",
+     "ratio": 47.94
     }
    ]
   },
@@ -9936,8 +9798,8 @@
     "name": "Qwen3.6 Plus",
     "inputUsd": 0.325,
     "outputUsd": 1.95,
-    "input": 2.1702,
-    "output": 13.0209
+    "input": 2.1694,
+    "output": 13.0163
    },
    "offers": [
     {
@@ -9966,8 +9828,8 @@
     "name": "Qwen-Plus",
     "inputUsd": 0.26,
     "outputUsd": 0.78,
-    "input": 1.7361,
-    "output": 5.2084
+    "input": 1.7355,
+    "output": 5.2065
    },
    "offers": [
     {
@@ -9988,8 +9850,8 @@
     "name": "Qwen3 30B A3B",
     "inputUsd": 0.12,
     "outputUsd": 0.5,
-    "input": 0.8013,
-    "output": 3.3387
+    "input": 0.801,
+    "output": 3.3375
    },
    "offers": [
     {
@@ -10010,8 +9872,8 @@
     "name": "Qwen3.5-122B-A10B",
     "inputUsd": 0.26,
     "outputUsd": 2.08,
-    "input": 1.7361,
-    "output": 13.889
+    "input": 1.7355,
+    "output": 13.884
    },
    "offers": [
     {
@@ -10032,8 +9894,8 @@
     "name": "Qwen3.5-27B",
     "inputUsd": 0.26,
     "outputUsd": 2.6,
-    "input": 1.7361,
-    "output": 17.3612
+    "input": 1.7355,
+    "output": 17.355
    },
    "offers": [
     {
@@ -10041,7 +9903,7 @@
      "mode": "token",
      "input": 1.2,
      "output": 1.2,
-     "group": "CN（国产模型专用分组）",
+     "group": "default（全模型，高可用，不保缓存）",
      "ratio": 0.69
     }
    ]
@@ -10054,8 +9916,8 @@
     "name": "Qwen3.5-35B-A3B",
     "inputUsd": 0.14,
     "outputUsd": 1,
-    "input": 0.9348,
-    "output": 6.6774
+    "input": 0.9345,
+    "output": 6.675
    },
    "offers": [
     {
@@ -10076,8 +9938,8 @@
     "name": "Qwen3.5 397B A17B",
     "inputUsd": 0.5,
     "outputUsd": 3.6,
-    "input": 3.3387,
-    "output": 24.0386
+    "input": 3.3375,
+    "output": 24.03
    },
    "offers": [
     {
@@ -10098,8 +9960,8 @@
     "name": "Qwen3.5 Plus 2026-04-20",
     "inputUsd": 0.3,
     "outputUsd": 1.8,
-    "input": 2.0032,
-    "output": 12.0193
+    "input": 2.0025,
+    "output": 12.015
    },
    "offers": [
     {
@@ -10120,8 +9982,8 @@
     "name": "Qwen3.6 27B",
     "inputUsd": 0.25,
     "outputUsd": 2,
-    "input": 1.6694,
-    "output": 13.3548
+    "input": 1.6688,
+    "output": 13.35
    },
    "offers": [
     {
@@ -10130,7 +9992,7 @@
      "input": 18,
      "output": 100,
      "group": "OFC（高质量稳定分组，价格较高）",
-     "ratio": 10.78
+     "ratio": 10.79
     }
    ]
   },
@@ -10140,10 +10002,10 @@
    "name": "Qwen3.6 35B A3B",
    "official": {
     "name": "Qwen3.6 35B A3B",
-    "inputUsd": 0.12,
-    "outputUsd": 0.9,
-    "input": 0.8013,
-    "output": 6.0097
+    "inputUsd": 0.114,
+    "outputUsd": 0.856,
+    "input": 0.761,
+    "output": 5.7138
    },
    "offers": [
     {
@@ -10152,7 +10014,7 @@
      "input": 1.08,
      "output": 6.48,
      "group": "default（全模型，高可用，不保缓存）",
-     "ratio": 1.35
+     "ratio": 1.42
     }
    ]
   },
@@ -10164,8 +10026,8 @@
     "name": "Qwen3.7 Flash",
     "inputUsd": 0.03,
     "outputUsd": 0.13,
-    "input": 0.2003,
-    "output": 0.8681
+    "input": 0.2002,
+    "output": 0.8678
    },
    "offers": [
     {
@@ -10174,7 +10036,7 @@
      "input": 60,
      "output": 60,
      "group": "default（全模型，高可用，不保缓存）",
-     "ratio": 299.55
+     "ratio": 299.7
     }
    ]
   },
@@ -10186,8 +10048,8 @@
     "name": "Qwen3.8 27B",
     "inputUsd": 0.06,
     "outputUsd": 1.96,
-    "input": 0.4006,
-    "output": 13.0877
+    "input": 0.4005,
+    "output": 13.083
    },
    "offers": [
     {
@@ -10195,7 +10057,7 @@
      "mode": "token",
      "input": 2.4,
      "output": 9.6,
-     "group": "default（全模型，高可用，不保缓存）",
+     "group": "CN（国产模型专用分组）",
      "ratio": 5.99
     }
    ]
@@ -10208,8 +10070,8 @@
     "name": "Qwen3.8 Max (0902)",
     "inputUsd": 2,
     "outputUsd": 6,
-    "input": 13.3548,
-    "output": 40.0644
+    "input": 13.35,
+    "output": 40.05
    },
    "offers": [
     {
@@ -10230,8 +10092,8 @@
     "name": "Qwen3 Coder 480B A35B",
     "inputUsd": 0.3,
     "outputUsd": 1,
-    "input": 2.0032,
-    "output": 6.6774
+    "input": 2.0025,
+    "output": 6.675
    },
    "offers": [
     {
@@ -10252,8 +10114,8 @@
     "name": "Qwen3 VL 235B A22B Instruct",
     "inputUsd": 0.21,
     "outputUsd": 1.9,
-    "input": 1.4023,
-    "output": 12.6871
+    "input": 1.4017,
+    "output": 12.6825
    },
    "offers": [
     {
@@ -10274,8 +10136,8 @@
     "name": "Qwen3 VL 30B A3B Instruct",
     "inputUsd": 0.15,
     "outputUsd": 0.6,
-    "input": 1.0016,
-    "output": 4.0064
+    "input": 1.0013,
+    "output": 4.005
    },
    "offers": [
     {
@@ -10296,8 +10158,8 @@
     "name": "Qwen3 VL 8B Instruct",
     "inputUsd": 0.25,
     "outputUsd": 0.75,
-    "input": 1.6694,
-    "output": 5.0081
+    "input": 1.6688,
+    "output": 5.0063
    },
    "offers": [
     {
@@ -10318,8 +10180,8 @@
     "name": "Qwen4 Max",
     "inputUsd": 1.425,
     "outputUsd": 4.275,
-    "input": 9.5153,
-    "output": 28.5459
+    "input": 9.5119,
+    "output": 28.5356
    },
    "offers": [
     {

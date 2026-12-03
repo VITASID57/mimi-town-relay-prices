@@ -1,23 +1,64 @@
 {
- "checkedAt": "2026-12-02",
+ "checkedAt": "2026-12-03",
  "recharge": {
   "rate": 1,
   "known": true
  },
  "offers": {
-  "claude-sonnet-4-6": {
-   "mode": "token",
-   "input": 1.11,
-   "output": 5.55,
-   "group": "机械信使（🦋按量Claude：按量kiro，带缓存）"
-  },
-  "claude-opus-4-7": {
+  "claude-opus-4-8": {
    "mode": "token",
    "input": 1.85,
    "output": 9.25,
    "group": "default（🦋包含站内全部模型）"
   },
+  "gemini-4-argon": {
+   "mode": "token",
+   "input": 2.88,
+   "output": 14.4,
+   "group": "仿生玫瑰（🦋按量Gemini：anti和gcp）"
+  },
+  "claude-fable-5-1": {
+   "mode": "token",
+   "input": 14,
+   "output": 70,
+   "group": "default（🦋包含站内全部模型）"
+  },
   "claude-opus-5-thinking": {
+   "mode": "token",
+   "input": 1.85,
+   "output": 9.25,
+   "group": "default（🦋包含站内全部模型）"
+  },
+  "gemini-3-1-pro-preview": {
+   "mode": "call",
+   "perCall": 0.035,
+   "group": "所有按次（🦋所有按次计费模型）"
+  },
+  "claude-opus-4-5": {
+   "mode": "token",
+   "input": 1.85,
+   "output": 9.25,
+   "group": "default（🦋包含站内全部模型）"
+  },
+  "claude-fable-5-2": {
+   "mode": "token",
+   "input": 11.2,
+   "output": 56,
+   "group": "default（🦋包含站内全部模型）"
+  },
+  "claude-opus-5": {
+   "mode": "token",
+   "input": 1.85,
+   "output": 9.25,
+   "group": "default（🦋包含站内全部模型）"
+  },
+  "gemini-4-carbon": {
+   "mode": "token",
+   "input": 2.88,
+   "output": 14.4,
+   "group": "default（🦋包含站内全部模型）"
+  },
+  "claude-opus-4-6": {
    "mode": "token",
    "input": 1.85,
    "output": 9.25,
@@ -27,17 +68,12 @@
    "mode": "token",
    "input": 5.6,
    "output": 28,
-   "group": "default（🦋包含站内全部模型）"
+   "group": "蝴蝶人偶（🦋按量Claude：CCMAX号池）"
   },
-  "gemini-3-1-pro-preview": {
-   "mode": "call",
-   "perCall": 0.035,
-   "group": "default（🦋包含站内全部模型）"
-  },
-  "claude-haiku-4-5": {
+  "gemini-4-hydrogen": {
    "mode": "token",
-   "input": 1.4,
-   "output": 7,
+   "input": 1.08,
+   "output": 5.4,
    "group": "default（🦋包含站内全部模型）"
   },
   "claude-sonnet-5-5": {
@@ -46,88 +82,11 @@
    "output": 3.7,
    "group": "default（🦋包含站内全部模型）"
   },
-  "claude-fable-5-2": {
-   "mode": "token",
-   "input": 11.2,
-   "output": 56,
-   "group": "default（🦋包含站内全部模型）"
-  },
-  "gemini-3-7-flash": {
-   "mode": "call",
-   "perCall": 0.04,
-   "group": "所有按次（🦋所有按次计费模型）"
-  },
-  "claude-opus-4-8": {
-   "mode": "token",
-   "input": 1.85,
-   "output": 9.25,
-   "group": "default（🦋包含站内全部模型）"
-  },
-  "claude-sonnet-5": {
-   "mode": "token",
-   "input": 0.74,
-   "output": 3.7,
-   "group": "机械信使（🦋按量Claude：按量kiro，带缓存）"
-  },
-  "gemini-4-argon": {
-   "mode": "token",
-   "input": 2.88,
-   "output": 14.4,
-   "group": "default（🦋包含站内全部模型）"
-  },
-  "gemini-4-carbon": {
-   "mode": "token",
-   "input": 2.88,
-   "output": 14.4,
-   "group": "default（🦋包含站内全部模型）"
-  },
-  "claude-opus-5": {
-   "mode": "token",
-   "input": 1.85,
-   "output": 9.25,
-   "group": "default（🦋包含站内全部模型）"
-  },
-  "claude-opus-5-5": {
-   "mode": "token",
-   "input": 1.48,
-   "output": 7.4,
-   "group": "default（🦋包含站内全部模型）"
-  },
-  "claude-opus-4-6": {
-   "mode": "token",
-   "input": 1.85,
-   "output": 9.25,
-   "group": "default（🦋包含站内全部模型）"
-  },
-  "gemini-4-hydrogen": {
-   "mode": "token",
-   "input": 1.08,
-   "output": 5.4,
-   "group": "default（🦋包含站内全部模型）"
-  },
   "gemini-4-neon": {
    "mode": "token",
    "input": 2.16,
    "output": 10.8,
-   "group": "default（🦋包含站内全部模型）"
-  },
-  "claude-opus-4-5": {
-   "mode": "token",
-   "input": 1.85,
-   "output": 9.25,
-   "group": "default（🦋包含站内全部模型）"
-  },
-  "claude-opus-4-7-thinking": {
-   "mode": "token",
-   "input": 7,
-   "output": 35,
-   "group": "蝴蝶人偶（🦋按量Claude：CCMAX号池）"
-  },
-  "claude-fable-5-1": {
-   "mode": "token",
-   "input": 14,
-   "output": 70,
-   "group": "default（🦋包含站内全部模型）"
+   "group": "仿生玫瑰（🦋按量Gemini：anti和gcp）"
   },
   "claude-sonnet-4-6-thinking": {
    "mode": "token",
@@ -135,10 +94,45 @@
    "output": 5.55,
    "group": "default（🦋包含站内全部模型）"
   },
-  "gemini-3-8-flash": {
+  "claude-sonnet-5": {
    "mode": "token",
-   "input": 0.54,
-   "output": 2.7,
+   "input": 0.74,
+   "output": 3.7,
+   "group": "default（🦋包含站内全部模型）"
+  },
+  "claude-haiku-5-5": {
+   "mode": "token",
+   "input": 0.18,
+   "output": 0.9,
+   "group": "蝴蝶人偶（🦋按量Claude：CCMAX号池）"
+  },
+  "claude-opus-5-5": {
+   "mode": "token",
+   "input": 1.48,
+   "output": 7.4,
+   "group": "default（🦋包含站内全部模型）"
+  },
+  "claude-haiku-4-5": {
+   "mode": "token",
+   "input": 1.4,
+   "output": 7,
+   "group": "default（🦋包含站内全部模型）"
+  },
+  "gemini-3-7-flash": {
+   "mode": "call",
+   "perCall": 0.04,
+   "group": "所有按次（🦋所有按次计费模型）"
+  },
+  "claude-sonnet-4-6": {
+   "mode": "token",
+   "input": 1.11,
+   "output": 5.55,
+   "group": "default（🦋包含站内全部模型）"
+  },
+  "claude-opus-4-7": {
+   "mode": "token",
+   "input": 1.85,
+   "output": 9.25,
    "group": "default（🦋包含站内全部模型）"
   },
   "claude-opus-4-6-thinking": {
@@ -147,27 +141,33 @@
    "output": 9.25,
    "group": "default（🦋包含站内全部模型）"
   },
-  "claude-opus-4-8-thinking": {
-   "mode": "token",
-   "input": 7,
-   "output": 35,
-   "group": "蝴蝶人偶（🦋按量Claude：CCMAX号池）"
-  },
   "claude-fable-5": {
    "mode": "token",
    "input": 14,
    "output": 70,
+   "group": "蝴蝶人偶（🦋按量Claude：CCMAX号池）"
+  },
+  "gemini-3-8-flash": {
+   "mode": "token",
+   "input": 0.54,
+   "output": 2.7,
+   "group": "default（🦋包含站内全部模型）"
+  },
+  "claude-opus-4-7-thinking": {
+   "mode": "token",
+   "input": 7,
+   "output": 35,
    "group": "default（🦋包含站内全部模型）"
   },
   "gemini-2-5-pro": {
    "mode": "call",
    "perCall": 0.1,
-   "group": "所有按次（🦋所有按次计费模型）"
+   "group": "default（🦋包含站内全部模型）"
   },
-  "claude-haiku-5-5": {
+  "claude-opus-4-8-thinking": {
    "mode": "token",
-   "input": 0.18,
-   "output": 0.9,
+   "input": 7,
+   "output": 35,
    "group": "蝴蝶人偶（🦋按量Claude：CCMAX号池）"
   }
  }
