@@ -9,6 +9,61 @@
  "officialSource": "OpenRouter 公开价目（官方原价）",
  "directSites": [
   {
+   "id": "direct-openai",
+   "name": "OpenAI 官方",
+   "kind": "official",
+   "region": "global",
+   "vendor": "GPT",
+   "template": "openai-compatible",
+   "url": "https://platform.openai.com",
+   "apiUrl": "https://api.openai.com/v1",
+   "note": "GPT 原厂接口 · 美元结算"
+  },
+  {
+   "id": "direct-anthropic",
+   "name": "Anthropic 官方",
+   "kind": "official",
+   "region": "global",
+   "vendor": "Claude",
+   "template": "anthropic",
+   "url": "https://console.anthropic.com",
+   "apiUrl": "https://api.anthropic.com/v1",
+   "note": "Claude 原厂接口 · 美元结算"
+  },
+  {
+   "id": "direct-xai",
+   "name": "xAI 官方（Grok）",
+   "kind": "official",
+   "region": "global",
+   "vendor": "Grok",
+   "template": "openai-compatible",
+   "url": "https://console.x.ai",
+   "apiUrl": "https://api.x.ai/v1",
+   "note": "Grok 原厂接口 · 含对话与 Imagine 生图，美元结算"
+  },
+  {
+   "id": "direct-gemini",
+   "name": "Google AI Studio",
+   "kind": "official",
+   "region": "global",
+   "vendor": "Gemini",
+   "template": "gemini",
+   "url": "https://aistudio.google.com",
+   "apiUrl": "https://generativelanguage.googleapis.com/v1beta",
+   "note": "Gemini 原厂接口 · 含免费额度档与按量付费档"
+  },
+  {
+   "id": "direct-vertex",
+   "name": "Vertex AI",
+   "kind": "official",
+   "region": "global",
+   "vendor": "Gemini",
+   "template": "vertex",
+   "url": "https://cloud.google.com/vertex-ai",
+   "apiUrl": "https://aiplatform.googleapis.com/v1/projects/项目编号/locations/global/publishers/google",
+   "note": "Google Cloud 企业级接口 · 支持 Gemini 与伙伴模型"
+  },
+  {
    "id": "direct-deepseek",
    "name": "DeepSeek 开放平台",
    "kind": "official",
@@ -31,15 +86,15 @@
    "note": "国内聚合平台 · 含 DeepSeek / 千问 / GLM / 生图与语音模型"
   },
   {
-   "id": "direct-doubao",
-   "name": "豆包 · 火山方舟",
+   "id": "direct-zhipu",
+   "name": "智谱开放平台（GLM）",
    "kind": "official",
    "region": "cn",
-   "vendor": "",
+   "vendor": "GLM",
    "template": "openai-compatible",
-   "url": "https://console.volcengine.com/ark",
-   "apiUrl": "https://ark.cn-beijing.volces.com/api/v3",
-   "note": "字节火山引擎官方平台 · 含豆包对话、生图与语音模型"
+   "url": "https://open.bigmodel.cn",
+   "apiUrl": "https://open.bigmodel.cn/api/paas/v4",
+   "note": "智谱官方直连 · 含 GLM 对话、视觉与生图模型"
   },
   {
    "id": "direct-dashscope",
@@ -50,18 +105,7 @@
    "template": "openai-compatible",
    "url": "https://bailian.console.aliyun.com",
    "apiUrl": "https://dashscope.aliyuncs.com/compatible-mode/v1",
-   "note": "阿里云官方平台 · 含 Qwen 全系列与多模态模型"
-  },
-  {
-   "id": "direct-zhipu",
-   "name": "智谱开放平台（GLM）",
-   "kind": "official",
-   "region": "cn",
-   "vendor": "GLM",
-   "template": "openai-compatible",
-   "url": "https://open.bigmodel.cn",
-   "apiUrl": "https://open.bigmodel.cn/api/paas/v4",
-   "note": "智谱官方直连 · 含 GLM 对话、视觉与生图模型"
+   "note": "阿里云官方平台 · 含 Qwen 全系列与 CosyVoice 语音合成"
   },
   {
    "id": "direct-moonshot",
@@ -75,6 +119,17 @@
    "note": "月之暗面官方直连 · 含 Kimi K2 / K3 系列模型"
   },
   {
+   "id": "direct-doubao",
+   "name": "豆包 · 火山方舟",
+   "kind": "official",
+   "region": "cn",
+   "vendor": "",
+   "template": "openai-compatible",
+   "url": "https://console.volcengine.com/ark",
+   "apiUrl": "https://ark.cn-beijing.volces.com/api/v3",
+   "note": "火山引擎官方平台 · 含豆包对话、Seedream 生图与语音合成"
+  },
+  {
    "id": "direct-minimax",
    "name": "MiniMax 开放平台",
    "kind": "official",
@@ -83,7 +138,7 @@
    "template": "openai-compatible",
    "url": "https://platform.minimaxi.com",
    "apiUrl": "https://api.minimax.chat/v1",
-   "note": "MiniMax 官方直连 · 含文本对话与高拟真海螺语音合成"
+   "note": "MiniMax 官方直连 · 含文本对话与海螺语音合成"
   },
   {
    "id": "direct-openrouter",
@@ -94,51 +149,29 @@
    "template": "openai-compatible",
    "url": "https://openrouter.ai",
    "apiUrl": "https://openrouter.ai/api/v1",
-   "note": "海外主流聚合台 · 一个 Key 调用 Claude / GPT / Gemini / Grok 等原厂价线路"
+   "note": "海外主流聚合台 · 一个密钥调用多厂原价线路"
   },
   {
-   "id": "direct-anthropic",
-   "name": "Anthropic 官方",
-   "kind": "official",
-   "region": "global",
-   "vendor": "Claude",
-   "template": "anthropic",
-   "url": "https://console.anthropic.com",
-   "apiUrl": "https://api.anthropic.com/v1",
-   "note": "Claude 原厂 API · 美元结算，需海外支付方式"
-  },
-  {
-   "id": "direct-openai",
-   "name": "OpenAI 官方",
-   "kind": "official",
-   "region": "global",
-   "vendor": "GPT",
+   "id": "local-ollama",
+   "name": "Ollama 本地",
+   "kind": "local",
+   "region": "local",
+   "vendor": "",
    "template": "openai-compatible",
-   "url": "https://platform.openai.com",
-   "apiUrl": "https://api.openai.com/v1",
-   "note": "GPT 原厂 API · 美元结算，需海外网络与支付方式"
+   "url": "https://ollama.com",
+   "apiUrl": "http://127.0.0.1:11434/v1",
+   "note": "本机显卡运行开源模型 · 零接口费用"
   },
   {
-   "id": "direct-gemini",
-   "name": "Google AI Studio",
-   "kind": "official",
-   "region": "global",
-   "vendor": "Gemini",
-   "template": "gemini",
-   "url": "https://aistudio.google.com",
-   "apiUrl": "https://generativelanguage.googleapis.com/v1beta",
-   "note": "Gemini 原厂接口 · 含免费额度档与按量付费档"
-  },
-  {
-   "id": "direct-xai",
-   "name": "xAI 官方（Grok）",
-   "kind": "official",
-   "region": "global",
-   "vendor": "Grok",
+   "id": "local-lmstudio",
+   "name": "LM Studio 本地",
+   "kind": "local",
+   "region": "local",
+   "vendor": "",
    "template": "openai-compatible",
-   "url": "https://console.x.ai",
-   "apiUrl": "https://api.x.ai/v1",
-   "note": "Grok 原厂 API · 美元结算"
+   "url": "https://lmstudio.ai",
+   "apiUrl": "http://127.0.0.1:1234/v1",
+   "note": "本机桌面端运行开源模型 · 零接口费用"
   }
  ],
  "sites": [
