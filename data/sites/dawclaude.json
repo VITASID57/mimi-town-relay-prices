@@ -1,683 +1,1037 @@
 {
- "checkedAt": "2026-12-04",
+ "pricingVersion": 2,
+ "checkedAt": "2026-12-05",
  "recharge": {
   "rate": 1,
   "known": true
  },
  "offers": {
-  "qwen3-8-max": {
-   "mode": "token",
-   "input": 135,
-   "output": 135,
-   "group": "国模-千问（国产【通义千问 Qwen3.6 / 3.7 / 3.8 全系】【自部署满血 + 大厂合作兜底】【官方价 1.8 倍】）"
-  },
-  "claude-sonnet-5": {
-   "mode": "token",
-   "input": 22.5,
-   "output": 22.5,
-   "group": "cc-tehui（cc【KiroPower混合線、Kiro Pro】【智力一般】【開放三方調度】）"
-  },
-  "claude-sonnet-5-5": {
-   "mode": "token",
-   "input": 22.5,
-   "output": 22.5,
-   "group": "cc-tehui（cc【KiroPower混合線、Kiro Pro】【智力一般】【開放三方調度】）"
-  },
-  "claude-haiku-5-5": {
-   "mode": "token",
-   "input": 187.5,
-   "output": 187.5,
-   "group": "default（cc【ClaudeMax 20x、Claude Team】【禁止三方調度】）"
-  },
-  "gemini-4-neon": {
-   "mode": "token",
-   "input": 225,
-   "output": 900,
-   "group": "gemini（gemini【Gemini Ultra】【開放三方調度】）"
-  },
-  "deepseek-v4-1-flash": {
-   "mode": "token",
-   "input": 57,
-   "output": 57,
-   "group": "国模-特惠（国产【DeepSeek V4.1 Flash 系列】【自部署满血 + 大厂合作兜底】【官方价 0.76 倍】）"
-  },
-  "gpt-6-luna": {
-   "mode": "token",
-   "input": 1,
-   "output": 5,
-   "group": "codex（codex【99%不降智】【优先codex 20x，兜底codex team】【開放三方調度】）"
-  },
-  "claude-opus-4-7": {
-   "mode": "token",
-   "input": 22.5,
-   "output": 112.5,
-   "group": "cc-tehui（cc【KiroPower混合線、Kiro Pro】【智力一般】【開放三方調度】）"
-  },
-  "claude-opus-5": {
-   "mode": "token",
-   "input": 22.5,
-   "output": 22.5,
-   "group": "cc-tehui（cc【KiroPower混合線、Kiro Pro】【智力一般】【開放三方調度】）"
-  },
-  "deepseek-v4-flash": {
-   "mode": "token",
-   "input": 0.1575,
-   "output": 0.63,
-   "group": "国模-标准（国产【GLM-5.3、DeepSeek V4 Flash / Pro、Kimi K2.7 Code】【自部署满血 + 大厂合作兜底】【官方价 1.05 倍】）"
-  },
-  "gpt-6-1-terra": {
-   "mode": "token",
-   "input": 37.5,
-   "output": 75,
-   "group": "codex（codex【99%不降智】【优先codex 20x，兜底codex team】【開放三方調度】）"
-  },
-  "gpt-6-astra": {
-   "mode": "token",
-   "input": 37.5,
-   "output": 75,
-   "group": "codex（codex【99%不降智】【优先codex 20x，兜底codex team】【開放三方調度】）"
-  },
-  "claude-opus-4-8": {
-   "mode": "token",
-   "input": 22.5,
-   "output": 112.5,
-   "group": "cc-tehui（cc【KiroPower混合線、Kiro Pro】【智力一般】【開放三方調度】）"
-  },
   "gemini-3-8-flash": {
    "mode": "token",
    "input": 2.25,
    "output": 11.25,
+   "cacheRead": 0.225,
+   "creditRates": {
+    "input": 2.25,
+    "output": 11.25,
+    "cacheRead": 0.225
+   },
+   "rawModel": "gemini-3.8-flash",
+   "rawGroup": "gemini",
    "group": "gemini（gemini【Gemini Ultra】【開放三方調度】）"
-  },
-  "grok-4-6": {
-   "mode": "token",
-   "input": 0.8,
-   "output": 2.4,
-   "group": "grok（Grok Hav）"
-  },
-  "glm-5-3": {
-   "mode": "token",
-   "input": 1.5217,
-   "output": 4.7826,
-   "group": "国模-标准（国产【GLM-5.3、DeepSeek V4 Flash / Pro、Kimi K2.7 Code】【自部署满血 + 大厂合作兜底】【官方价 1.05 倍】）"
-  },
-  "kimi-k2-7-code": {
-   "mode": "token",
-   "input": 0.55,
-   "output": 2.25,
-   "group": "国模-标准（国产【GLM-5.3、DeepSeek V4 Flash / Pro、Kimi K2.7 Code】【自部署满血 + 大厂合作兜底】【官方价 1.05 倍】）"
-  },
-  "kimi-k2-7-code-highspeed": {
-   "mode": "token",
-   "input": 2.0709,
-   "output": 8.7197,
-   "group": "国模-进阶（国产【Kimi K3、MiniMax M3、Qwen3.7 Max、Kimi K2.7 Code 高速版】【自部署满血 + 大厂合作兜底】【官方价 1.26 倍】）"
-  },
-  "kimi-k3": {
-   "mode": "token",
-   "input": 3,
-   "output": 15,
-   "group": "国模-进阶（国产【Kimi K3、MiniMax M3、Qwen3.7 Max、Kimi K2.7 Code 高速版】【自部署满血 + 大厂合作兜底】【官方价 1.26 倍】）"
-  },
-  "grok-4-7": {
-   "mode": "token",
-   "input": 30,
-   "output": 30,
-   "group": "grok（Grok Hav）"
-  },
-  "gpt-6-sol": {
-   "mode": "token",
-   "input": 37.5,
-   "output": 75,
-   "group": "codex（codex【99%不降智】【优先codex 20x，兜底codex team】【開放三方調度】）"
-  },
-  "deepseek-v4-1-flash-1017": {
-   "mode": "token",
-   "input": 57,
-   "output": 57,
-   "group": "国模-特惠（国产【DeepSeek V4.1 Flash 系列】【自部署满血 + 大厂合作兜底】【官方价 0.76 倍】）"
-  },
-  "gpt-5-6-sol": {
-   "mode": "token",
-   "input": 2.5,
-   "output": 15,
-   "group": "codex（codex【99%不降智】【优先codex 20x，兜底codex team】【開放三方調度】）"
-  },
-  "qwen3-6-flash": {
-   "mode": "token",
-   "input": 0.2109,
-   "output": 1.2656,
-   "group": "国模-千问（国产【通义千问 Qwen3.6 / 3.7 / 3.8 全系】【自部署满血 + 大厂合作兜底】【官方价 1.8 倍】）"
-  },
-  "gpt-6-2-astra": {
-   "mode": "token",
-   "input": 4,
-   "output": 20,
-   "group": "codex（codex【99%不降智】【优先codex 20x，兜底codex team】【開放三方調度】）"
-  },
-  "gpt-6-2-sol": {
-   "mode": "token",
-   "input": 1,
-   "output": 5,
-   "group": "codex（codex【99%不降智】【优先codex 20x，兜底codex team】【開放三方調度】）"
-  },
-  "claude-sonnet-4-6": {
-   "mode": "token",
-   "input": 22.5,
-   "output": 112.5,
-   "group": "cc-tehui（cc【KiroPower混合線、Kiro Pro】【智力一般】【開放三方調度】）"
-  },
-  "gpt-5-6-terra": {
-   "mode": "token",
-   "input": 1,
-   "output": 6,
-   "group": "codex（codex【99%不降智】【优先codex 20x，兜底codex team】【開放三方調度】）"
-  },
-  "claude-fable-5": {
-   "mode": "token",
-   "input": 187.5,
-   "output": 187.5,
-   "group": "default（cc【ClaudeMax 20x、Claude Team】【禁止三方調度】）"
-  },
-  "claude-opus-4-6": {
-   "mode": "token",
-   "input": 22.5,
-   "output": 112.5,
-   "group": "cc-tehui（cc【KiroPower混合線、Kiro Pro】【智力一般】【開放三方調度】）"
-  },
-  "claude-fable-5-2": {
-   "mode": "token",
-   "input": 187.5,
-   "output": 187.5,
-   "group": "default（cc【ClaudeMax 20x、Claude Team】【禁止三方調度】）"
-  },
-  "qwen3-6-plus": {
-   "mode": "token",
-   "input": 0.5625,
-   "output": 3.375,
-   "group": "国模-千问（国产【通义千问 Qwen3.6 / 3.7 / 3.8 全系】【自部署满血 + 大厂合作兜底】【官方价 1.8 倍】）"
-  },
-  "gemini-4-carbon": {
-   "mode": "token",
-   "input": 225,
-   "output": 900,
-   "group": "gemini（gemini【Gemini Ultra】【開放三方調度】）"
-  },
-  "gemini-4-hydrogen": {
-   "mode": "token",
-   "input": 225,
-   "output": 900,
-   "group": "gemini（gemini【Gemini Ultra】【開放三方調度】）"
-  },
-  "qwen3-7-max": {
-   "mode": "token",
-   "input": 5.25,
-   "output": 15.75,
-   "group": "国模-进阶（国产【Kimi K3、MiniMax M3、Qwen3.7 Max、Kimi K2.7 Code 高速版】【自部署满血 + 大厂合作兜底】【官方价 1.26 倍】）"
-  },
-  "deepseek-v4-pro-0813": {
-   "mode": "token",
-   "input": 4.5,
-   "output": 13.5,
-   "group": "国模-标准（国产【GLM-5.3、DeepSeek V4 Flash / Pro、Kimi K2.7 Code】【自部署满血 + 大厂合作兜底】【官方价 1.05 倍】）"
-  },
-  "qwen3-7-plus": {
-   "mode": "token",
-   "input": 0.45,
-   "output": 1.8,
-   "group": "国模-千问（国产【通义千问 Qwen3.6 / 3.7 / 3.8 全系】【自部署满血 + 大厂合作兜底】【官方价 1.8 倍】）"
-  },
-  "claude-haiku-4-5": {
-   "mode": "token",
-   "input": 22.5,
-   "output": 112.5,
-   "group": "cc-tehui（cc【KiroPower混合線、Kiro Pro】【智力一般】【開放三方調度】）"
-  },
-  "gpt-6-1-sol": {
-   "mode": "token",
-   "input": 1,
-   "output": 5,
-   "group": "codex（codex【99%不降智】【优先codex 20x，兜底codex team】【開放三方調度】）"
-  },
-  "glm-5-3-flash": {
-   "mode": "token",
-   "input": 0.075,
-   "output": 0.25,
-   "group": "国模-标准（国产【GLM-5.3、DeepSeek V4 Flash / Pro、Kimi K2.7 Code】【自部署满血 + 大厂合作兜底】【官方价 1.05 倍】）"
-  },
-  "qwen3-8-flash": {
-   "mode": "token",
-   "input": 0.15,
-   "output": 0.47,
-   "group": "国模-千问（国产【通义千问 Qwen3.6 / 3.7 / 3.8 全系】【自部署满血 + 大厂合作兜底】【官方价 1.8 倍】）"
-  },
-  "claude-fable-5-1": {
-   "mode": "token",
-   "input": 187.5,
-   "output": 187.5,
-   "group": "default（cc【ClaudeMax 20x、Claude Team】【禁止三方調度】）"
-  },
-  "claude-opus-5-5": {
-   "mode": "token",
-   "input": 22.5,
-   "output": 22.5,
-   "group": "cc-tehui（cc【KiroPower混合線、Kiro Pro】【智力一般】【開放三方調度】）"
   },
   "grok-4-5": {
    "mode": "token",
    "input": 0.8,
    "output": 2.4,
+   "cacheRead": 0.12,
+   "creditRates": {
+    "input": 0.8,
+    "output": 2.4,
+    "cacheRead": 0.12
+   },
+   "tiers": [
+    {
+     "maxTokens": 200000,
+     "input": 0.8,
+     "output": 2.4,
+     "cacheRead": 0.12,
+     "creditRates": {
+      "input": 0.8,
+      "output": 2.4,
+      "cacheRead": 0.12
+     }
+    },
+    {
+     "maxTokens": null,
+     "input": 1.6,
+     "output": 4.8,
+     "cacheRead": 0.24,
+     "creditRates": {
+      "input": 1.6,
+      "output": 4.8,
+      "cacheRead": 0.24
+     }
+    }
+   ],
+   "rawModel": "grok-4.5",
+   "rawGroup": "grok",
    "group": "grok（Grok Hav）"
   },
-  "gemini-nano-banana-2-1": {
-   "mode": "call",
-   "perCall": 0.3,
-   "group": "gen-image（生图/生视频分组【OpenAI gpt-image、Gemini、Grok Imagine、SeedVR 超分】）"
+  "grok-4-7": {
+   "mode": "token",
+   "input": 0.8,
+   "output": 2.4,
+   "cacheRead": 0.2,
+   "creditRates": {
+    "input": 0.8,
+    "output": 2.4,
+    "cacheRead": 0.2
+   },
+   "tiers": [
+    {
+     "maxTokens": 200000,
+     "input": 0.8,
+     "output": 2.4,
+     "cacheRead": 0.2,
+     "creditRates": {
+      "input": 0.8,
+      "output": 2.4,
+      "cacheRead": 0.2
+     }
+    },
+    {
+     "maxTokens": null,
+     "input": 1.6,
+     "output": 4.8,
+     "cacheRead": 0.4,
+     "creditRates": {
+      "input": 1.6,
+      "output": 4.8,
+      "cacheRead": 0.4
+     }
+    }
+   ],
+   "rawModel": "grok-4.7",
+   "rawGroup": "grok",
+   "group": "grok（Grok Hav）"
+  },
+  "deepseek-v4-pro-0813": {
+   "mode": "unpriced",
+   "reason": "计费公式包含未能核实的条件或用量",
+   "rawModel": "deepseek-v4-pro-0813",
+   "rawGroup": "国模-标准",
+   "group": "国模-标准（国产【GLM-5.3、DeepSeek V4 Flash / Pro、Kimi K2.7 Code】【自部署满血 + 大厂合作兜底】【官方价 1.05 倍】）"
+  },
+  "gpt-6-sol": {
+   "mode": "token",
+   "input": 1,
+   "output": 5,
+   "cacheRead": 0.1,
+   "creditRates": {
+    "input": 1,
+    "output": 5,
+    "cacheRead": 0.1
+   },
+   "tiers": [
+    {
+     "maxTokens": 272000,
+     "input": 1,
+     "output": 5,
+     "cacheRead": 0.1,
+     "creditRates": {
+      "input": 1,
+      "output": 5,
+      "cacheRead": 0.1
+     }
+    },
+    {
+     "maxTokens": null,
+     "input": 2,
+     "output": 7.5,
+     "cacheRead": 0.2,
+     "creditRates": {
+      "input": 2,
+      "output": 7.5,
+      "cacheRead": 0.2
+     }
+    }
+   ],
+   "rawModel": "gpt-6-sol",
+   "rawGroup": "codex",
+   "group": "codex（codex【99%不降智】【优先codex 20x，兜底codex team】【開放三方調度】）"
+  },
+  "glm-5-3-flash": {
+   "mode": "token",
+   "input": 0.84,
+   "output": 2.94,
+   "cacheRead": 0.2415,
+   "creditRates": {
+    "input": 0.84,
+    "output": 2.94,
+    "cacheRead": 0.2415
+   },
+   "rawModel": "glm-5.3-flash",
+   "rawGroup": "国模-标准",
+   "group": "国模-标准（国产【GLM-5.3、DeepSeek V4 Flash / Pro、Kimi K2.7 Code】【自部署满血 + 大厂合作兜底】【官方价 1.05 倍】）"
+  },
+  "kimi-k3": {
+   "mode": "token",
+   "input": 25.2,
+   "output": 126,
+   "cacheRead": 2.52,
+   "creditRates": {
+    "input": 25.2,
+    "output": 126,
+    "cacheRead": 2.52
+   },
+   "rawModel": "kimi-k3",
+   "rawGroup": "国模-进阶",
+   "group": "国模-进阶（国产【Kimi K3、MiniMax M3、Qwen3.7 Max、Kimi K2.7 Code 高速版】【自部署满血 + 大厂合作兜底】【官方价 1.26 倍】）"
+  },
+  "claude-haiku-4-5": {
+   "mode": "token",
+   "input": 0.3,
+   "output": 1.5,
+   "cacheRead": 0.03,
+   "creditRates": {
+    "input": 0.3,
+    "output": 1.5,
+    "cacheRead": 0.03
+   },
+   "rawModel": "claude-haiku-4-5-20251001",
+   "rawGroup": "cc-tehui",
+   "group": "cc-tehui（cc【KiroPower混合線、Kiro Pro】【智力一般】【開放三方調度】）"
+  },
+  "claude-fable-5-2": {
+   "mode": "token",
+   "input": 20,
+   "output": 100,
+   "cacheRead": 0.5,
+   "creditRates": {
+    "input": 20,
+    "output": 100,
+    "cacheRead": 0.5
+   },
+   "rawModel": "claude-fable-5-2",
+   "rawGroup": "default",
+   "group": "default（cc【ClaudeMax 20x、Claude Team】【禁止三方調度】）"
+  },
+  "gemini-4-hydrogen": {
+   "mode": "token",
+   "input": 4.5,
+   "output": 22.5,
+   "cacheRead": 0.225,
+   "creditRates": {
+    "input": 4.5,
+    "output": 22.5,
+    "cacheRead": 0.225
+   },
+   "rawModel": "gemini-4-hydrogen",
+   "rawGroup": "gemini",
+   "group": "gemini（gemini【Gemini Ultra】【開放三方調度】）"
+  },
+  "deepseek-v4-1-flash-1017": {
+   "mode": "unpriced",
+   "reason": "计费公式包含未能核实的条件或用量",
+   "rawModel": "deepseek-v4.1-flash-1017",
+   "rawGroup": "国模-特惠",
+   "group": "国模-特惠（国产【DeepSeek V4.1 Flash 系列】【自部署满血 + 大厂合作兜底】【官方价 0.76 倍】）"
+  },
+  "qwen3-8-max": {
+   "mode": "token",
+   "input": 21.6,
+   "output": 64.8,
+   "cacheRead": 2.7,
+   "creditRates": {
+    "input": 21.6,
+    "output": 64.8,
+    "cacheRead": 2.7
+   },
+   "rawModel": "qwen3.8-max",
+   "rawGroup": "国模-千问",
+   "group": "国模-千问（国产【通义千问 Qwen3.6 / 3.7 / 3.8 全系】【自部署满血 + 大厂合作兜底】【官方价 1.8 倍】）"
+  },
+  "claude-opus-4-8": {
+   "mode": "token",
+   "input": 1.5,
+   "output": 7.5,
+   "cacheRead": 0.15,
+   "creditRates": {
+    "input": 1.5,
+    "output": 7.5,
+    "cacheRead": 0.15
+   },
+   "rawModel": "claude-opus-4-8",
+   "rawGroup": "cc-tehui",
+   "group": "cc-tehui（cc【KiroPower混合線、Kiro Pro】【智力一般】【開放三方調度】）"
+  },
+  "claude-sonnet-5": {
+   "mode": "token",
+   "input": 0.6,
+   "output": 3,
+   "cacheRead": 0.06,
+   "creditRates": {
+    "input": 0.6,
+    "output": 3,
+    "cacheRead": 0.06
+   },
+   "rawModel": "claude-sonnet-5",
+   "rawGroup": "cc-tehui",
+   "group": "cc-tehui（cc【KiroPower混合線、Kiro Pro】【智力一般】【開放三方調度】）"
+  },
+  "claude-haiku-5-5": {
+   "mode": "token",
+   "input": 0.25,
+   "output": 1.25,
+   "cacheRead": 0.025,
+   "creditRates": {
+    "input": 0.25,
+    "output": 1.25,
+    "cacheRead": 0.025
+   },
+   "tiers": [
+    {
+     "maxTokens": 100000,
+     "input": 0.25,
+     "output": 1.25,
+     "cacheRead": 0.025,
+     "creditRates": {
+      "input": 0.25,
+      "output": 1.25,
+      "cacheRead": 0.025
+     }
+    },
+    {
+     "maxTokens": null,
+     "input": 1.25,
+     "output": 6.25,
+     "cacheRead": 0.125,
+     "creditRates": {
+      "input": 1.25,
+      "output": 6.25,
+      "cacheRead": 0.125
+     }
+    }
+   ],
+   "rawModel": "claude-haiku-5-5",
+   "rawGroup": "default",
+   "group": "default（cc【ClaudeMax 20x、Claude Team】【禁止三方調度】）"
+  },
+  "qwen3-6-flash": {
+   "mode": "token",
+   "input": 2.16,
+   "output": 12.96,
+   "cacheRead": 0.216,
+   "creditRates": {
+    "input": 2.16,
+    "output": 12.96,
+    "cacheRead": 0.216
+   },
+   "tiers": [
+    {
+     "maxTokens": 262144,
+     "input": 2.16,
+     "output": 12.96,
+     "cacheRead": 0.216,
+     "creditRates": {
+      "input": 2.16,
+      "output": 12.96,
+      "cacheRead": 0.216
+     }
+    },
+    {
+     "maxTokens": null,
+     "input": 8.64,
+     "output": 51.84,
+     "cacheRead": 0.864,
+     "creditRates": {
+      "input": 8.64,
+      "output": 51.84,
+      "cacheRead": 0.864
+     }
+    }
+   ],
+   "rawModel": "qwen3.6-flash",
+   "rawGroup": "国模-千问",
+   "group": "国模-千问（国产【通义千问 Qwen3.6 / 3.7 / 3.8 全系】【自部署满血 + 大厂合作兜底】【官方价 1.8 倍】）"
+  },
+  "qwen3-7-plus": {
+   "mode": "token",
+   "input": 3.6,
+   "output": 14.4,
+   "cacheRead": 0.72,
+   "creditRates": {
+    "input": 3.6,
+    "output": 14.4,
+    "cacheRead": 0.72
+   },
+   "tiers": [
+    {
+     "maxTokens": 262144,
+     "input": 3.6,
+     "output": 14.4,
+     "cacheRead": 0.72,
+     "creditRates": {
+      "input": 3.6,
+      "output": 14.4,
+      "cacheRead": 0.72
+     }
+    },
+    {
+     "maxTokens": null,
+     "input": 10.8,
+     "output": 43.2,
+     "cacheRead": 2.16,
+     "creditRates": {
+      "input": 10.8,
+      "output": 43.2,
+      "cacheRead": 2.16
+     }
+    }
+   ],
+   "rawModel": "qwen3.7-plus",
+   "rawGroup": "国模-千问",
+   "group": "国模-千问（国产【通义千问 Qwen3.6 / 3.7 / 3.8 全系】【自部署满血 + 大厂合作兜底】【官方价 1.8 倍】）"
+  },
+  "deepseek-v4-flash": {
+   "mode": "unpriced",
+   "reason": "计费公式包含未能核实的条件或用量",
+   "rawModel": "deepseek-v4-flash",
+   "rawGroup": "国模-标准",
+   "group": "国模-标准（国产【GLM-5.3、DeepSeek V4 Flash / Pro、Kimi K2.7 Code】【自部署满血 + 大厂合作兜底】【官方价 1.05 倍】）"
+  },
+  "qwen3-8-flash": {
+   "mode": "token",
+   "input": 1.44,
+   "output": 4.86,
+   "cacheRead": 0.18,
+   "creditRates": {
+    "input": 1.44,
+    "output": 4.86,
+    "cacheRead": 0.18
+   },
+   "rawModel": "qwen3.8-flash",
+   "rawGroup": "国模-千问",
+   "group": "国模-千问（国产【通义千问 Qwen3.6 / 3.7 / 3.8 全系】【自部署满血 + 大厂合作兜底】【官方价 1.8 倍】）"
+  },
+  "claude-fable-5": {
+   "mode": "token",
+   "input": 25,
+   "output": 125,
+   "cacheRead": 2.5,
+   "creditRates": {
+    "input": 25,
+    "output": 125,
+    "cacheRead": 2.5
+   },
+   "rawModel": "claude-fable-5",
+   "rawGroup": "default",
+   "group": "default（cc【ClaudeMax 20x、Claude Team】【禁止三方調度】）"
+  },
+  "claude-opus-5-5": {
+   "mode": "token",
+   "input": 1.2,
+   "output": 6,
+   "cacheRead": 0.06,
+   "creditRates": {
+    "input": 1.2,
+    "output": 6,
+    "cacheRead": 0.06
+   },
+   "rawModel": "claude-opus-5-5",
+   "rawGroup": "cc-tehui",
+   "group": "cc-tehui（cc【KiroPower混合線、Kiro Pro】【智力一般】【開放三方調度】）"
+  },
+  "claude-sonnet-5-5": {
+   "mode": "token",
+   "input": 0.6,
+   "output": 3,
+   "cacheRead": 0.03,
+   "creditRates": {
+    "input": 0.6,
+    "output": 3,
+    "cacheRead": 0.03
+   },
+   "rawModel": "claude-sonnet-5-5",
+   "rawGroup": "cc-tehui",
+   "group": "cc-tehui（cc【KiroPower混合線、Kiro Pro】【智力一般】【開放三方調度】）"
+  },
+  "kimi-k2-7-code": {
+   "mode": "token",
+   "input": 6.825,
+   "output": 28.35,
+   "cacheRead": 1.365,
+   "creditRates": {
+    "input": 6.825,
+    "output": 28.35,
+    "cacheRead": 1.365
+   },
+   "rawModel": "kimi-k2.7-code",
+   "rawGroup": "国模-标准",
+   "group": "国模-标准（国产【GLM-5.3、DeepSeek V4 Flash / Pro、Kimi K2.7 Code】【自部署满血 + 大厂合作兜底】【官方价 1.05 倍】）"
+  },
+  "gpt-6-2-sol": {
+   "mode": "token",
+   "input": 1,
+   "output": 5,
+   "cacheRead": 0.05,
+   "creditRates": {
+    "input": 1,
+    "output": 5,
+    "cacheRead": 0.05
+   },
+   "tiers": [
+    {
+     "maxTokens": 272000,
+     "input": 1,
+     "output": 5,
+     "cacheRead": 0.05,
+     "creditRates": {
+      "input": 1,
+      "output": 5,
+      "cacheRead": 0.05
+     }
+    },
+    {
+     "maxTokens": null,
+     "input": 2,
+     "output": 7.5,
+     "cacheRead": 0.1,
+     "creditRates": {
+      "input": 2,
+      "output": 7.5,
+      "cacheRead": 0.1
+     }
+    }
+   ],
+   "rawModel": "gpt-6.2-sol",
+   "rawGroup": "codex",
+   "group": "codex（codex【99%不降智】【优先codex 20x，兜底codex team】【開放三方調度】）"
+  },
+  "gemini-4-carbon": {
+   "mode": "token",
+   "input": 6,
+   "output": 30,
+   "cacheRead": 0.3,
+   "creditRates": {
+    "input": 6,
+    "output": 30,
+    "cacheRead": 0.3
+   },
+   "rawModel": "gemini-4-carbon",
+   "rawGroup": "gemini",
+   "group": "gemini（gemini【Gemini Ultra】【開放三方調度】）"
+  },
+  "gpt-5-6-sol": {
+   "mode": "token",
+   "input": 2.5,
+   "output": 15,
+   "cacheRead": 0.25,
+   "creditRates": {
+    "input": 2.5,
+    "output": 15,
+    "cacheRead": 0.25
+   },
+   "tiers": [
+    {
+     "maxTokens": 272000,
+     "input": 2.5,
+     "output": 15,
+     "cacheRead": 0.25,
+     "creditRates": {
+      "input": 2.5,
+      "output": 15,
+      "cacheRead": 0.25
+     }
+    },
+    {
+     "maxTokens": null,
+     "input": 5,
+     "output": 22.5,
+     "cacheRead": 0.5,
+     "creditRates": {
+      "input": 5,
+      "output": 22.5,
+      "cacheRead": 0.5
+     }
+    }
+   ],
+   "rawModel": "gpt-5.6-sol",
+   "rawGroup": "codex",
+   "group": "codex（codex【99%不降智】【优先codex 20x，兜底codex team】【開放三方調度】）"
+  },
+  "claude-opus-4-7": {
+   "mode": "token",
+   "input": 1.5,
+   "output": 7.5,
+   "cacheRead": 0.15,
+   "creditRates": {
+    "input": 1.5,
+    "output": 7.5,
+    "cacheRead": 0.15
+   },
+   "rawModel": "claude-opus-4-7",
+   "rawGroup": "cc-tehui",
+   "group": "cc-tehui（cc【KiroPower混合線、Kiro Pro】【智力一般】【開放三方調度】）"
+  },
+  "claude-opus-5": {
+   "mode": "token",
+   "input": 1.5,
+   "output": 7.5,
+   "cacheRead": 0.15,
+   "creditRates": {
+    "input": 1.5,
+    "output": 7.5,
+    "cacheRead": 0.15
+   },
+   "rawModel": "claude-opus-5",
+   "rawGroup": "cc-tehui",
+   "group": "cc-tehui（cc【KiroPower混合線、Kiro Pro】【智力一般】【開放三方調度】）"
+  },
+  "glm-5-3": {
+   "mode": "token",
+   "input": 8.4,
+   "output": 29.4,
+   "cacheRead": 2.1,
+   "creditRates": {
+    "input": 8.4,
+    "output": 29.4,
+    "cacheRead": 2.1
+   },
+   "rawModel": "glm-5.3",
+   "rawGroup": "国模-标准",
+   "group": "国模-标准（国产【GLM-5.3、DeepSeek V4 Flash / Pro、Kimi K2.7 Code】【自部署满血 + 大厂合作兜底】【官方价 1.05 倍】）"
+  },
+  "gpt-6-astra": {
+   "mode": "token",
+   "input": 5,
+   "output": 25,
+   "cacheRead": 0.5,
+   "creditRates": {
+    "input": 5,
+    "output": 25,
+    "cacheRead": 0.5
+   },
+   "tiers": [
+    {
+     "maxTokens": 272000,
+     "input": 5,
+     "output": 25,
+     "cacheRead": 0.5,
+     "creditRates": {
+      "input": 5,
+      "output": 25,
+      "cacheRead": 0.5
+     }
+    },
+    {
+     "maxTokens": null,
+     "input": 10,
+     "output": 37.5,
+     "cacheRead": 1,
+     "creditRates": {
+      "input": 10,
+      "output": 37.5,
+      "cacheRead": 1
+     }
+    }
+   ],
+   "rawModel": "gpt-6-astra",
+   "rawGroup": "codex",
+   "group": "codex（codex【99%不降智】【优先codex 20x，兜底codex team】【開放三方調度】）"
+  },
+  "claude-opus-4-6": {
+   "mode": "token",
+   "input": 1.5,
+   "output": 7.5,
+   "cacheRead": 0.15,
+   "creditRates": {
+    "input": 1.5,
+    "output": 7.5,
+    "cacheRead": 0.15
+   },
+   "rawModel": "claude-opus-4-6",
+   "rawGroup": "cc-tehui",
+   "group": "cc-tehui（cc【KiroPower混合線、Kiro Pro】【智力一般】【開放三方調度】）"
+  },
+  "deepseek-v4-1-flash": {
+   "mode": "unpriced",
+   "reason": "计费公式包含未能核实的条件或用量",
+   "rawModel": "deepseek-v4.1-flash",
+   "rawGroup": "国模-特惠",
+   "group": "国模-特惠（国产【DeepSeek V4.1 Flash 系列】【自部署满血 + 大厂合作兜底】【官方价 0.76 倍】）"
   },
   "gpt-5-6-luna": {
    "mode": "token",
    "input": 1,
    "output": 5,
+   "cacheRead": 0.05,
+   "creditRates": {
+    "input": 1,
+    "output": 5,
+    "cacheRead": 0.05
+   },
+   "tiers": [
+    {
+     "maxTokens": 272000,
+     "input": 1,
+     "output": 5,
+     "cacheRead": 0.05,
+     "creditRates": {
+      "input": 1,
+      "output": 5,
+      "cacheRead": 0.05
+     }
+    },
+    {
+     "maxTokens": null,
+     "input": 2,
+     "output": 7.5,
+     "cacheRead": 0.1,
+     "creditRates": {
+      "input": 2,
+      "output": 7.5,
+      "cacheRead": 0.1
+     }
+    }
+   ],
+   "rawModel": "gpt-5.6-luna",
+   "rawGroup": "codex",
    "group": "codex（codex【99%不降智】【优先codex 20x，兜底codex team】【開放三方調度】）"
+  },
+  "qwen3-7-max": {
+   "mode": "token",
+   "input": 15.12,
+   "output": 45.36,
+   "cacheRead": 3.024,
+   "creditRates": {
+    "input": 15.12,
+    "output": 45.36,
+    "cacheRead": 3.024
+   },
+   "rawModel": "qwen3.7-max",
+   "rawGroup": "国模-进阶",
+   "group": "国模-进阶（国产【Kimi K3、MiniMax M3、Qwen3.7 Max、Kimi K2.7 Code 高速版】【自部署满血 + 大厂合作兜底】【官方价 1.26 倍】）"
+  },
+  "claude-sonnet-4-6": {
+   "mode": "token",
+   "input": 0.9,
+   "output": 4.5,
+   "cacheRead": 0.09,
+   "creditRates": {
+    "input": 0.9,
+    "output": 4.5,
+    "cacheRead": 0.09
+   },
+   "rawModel": "claude-sonnet-4-6",
+   "rawGroup": "cc-tehui",
+   "group": "cc-tehui（cc【KiroPower混合線、Kiro Pro】【智力一般】【開放三方調度】）"
+  },
+  "grok-4-6": {
+   "mode": "token",
+   "input": 0.8,
+   "output": 2.4,
+   "cacheRead": 0.2,
+   "creditRates": {
+    "input": 0.8,
+    "output": 2.4,
+    "cacheRead": 0.2
+   },
+   "tiers": [
+    {
+     "maxTokens": 200000,
+     "input": 0.8,
+     "output": 2.4,
+     "cacheRead": 0.2,
+     "creditRates": {
+      "input": 0.8,
+      "output": 2.4,
+      "cacheRead": 0.2
+     }
+    },
+    {
+     "maxTokens": null,
+     "input": 1.6,
+     "output": 4.8,
+     "cacheRead": 0.4,
+     "creditRates": {
+      "input": 1.6,
+      "output": 4.8,
+      "cacheRead": 0.4
+     }
+    }
+   ],
+   "rawModel": "grok-4.6",
+   "rawGroup": "grok",
+   "group": "grok（Grok Hav）"
+  },
+  "kimi-k2-7-code-highspeed": {
+   "mode": "token",
+   "input": 16.38,
+   "output": 68.04,
+   "cacheRead": 3.276,
+   "creditRates": {
+    "input": 16.38,
+    "output": 68.04,
+    "cacheRead": 3.276
+   },
+   "rawModel": "kimi-k2.7-code-highspeed",
+   "rawGroup": "国模-进阶",
+   "group": "国模-进阶（国产【Kimi K3、MiniMax M3、Qwen3.7 Max、Kimi K2.7 Code 高速版】【自部署满血 + 大厂合作兜底】【官方价 1.26 倍】）"
+  },
+  "gpt-5-6-terra": {
+   "mode": "token",
+   "input": 1,
+   "output": 6,
+   "cacheRead": 0.1,
+   "creditRates": {
+    "input": 1,
+    "output": 6,
+    "cacheRead": 0.1
+   },
+   "tiers": [
+    {
+     "maxTokens": 272000,
+     "input": 1,
+     "output": 6,
+     "cacheRead": 0.1,
+     "creditRates": {
+      "input": 1,
+      "output": 6,
+      "cacheRead": 0.1
+     }
+    },
+    {
+     "maxTokens": null,
+     "input": 2,
+     "output": 9,
+     "cacheRead": 0.2,
+     "creditRates": {
+      "input": 2,
+      "output": 9,
+      "cacheRead": 0.2
+     }
+    }
+   ],
+   "rawModel": "gpt-5.6-terra",
+   "rawGroup": "codex",
+   "group": "codex（codex【99%不降智】【优先codex 20x，兜底codex team】【開放三方調度】）"
+  },
+  "gemini-4-neon": {
+   "mode": "token",
+   "input": 9,
+   "output": 45,
+   "cacheRead": 0.45,
+   "creditRates": {
+    "input": 9,
+    "output": 45,
+    "cacheRead": 0.45
+   },
+   "rawModel": "gemini-4-neon",
+   "rawGroup": "gemini",
+   "group": "gemini（gemini【Gemini Ultra】【開放三方調度】）"
+  },
+  "gpt-6-luna": {
+   "mode": "token",
+   "input": 1,
+   "output": 5,
+   "cacheRead": 0.05,
+   "creditRates": {
+    "input": 1,
+    "output": 5,
+    "cacheRead": 0.05
+   },
+   "tiers": [
+    {
+     "maxTokens": 272000,
+     "input": 1,
+     "output": 5,
+     "cacheRead": 0.05,
+     "creditRates": {
+      "input": 1,
+      "output": 5,
+      "cacheRead": 0.05
+     }
+    },
+    {
+     "maxTokens": null,
+     "input": 2,
+     "output": 7.5,
+     "cacheRead": 0.1,
+     "creditRates": {
+      "input": 2,
+      "output": 7.5,
+      "cacheRead": 0.1
+     }
+    }
+   ],
+   "rawModel": "gpt-6-luna",
+   "rawGroup": "codex",
+   "group": "codex（codex【99%不降智】【优先codex 20x，兜底codex team】【開放三方調度】）"
+  },
+  "gpt-6-2-astra": {
+   "mode": "token",
+   "input": 4,
+   "output": 20,
+   "cacheRead": 0.2,
+   "creditRates": {
+    "input": 4,
+    "output": 20,
+    "cacheRead": 0.2
+   },
+   "tiers": [
+    {
+     "maxTokens": 272000,
+     "input": 4,
+     "output": 20,
+     "cacheRead": 0.2,
+     "creditRates": {
+      "input": 4,
+      "output": 20,
+      "cacheRead": 0.2
+     }
+    },
+    {
+     "maxTokens": null,
+     "input": 8,
+     "output": 30,
+     "cacheRead": 0.4,
+     "creditRates": {
+      "input": 8,
+      "output": 30,
+      "cacheRead": 0.4
+     }
+    }
+   ],
+   "rawModel": "gpt-6.2-astra",
+   "rawGroup": "codex",
+   "group": "codex（codex【99%不降智】【优先codex 20x，兜底codex team】【開放三方調度】）"
+  },
+  "gpt-6-1-terra": {
+   "mode": "token",
+   "input": 0.5,
+   "output": 2.5,
+   "cacheRead": 0.025,
+   "creditRates": {
+    "input": 0.5,
+    "output": 2.5,
+    "cacheRead": 0.025
+   },
+   "tiers": [
+    {
+     "maxTokens": 272000,
+     "input": 0.5,
+     "output": 2.5,
+     "cacheRead": 0.025,
+     "creditRates": {
+      "input": 0.5,
+      "output": 2.5,
+      "cacheRead": 0.025
+     }
+    },
+    {
+     "maxTokens": null,
+     "input": 1,
+     "output": 3.75,
+     "cacheRead": 0.05,
+     "creditRates": {
+      "input": 1,
+      "output": 3.75,
+      "cacheRead": 0.05
+     }
+    }
+   ],
+   "rawModel": "gpt-6.1-terra",
+   "rawGroup": "codex",
+   "group": "codex（codex【99%不降智】【优先codex 20x，兜底codex team】【開放三方調度】）"
+  },
+  "qwen3-6-plus": {
+   "mode": "token",
+   "input": 3.6,
+   "output": 21.6,
+   "cacheRead": 0.36,
+   "creditRates": {
+    "input": 3.6,
+    "output": 21.6,
+    "cacheRead": 0.36
+   },
+   "tiers": [
+    {
+     "maxTokens": 262144,
+     "input": 3.6,
+     "output": 21.6,
+     "cacheRead": 0.36,
+     "creditRates": {
+      "input": 3.6,
+      "output": 21.6,
+      "cacheRead": 0.36
+     }
+    },
+    {
+     "maxTokens": null,
+     "input": 14.4,
+     "output": 86.4,
+     "cacheRead": 1.44,
+     "creditRates": {
+      "input": 14.4,
+      "output": 86.4,
+      "cacheRead": 1.44
+     }
+    }
+   ],
+   "rawModel": "qwen3.6-plus",
+   "rawGroup": "国模-千问",
+   "group": "国模-千问（国产【通义千问 Qwen3.6 / 3.7 / 3.8 全系】【自部署满血 + 大厂合作兜底】【官方价 1.8 倍】）"
+  },
+  "gpt-6-1-sol": {
+   "mode": "token",
+   "input": 1,
+   "output": 5,
+   "cacheRead": 0.05,
+   "creditRates": {
+    "input": 1,
+    "output": 5,
+    "cacheRead": 0.05
+   },
+   "tiers": [
+    {
+     "maxTokens": 272000,
+     "input": 1,
+     "output": 5,
+     "cacheRead": 0.05,
+     "creditRates": {
+      "input": 1,
+      "output": 5,
+      "cacheRead": 0.05
+     }
+    },
+    {
+     "maxTokens": null,
+     "input": 2,
+     "output": 7.5,
+     "cacheRead": 0.1,
+     "creditRates": {
+      "input": 2,
+      "output": 7.5,
+      "cacheRead": 0.1
+     }
+    }
+   ],
+   "rawModel": "gpt-6.1-sol",
+   "rawGroup": "codex",
+   "group": "codex（codex【99%不降智】【优先codex 20x，兜底codex team】【開放三方調度】）"
+  },
+  "claude-fable-5-1": {
+   "mode": "token",
+   "input": 25,
+   "output": 125,
+   "cacheRead": 0.625,
+   "creditRates": {
+    "input": 25,
+    "output": 125,
+    "cacheRead": 0.625
+   },
+   "rawModel": "claude-fable-5-1",
+   "rawGroup": "default",
+   "group": "default（cc【ClaudeMax 20x、Claude Team】【禁止三方調度】）"
   }
  },
  "offerTiers": {
-  "qwen3-8-max": [
-   {
-    "mode": "token",
-    "input": 135,
-    "output": 135,
-    "group": "国模-千问（国产【通义千问 Qwen3.6 / 3.7 / 3.8 全系】【自部署满血 + 大厂合作兜底】【官方价 1.8 倍】）"
-   }
-  ],
-  "claude-sonnet-5": [
-   {
-    "mode": "token",
-    "input": 22.5,
-    "output": 22.5,
-    "group": "cc-tehui（cc【KiroPower混合線、Kiro Pro】【智力一般】【開放三方調度】）"
-   },
-   {
-    "mode": "token",
-    "input": 187.5,
-    "output": 187.5,
-    "group": "default（cc【ClaudeMax 20x、Claude Team】【禁止三方調度】）"
-   }
-  ],
-  "claude-sonnet-5-5": [
-   {
-    "mode": "token",
-    "input": 22.5,
-    "output": 22.5,
-    "group": "cc-tehui（cc【KiroPower混合線、Kiro Pro】【智力一般】【開放三方調度】）"
-   },
-   {
-    "mode": "token",
-    "input": 187.5,
-    "output": 187.5,
-    "group": "default（cc【ClaudeMax 20x、Claude Team】【禁止三方調度】）"
-   }
-  ],
-  "claude-haiku-5-5": [
-   {
-    "mode": "token",
-    "input": 187.5,
-    "output": 187.5,
-    "group": "default（cc【ClaudeMax 20x、Claude Team】【禁止三方調度】）"
-   }
-  ],
-  "gemini-4-neon": [
-   {
-    "mode": "token",
-    "input": 225,
-    "output": 900,
-    "group": "gemini（gemini【Gemini Ultra】【開放三方調度】）"
-   }
-  ],
-  "deepseek-v4-1-flash": [
-   {
-    "mode": "token",
-    "input": 57,
-    "output": 57,
-    "group": "国模-特惠（国产【DeepSeek V4.1 Flash 系列】【自部署满血 + 大厂合作兜底】【官方价 0.76 倍】）"
-   }
-  ],
-  "gpt-6-luna": [
-   {
-    "mode": "token",
-    "input": 1,
-    "output": 5,
-    "group": "codex（codex【99%不降智】【优先codex 20x，兜底codex team】【開放三方調度】）"
-   }
-  ],
-  "claude-opus-4-7": [
-   {
-    "mode": "token",
-    "input": 22.5,
-    "output": 112.5,
-    "group": "cc-tehui（cc【KiroPower混合線、Kiro Pro】【智力一般】【開放三方調度】）"
-   },
-   {
-    "mode": "token",
-    "input": 187.5,
-    "output": 937.5,
-    "group": "default（cc【ClaudeMax 20x、Claude Team】【禁止三方調度】）"
-   }
-  ],
-  "claude-opus-5": [
-   {
-    "mode": "token",
-    "input": 22.5,
-    "output": 22.5,
-    "group": "cc-tehui（cc【KiroPower混合線、Kiro Pro】【智力一般】【開放三方調度】）"
-   },
-   {
-    "mode": "token",
-    "input": 187.5,
-    "output": 187.5,
-    "group": "default（cc【ClaudeMax 20x、Claude Team】【禁止三方調度】）"
-   }
-  ],
-  "deepseek-v4-flash": [
-   {
-    "mode": "token",
-    "input": 0.1575,
-    "output": 0.63,
-    "group": "国模-标准（国产【GLM-5.3、DeepSeek V4 Flash / Pro、Kimi K2.7 Code】【自部署满血 + 大厂合作兜底】【官方价 1.05 倍】）"
-   }
-  ],
-  "gpt-6-1-terra": [
-   {
-    "mode": "token",
-    "input": 37.5,
-    "output": 75,
-    "group": "codex（codex【99%不降智】【优先codex 20x，兜底codex team】【開放三方調度】）"
-   }
-  ],
-  "gpt-6-astra": [
-   {
-    "mode": "token",
-    "input": 37.5,
-    "output": 75,
-    "group": "codex（codex【99%不降智】【优先codex 20x，兜底codex team】【開放三方調度】）"
-   }
-  ],
-  "claude-opus-4-8": [
-   {
-    "mode": "token",
-    "input": 22.5,
-    "output": 112.5,
-    "group": "cc-tehui（cc【KiroPower混合線、Kiro Pro】【智力一般】【開放三方調度】）"
-   },
-   {
-    "mode": "token",
-    "input": 187.5,
-    "output": 937.5,
-    "group": "default（cc【ClaudeMax 20x、Claude Team】【禁止三方調度】）"
-   }
-  ],
   "gemini-3-8-flash": [
    {
     "mode": "token",
     "input": 2.25,
     "output": 11.25,
+    "cacheRead": 0.225,
+    "creditRates": {
+     "input": 2.25,
+     "output": 11.25,
+     "cacheRead": 0.225
+    },
+    "rawModel": "gemini-3.8-flash",
+    "rawGroup": "gemini",
     "group": "gemini（gemini【Gemini Ultra】【開放三方調度】）"
-   }
-  ],
-  "grok-4-6": [
-   {
-    "mode": "token",
-    "input": 0.8,
-    "output": 2.4,
-    "group": "grok（Grok Hav）"
-   }
-  ],
-  "glm-5-3": [
-   {
-    "mode": "token",
-    "input": 1.5217,
-    "output": 4.7826,
-    "group": "国模-标准（国产【GLM-5.3、DeepSeek V4 Flash / Pro、Kimi K2.7 Code】【自部署满血 + 大厂合作兜底】【官方价 1.05 倍】）"
-   }
-  ],
-  "kimi-k2-7-code": [
-   {
-    "mode": "token",
-    "input": 0.55,
-    "output": 2.25,
-    "group": "国模-标准（国产【GLM-5.3、DeepSeek V4 Flash / Pro、Kimi K2.7 Code】【自部署满血 + 大厂合作兜底】【官方价 1.05 倍】）"
-   }
-  ],
-  "kimi-k2-7-code-highspeed": [
-   {
-    "mode": "token",
-    "input": 2.0709,
-    "output": 8.7197,
-    "group": "国模-进阶（国产【Kimi K3、MiniMax M3、Qwen3.7 Max、Kimi K2.7 Code 高速版】【自部署满血 + 大厂合作兜底】【官方价 1.26 倍】）"
-   }
-  ],
-  "kimi-k3": [
-   {
-    "mode": "token",
-    "input": 3,
-    "output": 15,
-    "group": "国模-进阶（国产【Kimi K3、MiniMax M3、Qwen3.7 Max、Kimi K2.7 Code 高速版】【自部署满血 + 大厂合作兜底】【官方价 1.26 倍】）"
-   }
-  ],
-  "grok-4-7": [
-   {
-    "mode": "token",
-    "input": 30,
-    "output": 30,
-    "group": "grok（Grok Hav）"
-   }
-  ],
-  "gpt-6-sol": [
-   {
-    "mode": "token",
-    "input": 37.5,
-    "output": 75,
-    "group": "codex（codex【99%不降智】【优先codex 20x，兜底codex team】【開放三方調度】）"
-   }
-  ],
-  "deepseek-v4-1-flash-1017": [
-   {
-    "mode": "token",
-    "input": 57,
-    "output": 57,
-    "group": "国模-特惠（国产【DeepSeek V4.1 Flash 系列】【自部署满血 + 大厂合作兜底】【官方价 0.76 倍】）"
-   }
-  ],
-  "gpt-5-6-sol": [
-   {
-    "mode": "token",
-    "input": 2.5,
-    "output": 15,
-    "group": "codex（codex【99%不降智】【优先codex 20x，兜底codex team】【開放三方調度】）"
-   }
-  ],
-  "qwen3-6-flash": [
-   {
-    "mode": "token",
-    "input": 0.2109,
-    "output": 1.2656,
-    "group": "国模-千问（国产【通义千问 Qwen3.6 / 3.7 / 3.8 全系】【自部署满血 + 大厂合作兜底】【官方价 1.8 倍】）"
-   }
-  ],
-  "gpt-6-2-astra": [
-   {
-    "mode": "token",
-    "input": 4,
-    "output": 20,
-    "group": "codex（codex【99%不降智】【优先codex 20x，兜底codex team】【開放三方調度】）"
-   }
-  ],
-  "gpt-6-2-sol": [
-   {
-    "mode": "token",
-    "input": 1,
-    "output": 5,
-    "group": "codex（codex【99%不降智】【优先codex 20x，兜底codex team】【開放三方調度】）"
-   }
-  ],
-  "claude-sonnet-4-6": [
-   {
-    "mode": "token",
-    "input": 22.5,
-    "output": 112.5,
-    "group": "cc-tehui（cc【KiroPower混合線、Kiro Pro】【智力一般】【開放三方調度】）"
-   },
-   {
-    "mode": "token",
-    "input": 187.5,
-    "output": 937.5,
-    "group": "default（cc【ClaudeMax 20x、Claude Team】【禁止三方調度】）"
-   }
-  ],
-  "gpt-5-6-terra": [
-   {
-    "mode": "token",
-    "input": 1,
-    "output": 6,
-    "group": "codex（codex【99%不降智】【优先codex 20x，兜底codex team】【開放三方調度】）"
-   }
-  ],
-  "claude-fable-5": [
-   {
-    "mode": "token",
-    "input": 187.5,
-    "output": 187.5,
-    "group": "default（cc【ClaudeMax 20x、Claude Team】【禁止三方調度】）"
-   }
-  ],
-  "claude-opus-4-6": [
-   {
-    "mode": "token",
-    "input": 22.5,
-    "output": 112.5,
-    "group": "cc-tehui（cc【KiroPower混合線、Kiro Pro】【智力一般】【開放三方調度】）"
-   },
-   {
-    "mode": "token",
-    "input": 187.5,
-    "output": 937.5,
-    "group": "default（cc【ClaudeMax 20x、Claude Team】【禁止三方調度】）"
-   }
-  ],
-  "claude-fable-5-2": [
-   {
-    "mode": "token",
-    "input": 187.5,
-    "output": 187.5,
-    "group": "default（cc【ClaudeMax 20x、Claude Team】【禁止三方調度】）"
-   }
-  ],
-  "qwen3-6-plus": [
-   {
-    "mode": "token",
-    "input": 0.5625,
-    "output": 3.375,
-    "group": "国模-千问（国产【通义千问 Qwen3.6 / 3.7 / 3.8 全系】【自部署满血 + 大厂合作兜底】【官方价 1.8 倍】）"
-   }
-  ],
-  "gemini-4-carbon": [
-   {
-    "mode": "token",
-    "input": 225,
-    "output": 900,
-    "group": "gemini（gemini【Gemini Ultra】【開放三方調度】）"
-   }
-  ],
-  "gemini-4-hydrogen": [
-   {
-    "mode": "token",
-    "input": 225,
-    "output": 900,
-    "group": "gemini（gemini【Gemini Ultra】【開放三方調度】）"
-   }
-  ],
-  "qwen3-7-max": [
-   {
-    "mode": "token",
-    "input": 5.25,
-    "output": 15.75,
-    "group": "国模-进阶（国产【Kimi K3、MiniMax M3、Qwen3.7 Max、Kimi K2.7 Code 高速版】【自部署满血 + 大厂合作兜底】【官方价 1.26 倍】）"
-   }
-  ],
-  "deepseek-v4-pro-0813": [
-   {
-    "mode": "token",
-    "input": 4.5,
-    "output": 13.5,
-    "group": "国模-标准（国产【GLM-5.3、DeepSeek V4 Flash / Pro、Kimi K2.7 Code】【自部署满血 + 大厂合作兜底】【官方价 1.05 倍】）"
-   }
-  ],
-  "qwen3-7-plus": [
-   {
-    "mode": "token",
-    "input": 0.45,
-    "output": 1.8,
-    "group": "国模-千问（国产【通义千问 Qwen3.6 / 3.7 / 3.8 全系】【自部署满血 + 大厂合作兜底】【官方价 1.8 倍】）"
-   }
-  ],
-  "claude-haiku-4-5": [
-   {
-    "mode": "token",
-    "input": 22.5,
-    "output": 112.5,
-    "group": "cc-tehui（cc【KiroPower混合線、Kiro Pro】【智力一般】【開放三方調度】）"
-   },
-   {
-    "mode": "token",
-    "input": 187.5,
-    "output": 937.5,
-    "group": "default（cc【ClaudeMax 20x、Claude Team】【禁止三方調度】）"
-   }
-  ],
-  "gpt-6-1-sol": [
-   {
-    "mode": "token",
-    "input": 1,
-    "output": 5,
-    "group": "codex（codex【99%不降智】【优先codex 20x，兜底codex team】【開放三方調度】）"
-   }
-  ],
-  "glm-5-3-flash": [
-   {
-    "mode": "token",
-    "input": 0.075,
-    "output": 0.25,
-    "group": "国模-标准（国产【GLM-5.3、DeepSeek V4 Flash / Pro、Kimi K2.7 Code】【自部署满血 + 大厂合作兜底】【官方价 1.05 倍】）"
-   }
-  ],
-  "qwen3-8-flash": [
-   {
-    "mode": "token",
-    "input": 0.15,
-    "output": 0.47,
-    "group": "国模-千问（国产【通义千问 Qwen3.6 / 3.7 / 3.8 全系】【自部署满血 + 大厂合作兜底】【官方价 1.8 倍】）"
-   }
-  ],
-  "claude-fable-5-1": [
-   {
-    "mode": "token",
-    "input": 187.5,
-    "output": 187.5,
-    "group": "default（cc【ClaudeMax 20x、Claude Team】【禁止三方調度】）"
-   }
-  ],
-  "claude-opus-5-5": [
-   {
-    "mode": "token",
-    "input": 22.5,
-    "output": 22.5,
-    "group": "cc-tehui（cc【KiroPower混合線、Kiro Pro】【智力一般】【開放三方調度】）"
-   },
-   {
-    "mode": "token",
-    "input": 187.5,
-    "output": 187.5,
-    "group": "default（cc【ClaudeMax 20x、Claude Team】【禁止三方調度】）"
    }
   ],
   "grok-4-5": [
@@ -685,14 +1039,1731 @@
     "mode": "token",
     "input": 0.8,
     "output": 2.4,
+    "cacheRead": 0.12,
+    "creditRates": {
+     "input": 0.8,
+     "output": 2.4,
+     "cacheRead": 0.12
+    },
+    "tiers": [
+     {
+      "maxTokens": 200000,
+      "input": 0.8,
+      "output": 2.4,
+      "cacheRead": 0.12,
+      "creditRates": {
+       "input": 0.8,
+       "output": 2.4,
+       "cacheRead": 0.12
+      }
+     },
+     {
+      "maxTokens": null,
+      "input": 1.6,
+      "output": 4.8,
+      "cacheRead": 0.24,
+      "creditRates": {
+       "input": 1.6,
+       "output": 4.8,
+       "cacheRead": 0.24
+      }
+     }
+    ],
+    "rawModel": "grok-4.5",
+    "rawGroup": "grok",
     "group": "grok（Grok Hav）"
    }
   ],
-  "gemini-nano-banana-2-1": [
+  "grok-4-7": [
    {
-    "mode": "call",
-    "perCall": 0.3,
-    "group": "gen-image（生图/生视频分组【OpenAI gpt-image、Gemini、Grok Imagine、SeedVR 超分】）"
+    "mode": "token",
+    "input": 0.8,
+    "output": 2.4,
+    "cacheRead": 0.2,
+    "creditRates": {
+     "input": 0.8,
+     "output": 2.4,
+     "cacheRead": 0.2
+    },
+    "tiers": [
+     {
+      "maxTokens": 200000,
+      "input": 0.8,
+      "output": 2.4,
+      "cacheRead": 0.2,
+      "creditRates": {
+       "input": 0.8,
+       "output": 2.4,
+       "cacheRead": 0.2
+      }
+     },
+     {
+      "maxTokens": null,
+      "input": 1.6,
+      "output": 4.8,
+      "cacheRead": 0.4,
+      "creditRates": {
+       "input": 1.6,
+       "output": 4.8,
+       "cacheRead": 0.4
+      }
+     }
+    ],
+    "rawModel": "grok-4.7",
+    "rawGroup": "grok",
+    "group": "grok（Grok Hav）"
+   }
+  ],
+  "deepseek-v4-pro-0813": [
+   {
+    "mode": "unpriced",
+    "reason": "计费公式包含未能核实的条件或用量",
+    "rawModel": "deepseek-v4-pro-0813",
+    "rawGroup": "国模-标准",
+    "group": "国模-标准（国产【GLM-5.3、DeepSeek V4 Flash / Pro、Kimi K2.7 Code】【自部署满血 + 大厂合作兜底】【官方价 1.05 倍】）"
+   }
+  ],
+  "gpt-6-sol": [
+   {
+    "mode": "token",
+    "input": 1,
+    "output": 5,
+    "cacheRead": 0.1,
+    "creditRates": {
+     "input": 1,
+     "output": 5,
+     "cacheRead": 0.1
+    },
+    "tiers": [
+     {
+      "maxTokens": 272000,
+      "input": 1,
+      "output": 5,
+      "cacheRead": 0.1,
+      "creditRates": {
+       "input": 1,
+       "output": 5,
+       "cacheRead": 0.1
+      }
+     },
+     {
+      "maxTokens": null,
+      "input": 2,
+      "output": 7.5,
+      "cacheRead": 0.2,
+      "creditRates": {
+       "input": 2,
+       "output": 7.5,
+       "cacheRead": 0.2
+      }
+     }
+    ],
+    "rawModel": "gpt-6-sol",
+    "rawGroup": "codex",
+    "group": "codex（codex【99%不降智】【优先codex 20x，兜底codex team】【開放三方調度】）"
+   },
+   {
+    "mode": "token",
+    "input": 1.2,
+    "output": 6,
+    "cacheRead": 0.12,
+    "creditRates": {
+     "input": 1.2,
+     "output": 6,
+     "cacheRead": 0.12
+    },
+    "tiers": [
+     {
+      "maxTokens": 272000,
+      "input": 1.2,
+      "output": 6,
+      "cacheRead": 0.12,
+      "creditRates": {
+       "input": 1.2,
+       "output": 6,
+       "cacheRead": 0.12
+      }
+     },
+     {
+      "maxTokens": null,
+      "input": 2.4,
+      "output": 9,
+      "cacheRead": 0.24,
+      "creditRates": {
+       "input": 2.4,
+       "output": 9,
+       "cacheRead": 0.24
+      }
+     }
+    ],
+    "rawModel": "gpt-6-sol",
+    "rawGroup": "codex-b",
+    "group": "codex-b（codex【不降智】【优先codex 5x 、codex 20x】【開放三方調度】）"
+   },
+   {
+    "mode": "token",
+    "input": 8,
+    "output": 40,
+    "cacheRead": 0.8,
+    "creditRates": {
+     "input": 8,
+     "output": 40,
+     "cacheRead": 0.8
+    },
+    "tiers": [
+     {
+      "maxTokens": 272000,
+      "input": 8,
+      "output": 40,
+      "cacheRead": 0.8,
+      "creditRates": {
+       "input": 8,
+       "output": 40,
+       "cacheRead": 0.8
+      }
+     },
+     {
+      "maxTokens": null,
+      "input": 16,
+      "output": 60,
+      "cacheRead": 1.6,
+      "creditRates": {
+       "input": 16,
+       "output": 60,
+       "cacheRead": 1.6
+      }
+     }
+    ],
+    "rawModel": "gpt-6-sol",
+    "rawGroup": "codex-max-car",
+    "group": "codex-max-car（codex【Codex 20x pro(仅2人使用一个号，不限速，不降质)】）"
+   }
+  ],
+  "glm-5-3-flash": [
+   {
+    "mode": "token",
+    "input": 0.84,
+    "output": 2.94,
+    "cacheRead": 0.2415,
+    "creditRates": {
+     "input": 0.84,
+     "output": 2.94,
+     "cacheRead": 0.2415
+    },
+    "rawModel": "glm-5.3-flash",
+    "rawGroup": "国模-标准",
+    "group": "国模-标准（国产【GLM-5.3、DeepSeek V4 Flash / Pro、Kimi K2.7 Code】【自部署满血 + 大厂合作兜底】【官方价 1.05 倍】）"
+   }
+  ],
+  "kimi-k3": [
+   {
+    "mode": "token",
+    "input": 25.2,
+    "output": 126,
+    "cacheRead": 2.52,
+    "creditRates": {
+     "input": 25.2,
+     "output": 126,
+     "cacheRead": 2.52
+    },
+    "rawModel": "kimi-k3",
+    "rawGroup": "国模-进阶",
+    "group": "国模-进阶（国产【Kimi K3、MiniMax M3、Qwen3.7 Max、Kimi K2.7 Code 高速版】【自部署满血 + 大厂合作兜底】【官方价 1.26 倍】）"
+   }
+  ],
+  "claude-haiku-4-5": [
+   {
+    "mode": "token",
+    "input": 0.3,
+    "output": 1.5,
+    "cacheRead": 0.03,
+    "creditRates": {
+     "input": 0.3,
+     "output": 1.5,
+     "cacheRead": 0.03
+    },
+    "rawModel": "claude-haiku-4-5-20251001",
+    "rawGroup": "cc-tehui",
+    "group": "cc-tehui（cc【KiroPower混合線、Kiro Pro】【智力一般】【開放三方調度】）"
+   },
+   {
+    "mode": "token",
+    "input": 0.75,
+    "output": 3.75,
+    "cacheRead": 0.075,
+    "creditRates": {
+     "input": 0.75,
+     "output": 3.75,
+     "cacheRead": 0.075
+    },
+    "rawModel": "claude-haiku-4-5-20251001",
+    "rawGroup": "cc-tehui-pro-max",
+    "group": "cc-tehui-pro-max（cc【Azure、Windsurf、KiroPower】【优质智力】【開放三方調度】）"
+   },
+   {
+    "mode": "token",
+    "input": 2.5,
+    "output": 12.5,
+    "cacheRead": 0.25,
+    "creditRates": {
+     "input": 2.5,
+     "output": 12.5,
+     "cacheRead": 0.25
+    },
+    "rawModel": "claude-haiku-4-5-20251001",
+    "rawGroup": "default",
+    "group": "default（cc【ClaudeMax 20x、Claude Team】【禁止三方調度】）"
+   },
+   {
+    "mode": "token",
+    "input": 2.5,
+    "output": 12.5,
+    "cacheRead": 0.25,
+    "creditRates": {
+     "input": 2.5,
+     "output": 12.5,
+     "cacheRead": 0.25
+    },
+    "rawModel": "claude-haiku-4-5-20251001",
+    "rawGroup": "cc",
+    "group": "cc（cc【ClaudeMax 20x、Claude Team】【禁止三方調度】）"
+   },
+   {
+    "mode": "token",
+    "input": 3,
+    "output": 15,
+    "cacheRead": 0.3,
+    "creditRates": {
+     "input": 3,
+     "output": 15,
+     "cacheRead": 0.3
+    },
+    "rawModel": "claude-haiku-4-5-20251001",
+    "rawGroup": "cc-office",
+    "group": "cc-office（cc【ClaudeMax 20x】【開放三方調度】）"
+   },
+   {
+    "mode": "token",
+    "input": 5,
+    "output": 25,
+    "cacheRead": 0.5,
+    "creditRates": {
+     "input": 5,
+     "output": 25,
+     "cacheRead": 0.5
+    },
+    "rawModel": "claude-haiku-4-5-20251001",
+    "rawGroup": "cc-max-car",
+    "group": "cc-max-car（cc【ClaudeMax 20x(仅4人共享一个号)】【禁止三方调度】）"
+   }
+  ],
+  "claude-fable-5-2": [
+   {
+    "mode": "token",
+    "input": 20,
+    "output": 100,
+    "cacheRead": 0.5,
+    "creditRates": {
+     "input": 20,
+     "output": 100,
+     "cacheRead": 0.5
+    },
+    "rawModel": "claude-fable-5-2",
+    "rawGroup": "default",
+    "group": "default（cc【ClaudeMax 20x、Claude Team】【禁止三方調度】）"
+   },
+   {
+    "mode": "token",
+    "input": 20,
+    "output": 100,
+    "cacheRead": 0.5,
+    "creditRates": {
+     "input": 20,
+     "output": 100,
+     "cacheRead": 0.5
+    },
+    "rawModel": "claude-fable-5-2",
+    "rawGroup": "cc",
+    "group": "cc（cc【ClaudeMax 20x、Claude Team】【禁止三方調度】）"
+   },
+   {
+    "mode": "token",
+    "input": 40,
+    "output": 200,
+    "cacheRead": 1,
+    "creditRates": {
+     "input": 40,
+     "output": 200,
+     "cacheRead": 1
+    },
+    "rawModel": "claude-fable-5-2",
+    "rawGroup": "cc-max-car",
+    "group": "cc-max-car（cc【ClaudeMax 20x(仅4人共享一个号)】【禁止三方调度】）"
+   }
+  ],
+  "gemini-4-hydrogen": [
+   {
+    "mode": "token",
+    "input": 4.5,
+    "output": 22.5,
+    "cacheRead": 0.225,
+    "creditRates": {
+     "input": 4.5,
+     "output": 22.5,
+     "cacheRead": 0.225
+    },
+    "rawModel": "gemini-4-hydrogen",
+    "rawGroup": "gemini",
+    "group": "gemini（gemini【Gemini Ultra】【開放三方調度】）"
+   }
+  ],
+  "deepseek-v4-1-flash-1017": [
+   {
+    "mode": "unpriced",
+    "reason": "计费公式包含未能核实的条件或用量",
+    "rawModel": "deepseek-v4.1-flash-1017",
+    "rawGroup": "国模-特惠",
+    "group": "国模-特惠（国产【DeepSeek V4.1 Flash 系列】【自部署满血 + 大厂合作兜底】【官方价 0.76 倍】）"
+   }
+  ],
+  "qwen3-8-max": [
+   {
+    "mode": "token",
+    "input": 21.6,
+    "output": 64.8,
+    "cacheRead": 2.7,
+    "creditRates": {
+     "input": 21.6,
+     "output": 64.8,
+     "cacheRead": 2.7
+    },
+    "rawModel": "qwen3.8-max",
+    "rawGroup": "国模-千问",
+    "group": "国模-千问（国产【通义千问 Qwen3.6 / 3.7 / 3.8 全系】【自部署满血 + 大厂合作兜底】【官方价 1.8 倍】）"
+   }
+  ],
+  "claude-opus-4-8": [
+   {
+    "mode": "token",
+    "input": 1.5,
+    "output": 7.5,
+    "cacheRead": 0.15,
+    "creditRates": {
+     "input": 1.5,
+     "output": 7.5,
+     "cacheRead": 0.15
+    },
+    "rawModel": "claude-opus-4-8",
+    "rawGroup": "cc-tehui",
+    "group": "cc-tehui（cc【KiroPower混合線、Kiro Pro】【智力一般】【開放三方調度】）"
+   },
+   {
+    "mode": "token",
+    "input": 3.75,
+    "output": 18.75,
+    "cacheRead": 0.375,
+    "creditRates": {
+     "input": 3.75,
+     "output": 18.75,
+     "cacheRead": 0.375
+    },
+    "rawModel": "claude-opus-4-8",
+    "rawGroup": "cc-tehui-pro-max",
+    "group": "cc-tehui-pro-max（cc【Azure、Windsurf、KiroPower】【优质智力】【開放三方調度】）"
+   },
+   {
+    "mode": "token",
+    "input": 12.5,
+    "output": 62.5,
+    "cacheRead": 1.25,
+    "creditRates": {
+     "input": 12.5,
+     "output": 62.5,
+     "cacheRead": 1.25
+    },
+    "rawModel": "claude-opus-4-8",
+    "rawGroup": "default",
+    "group": "default（cc【ClaudeMax 20x、Claude Team】【禁止三方調度】）"
+   },
+   {
+    "mode": "token",
+    "input": 12.5,
+    "output": 62.5,
+    "cacheRead": 1.25,
+    "creditRates": {
+     "input": 12.5,
+     "output": 62.5,
+     "cacheRead": 1.25
+    },
+    "rawModel": "claude-opus-4-8",
+    "rawGroup": "cc",
+    "group": "cc（cc【ClaudeMax 20x、Claude Team】【禁止三方調度】）"
+   },
+   {
+    "mode": "token",
+    "input": 15,
+    "output": 75,
+    "cacheRead": 1.5,
+    "creditRates": {
+     "input": 15,
+     "output": 75,
+     "cacheRead": 1.5
+    },
+    "rawModel": "claude-opus-4-8",
+    "rawGroup": "cc-office",
+    "group": "cc-office（cc【ClaudeMax 20x】【開放三方調度】）"
+   },
+   {
+    "mode": "token",
+    "input": 25,
+    "output": 125,
+    "cacheRead": 2.5,
+    "creditRates": {
+     "input": 25,
+     "output": 125,
+     "cacheRead": 2.5
+    },
+    "rawModel": "claude-opus-4-8",
+    "rawGroup": "cc-max-car",
+    "group": "cc-max-car（cc【ClaudeMax 20x(仅4人共享一个号)】【禁止三方调度】）"
+   }
+  ],
+  "claude-sonnet-5": [
+   {
+    "mode": "token",
+    "input": 0.6,
+    "output": 3,
+    "cacheRead": 0.06,
+    "creditRates": {
+     "input": 0.6,
+     "output": 3,
+     "cacheRead": 0.06
+    },
+    "rawModel": "claude-sonnet-5",
+    "rawGroup": "cc-tehui",
+    "group": "cc-tehui（cc【KiroPower混合線、Kiro Pro】【智力一般】【開放三方調度】）"
+   },
+   {
+    "mode": "token",
+    "input": 1.5,
+    "output": 7.5,
+    "cacheRead": 0.15,
+    "creditRates": {
+     "input": 1.5,
+     "output": 7.5,
+     "cacheRead": 0.15
+    },
+    "rawModel": "claude-sonnet-5",
+    "rawGroup": "cc-tehui-pro-max",
+    "group": "cc-tehui-pro-max（cc【Azure、Windsurf、KiroPower】【优质智力】【開放三方調度】）"
+   },
+   {
+    "mode": "token",
+    "input": 5,
+    "output": 25,
+    "cacheRead": 0.5,
+    "creditRates": {
+     "input": 5,
+     "output": 25,
+     "cacheRead": 0.5
+    },
+    "rawModel": "claude-sonnet-5",
+    "rawGroup": "default",
+    "group": "default（cc【ClaudeMax 20x、Claude Team】【禁止三方調度】）"
+   },
+   {
+    "mode": "token",
+    "input": 5,
+    "output": 25,
+    "cacheRead": 0.5,
+    "creditRates": {
+     "input": 5,
+     "output": 25,
+     "cacheRead": 0.5
+    },
+    "rawModel": "claude-sonnet-5",
+    "rawGroup": "cc",
+    "group": "cc（cc【ClaudeMax 20x、Claude Team】【禁止三方調度】）"
+   },
+   {
+    "mode": "token",
+    "input": 6,
+    "output": 30,
+    "cacheRead": 0.6,
+    "creditRates": {
+     "input": 6,
+     "output": 30,
+     "cacheRead": 0.6
+    },
+    "rawModel": "claude-sonnet-5",
+    "rawGroup": "cc-office",
+    "group": "cc-office（cc【ClaudeMax 20x】【開放三方調度】）"
+   },
+   {
+    "mode": "token",
+    "input": 10,
+    "output": 50,
+    "cacheRead": 1,
+    "creditRates": {
+     "input": 10,
+     "output": 50,
+     "cacheRead": 1
+    },
+    "rawModel": "claude-sonnet-5",
+    "rawGroup": "cc-max-car",
+    "group": "cc-max-car（cc【ClaudeMax 20x(仅4人共享一个号)】【禁止三方调度】）"
+   }
+  ],
+  "claude-haiku-5-5": [
+   {
+    "mode": "token",
+    "input": 0.25,
+    "output": 1.25,
+    "cacheRead": 0.025,
+    "creditRates": {
+     "input": 0.25,
+     "output": 1.25,
+     "cacheRead": 0.025
+    },
+    "tiers": [
+     {
+      "maxTokens": 100000,
+      "input": 0.25,
+      "output": 1.25,
+      "cacheRead": 0.025,
+      "creditRates": {
+       "input": 0.25,
+       "output": 1.25,
+       "cacheRead": 0.025
+      }
+     },
+     {
+      "maxTokens": null,
+      "input": 1.25,
+      "output": 6.25,
+      "cacheRead": 0.125,
+      "creditRates": {
+       "input": 1.25,
+       "output": 6.25,
+       "cacheRead": 0.125
+      }
+     }
+    ],
+    "rawModel": "claude-haiku-5-5",
+    "rawGroup": "default",
+    "group": "default（cc【ClaudeMax 20x、Claude Team】【禁止三方調度】）"
+   },
+   {
+    "mode": "token",
+    "input": 0.25,
+    "output": 1.25,
+    "cacheRead": 0.025,
+    "creditRates": {
+     "input": 0.25,
+     "output": 1.25,
+     "cacheRead": 0.025
+    },
+    "tiers": [
+     {
+      "maxTokens": 100000,
+      "input": 0.25,
+      "output": 1.25,
+      "cacheRead": 0.025,
+      "creditRates": {
+       "input": 0.25,
+       "output": 1.25,
+       "cacheRead": 0.025
+      }
+     },
+     {
+      "maxTokens": null,
+      "input": 1.25,
+      "output": 6.25,
+      "cacheRead": 0.125,
+      "creditRates": {
+       "input": 1.25,
+       "output": 6.25,
+       "cacheRead": 0.125
+      }
+     }
+    ],
+    "rawModel": "claude-haiku-5-5",
+    "rawGroup": "cc",
+    "group": "cc（cc【ClaudeMax 20x、Claude Team】【禁止三方調度】）"
+   },
+   {
+    "mode": "token",
+    "input": 0.3,
+    "output": 1.5,
+    "cacheRead": 0.03,
+    "creditRates": {
+     "input": 0.3,
+     "output": 1.5,
+     "cacheRead": 0.03
+    },
+    "tiers": [
+     {
+      "maxTokens": 100000,
+      "input": 0.3,
+      "output": 1.5,
+      "cacheRead": 0.03,
+      "creditRates": {
+       "input": 0.3,
+       "output": 1.5,
+       "cacheRead": 0.03
+      }
+     },
+     {
+      "maxTokens": null,
+      "input": 1.5,
+      "output": 7.5,
+      "cacheRead": 0.15,
+      "creditRates": {
+       "input": 1.5,
+       "output": 7.5,
+       "cacheRead": 0.15
+      }
+     }
+    ],
+    "rawModel": "claude-haiku-5-5",
+    "rawGroup": "cc-office",
+    "group": "cc-office（cc【ClaudeMax 20x】【開放三方調度】）"
+   },
+   {
+    "mode": "token",
+    "input": 0.5,
+    "output": 2.5,
+    "cacheRead": 0.05,
+    "creditRates": {
+     "input": 0.5,
+     "output": 2.5,
+     "cacheRead": 0.05
+    },
+    "tiers": [
+     {
+      "maxTokens": 100000,
+      "input": 0.5,
+      "output": 2.5,
+      "cacheRead": 0.05,
+      "creditRates": {
+       "input": 0.5,
+       "output": 2.5,
+       "cacheRead": 0.05
+      }
+     },
+     {
+      "maxTokens": null,
+      "input": 2.5,
+      "output": 12.5,
+      "cacheRead": 0.25,
+      "creditRates": {
+       "input": 2.5,
+       "output": 12.5,
+       "cacheRead": 0.25
+      }
+     }
+    ],
+    "rawModel": "claude-haiku-5-5",
+    "rawGroup": "cc-max-car",
+    "group": "cc-max-car（cc【ClaudeMax 20x(仅4人共享一个号)】【禁止三方调度】）"
+   }
+  ],
+  "qwen3-6-flash": [
+   {
+    "mode": "token",
+    "input": 2.16,
+    "output": 12.96,
+    "cacheRead": 0.216,
+    "creditRates": {
+     "input": 2.16,
+     "output": 12.96,
+     "cacheRead": 0.216
+    },
+    "tiers": [
+     {
+      "maxTokens": 262144,
+      "input": 2.16,
+      "output": 12.96,
+      "cacheRead": 0.216,
+      "creditRates": {
+       "input": 2.16,
+       "output": 12.96,
+       "cacheRead": 0.216
+      }
+     },
+     {
+      "maxTokens": null,
+      "input": 8.64,
+      "output": 51.84,
+      "cacheRead": 0.864,
+      "creditRates": {
+       "input": 8.64,
+       "output": 51.84,
+       "cacheRead": 0.864
+      }
+     }
+    ],
+    "rawModel": "qwen3.6-flash",
+    "rawGroup": "国模-千问",
+    "group": "国模-千问（国产【通义千问 Qwen3.6 / 3.7 / 3.8 全系】【自部署满血 + 大厂合作兜底】【官方价 1.8 倍】）"
+   }
+  ],
+  "qwen3-7-plus": [
+   {
+    "mode": "token",
+    "input": 3.6,
+    "output": 14.4,
+    "cacheRead": 0.72,
+    "creditRates": {
+     "input": 3.6,
+     "output": 14.4,
+     "cacheRead": 0.72
+    },
+    "tiers": [
+     {
+      "maxTokens": 262144,
+      "input": 3.6,
+      "output": 14.4,
+      "cacheRead": 0.72,
+      "creditRates": {
+       "input": 3.6,
+       "output": 14.4,
+       "cacheRead": 0.72
+      }
+     },
+     {
+      "maxTokens": null,
+      "input": 10.8,
+      "output": 43.2,
+      "cacheRead": 2.16,
+      "creditRates": {
+       "input": 10.8,
+       "output": 43.2,
+       "cacheRead": 2.16
+      }
+     }
+    ],
+    "rawModel": "qwen3.7-plus",
+    "rawGroup": "国模-千问",
+    "group": "国模-千问（国产【通义千问 Qwen3.6 / 3.7 / 3.8 全系】【自部署满血 + 大厂合作兜底】【官方价 1.8 倍】）"
+   }
+  ],
+  "deepseek-v4-flash": [
+   {
+    "mode": "unpriced",
+    "reason": "计费公式包含未能核实的条件或用量",
+    "rawModel": "deepseek-v4-flash",
+    "rawGroup": "国模-标准",
+    "group": "国模-标准（国产【GLM-5.3、DeepSeek V4 Flash / Pro、Kimi K2.7 Code】【自部署满血 + 大厂合作兜底】【官方价 1.05 倍】）"
+   }
+  ],
+  "qwen3-8-flash": [
+   {
+    "mode": "token",
+    "input": 1.44,
+    "output": 4.86,
+    "cacheRead": 0.18,
+    "creditRates": {
+     "input": 1.44,
+     "output": 4.86,
+     "cacheRead": 0.18
+    },
+    "rawModel": "qwen3.8-flash",
+    "rawGroup": "国模-千问",
+    "group": "国模-千问（国产【通义千问 Qwen3.6 / 3.7 / 3.8 全系】【自部署满血 + 大厂合作兜底】【官方价 1.8 倍】）"
+   }
+  ],
+  "claude-fable-5": [
+   {
+    "mode": "token",
+    "input": 25,
+    "output": 125,
+    "cacheRead": 2.5,
+    "creditRates": {
+     "input": 25,
+     "output": 125,
+     "cacheRead": 2.5
+    },
+    "rawModel": "claude-fable-5",
+    "rawGroup": "default",
+    "group": "default（cc【ClaudeMax 20x、Claude Team】【禁止三方調度】）"
+   },
+   {
+    "mode": "token",
+    "input": 25,
+    "output": 125,
+    "cacheRead": 2.5,
+    "creditRates": {
+     "input": 25,
+     "output": 125,
+     "cacheRead": 2.5
+    },
+    "rawModel": "claude-fable-5",
+    "rawGroup": "cc",
+    "group": "cc（cc【ClaudeMax 20x、Claude Team】【禁止三方調度】）"
+   },
+   {
+    "mode": "token",
+    "input": 30,
+    "output": 150,
+    "cacheRead": 3,
+    "creditRates": {
+     "input": 30,
+     "output": 150,
+     "cacheRead": 3
+    },
+    "rawModel": "claude-fable-5",
+    "rawGroup": "cc-office",
+    "group": "cc-office（cc【ClaudeMax 20x】【開放三方調度】）"
+   },
+   {
+    "mode": "token",
+    "input": 50,
+    "output": 250,
+    "cacheRead": 5,
+    "creditRates": {
+     "input": 50,
+     "output": 250,
+     "cacheRead": 5
+    },
+    "rawModel": "claude-fable-5",
+    "rawGroup": "cc-max-car",
+    "group": "cc-max-car（cc【ClaudeMax 20x(仅4人共享一个号)】【禁止三方调度】）"
+   }
+  ],
+  "claude-opus-5-5": [
+   {
+    "mode": "token",
+    "input": 1.2,
+    "output": 6,
+    "cacheRead": 0.06,
+    "creditRates": {
+     "input": 1.2,
+     "output": 6,
+     "cacheRead": 0.06
+    },
+    "rawModel": "claude-opus-5-5",
+    "rawGroup": "cc-tehui",
+    "group": "cc-tehui（cc【KiroPower混合線、Kiro Pro】【智力一般】【開放三方調度】）"
+   },
+   {
+    "mode": "token",
+    "input": 3,
+    "output": 15,
+    "cacheRead": 0.15,
+    "creditRates": {
+     "input": 3,
+     "output": 15,
+     "cacheRead": 0.15
+    },
+    "rawModel": "claude-opus-5-5",
+    "rawGroup": "cc-tehui-pro-max",
+    "group": "cc-tehui-pro-max（cc【Azure、Windsurf、KiroPower】【优质智力】【開放三方調度】）"
+   },
+   {
+    "mode": "token",
+    "input": 10,
+    "output": 50,
+    "cacheRead": 0.5,
+    "creditRates": {
+     "input": 10,
+     "output": 50,
+     "cacheRead": 0.5
+    },
+    "rawModel": "claude-opus-5-5",
+    "rawGroup": "default",
+    "group": "default（cc【ClaudeMax 20x、Claude Team】【禁止三方調度】）"
+   },
+   {
+    "mode": "token",
+    "input": 10,
+    "output": 50,
+    "cacheRead": 0.5,
+    "creditRates": {
+     "input": 10,
+     "output": 50,
+     "cacheRead": 0.5
+    },
+    "rawModel": "claude-opus-5-5",
+    "rawGroup": "cc",
+    "group": "cc（cc【ClaudeMax 20x、Claude Team】【禁止三方調度】）"
+   },
+   {
+    "mode": "token",
+    "input": 12,
+    "output": 60,
+    "cacheRead": 0.6,
+    "creditRates": {
+     "input": 12,
+     "output": 60,
+     "cacheRead": 0.6
+    },
+    "rawModel": "claude-opus-5-5",
+    "rawGroup": "cc-office",
+    "group": "cc-office（cc【ClaudeMax 20x】【開放三方調度】）"
+   },
+   {
+    "mode": "token",
+    "input": 20,
+    "output": 100,
+    "cacheRead": 1,
+    "creditRates": {
+     "input": 20,
+     "output": 100,
+     "cacheRead": 1
+    },
+    "rawModel": "claude-opus-5-5",
+    "rawGroup": "cc-max-car",
+    "group": "cc-max-car（cc【ClaudeMax 20x(仅4人共享一个号)】【禁止三方调度】）"
+   }
+  ],
+  "claude-sonnet-5-5": [
+   {
+    "mode": "token",
+    "input": 0.6,
+    "output": 3,
+    "cacheRead": 0.03,
+    "creditRates": {
+     "input": 0.6,
+     "output": 3,
+     "cacheRead": 0.03
+    },
+    "rawModel": "claude-sonnet-5-5",
+    "rawGroup": "cc-tehui",
+    "group": "cc-tehui（cc【KiroPower混合線、Kiro Pro】【智力一般】【開放三方調度】）"
+   },
+   {
+    "mode": "token",
+    "input": 1.5,
+    "output": 7.5,
+    "cacheRead": 0.075,
+    "creditRates": {
+     "input": 1.5,
+     "output": 7.5,
+     "cacheRead": 0.075
+    },
+    "rawModel": "claude-sonnet-5-5",
+    "rawGroup": "cc-tehui-pro-max",
+    "group": "cc-tehui-pro-max（cc【Azure、Windsurf、KiroPower】【优质智力】【開放三方調度】）"
+   },
+   {
+    "mode": "token",
+    "input": 5,
+    "output": 25,
+    "cacheRead": 0.25,
+    "creditRates": {
+     "input": 5,
+     "output": 25,
+     "cacheRead": 0.25
+    },
+    "rawModel": "claude-sonnet-5-5",
+    "rawGroup": "default",
+    "group": "default（cc【ClaudeMax 20x、Claude Team】【禁止三方調度】）"
+   },
+   {
+    "mode": "token",
+    "input": 5,
+    "output": 25,
+    "cacheRead": 0.25,
+    "creditRates": {
+     "input": 5,
+     "output": 25,
+     "cacheRead": 0.25
+    },
+    "rawModel": "claude-sonnet-5-5",
+    "rawGroup": "cc",
+    "group": "cc（cc【ClaudeMax 20x、Claude Team】【禁止三方調度】）"
+   },
+   {
+    "mode": "token",
+    "input": 6,
+    "output": 30,
+    "cacheRead": 0.3,
+    "creditRates": {
+     "input": 6,
+     "output": 30,
+     "cacheRead": 0.3
+    },
+    "rawModel": "claude-sonnet-5-5",
+    "rawGroup": "cc-office",
+    "group": "cc-office（cc【ClaudeMax 20x】【開放三方調度】）"
+   },
+   {
+    "mode": "token",
+    "input": 10,
+    "output": 50,
+    "cacheRead": 0.5,
+    "creditRates": {
+     "input": 10,
+     "output": 50,
+     "cacheRead": 0.5
+    },
+    "rawModel": "claude-sonnet-5-5",
+    "rawGroup": "cc-max-car",
+    "group": "cc-max-car（cc【ClaudeMax 20x(仅4人共享一个号)】【禁止三方调度】）"
+   }
+  ],
+  "kimi-k2-7-code": [
+   {
+    "mode": "token",
+    "input": 6.825,
+    "output": 28.35,
+    "cacheRead": 1.365,
+    "creditRates": {
+     "input": 6.825,
+     "output": 28.35,
+     "cacheRead": 1.365
+    },
+    "rawModel": "kimi-k2.7-code",
+    "rawGroup": "国模-标准",
+    "group": "国模-标准（国产【GLM-5.3、DeepSeek V4 Flash / Pro、Kimi K2.7 Code】【自部署满血 + 大厂合作兜底】【官方价 1.05 倍】）"
+   }
+  ],
+  "gpt-6-2-sol": [
+   {
+    "mode": "token",
+    "input": 1,
+    "output": 5,
+    "cacheRead": 0.05,
+    "creditRates": {
+     "input": 1,
+     "output": 5,
+     "cacheRead": 0.05
+    },
+    "tiers": [
+     {
+      "maxTokens": 272000,
+      "input": 1,
+      "output": 5,
+      "cacheRead": 0.05,
+      "creditRates": {
+       "input": 1,
+       "output": 5,
+       "cacheRead": 0.05
+      }
+     },
+     {
+      "maxTokens": null,
+      "input": 2,
+      "output": 7.5,
+      "cacheRead": 0.1,
+      "creditRates": {
+       "input": 2,
+       "output": 7.5,
+       "cacheRead": 0.1
+      }
+     }
+    ],
+    "rawModel": "gpt-6.2-sol",
+    "rawGroup": "codex",
+    "group": "codex（codex【99%不降智】【优先codex 20x，兜底codex team】【開放三方調度】）"
+   },
+   {
+    "mode": "token",
+    "input": 1.2,
+    "output": 6,
+    "cacheRead": 0.06,
+    "creditRates": {
+     "input": 1.2,
+     "output": 6,
+     "cacheRead": 0.06
+    },
+    "tiers": [
+     {
+      "maxTokens": 272000,
+      "input": 1.2,
+      "output": 6,
+      "cacheRead": 0.06,
+      "creditRates": {
+       "input": 1.2,
+       "output": 6,
+       "cacheRead": 0.06
+      }
+     },
+     {
+      "maxTokens": null,
+      "input": 2.4,
+      "output": 9,
+      "cacheRead": 0.12,
+      "creditRates": {
+       "input": 2.4,
+       "output": 9,
+       "cacheRead": 0.12
+      }
+     }
+    ],
+    "rawModel": "gpt-6.2-sol",
+    "rawGroup": "codex-b",
+    "group": "codex-b（codex【不降智】【优先codex 5x 、codex 20x】【開放三方調度】）"
+   },
+   {
+    "mode": "token",
+    "input": 8,
+    "output": 40,
+    "cacheRead": 0.4,
+    "creditRates": {
+     "input": 8,
+     "output": 40,
+     "cacheRead": 0.4
+    },
+    "tiers": [
+     {
+      "maxTokens": 272000,
+      "input": 8,
+      "output": 40,
+      "cacheRead": 0.4,
+      "creditRates": {
+       "input": 8,
+       "output": 40,
+       "cacheRead": 0.4
+      }
+     },
+     {
+      "maxTokens": null,
+      "input": 16,
+      "output": 60,
+      "cacheRead": 0.8,
+      "creditRates": {
+       "input": 16,
+       "output": 60,
+       "cacheRead": 0.8
+      }
+     }
+    ],
+    "rawModel": "gpt-6.2-sol",
+    "rawGroup": "codex-max-car",
+    "group": "codex-max-car（codex【Codex 20x pro(仅2人使用一个号，不限速，不降质)】）"
+   }
+  ],
+  "gemini-4-carbon": [
+   {
+    "mode": "token",
+    "input": 6,
+    "output": 30,
+    "cacheRead": 0.3,
+    "creditRates": {
+     "input": 6,
+     "output": 30,
+     "cacheRead": 0.3
+    },
+    "rawModel": "gemini-4-carbon",
+    "rawGroup": "gemini",
+    "group": "gemini（gemini【Gemini Ultra】【開放三方調度】）"
+   }
+  ],
+  "gpt-5-6-sol": [
+   {
+    "mode": "token",
+    "input": 2.5,
+    "output": 15,
+    "cacheRead": 0.25,
+    "creditRates": {
+     "input": 2.5,
+     "output": 15,
+     "cacheRead": 0.25
+    },
+    "tiers": [
+     {
+      "maxTokens": 272000,
+      "input": 2.5,
+      "output": 15,
+      "cacheRead": 0.25,
+      "creditRates": {
+       "input": 2.5,
+       "output": 15,
+       "cacheRead": 0.25
+      }
+     },
+     {
+      "maxTokens": null,
+      "input": 5,
+      "output": 22.5,
+      "cacheRead": 0.5,
+      "creditRates": {
+       "input": 5,
+       "output": 22.5,
+       "cacheRead": 0.5
+      }
+     }
+    ],
+    "rawModel": "gpt-5.6-sol",
+    "rawGroup": "codex",
+    "group": "codex（codex【99%不降智】【优先codex 20x，兜底codex team】【開放三方調度】）"
+   },
+   {
+    "mode": "token",
+    "input": 3,
+    "output": 18,
+    "cacheRead": 0.3,
+    "creditRates": {
+     "input": 3,
+     "output": 18,
+     "cacheRead": 0.3
+    },
+    "tiers": [
+     {
+      "maxTokens": 272000,
+      "input": 3,
+      "output": 18,
+      "cacheRead": 0.3,
+      "creditRates": {
+       "input": 3,
+       "output": 18,
+       "cacheRead": 0.3
+      }
+     },
+     {
+      "maxTokens": null,
+      "input": 6,
+      "output": 27,
+      "cacheRead": 0.6,
+      "creditRates": {
+       "input": 6,
+       "output": 27,
+       "cacheRead": 0.6
+      }
+     }
+    ],
+    "rawModel": "gpt-5.6-sol",
+    "rawGroup": "codex-b",
+    "group": "codex-b（codex【不降智】【优先codex 5x 、codex 20x】【開放三方調度】）"
+   },
+   {
+    "mode": "token",
+    "input": 20,
+    "output": 120,
+    "cacheRead": 2,
+    "creditRates": {
+     "input": 20,
+     "output": 120,
+     "cacheRead": 2
+    },
+    "tiers": [
+     {
+      "maxTokens": 272000,
+      "input": 20,
+      "output": 120,
+      "cacheRead": 2,
+      "creditRates": {
+       "input": 20,
+       "output": 120,
+       "cacheRead": 2
+      }
+     },
+     {
+      "maxTokens": null,
+      "input": 40,
+      "output": 180,
+      "cacheRead": 4,
+      "creditRates": {
+       "input": 40,
+       "output": 180,
+       "cacheRead": 4
+      }
+     }
+    ],
+    "rawModel": "gpt-5.6-sol",
+    "rawGroup": "codex-max-car",
+    "group": "codex-max-car（codex【Codex 20x pro(仅2人使用一个号，不限速，不降质)】）"
+   }
+  ],
+  "claude-opus-4-7": [
+   {
+    "mode": "token",
+    "input": 1.5,
+    "output": 7.5,
+    "cacheRead": 0.15,
+    "creditRates": {
+     "input": 1.5,
+     "output": 7.5,
+     "cacheRead": 0.15
+    },
+    "rawModel": "claude-opus-4-7",
+    "rawGroup": "cc-tehui",
+    "group": "cc-tehui（cc【KiroPower混合線、Kiro Pro】【智力一般】【開放三方調度】）"
+   },
+   {
+    "mode": "token",
+    "input": 3.75,
+    "output": 18.75,
+    "cacheRead": 0.375,
+    "creditRates": {
+     "input": 3.75,
+     "output": 18.75,
+     "cacheRead": 0.375
+    },
+    "rawModel": "claude-opus-4-7",
+    "rawGroup": "cc-tehui-pro-max",
+    "group": "cc-tehui-pro-max（cc【Azure、Windsurf、KiroPower】【优质智力】【開放三方調度】）"
+   },
+   {
+    "mode": "token",
+    "input": 12.5,
+    "output": 62.5,
+    "cacheRead": 1.25,
+    "creditRates": {
+     "input": 12.5,
+     "output": 62.5,
+     "cacheRead": 1.25
+    },
+    "rawModel": "claude-opus-4-7",
+    "rawGroup": "default",
+    "group": "default（cc【ClaudeMax 20x、Claude Team】【禁止三方調度】）"
+   },
+   {
+    "mode": "token",
+    "input": 12.5,
+    "output": 62.5,
+    "cacheRead": 1.25,
+    "creditRates": {
+     "input": 12.5,
+     "output": 62.5,
+     "cacheRead": 1.25
+    },
+    "rawModel": "claude-opus-4-7",
+    "rawGroup": "cc",
+    "group": "cc（cc【ClaudeMax 20x、Claude Team】【禁止三方調度】）"
+   },
+   {
+    "mode": "token",
+    "input": 15,
+    "output": 75,
+    "cacheRead": 1.5,
+    "creditRates": {
+     "input": 15,
+     "output": 75,
+     "cacheRead": 1.5
+    },
+    "rawModel": "claude-opus-4-7",
+    "rawGroup": "cc-office",
+    "group": "cc-office（cc【ClaudeMax 20x】【開放三方調度】）"
+   },
+   {
+    "mode": "token",
+    "input": 25,
+    "output": 125,
+    "cacheRead": 2.5,
+    "creditRates": {
+     "input": 25,
+     "output": 125,
+     "cacheRead": 2.5
+    },
+    "rawModel": "claude-opus-4-7",
+    "rawGroup": "cc-max-car",
+    "group": "cc-max-car（cc【ClaudeMax 20x(仅4人共享一个号)】【禁止三方调度】）"
+   }
+  ],
+  "claude-opus-5": [
+   {
+    "mode": "token",
+    "input": 1.5,
+    "output": 7.5,
+    "cacheRead": 0.15,
+    "creditRates": {
+     "input": 1.5,
+     "output": 7.5,
+     "cacheRead": 0.15
+    },
+    "rawModel": "claude-opus-5",
+    "rawGroup": "cc-tehui",
+    "group": "cc-tehui（cc【KiroPower混合線、Kiro Pro】【智力一般】【開放三方調度】）"
+   },
+   {
+    "mode": "token",
+    "input": 3.75,
+    "output": 18.75,
+    "cacheRead": 0.375,
+    "creditRates": {
+     "input": 3.75,
+     "output": 18.75,
+     "cacheRead": 0.375
+    },
+    "rawModel": "claude-opus-5",
+    "rawGroup": "cc-tehui-pro-max",
+    "group": "cc-tehui-pro-max（cc【Azure、Windsurf、KiroPower】【优质智力】【開放三方調度】）"
+   },
+   {
+    "mode": "token",
+    "input": 12.5,
+    "output": 62.5,
+    "cacheRead": 1.25,
+    "creditRates": {
+     "input": 12.5,
+     "output": 62.5,
+     "cacheRead": 1.25
+    },
+    "rawModel": "claude-opus-5",
+    "rawGroup": "default",
+    "group": "default（cc【ClaudeMax 20x、Claude Team】【禁止三方調度】）"
+   },
+   {
+    "mode": "token",
+    "input": 12.5,
+    "output": 62.5,
+    "cacheRead": 1.25,
+    "creditRates": {
+     "input": 12.5,
+     "output": 62.5,
+     "cacheRead": 1.25
+    },
+    "rawModel": "claude-opus-5",
+    "rawGroup": "cc",
+    "group": "cc（cc【ClaudeMax 20x、Claude Team】【禁止三方調度】）"
+   },
+   {
+    "mode": "token",
+    "input": 15,
+    "output": 75,
+    "cacheRead": 1.5,
+    "creditRates": {
+     "input": 15,
+     "output": 75,
+     "cacheRead": 1.5
+    },
+    "rawModel": "claude-opus-5",
+    "rawGroup": "cc-office",
+    "group": "cc-office（cc【ClaudeMax 20x】【開放三方調度】）"
+   },
+   {
+    "mode": "token",
+    "input": 25,
+    "output": 125,
+    "cacheRead": 2.5,
+    "creditRates": {
+     "input": 25,
+     "output": 125,
+     "cacheRead": 2.5
+    },
+    "rawModel": "claude-opus-5",
+    "rawGroup": "cc-max-car",
+    "group": "cc-max-car（cc【ClaudeMax 20x(仅4人共享一个号)】【禁止三方调度】）"
+   }
+  ],
+  "glm-5-3": [
+   {
+    "mode": "token",
+    "input": 8.4,
+    "output": 29.4,
+    "cacheRead": 2.1,
+    "creditRates": {
+     "input": 8.4,
+     "output": 29.4,
+     "cacheRead": 2.1
+    },
+    "rawModel": "glm-5.3",
+    "rawGroup": "国模-标准",
+    "group": "国模-标准（国产【GLM-5.3、DeepSeek V4 Flash / Pro、Kimi K2.7 Code】【自部署满血 + 大厂合作兜底】【官方价 1.05 倍】）"
+   }
+  ],
+  "gpt-6-astra": [
+   {
+    "mode": "token",
+    "input": 5,
+    "output": 25,
+    "cacheRead": 0.5,
+    "creditRates": {
+     "input": 5,
+     "output": 25,
+     "cacheRead": 0.5
+    },
+    "tiers": [
+     {
+      "maxTokens": 272000,
+      "input": 5,
+      "output": 25,
+      "cacheRead": 0.5,
+      "creditRates": {
+       "input": 5,
+       "output": 25,
+       "cacheRead": 0.5
+      }
+     },
+     {
+      "maxTokens": null,
+      "input": 10,
+      "output": 37.5,
+      "cacheRead": 1,
+      "creditRates": {
+       "input": 10,
+       "output": 37.5,
+       "cacheRead": 1
+      }
+     }
+    ],
+    "rawModel": "gpt-6-astra",
+    "rawGroup": "codex",
+    "group": "codex（codex【99%不降智】【优先codex 20x，兜底codex team】【開放三方調度】）"
+   },
+   {
+    "mode": "token",
+    "input": 6,
+    "output": 30,
+    "cacheRead": 0.6,
+    "creditRates": {
+     "input": 6,
+     "output": 30,
+     "cacheRead": 0.6
+    },
+    "tiers": [
+     {
+      "maxTokens": 272000,
+      "input": 6,
+      "output": 30,
+      "cacheRead": 0.6,
+      "creditRates": {
+       "input": 6,
+       "output": 30,
+       "cacheRead": 0.6
+      }
+     },
+     {
+      "maxTokens": null,
+      "input": 12,
+      "output": 45,
+      "cacheRead": 1.2,
+      "creditRates": {
+       "input": 12,
+       "output": 45,
+       "cacheRead": 1.2
+      }
+     }
+    ],
+    "rawModel": "gpt-6-astra",
+    "rawGroup": "codex-b",
+    "group": "codex-b（codex【不降智】【优先codex 5x 、codex 20x】【開放三方調度】）"
+   },
+   {
+    "mode": "token",
+    "input": 40,
+    "output": 200,
+    "cacheRead": 4,
+    "creditRates": {
+     "input": 40,
+     "output": 200,
+     "cacheRead": 4
+    },
+    "tiers": [
+     {
+      "maxTokens": 272000,
+      "input": 40,
+      "output": 200,
+      "cacheRead": 4,
+      "creditRates": {
+       "input": 40,
+       "output": 200,
+       "cacheRead": 4
+      }
+     },
+     {
+      "maxTokens": null,
+      "input": 80,
+      "output": 300,
+      "cacheRead": 8,
+      "creditRates": {
+       "input": 80,
+       "output": 300,
+       "cacheRead": 8
+      }
+     }
+    ],
+    "rawModel": "gpt-6-astra",
+    "rawGroup": "codex-max-car",
+    "group": "codex-max-car（codex【Codex 20x pro(仅2人使用一个号，不限速，不降质)】）"
+   }
+  ],
+  "claude-opus-4-6": [
+   {
+    "mode": "token",
+    "input": 1.5,
+    "output": 7.5,
+    "cacheRead": 0.15,
+    "creditRates": {
+     "input": 1.5,
+     "output": 7.5,
+     "cacheRead": 0.15
+    },
+    "rawModel": "claude-opus-4-6",
+    "rawGroup": "cc-tehui",
+    "group": "cc-tehui（cc【KiroPower混合線、Kiro Pro】【智力一般】【開放三方調度】）"
+   },
+   {
+    "mode": "token",
+    "input": 3.75,
+    "output": 18.75,
+    "cacheRead": 0.375,
+    "creditRates": {
+     "input": 3.75,
+     "output": 18.75,
+     "cacheRead": 0.375
+    },
+    "rawModel": "claude-opus-4-6",
+    "rawGroup": "cc-tehui-pro-max",
+    "group": "cc-tehui-pro-max（cc【Azure、Windsurf、KiroPower】【优质智力】【開放三方調度】）"
+   },
+   {
+    "mode": "token",
+    "input": 12.5,
+    "output": 62.5,
+    "cacheRead": 1.25,
+    "creditRates": {
+     "input": 12.5,
+     "output": 62.5,
+     "cacheRead": 1.25
+    },
+    "rawModel": "claude-opus-4-6",
+    "rawGroup": "default",
+    "group": "default（cc【ClaudeMax 20x、Claude Team】【禁止三方調度】）"
+   },
+   {
+    "mode": "token",
+    "input": 12.5,
+    "output": 62.5,
+    "cacheRead": 1.25,
+    "creditRates": {
+     "input": 12.5,
+     "output": 62.5,
+     "cacheRead": 1.25
+    },
+    "rawModel": "claude-opus-4-6",
+    "rawGroup": "cc",
+    "group": "cc（cc【ClaudeMax 20x、Claude Team】【禁止三方調度】）"
+   },
+   {
+    "mode": "token",
+    "input": 15,
+    "output": 75,
+    "cacheRead": 1.5,
+    "creditRates": {
+     "input": 15,
+     "output": 75,
+     "cacheRead": 1.5
+    },
+    "rawModel": "claude-opus-4-6",
+    "rawGroup": "cc-office",
+    "group": "cc-office（cc【ClaudeMax 20x】【開放三方調度】）"
+   },
+   {
+    "mode": "token",
+    "input": 25,
+    "output": 125,
+    "cacheRead": 2.5,
+    "creditRates": {
+     "input": 25,
+     "output": 125,
+     "cacheRead": 2.5
+    },
+    "rawModel": "claude-opus-4-6",
+    "rawGroup": "cc-max-car",
+    "group": "cc-max-car（cc【ClaudeMax 20x(仅4人共享一个号)】【禁止三方调度】）"
+   }
+  ],
+  "deepseek-v4-1-flash": [
+   {
+    "mode": "unpriced",
+    "reason": "计费公式包含未能核实的条件或用量",
+    "rawModel": "deepseek-v4.1-flash",
+    "rawGroup": "国模-特惠",
+    "group": "国模-特惠（国产【DeepSeek V4.1 Flash 系列】【自部署满血 + 大厂合作兜底】【官方价 0.76 倍】）"
    }
   ],
   "gpt-5-6-luna": [
@@ -700,7 +2771,967 @@
     "mode": "token",
     "input": 1,
     "output": 5,
+    "cacheRead": 0.05,
+    "creditRates": {
+     "input": 1,
+     "output": 5,
+     "cacheRead": 0.05
+    },
+    "tiers": [
+     {
+      "maxTokens": 272000,
+      "input": 1,
+      "output": 5,
+      "cacheRead": 0.05,
+      "creditRates": {
+       "input": 1,
+       "output": 5,
+       "cacheRead": 0.05
+      }
+     },
+     {
+      "maxTokens": null,
+      "input": 2,
+      "output": 7.5,
+      "cacheRead": 0.1,
+      "creditRates": {
+       "input": 2,
+       "output": 7.5,
+       "cacheRead": 0.1
+      }
+     }
+    ],
+    "rawModel": "gpt-5.6-luna",
+    "rawGroup": "codex",
     "group": "codex（codex【99%不降智】【优先codex 20x，兜底codex team】【開放三方調度】）"
+   },
+   {
+    "mode": "token",
+    "input": 1.2,
+    "output": 6,
+    "cacheRead": 0.06,
+    "creditRates": {
+     "input": 1.2,
+     "output": 6,
+     "cacheRead": 0.06
+    },
+    "tiers": [
+     {
+      "maxTokens": 272000,
+      "input": 1.2,
+      "output": 6,
+      "cacheRead": 0.06,
+      "creditRates": {
+       "input": 1.2,
+       "output": 6,
+       "cacheRead": 0.06
+      }
+     },
+     {
+      "maxTokens": null,
+      "input": 2.4,
+      "output": 9,
+      "cacheRead": 0.12,
+      "creditRates": {
+       "input": 2.4,
+       "output": 9,
+       "cacheRead": 0.12
+      }
+     }
+    ],
+    "rawModel": "gpt-5.6-luna",
+    "rawGroup": "codex-b",
+    "group": "codex-b（codex【不降智】【优先codex 5x 、codex 20x】【開放三方調度】）"
+   },
+   {
+    "mode": "token",
+    "input": 8,
+    "output": 40,
+    "cacheRead": 0.4,
+    "creditRates": {
+     "input": 8,
+     "output": 40,
+     "cacheRead": 0.4
+    },
+    "tiers": [
+     {
+      "maxTokens": 272000,
+      "input": 8,
+      "output": 40,
+      "cacheRead": 0.4,
+      "creditRates": {
+       "input": 8,
+       "output": 40,
+       "cacheRead": 0.4
+      }
+     },
+     {
+      "maxTokens": null,
+      "input": 16,
+      "output": 60,
+      "cacheRead": 0.8,
+      "creditRates": {
+       "input": 16,
+       "output": 60,
+       "cacheRead": 0.8
+      }
+     }
+    ],
+    "rawModel": "gpt-5.6-luna",
+    "rawGroup": "codex-max-car",
+    "group": "codex-max-car（codex【Codex 20x pro(仅2人使用一个号，不限速，不降质)】）"
+   }
+  ],
+  "qwen3-7-max": [
+   {
+    "mode": "token",
+    "input": 15.12,
+    "output": 45.36,
+    "cacheRead": 3.024,
+    "creditRates": {
+     "input": 15.12,
+     "output": 45.36,
+     "cacheRead": 3.024
+    },
+    "rawModel": "qwen3.7-max",
+    "rawGroup": "国模-进阶",
+    "group": "国模-进阶（国产【Kimi K3、MiniMax M3、Qwen3.7 Max、Kimi K2.7 Code 高速版】【自部署满血 + 大厂合作兜底】【官方价 1.26 倍】）"
+   }
+  ],
+  "claude-sonnet-4-6": [
+   {
+    "mode": "token",
+    "input": 0.9,
+    "output": 4.5,
+    "cacheRead": 0.09,
+    "creditRates": {
+     "input": 0.9,
+     "output": 4.5,
+     "cacheRead": 0.09
+    },
+    "rawModel": "claude-sonnet-4-6",
+    "rawGroup": "cc-tehui",
+    "group": "cc-tehui（cc【KiroPower混合線、Kiro Pro】【智力一般】【開放三方調度】）"
+   },
+   {
+    "mode": "token",
+    "input": 2.25,
+    "output": 11.25,
+    "cacheRead": 0.225,
+    "creditRates": {
+     "input": 2.25,
+     "output": 11.25,
+     "cacheRead": 0.225
+    },
+    "rawModel": "claude-sonnet-4-6",
+    "rawGroup": "cc-tehui-pro-max",
+    "group": "cc-tehui-pro-max（cc【Azure、Windsurf、KiroPower】【优质智力】【開放三方調度】）"
+   },
+   {
+    "mode": "token",
+    "input": 7.5,
+    "output": 37.5,
+    "cacheRead": 0.75,
+    "creditRates": {
+     "input": 7.5,
+     "output": 37.5,
+     "cacheRead": 0.75
+    },
+    "rawModel": "claude-sonnet-4-6",
+    "rawGroup": "default",
+    "group": "default（cc【ClaudeMax 20x、Claude Team】【禁止三方調度】）"
+   },
+   {
+    "mode": "token",
+    "input": 7.5,
+    "output": 37.5,
+    "cacheRead": 0.75,
+    "creditRates": {
+     "input": 7.5,
+     "output": 37.5,
+     "cacheRead": 0.75
+    },
+    "rawModel": "claude-sonnet-4-6",
+    "rawGroup": "cc",
+    "group": "cc（cc【ClaudeMax 20x、Claude Team】【禁止三方調度】）"
+   },
+   {
+    "mode": "token",
+    "input": 9,
+    "output": 45,
+    "cacheRead": 0.9,
+    "creditRates": {
+     "input": 9,
+     "output": 45,
+     "cacheRead": 0.9
+    },
+    "rawModel": "claude-sonnet-4-6",
+    "rawGroup": "cc-office",
+    "group": "cc-office（cc【ClaudeMax 20x】【開放三方調度】）"
+   },
+   {
+    "mode": "token",
+    "input": 15,
+    "output": 75,
+    "cacheRead": 1.5,
+    "creditRates": {
+     "input": 15,
+     "output": 75,
+     "cacheRead": 1.5
+    },
+    "rawModel": "claude-sonnet-4-6",
+    "rawGroup": "cc-max-car",
+    "group": "cc-max-car（cc【ClaudeMax 20x(仅4人共享一个号)】【禁止三方调度】）"
+   }
+  ],
+  "grok-4-6": [
+   {
+    "mode": "token",
+    "input": 0.8,
+    "output": 2.4,
+    "cacheRead": 0.2,
+    "creditRates": {
+     "input": 0.8,
+     "output": 2.4,
+     "cacheRead": 0.2
+    },
+    "tiers": [
+     {
+      "maxTokens": 200000,
+      "input": 0.8,
+      "output": 2.4,
+      "cacheRead": 0.2,
+      "creditRates": {
+       "input": 0.8,
+       "output": 2.4,
+       "cacheRead": 0.2
+      }
+     },
+     {
+      "maxTokens": null,
+      "input": 1.6,
+      "output": 4.8,
+      "cacheRead": 0.4,
+      "creditRates": {
+       "input": 1.6,
+       "output": 4.8,
+       "cacheRead": 0.4
+      }
+     }
+    ],
+    "rawModel": "grok-4.6",
+    "rawGroup": "grok",
+    "group": "grok（Grok Hav）"
+   }
+  ],
+  "kimi-k2-7-code-highspeed": [
+   {
+    "mode": "token",
+    "input": 16.38,
+    "output": 68.04,
+    "cacheRead": 3.276,
+    "creditRates": {
+     "input": 16.38,
+     "output": 68.04,
+     "cacheRead": 3.276
+    },
+    "rawModel": "kimi-k2.7-code-highspeed",
+    "rawGroup": "国模-进阶",
+    "group": "国模-进阶（国产【Kimi K3、MiniMax M3、Qwen3.7 Max、Kimi K2.7 Code 高速版】【自部署满血 + 大厂合作兜底】【官方价 1.26 倍】）"
+   }
+  ],
+  "gpt-5-6-terra": [
+   {
+    "mode": "token",
+    "input": 1,
+    "output": 6,
+    "cacheRead": 0.1,
+    "creditRates": {
+     "input": 1,
+     "output": 6,
+     "cacheRead": 0.1
+    },
+    "tiers": [
+     {
+      "maxTokens": 272000,
+      "input": 1,
+      "output": 6,
+      "cacheRead": 0.1,
+      "creditRates": {
+       "input": 1,
+       "output": 6,
+       "cacheRead": 0.1
+      }
+     },
+     {
+      "maxTokens": null,
+      "input": 2,
+      "output": 9,
+      "cacheRead": 0.2,
+      "creditRates": {
+       "input": 2,
+       "output": 9,
+       "cacheRead": 0.2
+      }
+     }
+    ],
+    "rawModel": "gpt-5.6-terra",
+    "rawGroup": "codex",
+    "group": "codex（codex【99%不降智】【优先codex 20x，兜底codex team】【開放三方調度】）"
+   },
+   {
+    "mode": "token",
+    "input": 1.2,
+    "output": 7.2,
+    "cacheRead": 0.12,
+    "creditRates": {
+     "input": 1.2,
+     "output": 7.2,
+     "cacheRead": 0.12
+    },
+    "tiers": [
+     {
+      "maxTokens": 272000,
+      "input": 1.2,
+      "output": 7.2,
+      "cacheRead": 0.12,
+      "creditRates": {
+       "input": 1.2,
+       "output": 7.2,
+       "cacheRead": 0.12
+      }
+     },
+     {
+      "maxTokens": null,
+      "input": 2.4,
+      "output": 10.8,
+      "cacheRead": 0.24,
+      "creditRates": {
+       "input": 2.4,
+       "output": 10.8,
+       "cacheRead": 0.24
+      }
+     }
+    ],
+    "rawModel": "gpt-5.6-terra",
+    "rawGroup": "codex-b",
+    "group": "codex-b（codex【不降智】【优先codex 5x 、codex 20x】【開放三方調度】）"
+   },
+   {
+    "mode": "token",
+    "input": 8,
+    "output": 48,
+    "cacheRead": 0.8,
+    "creditRates": {
+     "input": 8,
+     "output": 48,
+     "cacheRead": 0.8
+    },
+    "tiers": [
+     {
+      "maxTokens": 272000,
+      "input": 8,
+      "output": 48,
+      "cacheRead": 0.8,
+      "creditRates": {
+       "input": 8,
+       "output": 48,
+       "cacheRead": 0.8
+      }
+     },
+     {
+      "maxTokens": null,
+      "input": 16,
+      "output": 72,
+      "cacheRead": 1.6,
+      "creditRates": {
+       "input": 16,
+       "output": 72,
+       "cacheRead": 1.6
+      }
+     }
+    ],
+    "rawModel": "gpt-5.6-terra",
+    "rawGroup": "codex-max-car",
+    "group": "codex-max-car（codex【Codex 20x pro(仅2人使用一个号，不限速，不降质)】）"
+   }
+  ],
+  "gemini-4-neon": [
+   {
+    "mode": "token",
+    "input": 9,
+    "output": 45,
+    "cacheRead": 0.45,
+    "creditRates": {
+     "input": 9,
+     "output": 45,
+     "cacheRead": 0.45
+    },
+    "rawModel": "gemini-4-neon",
+    "rawGroup": "gemini",
+    "group": "gemini（gemini【Gemini Ultra】【開放三方調度】）"
+   }
+  ],
+  "gpt-6-luna": [
+   {
+    "mode": "token",
+    "input": 1,
+    "output": 5,
+    "cacheRead": 0.05,
+    "creditRates": {
+     "input": 1,
+     "output": 5,
+     "cacheRead": 0.05
+    },
+    "tiers": [
+     {
+      "maxTokens": 272000,
+      "input": 1,
+      "output": 5,
+      "cacheRead": 0.05,
+      "creditRates": {
+       "input": 1,
+       "output": 5,
+       "cacheRead": 0.05
+      }
+     },
+     {
+      "maxTokens": null,
+      "input": 2,
+      "output": 7.5,
+      "cacheRead": 0.1,
+      "creditRates": {
+       "input": 2,
+       "output": 7.5,
+       "cacheRead": 0.1
+      }
+     }
+    ],
+    "rawModel": "gpt-6-luna",
+    "rawGroup": "codex",
+    "group": "codex（codex【99%不降智】【优先codex 20x，兜底codex team】【開放三方調度】）"
+   },
+   {
+    "mode": "token",
+    "input": 1.2,
+    "output": 6,
+    "cacheRead": 0.06,
+    "creditRates": {
+     "input": 1.2,
+     "output": 6,
+     "cacheRead": 0.06
+    },
+    "tiers": [
+     {
+      "maxTokens": 272000,
+      "input": 1.2,
+      "output": 6,
+      "cacheRead": 0.06,
+      "creditRates": {
+       "input": 1.2,
+       "output": 6,
+       "cacheRead": 0.06
+      }
+     },
+     {
+      "maxTokens": null,
+      "input": 2.4,
+      "output": 9,
+      "cacheRead": 0.12,
+      "creditRates": {
+       "input": 2.4,
+       "output": 9,
+       "cacheRead": 0.12
+      }
+     }
+    ],
+    "rawModel": "gpt-6-luna",
+    "rawGroup": "codex-b",
+    "group": "codex-b（codex【不降智】【优先codex 5x 、codex 20x】【開放三方調度】）"
+   },
+   {
+    "mode": "token",
+    "input": 8,
+    "output": 40,
+    "cacheRead": 0.4,
+    "creditRates": {
+     "input": 8,
+     "output": 40,
+     "cacheRead": 0.4
+    },
+    "tiers": [
+     {
+      "maxTokens": 272000,
+      "input": 8,
+      "output": 40,
+      "cacheRead": 0.4,
+      "creditRates": {
+       "input": 8,
+       "output": 40,
+       "cacheRead": 0.4
+      }
+     },
+     {
+      "maxTokens": null,
+      "input": 16,
+      "output": 60,
+      "cacheRead": 0.8,
+      "creditRates": {
+       "input": 16,
+       "output": 60,
+       "cacheRead": 0.8
+      }
+     }
+    ],
+    "rawModel": "gpt-6-luna",
+    "rawGroup": "codex-max-car",
+    "group": "codex-max-car（codex【Codex 20x pro(仅2人使用一个号，不限速，不降质)】）"
+   }
+  ],
+  "gpt-6-2-astra": [
+   {
+    "mode": "token",
+    "input": 4,
+    "output": 20,
+    "cacheRead": 0.2,
+    "creditRates": {
+     "input": 4,
+     "output": 20,
+     "cacheRead": 0.2
+    },
+    "tiers": [
+     {
+      "maxTokens": 272000,
+      "input": 4,
+      "output": 20,
+      "cacheRead": 0.2,
+      "creditRates": {
+       "input": 4,
+       "output": 20,
+       "cacheRead": 0.2
+      }
+     },
+     {
+      "maxTokens": null,
+      "input": 8,
+      "output": 30,
+      "cacheRead": 0.4,
+      "creditRates": {
+       "input": 8,
+       "output": 30,
+       "cacheRead": 0.4
+      }
+     }
+    ],
+    "rawModel": "gpt-6.2-astra",
+    "rawGroup": "codex",
+    "group": "codex（codex【99%不降智】【优先codex 20x，兜底codex team】【開放三方調度】）"
+   },
+   {
+    "mode": "token",
+    "input": 4.8,
+    "output": 24,
+    "cacheRead": 0.24,
+    "creditRates": {
+     "input": 4.8,
+     "output": 24,
+     "cacheRead": 0.24
+    },
+    "tiers": [
+     {
+      "maxTokens": 272000,
+      "input": 4.8,
+      "output": 24,
+      "cacheRead": 0.24,
+      "creditRates": {
+       "input": 4.8,
+       "output": 24,
+       "cacheRead": 0.24
+      }
+     },
+     {
+      "maxTokens": null,
+      "input": 9.6,
+      "output": 36,
+      "cacheRead": 0.48,
+      "creditRates": {
+       "input": 9.6,
+       "output": 36,
+       "cacheRead": 0.48
+      }
+     }
+    ],
+    "rawModel": "gpt-6.2-astra",
+    "rawGroup": "codex-b",
+    "group": "codex-b（codex【不降智】【优先codex 5x 、codex 20x】【開放三方調度】）"
+   },
+   {
+    "mode": "token",
+    "input": 32,
+    "output": 160,
+    "cacheRead": 1.6,
+    "creditRates": {
+     "input": 32,
+     "output": 160,
+     "cacheRead": 1.6
+    },
+    "tiers": [
+     {
+      "maxTokens": 272000,
+      "input": 32,
+      "output": 160,
+      "cacheRead": 1.6,
+      "creditRates": {
+       "input": 32,
+       "output": 160,
+       "cacheRead": 1.6
+      }
+     },
+     {
+      "maxTokens": null,
+      "input": 64,
+      "output": 240,
+      "cacheRead": 3.2,
+      "creditRates": {
+       "input": 64,
+       "output": 240,
+       "cacheRead": 3.2
+      }
+     }
+    ],
+    "rawModel": "gpt-6.2-astra",
+    "rawGroup": "codex-max-car",
+    "group": "codex-max-car（codex【Codex 20x pro(仅2人使用一个号，不限速，不降质)】）"
+   }
+  ],
+  "gpt-6-1-terra": [
+   {
+    "mode": "token",
+    "input": 0.5,
+    "output": 2.5,
+    "cacheRead": 0.025,
+    "creditRates": {
+     "input": 0.5,
+     "output": 2.5,
+     "cacheRead": 0.025
+    },
+    "tiers": [
+     {
+      "maxTokens": 272000,
+      "input": 0.5,
+      "output": 2.5,
+      "cacheRead": 0.025,
+      "creditRates": {
+       "input": 0.5,
+       "output": 2.5,
+       "cacheRead": 0.025
+      }
+     },
+     {
+      "maxTokens": null,
+      "input": 1,
+      "output": 3.75,
+      "cacheRead": 0.05,
+      "creditRates": {
+       "input": 1,
+       "output": 3.75,
+       "cacheRead": 0.05
+      }
+     }
+    ],
+    "rawModel": "gpt-6.1-terra",
+    "rawGroup": "codex",
+    "group": "codex（codex【99%不降智】【优先codex 20x，兜底codex team】【開放三方調度】）"
+   },
+   {
+    "mode": "token",
+    "input": 0.6,
+    "output": 3,
+    "cacheRead": 0.03,
+    "creditRates": {
+     "input": 0.6,
+     "output": 3,
+     "cacheRead": 0.03
+    },
+    "tiers": [
+     {
+      "maxTokens": 272000,
+      "input": 0.6,
+      "output": 3,
+      "cacheRead": 0.03,
+      "creditRates": {
+       "input": 0.6,
+       "output": 3,
+       "cacheRead": 0.03
+      }
+     },
+     {
+      "maxTokens": null,
+      "input": 1.2,
+      "output": 4.5,
+      "cacheRead": 0.06,
+      "creditRates": {
+       "input": 1.2,
+       "output": 4.5,
+       "cacheRead": 0.06
+      }
+     }
+    ],
+    "rawModel": "gpt-6.1-terra",
+    "rawGroup": "codex-b",
+    "group": "codex-b（codex【不降智】【优先codex 5x 、codex 20x】【開放三方調度】）"
+   },
+   {
+    "mode": "token",
+    "input": 4,
+    "output": 20,
+    "cacheRead": 0.2,
+    "creditRates": {
+     "input": 4,
+     "output": 20,
+     "cacheRead": 0.2
+    },
+    "tiers": [
+     {
+      "maxTokens": 272000,
+      "input": 4,
+      "output": 20,
+      "cacheRead": 0.2,
+      "creditRates": {
+       "input": 4,
+       "output": 20,
+       "cacheRead": 0.2
+      }
+     },
+     {
+      "maxTokens": null,
+      "input": 8,
+      "output": 30,
+      "cacheRead": 0.4,
+      "creditRates": {
+       "input": 8,
+       "output": 30,
+       "cacheRead": 0.4
+      }
+     }
+    ],
+    "rawModel": "gpt-6.1-terra",
+    "rawGroup": "codex-max-car",
+    "group": "codex-max-car（codex【Codex 20x pro(仅2人使用一个号，不限速，不降质)】）"
+   }
+  ],
+  "qwen3-6-plus": [
+   {
+    "mode": "token",
+    "input": 3.6,
+    "output": 21.6,
+    "cacheRead": 0.36,
+    "creditRates": {
+     "input": 3.6,
+     "output": 21.6,
+     "cacheRead": 0.36
+    },
+    "tiers": [
+     {
+      "maxTokens": 262144,
+      "input": 3.6,
+      "output": 21.6,
+      "cacheRead": 0.36,
+      "creditRates": {
+       "input": 3.6,
+       "output": 21.6,
+       "cacheRead": 0.36
+      }
+     },
+     {
+      "maxTokens": null,
+      "input": 14.4,
+      "output": 86.4,
+      "cacheRead": 1.44,
+      "creditRates": {
+       "input": 14.4,
+       "output": 86.4,
+       "cacheRead": 1.44
+      }
+     }
+    ],
+    "rawModel": "qwen3.6-plus",
+    "rawGroup": "国模-千问",
+    "group": "国模-千问（国产【通义千问 Qwen3.6 / 3.7 / 3.8 全系】【自部署满血 + 大厂合作兜底】【官方价 1.8 倍】）"
+   }
+  ],
+  "gpt-6-1-sol": [
+   {
+    "mode": "token",
+    "input": 1,
+    "output": 5,
+    "cacheRead": 0.05,
+    "creditRates": {
+     "input": 1,
+     "output": 5,
+     "cacheRead": 0.05
+    },
+    "tiers": [
+     {
+      "maxTokens": 272000,
+      "input": 1,
+      "output": 5,
+      "cacheRead": 0.05,
+      "creditRates": {
+       "input": 1,
+       "output": 5,
+       "cacheRead": 0.05
+      }
+     },
+     {
+      "maxTokens": null,
+      "input": 2,
+      "output": 7.5,
+      "cacheRead": 0.1,
+      "creditRates": {
+       "input": 2,
+       "output": 7.5,
+       "cacheRead": 0.1
+      }
+     }
+    ],
+    "rawModel": "gpt-6.1-sol",
+    "rawGroup": "codex",
+    "group": "codex（codex【99%不降智】【优先codex 20x，兜底codex team】【開放三方調度】）"
+   },
+   {
+    "mode": "token",
+    "input": 1.2,
+    "output": 6,
+    "cacheRead": 0.06,
+    "creditRates": {
+     "input": 1.2,
+     "output": 6,
+     "cacheRead": 0.06
+    },
+    "tiers": [
+     {
+      "maxTokens": 272000,
+      "input": 1.2,
+      "output": 6,
+      "cacheRead": 0.06,
+      "creditRates": {
+       "input": 1.2,
+       "output": 6,
+       "cacheRead": 0.06
+      }
+     },
+     {
+      "maxTokens": null,
+      "input": 2.4,
+      "output": 9,
+      "cacheRead": 0.12,
+      "creditRates": {
+       "input": 2.4,
+       "output": 9,
+       "cacheRead": 0.12
+      }
+     }
+    ],
+    "rawModel": "gpt-6.1-sol",
+    "rawGroup": "codex-b",
+    "group": "codex-b（codex【不降智】【优先codex 5x 、codex 20x】【開放三方調度】）"
+   },
+   {
+    "mode": "token",
+    "input": 8,
+    "output": 40,
+    "cacheRead": 0.4,
+    "creditRates": {
+     "input": 8,
+     "output": 40,
+     "cacheRead": 0.4
+    },
+    "tiers": [
+     {
+      "maxTokens": 272000,
+      "input": 8,
+      "output": 40,
+      "cacheRead": 0.4,
+      "creditRates": {
+       "input": 8,
+       "output": 40,
+       "cacheRead": 0.4
+      }
+     },
+     {
+      "maxTokens": null,
+      "input": 16,
+      "output": 60,
+      "cacheRead": 0.8,
+      "creditRates": {
+       "input": 16,
+       "output": 60,
+       "cacheRead": 0.8
+      }
+     }
+    ],
+    "rawModel": "gpt-6.1-sol",
+    "rawGroup": "codex-max-car",
+    "group": "codex-max-car（codex【Codex 20x pro(仅2人使用一个号，不限速，不降质)】）"
+   }
+  ],
+  "claude-fable-5-1": [
+   {
+    "mode": "token",
+    "input": 25,
+    "output": 125,
+    "cacheRead": 0.625,
+    "creditRates": {
+     "input": 25,
+     "output": 125,
+     "cacheRead": 0.625
+    },
+    "rawModel": "claude-fable-5-1",
+    "rawGroup": "default",
+    "group": "default（cc【ClaudeMax 20x、Claude Team】【禁止三方調度】）"
+   },
+   {
+    "mode": "token",
+    "input": 25,
+    "output": 125,
+    "cacheRead": 0.625,
+    "creditRates": {
+     "input": 25,
+     "output": 125,
+     "cacheRead": 0.625
+    },
+    "rawModel": "claude-fable-5-1",
+    "rawGroup": "cc",
+    "group": "cc（cc【ClaudeMax 20x、Claude Team】【禁止三方調度】）"
+   },
+   {
+    "mode": "token",
+    "input": 30,
+    "output": 150,
+    "cacheRead": 0.75,
+    "creditRates": {
+     "input": 30,
+     "output": 150,
+     "cacheRead": 0.75
+    },
+    "rawModel": "claude-fable-5-1",
+    "rawGroup": "cc-office",
+    "group": "cc-office（cc【ClaudeMax 20x】【開放三方調度】）"
+   },
+   {
+    "mode": "token",
+    "input": 50,
+    "output": 250,
+    "cacheRead": 1.25,
+    "creditRates": {
+     "input": 50,
+     "output": 250,
+     "cacheRead": 1.25
+    },
+    "rawModel": "claude-fable-5-1",
+    "rawGroup": "cc-max-car",
+    "group": "cc-max-car（cc【ClaudeMax 20x(仅4人共享一个号)】【禁止三方调度】）"
    }
   ]
  }

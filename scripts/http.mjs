@@ -1,21 +1,33 @@
 const TIMEOUT_MS = 20_000;
 const MAX_BYTES = 8_000_000;
 
-/** GET a JSON document; null on any failure so one broken site never stops the run. */
-export async function getJson(url) {
+async function readJsonOnce(url) {
   try {
     const response = await fetch(url, {
       headers: { Accept: 'application/json', 'User-Agent': 'mimi-town-relay-prices (+https://github.com/VITASID57/mimi-town-relay-prices)' },
       redirect: 'follow',
       signal: AbortSignal.timeout(TIMEOUT_MS),
     });
-    if (!response.ok) return { error: `HTTP ${response.status}` };
+    if (!response.ok) {
+      await response.body?.cancel();
+      return { error: `HTTP ${response.status}`, retryable: [408, 502, 503, 504].includes(response.status) };
+    }
     const text = await response.text();
     if (text.length > MAX_BYTES) return { error: '返回内容过大' };
-    return { value: JSON.parse(text) };
+    try { return { value: JSON.parse(text) }; }
+    catch { return { error: '公开接口未返回 JSON' }; }
   } catch (error) {
-    return { error: error instanceof Error ? error.message : String(error) };
+    const detail = error?.cause?.code ?? error?.message ?? '网络错误';
+    return { error: error?.name === 'TimeoutError' ? '连接超时' : String(detail), retryable: true };
   }
+}
+
+/** Retry transient transport failures once, including a status request whose price list succeeded. */
+export async function getJson(url) {
+  const result = await readJsonOnce(url);
+  if (!result.retryable) return result;
+  await new Promise((resolve) => setTimeout(resolve, 300));
+  return readJsonOnce(url);
 }
 
 export async function mapLimit(items, limit, task) {

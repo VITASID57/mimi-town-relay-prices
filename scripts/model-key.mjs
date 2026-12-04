@@ -15,20 +15,28 @@ const VENDORS = [
 /** OpenRouter vendor prefixes that are the model maker itself (their list price is the official price). */
 export const OFFICIAL_PREFIXES = new Set(['openai', 'anthropic', 'x-ai', 'google', 'moonshotai', 'deepseek', 'z-ai', 'qwen']);
 
-export function modelKey(raw) {
+export function modelVersionKey(raw) {
   let name = String(raw ?? '').trim().toLowerCase();
-  name = name.replace(/^(?:\[[^\]]*\]|【[^】]*】|\([^)]*\))\s*/u, '');
+  name = name.replace(/(^|\/)(?:(?:\[[^\]]*\]|【[^】]*】|\([^)]*\))\s*)+/gu, '$1');
   if (name.includes('/')) name = name.slice(name.lastIndexOf('/') + 1);
+  // The station uses this suffix for its compensation terms. Keep it on rawModel for route selection.
+  name = name.replace(/(?:\s*[\[【]不补[\]】])+$/u, '');
   name = name.replace(/:.*$/u, '');
-  name = name.replace(/[._\s]+/gu, '-').replace(/-(?:\d{8}|\d{4}-\d{2}-\d{2})$/u, '');
+  name = name.replace(/[._\s]+/gu, '-');
   return name.replace(/-+/gu, '-').replace(/^-|-$/gu, '');
+}
+
+export function modelKey(raw) {
+  return modelVersionKey(raw).replace(/-(?:\d{8}|\d{4}-\d{2}-\d{2})$/u, '');
 }
 
 export function vendorOf(key) {
   return VENDORS.find((vendor) => vendor.match.test(key)) ?? null;
 }
 
-/** Image, video, audio and embedding models are priced per call or per second; they stay out of token comparison. */
+/** Dedicated media, transcription and retrieval tasks cannot be priced using the text-chat workload. */
 export function isChatModel(key) {
-  return vendorOf(key) !== null && !/(?:image|imagen|veo|sora|tts|whisper|embedding|audio|realtime|dall-e|search-preview)/u.test(key);
+  if (vendorOf(key) === null) return false;
+  if (/(?:image|imagen|veo|sora|tts|whisper|embedding|audio|realtime|dall-e|search-preview)/u.test(key)) return false;
+  return !/(?:^|-)(?:asr|ocr|rerank(?:er)?|video|dalle|nano-banana)(?:-|$)/u.test(key);
 }

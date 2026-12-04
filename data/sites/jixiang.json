@@ -1,640 +1,1087 @@
 {
- "checkedAt": "2026-12-04",
+ "pricingVersion": 2,
+ "checkedAt": "2026-12-05",
  "recharge": {
   "rate": 7.3,
   "known": true
  },
  "offers": {
-  "claude-opus-4-7": {
+  "claude-opus-4-8": {
    "mode": "token",
-   "input": 14.6,
-   "output": 73,
-   "group": "claude-俄罗斯cc（按量老外渠道有少掺集中在opus5以上）"
-  },
-  "claude-opus-4-8-thinking": {
-   "mode": "token",
-   "input": 14.6,
-   "output": 73,
-   "group": "claude-kiro（按量kiro渠道官方缓存，注意kiro5/5.5审核严格）"
-  },
-  "claude-sonnet-4-5": {
-   "mode": "token",
-   "input": 7.008,
-   "output": 35.04,
-   "group": "claude-kiro（按量kiro渠道官方缓存，注意kiro5/5.5审核严格）"
-  },
-  "claude-opus-4-5": {
-   "mode": "token",
-   "input": 14.6,
-   "output": 73,
-   "group": "claude-kiro（按量kiro渠道官方缓存，注意kiro5/5.5审核严格）"
-  },
-  "claude-haiku-4-5": {
-   "mode": "token",
-   "input": 2.92,
-   "output": 14.6,
-   "group": "claude-kiro（按量kiro渠道官方缓存，注意kiro5/5.5审核严格）"
-  },
-  "claude-opus-4-6-thinking": {
-   "mode": "token",
-   "input": 14.6,
-   "output": 73,
-   "group": "claude-kiro（按量kiro渠道官方缓存，注意kiro5/5.5审核严格）"
-  },
-  "claude-hybrid2": {
-   "mode": "call",
-   "perCall": 0.219,
-   "group": "default（默认分组按次齐全）"
-  },
-  "claude-sonnet-4-6": {
-   "mode": "token",
-   "input": 8.76,
-   "output": 43.8,
-   "group": "claude-俄罗斯cc（按量老外渠道有少掺集中在opus5以上）"
-  },
-  "claude-opus-4-6": {
-   "mode": "token",
-   "input": 14.6,
-   "output": 73,
-   "group": "claude-kiro（按量kiro渠道官方缓存，注意kiro5/5.5审核严格）"
-  },
-  "claude-fable-5-1": {
-   "mode": "token",
-   "input": 58.4,
-   "output": 292,
-   "group": "claude-ccweb（按量claude满血网页版，带缓存）"
-  },
-  "claude-opus-5-5-thinking": {
-   "mode": "token",
-   "input": 219,
-   "output": 219,
-   "group": "claude-kiro（按量kiro渠道官方缓存，注意kiro5/5.5审核严格）"
-  },
-  "gemini-3-6-flash": {
-   "mode": "token",
-   "input": 8.2125,
-   "output": 41.0625,
-   "group": "gemini-vex（按量Google Vertex直连满血Gemini）"
-  },
-  "claude-opus-5-5": {
-   "mode": "token",
-   "input": 11.68,
-   "output": 58.4,
-   "group": "claude-kiro（按量kiro渠道官方缓存，注意kiro5/5.5审核严格）"
-  },
-  "gemini-4-hydrogen": {
-   "mode": "token",
-   "input": 16.425,
-   "output": 82.125,
-   "group": "gemini-vex（按量Google Vertex直连满血Gemini）"
-  },
-  "claude-sonnet-5": {
-   "mode": "token",
-   "input": 8.76,
-   "output": 43.8,
-   "group": "claude-kiro（按量kiro渠道官方缓存，注意kiro5/5.5审核严格）"
-  },
-  "gemini-3-flash-preview": {
-   "mode": "token",
-   "input": 5.475,
-   "output": 32.85,
-   "group": "gemini-vex（按量Google Vertex直连满血Gemini）"
-  },
-  "claude-opus-5-thinking": {
-   "mode": "token",
-   "input": 14.6,
-   "output": 73,
-   "group": "claude-kiro（按量kiro渠道官方缓存，注意kiro5/5.5审核严格）"
-  },
-  "claude-hybrid-5-thinking": {
-   "mode": "call",
-   "perCall": 0.365,
-   "group": "default（默认分组按次齐全）"
-  },
-  "claude-opus-5": {
-   "mode": "token",
-   "input": 14.6,
-   "output": 73,
-   "group": "claude-kiro（按量kiro渠道官方缓存，注意kiro5/5.5审核严格）"
-  },
-  "claude-sonnet-4-6-thinking": {
-   "mode": "token",
-   "input": 8.76,
-   "output": 43.8,
-   "group": "claude-kiro（按量kiro渠道官方缓存，注意kiro5/5.5审核严格）"
-  },
-  "gemini-3-1-pro-preview": {
-   "mode": "token",
-   "input": 21.9,
-   "output": 131.4,
-   "group": "gemini-vex（按量Google Vertex直连满血Gemini）"
-  },
-  "gemini-4-argon-search": {
-   "mode": "call",
-   "perCall": 0.73,
-   "group": "default（默认分组按次齐全）"
-  },
-  "gemini-4-carbon": {
-   "mode": "token",
-   "input": 21.9,
-   "output": 109.5,
-   "group": "gemini-vex（按量Google Vertex直连满血Gemini）"
-  },
-  "gemini-4-argon": {
-   "mode": "token",
-   "input": 21.9,
-   "output": 109.5,
-   "group": "gemini-vex（按量Google Vertex直连满血Gemini）"
-  },
-  "claude-opus-4-5-thinking": {
-   "mode": "token",
-   "input": 219,
-   "output": 1095,
+   "input": 9.125,
+   "output": 45.625,
+   "cacheRead": 0.9125,
+   "creditRates": {
+    "input": 1.25,
+    "output": 6.25,
+    "cacheRead": 0.125
+   },
+   "rawModel": "claude-opus-4-8",
+   "rawGroup": "claude-kiro",
    "group": "claude-kiro（按量kiro渠道官方缓存，注意kiro5/5.5审核严格）"
   },
   "gemini-3-8-flash": {
    "mode": "token",
    "input": 8.2125,
    "output": 41.0625,
+   "cacheRead": 0.82125,
+   "creditRates": {
+    "input": 1.125,
+    "output": 5.625,
+    "cacheRead": 0.1125
+   },
+   "rawModel": "gemini-3.8-flash",
+   "rawGroup": "gemini-vex",
    "group": "gemini-vex（按量Google Vertex直连满血Gemini）"
   },
-  "claude-fable-5": {
+  "gemini-3-8-flash-cache": {
    "mode": "token",
-   "input": 58.4,
-   "output": 292,
-   "group": "claude-ccweb（按量claude满血网页版，带缓存）"
+   "input": 10.95,
+   "output": 54.75,
+   "cacheRead": 1.095,
+   "creditRates": {
+    "input": 1.5,
+    "output": 7.5,
+    "cacheRead": 0.15
+   },
+   "rawModel": "gemini-3.8-flash-cache",
+   "rawGroup": "gemini-official",
+   "group": "gemini-official（按量gemini官方模型满血高缓）"
   },
-  "claude-opus-4-8": {
+  "claude-opus-5-thinking": {
    "mode": "token",
-   "input": 14.6,
-   "output": 73,
+   "input": 9.125,
+   "output": 45.625,
+   "cacheRead": 0.9125,
+   "creditRates": {
+    "input": 1.25,
+    "output": 6.25,
+    "cacheRead": 0.125
+   },
+   "rawModel": "claude-opus-5-thinking",
+   "rawGroup": "claude-kiro",
    "group": "claude-kiro（按量kiro渠道官方缓存，注意kiro5/5.5审核严格）"
   },
-  "claude-sonnet-4-5-thinking": {
+  "claude-opus-4-5": {
    "mode": "token",
-   "input": 219,
-   "output": 1095,
+   "input": 9.125,
+   "output": 45.625,
+   "cacheRead": 4.5625,
+   "creditRates": {
+    "input": 1.25,
+    "output": 6.25,
+    "cacheRead": 0.625
+   },
+   "rawModel": "claude-opus-4-5",
+   "rawGroup": "claude-kiro",
    "group": "claude-kiro（按量kiro渠道官方缓存，注意kiro5/5.5审核严格）"
   },
-  "gemini-4-hydrogen-search": {
+  "gemini-neon": {
    "mode": "call",
-   "perCall": 0.438,
+   "perCall": 0.219,
+   "creditRates": {
+    "perCall": 0.03
+   },
+   "rawModel": "[B]gemini-neon",
+   "rawGroup": "default",
    "group": "default（默认分组按次齐全）"
   },
   "claude-sonnet-5-thinking": {
    "mode": "call",
-   "perCall": 0.4088,
+   "perCall": 0.2555,
+   "creditRates": {
+    "perCall": 0.035
+   },
+   "rawModel": "claude-sonnet-5-thinking",
+   "rawGroup": "claude-kiro",
+   "group": "claude-kiro（按量kiro渠道官方缓存，注意kiro5/5.5审核严格）"
+  },
+  "gemini-4-argon": {
+   "mode": "token",
+   "input": 21.9,
+   "output": 109.5,
+   "cacheRead": 2.19,
+   "creditRates": {
+    "input": 3,
+    "output": 15,
+    "cacheRead": 0.3
+   },
+   "rawModel": "gemini-4-argon",
+   "rawGroup": "gemini-vex",
+   "group": "gemini-vex（按量Google Vertex直连满血Gemini）"
+  },
+  "claude-opus-5": {
+   "mode": "token",
+   "input": 9.125,
+   "output": 45.625,
+   "cacheRead": 0.9125,
+   "creditRates": {
+    "input": 1.25,
+    "output": 6.25,
+    "cacheRead": 0.125
+   },
+   "rawModel": "claude-opus-5",
+   "rawGroup": "claude-kiro",
+   "group": "claude-kiro（按量kiro渠道官方缓存，注意kiro5/5.5审核严格）"
+  },
+  "claude-sonnet-4-6": {
+   "mode": "token",
+   "input": 5.475,
+   "output": 27.375,
+   "cacheRead": 0.5475,
+   "creditRates": {
+    "input": 0.75,
+    "output": 3.75,
+    "cacheRead": 0.075
+   },
+   "rawModel": "claude-sonnet-4-6",
+   "rawGroup": "claude-kiro",
    "group": "claude-kiro（按量kiro渠道官方缓存，注意kiro5/5.5审核严格）"
   },
   "claude-opus-4-7-thinking": {
    "mode": "token",
-   "input": 14.6,
-   "output": 73,
+   "input": 9.125,
+   "output": 45.625,
+   "cacheRead": 0.9125,
+   "creditRates": {
+    "input": 1.25,
+    "output": 6.25,
+    "cacheRead": 0.125
+   },
+   "rawModel": "claude-opus-4-7-thinking",
+   "rawGroup": "claude-kiro",
    "group": "claude-kiro（按量kiro渠道官方缓存，注意kiro5/5.5审核严格）"
   },
   "gemini-4-neon": {
    "mode": "call",
    "perCall": 0.146,
+   "creditRates": {
+    "perCall": 0.02
+   },
+   "rawModel": "[抗截断A]gemini-4-neon",
+   "rawGroup": "default",
    "group": "default（默认分组按次齐全）"
   },
-  "gemini-4-carbon-cache": {
+  "gemini-3-5-flash-lite": {
    "mode": "token",
-   "input": 29.2,
-   "output": 146,
-   "group": "gemini-official（按量gemini官方模型满血高缓）"
+   "input": 3.285,
+   "output": 27.375,
+   "cacheRead": 0.3285,
+   "creditRates": {
+    "input": 0.45,
+    "output": 3.75,
+    "cacheRead": 0.045
+   },
+   "rawModel": "gemini-3.5-flash-lite",
+   "rawGroup": "gemini-vex",
+   "group": "gemini-vex（按量Google Vertex直连满血Gemini）"
   },
-  "gemini-2-5-pro-search": {
-   "mode": "call",
-   "perCall": 0.438,
-   "group": "default（默认分组按次齐全）"
+  "claude-sonnet-5-5": {
+   "mode": "token",
+   "input": 5.475,
+   "output": 27.375,
+   "cacheRead": 0.5475,
+   "creditRates": {
+    "input": 0.75,
+    "output": 3.75,
+    "cacheRead": 0.075
+   },
+   "rawModel": "claude-sonnet-5-5",
+   "rawGroup": "claude-kiro",
+   "group": "claude-kiro（按量kiro渠道官方缓存，注意kiro5/5.5审核严格）"
   },
-  "gemini-4-argon-thinking": {
+  "claude-opus-4-6": {
+   "mode": "token",
+   "input": 9.125,
+   "output": 45.625,
+   "cacheRead": 0.9125,
+   "creditRates": {
+    "input": 1.25,
+    "output": 6.25,
+    "cacheRead": 0.125
+   },
+   "rawModel": "claude-opus-4-6",
+   "rawGroup": "claude-kiro",
+   "group": "claude-kiro（按量kiro渠道官方缓存，注意kiro5/5.5审核严格）"
+  },
+  "gemini-3-6-flash": {
+   "mode": "token",
+   "input": 8.2125,
+   "output": 41.0625,
+   "cacheRead": 0.82125,
+   "creditRates": {
+    "input": 1.125,
+    "output": 5.625,
+    "cacheRead": 0.1125
+   },
+   "rawModel": "gemini-3.6-flash",
+   "rawGroup": "gemini-vex",
+   "group": "gemini-vex（按量Google Vertex直连满血Gemini）"
+  },
+  "claude-opus-4-5-thinking": {
+   "mode": "token",
+   "input": 136.875,
+   "output": 684.375,
+   "cacheRead": null,
+   "creditRates": {
+    "input": 18.75,
+    "output": 93.75,
+    "cacheRead": null
+   },
+   "rawModel": "claude-opus-4-5-thinking",
+   "rawGroup": "claude-kiro",
+   "group": "claude-kiro（按量kiro渠道官方缓存，注意kiro5/5.5审核严格）"
+  },
+  "claude-opus-5-5": {
+   "mode": "token",
+   "input": 7.3,
+   "output": 36.5,
+   "cacheRead": 0.365,
+   "creditRates": {
+    "input": 1,
+    "output": 5,
+    "cacheRead": 0.05
+   },
+   "rawModel": "claude-opus-5-5",
+   "rawGroup": "claude-kiro",
+   "group": "claude-kiro（按量kiro渠道官方缓存，注意kiro5/5.5审核严格）"
+  },
+  "claude-opus-5-5-thinking": {
+   "mode": "token",
+   "input": 136.875,
+   "output": 136.875,
+   "cacheRead": null,
+   "creditRates": {
+    "input": 18.75,
+    "output": 18.75,
+    "cacheRead": null
+   },
+   "rawModel": "claude-opus-5-5-thinking",
+   "rawGroup": "claude-kiro",
+   "group": "claude-kiro（按量kiro渠道官方缓存，注意kiro5/5.5审核严格）"
+  },
+  "claude-fable-5-thinking": {
+   "mode": "token",
+   "input": 985.5,
+   "output": 985.5,
+   "cacheRead": null,
+   "creditRates": {
+    "input": 135,
+    "output": 135,
+    "cacheRead": null
+   },
+   "rawModel": "claude-fable-5-thinking",
+   "rawGroup": "claude-ccmax",
+   "group": "claude-ccmax（按量claude无注入满血98%缓）"
+  },
+  "claude-sonnet-5": {
+   "mode": "token",
+   "input": 5.475,
+   "output": 27.375,
+   "cacheRead": 0.5475,
+   "creditRates": {
+    "input": 0.75,
+    "output": 3.75,
+    "cacheRead": 0.075
+   },
+   "rawModel": "claude-sonnet-5",
+   "rawGroup": "claude-kiro",
+   "group": "claude-kiro（按量kiro渠道官方缓存，注意kiro5/5.5审核严格）"
+  },
+  "claude-opus-4-8-thinking": {
+   "mode": "token",
+   "input": 9.125,
+   "output": 45.625,
+   "cacheRead": 0.9125,
+   "creditRates": {
+    "input": 1.25,
+    "output": 6.25,
+    "cacheRead": 0.125
+   },
+   "rawModel": "claude-opus-4-8-thinking",
+   "rawGroup": "claude-kiro",
+   "group": "claude-kiro（按量kiro渠道官方缓存，注意kiro5/5.5审核严格）"
+  },
+  "gemini-3-1-pro-preview": {
+   "mode": "token",
+   "input": 21.9,
+   "output": 131.4,
+   "cacheRead": 2.19,
+   "creditRates": {
+    "input": 3,
+    "output": 18,
+    "cacheRead": 0.3
+   },
+   "rawModel": "gemini-3.1-pro-preview",
+   "rawGroup": "gemini-vex",
+   "group": "gemini-vex（按量Google Vertex直连满血Gemini）"
+  },
+  "claude-haiku-5-5-thinking": {
+   "mode": "token",
+   "input": 0.1825,
+   "output": 0.9125,
+   "cacheRead": 0.01825,
+   "creditRates": {
+    "input": 0.025,
+    "output": 0.125,
+    "cacheRead": 0.0025
+   },
+   "tiers": [
+    {
+     "maxTokens": 100000,
+     "input": 0.1825,
+     "output": 0.9125,
+     "cacheRead": 0.01825,
+     "creditRates": {
+      "input": 0.025,
+      "output": 0.125,
+      "cacheRead": 0.0025
+     }
+    },
+    {
+     "maxTokens": null,
+     "input": 0.9125,
+     "output": 4.5625,
+     "cacheRead": 0.09125,
+     "creditRates": {
+      "input": 0.125,
+      "output": 0.625,
+      "cacheRead": 0.0125
+     }
+    }
+   ],
+   "rawModel": "claude-haiku-5-5-thinking",
+   "rawGroup": "claude-kiro",
+   "group": "claude-kiro（按量kiro渠道官方缓存，注意kiro5/5.5审核严格）"
+  },
+  "claude-sonnet-4-6-thinking": {
+   "mode": "token",
+   "input": 5.475,
+   "output": 27.375,
+   "cacheRead": 0.5475,
+   "creditRates": {
+    "input": 0.75,
+    "output": 3.75,
+    "cacheRead": 0.075
+   },
+   "rawModel": "claude-sonnet-4-6-thinking",
+   "rawGroup": "claude-kiro",
+   "group": "claude-kiro（按量kiro渠道官方缓存，注意kiro5/5.5审核严格）"
+  },
+  "claude-opus-4-6-thinking": {
+   "mode": "token",
+   "input": 9.125,
+   "output": 45.625,
+   "cacheRead": 0.9125,
+   "creditRates": {
+    "input": 1.25,
+    "output": 6.25,
+    "cacheRead": 0.125
+   },
+   "rawModel": "claude-opus-4-6-thinking",
+   "rawGroup": "claude-kiro",
+   "group": "claude-kiro（按量kiro渠道官方缓存，注意kiro5/5.5审核严格）"
+  },
+  "gemini-3-7-flash": {
+   "mode": "token",
+   "input": 8.2125,
+   "output": 41.0625,
+   "cacheRead": 0.82125,
+   "creditRates": {
+    "input": 1.125,
+    "output": 5.625,
+    "cacheRead": 0.1125
+   },
+   "rawModel": "gemini-3.7-flash",
+   "rawGroup": "gemini-vex",
+   "group": "gemini-vex（按量Google Vertex直连满血Gemini）"
+  },
+  "gemini-4-argon-search": {
    "mode": "call",
-   "perCall": 0.584,
+   "perCall": 0.73,
+   "creditRates": {
+    "perCall": 0.1
+   },
+   "rawModel": "[D]gemini-4-argon-search",
+   "rawGroup": "default",
    "group": "default（默认分组按次齐全）"
   },
   "gemini-3-7-flash-cache": {
    "mode": "token",
    "input": 10.95,
    "output": 54.75,
+   "cacheRead": 1.095,
+   "creditRates": {
+    "input": 1.5,
+    "output": 7.5,
+    "cacheRead": 0.15
+   },
+   "rawModel": "gemini-3.7-flash-cache",
+   "rawGroup": "gemini-official",
    "group": "gemini-official（按量gemini官方模型满血高缓）"
-  },
-  "gemini-3-7-flash": {
-   "mode": "token",
-   "input": 8.2125,
-   "output": 41.0625,
-   "group": "gemini-vex（按量Google Vertex直连满血Gemini）"
-  },
-  "claude-fable-5-thinking": {
-   "mode": "token",
-   "input": 985.5,
-   "output": 985.5,
-   "group": "claude-ccmax（按量claude无注入满血98%缓）"
-  },
-  "gemini-neon": {
-   "mode": "call",
-   "perCall": 0.219,
-   "group": "default（默认分组按次齐全）"
-  },
-  "gemini-2-5-pro": {
-   "mode": "call",
-   "perCall": 0.438,
-   "group": "default（默认分组按次齐全）"
-  },
-  "gemini-3-8-flash-cache": {
-   "mode": "token",
-   "input": 10.95,
-   "output": 54.75,
-   "group": "gemini-official（按量gemini官方模型满血高缓）"
-  },
-  "gemini-3-5-flash": {
-   "mode": "token",
-   "input": 16.425,
-   "output": 98.55,
-   "group": "gemini-vex（按量Google Vertex直连满血Gemini）"
-  },
-  "claude-haiku-5-5-thinking": {
-   "mode": "token",
-   "input": 219,
-   "output": 219,
-   "group": "claude-kiro（按量kiro渠道官方缓存，注意kiro5/5.5审核严格）"
-  },
-  "claude-hybrid4": {
-   "mode": "call",
-   "perCall": 0.1095,
-   "group": "default（默认分组按次齐全）"
-  },
-  "gemini-3-1-flash-lite": {
-   "mode": "token",
-   "input": 2.7375,
-   "output": 16.425,
-   "group": "gemini-vex（按量Google Vertex直连满血Gemini）"
-  },
-  "gemini-3-5-flash-lite": {
-   "mode": "token",
-   "input": 3.285,
-   "output": 27.375,
-   "group": "gemini-vex（按量Google Vertex直连满血Gemini）"
-  },
-  "gemini-carbon": {
-   "mode": "call",
-   "perCall": 0.219,
-   "group": "default（默认分组按次齐全）"
-  },
-  "claude-fable-5-2": {
-   "mode": "token",
-   "input": 46.72,
-   "output": 233.6,
-   "group": "claude-ccweb（按量claude满血网页版，带缓存）"
-  },
-  "claude-haiku-5-5": {
-   "mode": "token",
-   "input": 219,
-   "output": 219,
-   "group": "claude-kiro（按量kiro渠道官方缓存，注意kiro5/5.5审核严格）"
-  },
-  "claude-sonnet-5-5": {
-   "mode": "token",
-   "input": 8.76,
-   "output": 43.8,
-   "group": "claude-俄罗斯cc（按量老外渠道有少掺集中在opus5以上）"
-  },
-  "claude-hybrid3": {
-   "mode": "call",
-   "perCall": 0.219,
-   "group": "default（默认分组按次齐全）"
-  },
-  "claude-haiku-4-5-thinking": {
-   "mode": "token",
-   "input": 219,
-   "output": 1095,
-   "group": "claude-kiro（按量kiro渠道官方缓存，注意kiro5/5.5审核严格）"
-  },
-  "claude-sonnet-5-5-thinking": {
-   "mode": "token",
-   "input": 8.76,
-   "output": 43.8,
-   "group": "claude-kiro（按量kiro渠道官方缓存，注意kiro5/5.5审核严格）"
   },
   "gemini-4-argon-cache": {
    "mode": "token",
    "input": 29.2,
    "output": 146,
+   "cacheRead": 2.92,
+   "creditRates": {
+    "input": 4,
+    "output": 20,
+    "cacheRead": 0.4
+   },
+   "rawModel": "gemini-4-argon-cache",
+   "rawGroup": "gemini-official",
    "group": "gemini-official（按量gemini官方模型满血高缓）"
   },
-  "claude-hybrid-5": {
-   "mode": "call",
-   "perCall": 0.365,
-   "group": "default（默认分组按次齐全）"
+  "claude-opus-4-7": {
+   "mode": "token",
+   "input": 9.125,
+   "output": 45.625,
+   "cacheRead": 0.9125,
+   "creditRates": {
+    "input": 1.25,
+    "output": 6.25,
+    "cacheRead": 0.125
+   },
+   "rawModel": "claude-opus-4-7",
+   "rawGroup": "claude-kiro",
+   "group": "claude-kiro（按量kiro渠道官方缓存，注意kiro5/5.5审核严格）"
   },
-  "gemini-3-1-pro-preview-search": {
+  "gemini-4-hydrogen-search": {
    "mode": "call",
    "perCall": 0.438,
+   "creditRates": {
+    "perCall": 0.06
+   },
+   "rawModel": "[D]gemini-4-hydrogen-search",
+   "rawGroup": "default",
    "group": "default（默认分组按次齐全）"
   },
-  "gemini-3-8-flash-search": {
-   "mode": "call",
-   "perCall": 0.438,
-   "group": "default（默认分组按次齐全）"
+  "claude-sonnet-4-5-thinking": {
+   "mode": "token",
+   "input": 136.875,
+   "output": 684.375,
+   "cacheRead": null,
+   "creditRates": {
+    "input": 18.75,
+    "output": 93.75,
+    "cacheRead": null
+   },
+   "rawModel": "claude-sonnet-4-5-thinking",
+   "rawGroup": "claude-kiro",
+   "group": "claude-kiro（按量kiro渠道官方缓存，注意kiro5/5.5审核严格）"
+  },
+  "claude-sonnet-4-5": {
+   "mode": "token",
+   "input": 4.38,
+   "output": 21.9,
+   "cacheRead": 0.438,
+   "creditRates": {
+    "input": 0.6,
+    "output": 3,
+    "cacheRead": 0.06
+   },
+   "rawModel": "claude-sonnet-4-5",
+   "rawGroup": "claude-kiro",
+   "group": "claude-kiro（按量kiro渠道官方缓存，注意kiro5/5.5审核严格）"
+  },
+  "gemini-4-carbon": {
+   "mode": "token",
+   "input": 21.9,
+   "output": 109.5,
+   "cacheRead": 1.095,
+   "creditRates": {
+    "input": 3,
+    "output": 15,
+    "cacheRead": 0.15
+   },
+   "rawModel": "gemini-4-carbon",
+   "rawGroup": "gemini-vex",
+   "group": "gemini-vex（按量Google Vertex直连满血Gemini）"
+  },
+  "claude-fable-5-1": {
+   "mode": "token",
+   "input": 58.4,
+   "output": 292,
+   "cacheRead": 1.46,
+   "creditRates": {
+    "input": 8,
+    "output": 40,
+    "cacheRead": 0.2
+   },
+   "rawModel": "claude-fable-5-1",
+   "rawGroup": "claude-ccweb",
+   "group": "claude-ccweb（按量claude满血网页版，带缓存）"
+  },
+  "gemini-4-hydrogen": {
+   "mode": "token",
+   "input": 16.425,
+   "output": 82.125,
+   "cacheRead": 0.82125,
+   "creditRates": {
+    "input": 2.25,
+    "output": 11.25,
+    "cacheRead": 0.1125
+   },
+   "rawModel": "gemini-4-hydrogen",
+   "rawGroup": "gemini-vex",
+   "group": "gemini-vex（按量Google Vertex直连满血Gemini）"
   },
   "gpt-3-5-turbo-instruct": {
    "mode": "token",
    "input": 10.95,
    "output": 21.9,
+   "cacheRead": null,
+   "creditRates": {
+    "input": 1.5,
+    "output": 3,
+    "cacheRead": null
+   },
+   "rawModel": "gpt-3.5-turbo-instruct",
+   "rawGroup": "default",
+   "group": "default（默认分组按次齐全）"
+  },
+  "claude-haiku-4-5": {
+   "mode": "token",
+   "input": 1.825,
+   "output": 9.125,
+   "cacheRead": 0.1825,
+   "creditRates": {
+    "input": 0.25,
+    "output": 1.25,
+    "cacheRead": 0.025
+   },
+   "rawModel": "claude-haiku-4-5",
+   "rawGroup": "claude-kiro",
+   "group": "claude-kiro（按量kiro渠道官方缓存，注意kiro5/5.5审核严格）"
+  },
+  "claude-hybrid4": {
+   "mode": "call",
+   "perCall": 0.1095,
+   "creditRates": {
+    "perCall": 0.015
+   },
+   "rawModel": "[A]claude-hybrid4",
+   "rawGroup": "default",
+   "group": "default（默认分组按次齐全）"
+  },
+  "claude-hybrid-5": {
+   "mode": "call",
+   "perCall": 0.365,
+   "creditRates": {
+    "perCall": 0.05
+   },
+   "rawModel": "[A]claude-hybrid-5",
+   "rawGroup": "default",
+   "group": "default（默认分组按次齐全）"
+  },
+  "gemini-3-5-flash": {
+   "mode": "token",
+   "input": 16.425,
+   "output": 98.55,
+   "cacheRead": 1.6425,
+   "creditRates": {
+    "input": 2.25,
+    "output": 13.5,
+    "cacheRead": 0.225
+   },
+   "rawModel": "gemini-3.5-flash",
+   "rawGroup": "gemini-vex",
+   "group": "gemini-vex（按量Google Vertex直连满血Gemini）"
+  },
+  "gemini-4-argon-thinking": {
+   "mode": "call",
+   "perCall": 0.584,
+   "creditRates": {
+    "perCall": 0.08
+   },
+   "rawModel": "[C]gemini-4-argon-thinking",
+   "rawGroup": "default",
+   "group": "default（默认分组按次齐全）"
+  },
+  "gemini-3-flash-preview": {
+   "mode": "token",
+   "input": 5.475,
+   "output": 32.85,
+   "cacheRead": 0.5475,
+   "creditRates": {
+    "input": 0.75,
+    "output": 4.5,
+    "cacheRead": 0.075
+   },
+   "rawModel": "gemini-3-flash-preview",
+   "rawGroup": "gemini-vex",
+   "group": "gemini-vex（按量Google Vertex直连满血Gemini）"
+  },
+  "claude-fable-5-2": {
+   "mode": "token",
+   "input": 46.72,
+   "output": 233.6,
+   "cacheRead": 1.168,
+   "creditRates": {
+    "input": 6.4,
+    "output": 32,
+    "cacheRead": 0.16
+   },
+   "rawModel": "claude-fable-5-2",
+   "rawGroup": "claude-ccweb",
+   "group": "claude-ccweb（按量claude满血网页版，带缓存）"
+  },
+  "claude-sonnet-5-5-thinking": {
+   "mode": "token",
+   "input": 5.475,
+   "output": 27.375,
+   "cacheRead": 0.5475,
+   "creditRates": {
+    "input": 0.75,
+    "output": 3.75,
+    "cacheRead": 0.075
+   },
+   "rawModel": "claude-sonnet-5-5-thinking",
+   "rawGroup": "claude-kiro",
+   "group": "claude-kiro（按量kiro渠道官方缓存，注意kiro5/5.5审核严格）"
+  },
+  "gemini-3-8-flash-search": {
+   "mode": "call",
+   "perCall": 0.438,
+   "creditRates": {
+    "perCall": 0.06
+   },
+   "rawModel": "[D]gemini-3.8-flash-search",
+   "rawGroup": "default",
+   "group": "default（默认分组按次齐全）"
+  },
+  "claude-hybrid2": {
+   "mode": "call",
+   "perCall": 0.219,
+   "creditRates": {
+    "perCall": 0.03
+   },
+   "rawModel": "[A]claude-hybrid2",
+   "rawGroup": "default",
+   "group": "default（默认分组按次齐全）"
+  },
+  "gemini-2-5-pro-search": {
+   "mode": "call",
+   "perCall": 0.438,
+   "creditRates": {
+    "perCall": 0.06
+   },
+   "rawModel": "[D]gemini-2.5-pro-search",
+   "rawGroup": "default",
+   "group": "default（默认分组按次齐全）"
+  },
+  "deepseek-v3-1": {
+   "mode": "call",
+   "perCall": 0,
+   "creditRates": {
+    "perCall": 0
+   },
+   "rawModel": "deepseek-v3.1",
+   "rawGroup": "free",
+   "group": "free（此分组所有模型免费）"
+  },
+  "gemini-3-1-flash-lite": {
+   "mode": "token",
+   "input": 2.7375,
+   "output": 16.425,
+   "cacheRead": 0.27375,
+   "creditRates": {
+    "input": 0.375,
+    "output": 2.25,
+    "cacheRead": 0.0375
+   },
+   "rawModel": "gemini-3.1-flash-lite",
+   "rawGroup": "gemini-vex",
+   "group": "gemini-vex（按量Google Vertex直连满血Gemini）"
+  },
+  "gemini-carbon": {
+   "mode": "call",
+   "perCall": 0.219,
+   "creditRates": {
+    "perCall": 0.03
+   },
+   "rawModel": "[B]gemini-carbon",
+   "rawGroup": "default",
+   "group": "default（默认分组按次齐全）"
+  },
+  "gemini-4-carbon-cache": {
+   "mode": "token",
+   "input": 29.2,
+   "output": 146,
+   "cacheRead": 1.46,
+   "creditRates": {
+    "input": 4,
+    "output": 20,
+    "cacheRead": 0.2
+   },
+   "rawModel": "gemini-4-carbon-cache",
+   "rawGroup": "gemini-official",
+   "group": "gemini-official（按量gemini官方模型满血高缓）"
+  },
+  "claude-fable-5": {
+   "mode": "token",
+   "input": 58.4,
+   "output": 292,
+   "cacheRead": 5.84,
+   "creditRates": {
+    "input": 8,
+    "output": 40,
+    "cacheRead": 0.8
+   },
+   "rawModel": "claude-fable-5",
+   "rawGroup": "claude-ccweb",
+   "group": "claude-ccweb（按量claude满血网页版，带缓存）"
+  },
+  "gemini-2-5-pro": {
+   "mode": "call",
+   "perCall": 0.438,
+   "creditRates": {
+    "perCall": 0.06
+   },
+   "rawModel": "[D]gemini-2.5-pro",
+   "rawGroup": "default",
+   "group": "default（默认分组按次齐全）"
+  },
+  "gemini-3-1-pro-preview-search": {
+   "mode": "call",
+   "perCall": 0.438,
+   "creditRates": {
+    "perCall": 0.06
+   },
+   "rawModel": "[D]gemini-3.1-pro-preview-search",
+   "rawGroup": "default",
+   "group": "default（默认分组按次齐全）"
+  },
+  "claude-haiku-4-5-thinking": {
+   "mode": "token",
+   "input": 136.875,
+   "output": 684.375,
+   "cacheRead": null,
+   "creditRates": {
+    "input": 18.75,
+    "output": 93.75,
+    "cacheRead": null
+   },
+   "rawModel": "claude-haiku-4-5-thinking",
+   "rawGroup": "claude-kiro",
+   "group": "claude-kiro（按量kiro渠道官方缓存，注意kiro5/5.5审核严格）"
+  },
+  "deepseek-v3-2": {
+   "mode": "call",
+   "perCall": 0,
+   "creditRates": {
+    "perCall": 0
+   },
+   "rawModel": "deepseek-v3.2",
+   "rawGroup": "free",
+   "group": "free（此分组所有模型免费）"
+  },
+  "claude-hybrid3": {
+   "mode": "call",
+   "perCall": 0.219,
+   "creditRates": {
+    "perCall": 0.03
+   },
+   "rawModel": "[A]claude-hybrid3",
+   "rawGroup": "default",
+   "group": "default（默认分组按次齐全）"
+  },
+  "claude-haiku-5-5": {
+   "mode": "token",
+   "input": 0.1825,
+   "output": 0.9125,
+   "cacheRead": 0.01825,
+   "creditRates": {
+    "input": 0.025,
+    "output": 0.125,
+    "cacheRead": 0.0025
+   },
+   "tiers": [
+    {
+     "maxTokens": 100000,
+     "input": 0.1825,
+     "output": 0.9125,
+     "cacheRead": 0.01825,
+     "creditRates": {
+      "input": 0.025,
+      "output": 0.125,
+      "cacheRead": 0.0025
+     }
+    },
+    {
+     "maxTokens": null,
+     "input": 0.9125,
+     "output": 4.5625,
+     "cacheRead": 0.09125,
+     "creditRates": {
+      "input": 0.125,
+      "output": 0.625,
+      "cacheRead": 0.0125
+     }
+    }
+   ],
+   "rawModel": "claude-haiku-5-5",
+   "rawGroup": "claude-kiro",
+   "group": "claude-kiro（按量kiro渠道官方缓存，注意kiro5/5.5审核严格）"
+  },
+  "claude-hybrid-5-thinking": {
+   "mode": "call",
+   "perCall": 0.365,
+   "creditRates": {
+    "perCall": 0.05
+   },
+   "rawModel": "[A]claude-hybrid-5-thinking",
+   "rawGroup": "default",
    "group": "default（默认分组按次齐全）"
   }
  },
  "offerTiers": {
-  "claude-opus-4-7": [
+  "claude-opus-4-8": [
+   {
+    "mode": "token",
+    "input": 9.125,
+    "output": 45.625,
+    "cacheRead": 0.9125,
+    "creditRates": {
+     "input": 1.25,
+     "output": 6.25,
+     "cacheRead": 0.125
+    },
+    "rawModel": "claude-opus-4-8",
+    "rawGroup": "claude-kiro",
+    "group": "claude-kiro（按量kiro渠道官方缓存，注意kiro5/5.5审核严格）"
+   },
    {
     "mode": "token",
     "input": 14.6,
     "output": 73,
+    "cacheRead": 1.46,
+    "creditRates": {
+     "input": 2,
+     "output": 10,
+     "cacheRead": 0.2
+    },
+    "rawModel": "claude-opus-4-8",
+    "rawGroup": "claude-俄罗斯cc",
     "group": "claude-俄罗斯cc（按量老外渠道有少掺集中在opus5以上）"
    },
    {
-    "mode": "call",
-    "perCall": 1.752,
-    "group": "default（默认分组按次齐全）"
-   }
-  ],
-  "claude-opus-4-8-thinking": [
-   {
     "mode": "token",
-    "input": 14.6,
-    "output": 73,
-    "group": "claude-kiro（按量kiro渠道官方缓存，注意kiro5/5.5审核严格）"
-   },
-   {
-    "mode": "call",
-    "perCall": 1.752,
-    "group": "default（默认分组按次齐全）"
-   }
-  ],
-  "claude-sonnet-4-5": [
-   {
-    "mode": "token",
-    "input": 7.008,
-    "output": 35.04,
-    "group": "claude-kiro（按量kiro渠道官方缓存，注意kiro5/5.5审核严格）"
-   },
-   {
-    "mode": "call",
-    "perCall": 1.241,
-    "group": "default（默认分组按次齐全）"
-   }
-  ],
-  "claude-opus-4-5": [
-   {
-    "mode": "token",
-    "input": 14.6,
-    "output": 73,
-    "group": "claude-kiro（按量kiro渠道官方缓存，注意kiro5/5.5审核严格）"
-   },
-   {
-    "mode": "call",
-    "perCall": 1.752,
-    "group": "default（默认分组按次齐全）"
-   }
-  ],
-  "claude-haiku-4-5": [
-   {
-    "mode": "token",
-    "input": 2.92,
-    "output": 14.6,
-    "group": "claude-kiro（按量kiro渠道官方缓存，注意kiro5/5.5审核严格）"
-   }
-  ],
-  "claude-opus-4-6-thinking": [
-   {
-    "mode": "token",
-    "input": 14.6,
-    "output": 73,
-    "group": "claude-kiro（按量kiro渠道官方缓存，注意kiro5/5.5审核严格）"
-   },
-   {
-    "mode": "call",
-    "perCall": 1.752,
-    "group": "default（默认分组按次齐全）"
-   }
-  ],
-  "claude-hybrid2": [
-   {
-    "mode": "call",
-    "perCall": 0.219,
-    "group": "default（默认分组按次齐全）"
-   }
-  ],
-  "claude-sonnet-4-6": [
-   {
-    "mode": "token",
-    "input": 8.76,
-    "output": 43.8,
-    "group": "claude-俄罗斯cc（按量老外渠道有少掺集中在opus5以上）"
-   },
-   {
-    "mode": "call",
-    "perCall": 1.241,
-    "group": "default（默认分组按次齐全）"
-   }
-  ],
-  "claude-opus-4-6": [
-   {
-    "mode": "token",
-    "input": 14.6,
-    "output": 73,
-    "group": "claude-kiro（按量kiro渠道官方缓存，注意kiro5/5.5审核严格）"
-   },
-   {
-    "mode": "call",
-    "perCall": 1.752,
-    "group": "default（默认分组按次齐全）"
-   }
-  ],
-  "claude-fable-5-1": [
-   {
-    "mode": "token",
-    "input": 58.4,
-    "output": 292,
-    "group": "claude-ccweb（按量claude满血网页版，带缓存）"
-   }
-  ],
-  "claude-opus-5-5-thinking": [
-   {
-    "mode": "token",
-    "input": 219,
+    "input": 43.8,
     "output": 219,
-    "group": "claude-kiro（按量kiro渠道官方缓存，注意kiro5/5.5审核严格）"
+    "cacheRead": 4.38,
+    "creditRates": {
+     "input": 6,
+     "output": 30,
+     "cacheRead": 0.6
+    },
+    "rawModel": "claude-opus-4-8",
+    "rawGroup": "claude-ccpro",
+    "group": "claude-ccpro（按量claude满血98%缓存命中率）"
+   },
+   {
+    "mode": "token",
+    "input": 54.75,
+    "output": 273.75,
+    "cacheRead": 5.475,
+    "creditRates": {
+     "input": 7.5,
+     "output": 37.5,
+     "cacheRead": 0.75
+    },
+    "rawModel": "claude-opus-4-8",
+    "rawGroup": "claude-ccmax2",
+    "group": "claude-ccmax2（按量claude强注入满血98%缓）"
+   },
+   {
+    "mode": "token",
+    "input": 65.7,
+    "output": 328.5,
+    "cacheRead": 6.57,
+    "creditRates": {
+     "input": 9,
+     "output": 45,
+     "cacheRead": 0.9
+    },
+    "rawModel": "claude-opus-4-8",
+    "rawGroup": "claude-ccmax",
+    "group": "claude-ccmax（按量claude无注入满血98%缓）"
+   },
+   {
+    "mode": "token",
+    "input": 91.25,
+    "output": 456.25,
+    "cacheRead": 9.125,
+    "creditRates": {
+     "input": 12.5,
+     "output": 62.5,
+     "cacheRead": 1.25
+    },
+    "rawModel": "claude-opus-4-8",
+    "rawGroup": "claude-awsb",
+    "group": "claude-awsb（按量AWS Bedrock直连满血99%缓）"
    },
    {
     "mode": "call",
     "perCall": 1.752,
+    "creditRates": {
+     "perCall": 0.24
+    },
+    "rawModel": "[B]claude-opus-4.8",
+    "rawGroup": "default",
     "group": "default（默认分组按次齐全）"
-   }
-  ],
-  "gemini-3-6-flash": [
-   {
-    "mode": "token",
-    "input": 8.2125,
-    "output": 41.0625,
-    "group": "gemini-vex（按量Google Vertex直连满血Gemini）"
-   },
-   {
-    "mode": "call",
-    "perCall": 0.219,
-    "group": "default（默认分组按次齐全）"
-   }
-  ],
-  "claude-opus-5-5": [
-   {
-    "mode": "token",
-    "input": 11.68,
-    "output": 58.4,
-    "group": "claude-kiro（按量kiro渠道官方缓存，注意kiro5/5.5审核严格）"
    },
    {
     "mode": "call",
     "perCall": 1.752,
+    "creditRates": {
+     "perCall": 0.24
+    },
+    "rawModel": "[C]claude-opus-4.8",
+    "rawGroup": "default",
     "group": "default（默认分组按次齐全）"
-   }
-  ],
-  "gemini-4-hydrogen": [
-   {
-    "mode": "token",
-    "input": 16.425,
-    "output": 82.125,
-    "group": "gemini-vex（按量Google Vertex直连满血Gemini）"
-   },
-   {
-    "mode": "call",
-    "perCall": 0.073,
-    "group": "default（默认分组按次齐全）"
-   }
-  ],
-  "claude-sonnet-5": [
-   {
-    "mode": "token",
-    "input": 8.76,
-    "output": 43.8,
-    "group": "claude-kiro（按量kiro渠道官方缓存，注意kiro5/5.5审核严格）"
-   },
-   {
-    "mode": "call",
-    "perCall": 1.241,
-    "group": "default（默认分组按次齐全）"
-   }
-  ],
-  "gemini-3-flash-preview": [
-   {
-    "mode": "token",
-    "input": 5.475,
-    "output": 32.85,
-    "group": "gemini-vex（按量Google Vertex直连满血Gemini）"
-   }
-  ],
-  "claude-opus-5-thinking": [
-   {
-    "mode": "token",
-    "input": 14.6,
-    "output": 73,
-    "group": "claude-kiro（按量kiro渠道官方缓存，注意kiro5/5.5审核严格）"
    },
    {
     "mode": "call",
     "perCall": 1.752,
+    "creditRates": {
+     "perCall": 0.24
+    },
+    "rawModel": "[C1]claude-opus-4.8",
+    "rawGroup": "default",
     "group": "default（默认分组按次齐全）"
-   }
-  ],
-  "claude-hybrid-5-thinking": [
-   {
-    "mode": "call",
-    "perCall": 0.365,
-    "group": "default（默认分组按次齐全）"
-   }
-  ],
-  "claude-opus-5": [
-   {
-    "mode": "token",
-    "input": 14.6,
-    "output": 73,
-    "group": "claude-kiro（按量kiro渠道官方缓存，注意kiro5/5.5审核严格）"
    },
    {
     "mode": "call",
     "perCall": 1.752,
+    "creditRates": {
+     "perCall": 0.24
+    },
+    "rawModel": "[E]claude-opus-4.8",
+    "rawGroup": "default",
     "group": "default（默认分组按次齐全）"
-   }
-  ],
-  "claude-sonnet-4-6-thinking": [
-   {
-    "mode": "token",
-    "input": 8.76,
-    "output": 43.8,
-    "group": "claude-kiro（按量kiro渠道官方缓存，注意kiro5/5.5审核严格）"
-   },
-   {
-    "mode": "call",
-    "perCall": 1.241,
-    "group": "default（默认分组按次齐全）"
-   }
-  ],
-  "gemini-3-1-pro-preview": [
-   {
-    "mode": "token",
-    "input": 21.9,
-    "output": 131.4,
-    "group": "gemini-vex（按量Google Vertex直连满血Gemini）"
-   },
-   {
-    "mode": "call",
-    "perCall": 0.146,
-    "group": "default（默认分组按次齐全）"
-   }
-  ],
-  "gemini-4-argon-search": [
-   {
-    "mode": "call",
-    "perCall": 0.73,
-    "group": "default（默认分组按次齐全）"
-   }
-  ],
-  "gemini-4-carbon": [
-   {
-    "mode": "token",
-    "input": 21.9,
-    "output": 109.5,
-    "group": "gemini-vex（按量Google Vertex直连满血Gemini）"
-   },
-   {
-    "mode": "call",
-    "perCall": 0.73,
-    "group": "default（默认分组按次齐全）"
-   }
-  ],
-  "gemini-4-argon": [
-   {
-    "mode": "token",
-    "input": 21.9,
-    "output": 109.5,
-    "group": "gemini-vex（按量Google Vertex直连满血Gemini）"
-   },
-   {
-    "mode": "call",
-    "perCall": 0.146,
-    "group": "default（默认分组按次齐全）"
-   }
-  ],
-  "claude-opus-4-5-thinking": [
-   {
-    "mode": "token",
-    "input": 219,
-    "output": 1095,
-    "group": "claude-kiro（按量kiro渠道官方缓存，注意kiro5/5.5审核严格）"
    },
    {
     "mode": "call",
     "perCall": 1.752,
+    "creditRates": {
+     "perCall": 0.24
+    },
+    "rawModel": "[K]claude-opus-4.8",
+    "rawGroup": "default",
     "group": "default（默认分组按次齐全）"
+   },
+   {
+    "mode": "call",
+    "perCall": 1.752,
+    "creditRates": {
+     "perCall": 0.24
+    },
+    "rawModel": "[N]claude-opus-4.8",
+    "rawGroup": "default",
+    "group": "default（默认分组按次齐全）"
+   },
+   {
+    "mode": "call",
+    "perCall": 1.752,
+    "creditRates": {
+     "perCall": 0.24
+    },
+    "rawModel": "[P]claude-opus-4.8",
+    "rawGroup": "default",
+    "group": "default（默认分组按次齐全）"
+   },
+   {
+    "mode": "call",
+    "perCall": 1.752,
+    "creditRates": {
+     "perCall": 0.24
+    },
+    "rawModel": "[B]claude-opus-4.8",
+    "rawGroup": "frequency",
+    "group": "frequency（按次分组具体查看模型广场）"
+   },
+   {
+    "mode": "call",
+    "perCall": 1.752,
+    "creditRates": {
+     "perCall": 0.24
+    },
+    "rawModel": "[C]claude-opus-4.8",
+    "rawGroup": "frequency",
+    "group": "frequency（按次分组具体查看模型广场）"
+   },
+   {
+    "mode": "call",
+    "perCall": 1.752,
+    "creditRates": {
+     "perCall": 0.24
+    },
+    "rawModel": "[C1]claude-opus-4.8",
+    "rawGroup": "frequency",
+    "group": "frequency（按次分组具体查看模型广场）"
+   },
+   {
+    "mode": "call",
+    "perCall": 1.752,
+    "creditRates": {
+     "perCall": 0.24
+    },
+    "rawModel": "[E]claude-opus-4.8",
+    "rawGroup": "frequency",
+    "group": "frequency（按次分组具体查看模型广场）"
+   },
+   {
+    "mode": "call",
+    "perCall": 1.752,
+    "creditRates": {
+     "perCall": 0.24
+    },
+    "rawModel": "[K]claude-opus-4.8",
+    "rawGroup": "frequency",
+    "group": "frequency（按次分组具体查看模型广场）"
+   },
+   {
+    "mode": "call",
+    "perCall": 1.752,
+    "creditRates": {
+     "perCall": 0.24
+    },
+    "rawModel": "[N]claude-opus-4.8",
+    "rawGroup": "frequency",
+    "group": "frequency（按次分组具体查看模型广场）"
+   },
+   {
+    "mode": "call",
+    "perCall": 1.752,
+    "creditRates": {
+     "perCall": 0.24
+    },
+    "rawModel": "[P]claude-opus-4.8",
+    "rawGroup": "frequency",
+    "group": "frequency（按次分组具体查看模型广场）"
+   },
+   {
+    "mode": "call",
+    "perCall": 2.19,
+    "creditRates": {
+     "perCall": 0.3
+    },
+    "rawModel": "[WK1]claude-opus-4-8",
+    "rawGroup": "default",
+    "group": "default（默认分组按次齐全）"
+   },
+   {
+    "mode": "call",
+    "perCall": 2.19,
+    "creditRates": {
+     "perCall": 0.3
+    },
+    "rawModel": "[WK1]claude-opus-4-8",
+    "rawGroup": "frequency",
+    "group": "frequency（按次分组具体查看模型广场）"
    }
   ],
   "gemini-3-8-flash": [
@@ -642,150 +1089,89 @@
     "mode": "token",
     "input": 8.2125,
     "output": 41.0625,
+    "cacheRead": 0.82125,
+    "creditRates": {
+     "input": 1.125,
+     "output": 5.625,
+     "cacheRead": 0.1125
+    },
+    "rawModel": "gemini-3.8-flash",
+    "rawGroup": "gemini-vex",
     "group": "gemini-vex（按量Google Vertex直连满血Gemini）"
    },
-   {
-    "mode": "call",
-    "perCall": 0.073,
-    "group": "default（默认分组按次齐全）"
-   }
-  ],
-  "claude-fable-5": [
-   {
-    "mode": "token",
-    "input": 58.4,
-    "output": 292,
-    "group": "claude-ccweb（按量claude满血网页版，带缓存）"
-   }
-  ],
-  "claude-opus-4-8": [
-   {
-    "mode": "token",
-    "input": 14.6,
-    "output": 73,
-    "group": "claude-kiro（按量kiro渠道官方缓存，注意kiro5/5.5审核严格）"
-   },
-   {
-    "mode": "call",
-    "perCall": 1.752,
-    "group": "default（默认分组按次齐全）"
-   }
-  ],
-  "claude-sonnet-4-5-thinking": [
-   {
-    "mode": "token",
-    "input": 219,
-    "output": 1095,
-    "group": "claude-kiro（按量kiro渠道官方缓存，注意kiro5/5.5审核严格）"
-   },
-   {
-    "mode": "call",
-    "perCall": 1.241,
-    "group": "default（默认分组按次齐全）"
-   }
-  ],
-  "gemini-4-hydrogen-search": [
-   {
-    "mode": "call",
-    "perCall": 0.438,
-    "group": "default（默认分组按次齐全）"
-   }
-  ],
-  "claude-sonnet-5-thinking": [
-   {
-    "mode": "call",
-    "perCall": 0.4088,
-    "group": "claude-kiro（按量kiro渠道官方缓存，注意kiro5/5.5审核严格）"
-   },
-   {
-    "mode": "call",
-    "perCall": 1.241,
-    "group": "default（默认分组按次齐全）"
-   }
-  ],
-  "claude-opus-4-7-thinking": [
-   {
-    "mode": "token",
-    "input": 14.6,
-    "output": 73,
-    "group": "claude-kiro（按量kiro渠道官方缓存，注意kiro5/5.5审核严格）"
-   },
-   {
-    "mode": "call",
-    "perCall": 1.752,
-    "group": "default（默认分组按次齐全）"
-   }
-  ],
-  "gemini-4-neon": [
-   {
-    "mode": "call",
-    "perCall": 0.146,
-    "group": "default（默认分组按次齐全）"
-   },
-   {
-    "mode": "call",
-    "perCall": 0.73,
-    "group": "default（默认分组按次齐全）"
-   }
-  ],
-  "gemini-4-carbon-cache": [
-   {
-    "mode": "token",
-    "input": 29.2,
-    "output": 146,
-    "group": "gemini-official（按量gemini官方模型满血高缓）"
-   }
-  ],
-  "gemini-2-5-pro-search": [
-   {
-    "mode": "call",
-    "perCall": 0.438,
-    "group": "default（默认分组按次齐全）"
-   }
-  ],
-  "gemini-4-argon-thinking": [
-   {
-    "mode": "call",
-    "perCall": 0.584,
-    "group": "default（默认分组按次齐全）"
-   }
-  ],
-  "gemini-3-7-flash-cache": [
    {
     "mode": "token",
     "input": 10.95,
     "output": 54.75,
+    "cacheRead": 1.095,
+    "creditRates": {
+     "input": 1.5,
+     "output": 7.5,
+     "cacheRead": 0.15
+    },
+    "rawModel": "gemini-3.8-flash",
+    "rawGroup": "gemini-official",
     "group": "gemini-official（按量gemini官方模型满血高缓）"
-   }
-  ],
-  "gemini-3-7-flash": [
+   },
    {
-    "mode": "token",
-    "input": 8.2125,
-    "output": 41.0625,
-    "group": "gemini-vex（按量Google Vertex直连满血Gemini）"
-   }
-  ],
-  "claude-fable-5-thinking": [
+    "mode": "call",
+    "perCall": 0.073,
+    "creditRates": {
+     "perCall": 0.01
+    },
+    "rawModel": "[抗截断A]gemini-3.8-flash",
+    "rawGroup": "default",
+    "group": "default（默认分组按次齐全）"
+   },
    {
-    "mode": "token",
-    "input": 985.5,
-    "output": 985.5,
-    "group": "claude-ccmax（按量claude无注入满血98%缓）"
-   }
-  ],
-  "gemini-neon": [
+    "mode": "call",
+    "perCall": 0.073,
+    "creditRates": {
+     "perCall": 0.01
+    },
+    "rawModel": "[抗截断A]gemini-3.8-flash",
+    "rawGroup": "frequency",
+    "group": "frequency（按次分组具体查看模型广场）"
+   },
    {
     "mode": "call",
     "perCall": 0.219,
+    "creditRates": {
+     "perCall": 0.03
+    },
+    "rawModel": "[C]gemini-3.8-flash",
+    "rawGroup": "default",
     "group": "default（默认分组按次齐全）"
-   }
-  ],
-  "gemini-2-5-pro": [
+   },
+   {
+    "mode": "call",
+    "perCall": 0.219,
+    "creditRates": {
+     "perCall": 0.03
+    },
+    "rawModel": "[C]gemini-3.8-flash",
+    "rawGroup": "frequency",
+    "group": "frequency（按次分组具体查看模型广场）"
+   },
    {
     "mode": "call",
     "perCall": 0.438,
+    "creditRates": {
+     "perCall": 0.06
+    },
+    "rawModel": "[D]gemini-3.8-flash",
+    "rawGroup": "default",
     "group": "default（默认分组按次齐全）"
+   },
+   {
+    "mode": "call",
+    "perCall": 0.438,
+    "creditRates": {
+     "perCall": 0.06
+    },
+    "rawModel": "[D]gemini-3.8-flash",
+    "rawGroup": "frequency",
+    "group": "frequency（按次分组具体查看模型广场）"
    }
   ],
   "gemini-3-8-flash-cache": [
@@ -793,38 +1179,1245 @@
     "mode": "token",
     "input": 10.95,
     "output": 54.75,
+    "cacheRead": 1.095,
+    "creditRates": {
+     "input": 1.5,
+     "output": 7.5,
+     "cacheRead": 0.15
+    },
+    "rawModel": "gemini-3.8-flash-cache",
+    "rawGroup": "gemini-official",
     "group": "gemini-official（按量gemini官方模型满血高缓）"
    }
   ],
-  "gemini-3-5-flash": [
+  "claude-opus-5-thinking": [
    {
     "mode": "token",
-    "input": 16.425,
-    "output": 98.55,
-    "group": "gemini-vex（按量Google Vertex直连满血Gemini）"
-   }
-  ],
-  "claude-haiku-5-5-thinking": [
-   {
-    "mode": "token",
-    "input": 219,
-    "output": 219,
+    "input": 9.125,
+    "output": 45.625,
+    "cacheRead": 0.9125,
+    "creditRates": {
+     "input": 1.25,
+     "output": 6.25,
+     "cacheRead": 0.125
+    },
+    "rawModel": "claude-opus-5-thinking",
+    "rawGroup": "claude-kiro",
     "group": "claude-kiro（按量kiro渠道官方缓存，注意kiro5/5.5审核严格）"
-   }
-  ],
-  "claude-hybrid4": [
+   },
    {
     "mode": "call",
-    "perCall": 0.1095,
+    "perCall": 1.752,
+    "creditRates": {
+     "perCall": 0.24
+    },
+    "rawModel": "[C]claude-opus-5-thinking",
+    "rawGroup": "default",
     "group": "default（默认分组按次齐全）"
+   },
+   {
+    "mode": "call",
+    "perCall": 1.752,
+    "creditRates": {
+     "perCall": 0.24
+    },
+    "rawModel": "[C1]claude-opus-5-thinking",
+    "rawGroup": "default",
+    "group": "default（默认分组按次齐全）"
+   },
+   {
+    "mode": "call",
+    "perCall": 1.752,
+    "creditRates": {
+     "perCall": 0.24
+    },
+    "rawModel": "[E]claude-opus-5-thinking",
+    "rawGroup": "default",
+    "group": "default（默认分组按次齐全）"
+   },
+   {
+    "mode": "call",
+    "perCall": 1.752,
+    "creditRates": {
+     "perCall": 0.24
+    },
+    "rawModel": "[K]claude-opus-5-thinking",
+    "rawGroup": "default",
+    "group": "default（默认分组按次齐全）"
+   },
+   {
+    "mode": "call",
+    "perCall": 1.752,
+    "creditRates": {
+     "perCall": 0.24
+    },
+    "rawModel": "[C]claude-opus-5-thinking",
+    "rawGroup": "frequency",
+    "group": "frequency（按次分组具体查看模型广场）"
+   },
+   {
+    "mode": "call",
+    "perCall": 1.752,
+    "creditRates": {
+     "perCall": 0.24
+    },
+    "rawModel": "[C1]claude-opus-5-thinking",
+    "rawGroup": "frequency",
+    "group": "frequency（按次分组具体查看模型广场）"
+   },
+   {
+    "mode": "call",
+    "perCall": 1.752,
+    "creditRates": {
+     "perCall": 0.24
+    },
+    "rawModel": "[E]claude-opus-5-thinking",
+    "rawGroup": "frequency",
+    "group": "frequency（按次分组具体查看模型广场）"
+   },
+   {
+    "mode": "call",
+    "perCall": 1.752,
+    "creditRates": {
+     "perCall": 0.24
+    },
+    "rawModel": "[K]claude-opus-5-thinking",
+    "rawGroup": "frequency",
+    "group": "frequency（按次分组具体查看模型广场）"
+   },
+   {
+    "mode": "call",
+    "perCall": 2.19,
+    "creditRates": {
+     "perCall": 0.3
+    },
+    "rawModel": "[WK1]claude-opus-5-thinking",
+    "rawGroup": "default",
+    "group": "default（默认分组按次齐全）"
+   },
+   {
+    "mode": "call",
+    "perCall": 2.19,
+    "creditRates": {
+     "perCall": 0.3
+    },
+    "rawModel": "[WK1]claude-opus-5-thinking",
+    "rawGroup": "frequency",
+    "group": "frequency（按次分组具体查看模型广场）"
    }
   ],
-  "gemini-3-1-flash-lite": [
+  "claude-opus-4-5": [
    {
     "mode": "token",
-    "input": 2.7375,
-    "output": 16.425,
+    "input": 9.125,
+    "output": 45.625,
+    "cacheRead": 4.5625,
+    "creditRates": {
+     "input": 1.25,
+     "output": 6.25,
+     "cacheRead": 0.625
+    },
+    "rawModel": "claude-opus-4-5",
+    "rawGroup": "claude-kiro",
+    "group": "claude-kiro（按量kiro渠道官方缓存，注意kiro5/5.5审核严格）"
+   },
+   {
+    "mode": "token",
+    "input": 14.6,
+    "output": 73,
+    "cacheRead": 1.46,
+    "creditRates": {
+     "input": 2,
+     "output": 10,
+     "cacheRead": 0.2
+    },
+    "rawModel": "claude-opus-4-5-20251101",
+    "rawGroup": "claude-俄罗斯cc",
+    "group": "claude-俄罗斯cc（按量老外渠道有少掺集中在opus5以上）"
+   },
+   {
+    "mode": "token",
+    "input": 43.8,
+    "output": 219,
+    "cacheRead": 4.38,
+    "creditRates": {
+     "input": 6,
+     "output": 30,
+     "cacheRead": 0.6
+    },
+    "rawModel": "claude-opus-4-5-20251101",
+    "rawGroup": "claude-ccpro",
+    "group": "claude-ccpro（按量claude满血98%缓存命中率）"
+   },
+   {
+    "mode": "token",
+    "input": 54.75,
+    "output": 273.75,
+    "cacheRead": 5.475,
+    "creditRates": {
+     "input": 7.5,
+     "output": 37.5,
+     "cacheRead": 0.75
+    },
+    "rawModel": "claude-opus-4-5-20251101",
+    "rawGroup": "claude-ccmax2",
+    "group": "claude-ccmax2（按量claude强注入满血98%缓）"
+   },
+   {
+    "mode": "token",
+    "input": 65.7,
+    "output": 328.5,
+    "cacheRead": 6.57,
+    "creditRates": {
+     "input": 9,
+     "output": 45,
+     "cacheRead": 0.9
+    },
+    "rawModel": "claude-opus-4-5-20251101",
+    "rawGroup": "claude-ccmax",
+    "group": "claude-ccmax（按量claude无注入满血98%缓）"
+   },
+   {
+    "mode": "token",
+    "input": 91.25,
+    "output": 456.25,
+    "cacheRead": 9.125,
+    "creditRates": {
+     "input": 12.5,
+     "output": 62.5,
+     "cacheRead": 1.25
+    },
+    "rawModel": "claude-opus-4-5-20251101",
+    "rawGroup": "claude-awsb",
+    "group": "claude-awsb（按量AWS Bedrock直连满血99%缓）"
+   },
+   {
+    "mode": "call",
+    "perCall": 1.752,
+    "creditRates": {
+     "perCall": 0.24
+    },
+    "rawModel": "[B]claude-opus-4-5",
+    "rawGroup": "default",
+    "group": "default（默认分组按次齐全）"
+   },
+   {
+    "mode": "call",
+    "perCall": 1.752,
+    "creditRates": {
+     "perCall": 0.24
+    },
+    "rawModel": "[C]claude-opus-4-5",
+    "rawGroup": "default",
+    "group": "default（默认分组按次齐全）"
+   },
+   {
+    "mode": "call",
+    "perCall": 1.752,
+    "creditRates": {
+     "perCall": 0.24
+    },
+    "rawModel": "[C1]claude-opus-4-5",
+    "rawGroup": "default",
+    "group": "default（默认分组按次齐全）"
+   },
+   {
+    "mode": "call",
+    "perCall": 1.752,
+    "creditRates": {
+     "perCall": 0.24
+    },
+    "rawModel": "[E]claude-opus-4-5",
+    "rawGroup": "default",
+    "group": "default（默认分组按次齐全）"
+   },
+   {
+    "mode": "call",
+    "perCall": 1.752,
+    "creditRates": {
+     "perCall": 0.24
+    },
+    "rawModel": "[K]claude-opus-4-5",
+    "rawGroup": "default",
+    "group": "default（默认分组按次齐全）"
+   },
+   {
+    "mode": "call",
+    "perCall": 1.752,
+    "creditRates": {
+     "perCall": 0.24
+    },
+    "rawModel": "[N]claude-opus-4-5",
+    "rawGroup": "default",
+    "group": "default（默认分组按次齐全）"
+   },
+   {
+    "mode": "call",
+    "perCall": 1.752,
+    "creditRates": {
+     "perCall": 0.24
+    },
+    "rawModel": "[P]claude-opus-4-5",
+    "rawGroup": "default",
+    "group": "default（默认分组按次齐全）"
+   },
+   {
+    "mode": "call",
+    "perCall": 1.752,
+    "creditRates": {
+     "perCall": 0.24
+    },
+    "rawModel": "[B]claude-opus-4-5",
+    "rawGroup": "frequency",
+    "group": "frequency（按次分组具体查看模型广场）"
+   },
+   {
+    "mode": "call",
+    "perCall": 1.752,
+    "creditRates": {
+     "perCall": 0.24
+    },
+    "rawModel": "[C]claude-opus-4-5",
+    "rawGroup": "frequency",
+    "group": "frequency（按次分组具体查看模型广场）"
+   },
+   {
+    "mode": "call",
+    "perCall": 1.752,
+    "creditRates": {
+     "perCall": 0.24
+    },
+    "rawModel": "[C1]claude-opus-4-5",
+    "rawGroup": "frequency",
+    "group": "frequency（按次分组具体查看模型广场）"
+   },
+   {
+    "mode": "call",
+    "perCall": 1.752,
+    "creditRates": {
+     "perCall": 0.24
+    },
+    "rawModel": "[E]claude-opus-4-5",
+    "rawGroup": "frequency",
+    "group": "frequency（按次分组具体查看模型广场）"
+   },
+   {
+    "mode": "call",
+    "perCall": 1.752,
+    "creditRates": {
+     "perCall": 0.24
+    },
+    "rawModel": "[K]claude-opus-4-5",
+    "rawGroup": "frequency",
+    "group": "frequency（按次分组具体查看模型广场）"
+   },
+   {
+    "mode": "call",
+    "perCall": 1.752,
+    "creditRates": {
+     "perCall": 0.24
+    },
+    "rawModel": "[N]claude-opus-4-5",
+    "rawGroup": "frequency",
+    "group": "frequency（按次分组具体查看模型广场）"
+   },
+   {
+    "mode": "call",
+    "perCall": 1.752,
+    "creditRates": {
+     "perCall": 0.24
+    },
+    "rawModel": "[P]claude-opus-4-5",
+    "rawGroup": "frequency",
+    "group": "frequency（按次分组具体查看模型广场）"
+   },
+   {
+    "mode": "call",
+    "perCall": 2.19,
+    "creditRates": {
+     "perCall": 0.3
+    },
+    "rawModel": "[WK1]claude-opus-4-5",
+    "rawGroup": "default",
+    "group": "default（默认分组按次齐全）"
+   },
+   {
+    "mode": "call",
+    "perCall": 2.19,
+    "creditRates": {
+     "perCall": 0.3
+    },
+    "rawModel": "[WK1]claude-opus-4-5",
+    "rawGroup": "frequency",
+    "group": "frequency（按次分组具体查看模型广场）"
+   }
+  ],
+  "gemini-neon": [
+   {
+    "mode": "call",
+    "perCall": 0.219,
+    "creditRates": {
+     "perCall": 0.03
+    },
+    "rawModel": "[B]gemini-neon",
+    "rawGroup": "default",
+    "group": "default（默认分组按次齐全）"
+   },
+   {
+    "mode": "call",
+    "perCall": 0.219,
+    "creditRates": {
+     "perCall": 0.03
+    },
+    "rawModel": "[B]gemini-neon",
+    "rawGroup": "frequency",
+    "group": "frequency（按次分组具体查看模型广场）"
+   }
+  ],
+  "claude-sonnet-5-thinking": [
+   {
+    "mode": "call",
+    "perCall": 0.2555,
+    "creditRates": {
+     "perCall": 0.035
+    },
+    "rawModel": "claude-sonnet-5-thinking",
+    "rawGroup": "claude-kiro",
+    "group": "claude-kiro（按量kiro渠道官方缓存，注意kiro5/5.5审核严格）"
+   },
+   {
+    "mode": "call",
+    "perCall": 1.241,
+    "creditRates": {
+     "perCall": 0.17
+    },
+    "rawModel": "[C]claude-sonnet-5-thinking",
+    "rawGroup": "default",
+    "group": "default（默认分组按次齐全）"
+   },
+   {
+    "mode": "call",
+    "perCall": 1.241,
+    "creditRates": {
+     "perCall": 0.17
+    },
+    "rawModel": "[C1]claude-sonnet-5-thinking",
+    "rawGroup": "default",
+    "group": "default（默认分组按次齐全）"
+   },
+   {
+    "mode": "call",
+    "perCall": 1.241,
+    "creditRates": {
+     "perCall": 0.17
+    },
+    "rawModel": "[E]claude-sonnet-5-thinking",
+    "rawGroup": "default",
+    "group": "default（默认分组按次齐全）"
+   },
+   {
+    "mode": "call",
+    "perCall": 1.241,
+    "creditRates": {
+     "perCall": 0.17
+    },
+    "rawModel": "[C]claude-sonnet-5-thinking",
+    "rawGroup": "frequency",
+    "group": "frequency（按次分组具体查看模型广场）"
+   },
+   {
+    "mode": "call",
+    "perCall": 1.241,
+    "creditRates": {
+     "perCall": 0.17
+    },
+    "rawModel": "[C1]claude-sonnet-5-thinking",
+    "rawGroup": "frequency",
+    "group": "frequency（按次分组具体查看模型广场）"
+   },
+   {
+    "mode": "call",
+    "perCall": 1.241,
+    "creditRates": {
+     "perCall": 0.17
+    },
+    "rawModel": "[E]claude-sonnet-5-thinking",
+    "rawGroup": "frequency",
+    "group": "frequency（按次分组具体查看模型广场）"
+   }
+  ],
+  "gemini-4-argon": [
+   {
+    "mode": "token",
+    "input": 21.9,
+    "output": 109.5,
+    "cacheRead": 2.19,
+    "creditRates": {
+     "input": 3,
+     "output": 15,
+     "cacheRead": 0.3
+    },
+    "rawModel": "gemini-4-argon",
+    "rawGroup": "gemini-vex",
     "group": "gemini-vex（按量Google Vertex直连满血Gemini）"
+   },
+   {
+    "mode": "token",
+    "input": 29.2,
+    "output": 146,
+    "cacheRead": 2.92,
+    "creditRates": {
+     "input": 4,
+     "output": 20,
+     "cacheRead": 0.4
+    },
+    "rawModel": "gemini-4-argon",
+    "rawGroup": "gemini-official",
+    "group": "gemini-official（按量gemini官方模型满血高缓）"
+   },
+   {
+    "mode": "call",
+    "perCall": 0.146,
+    "creditRates": {
+     "perCall": 0.02
+    },
+    "rawModel": "[抗截断A]gemini-4-argon",
+    "rawGroup": "default",
+    "group": "default（默认分组按次齐全）"
+   },
+   {
+    "mode": "call",
+    "perCall": 0.146,
+    "creditRates": {
+     "perCall": 0.02
+    },
+    "rawModel": "[抗截断A]gemini-4-argon",
+    "rawGroup": "frequency",
+    "group": "frequency（按次分组具体查看模型广场）"
+   },
+   {
+    "mode": "call",
+    "perCall": 0.584,
+    "creditRates": {
+     "perCall": 0.08
+    },
+    "rawModel": "[C]gemini-4-argon",
+    "rawGroup": "default",
+    "group": "default（默认分组按次齐全）"
+   },
+   {
+    "mode": "call",
+    "perCall": 0.584,
+    "creditRates": {
+     "perCall": 0.08
+    },
+    "rawModel": "[C]gemini-4-argon",
+    "rawGroup": "frequency",
+    "group": "frequency（按次分组具体查看模型广场）"
+   },
+   {
+    "mode": "call",
+    "perCall": 0.73,
+    "creditRates": {
+     "perCall": 0.1
+    },
+    "rawModel": "[抗截断D]gemini-4-argon",
+    "rawGroup": "default",
+    "group": "default（默认分组按次齐全）"
+   },
+   {
+    "mode": "call",
+    "perCall": 0.73,
+    "creditRates": {
+     "perCall": 0.1
+    },
+    "rawModel": "[D]gemini-4-argon",
+    "rawGroup": "default",
+    "group": "default（默认分组按次齐全）"
+   },
+   {
+    "mode": "call",
+    "perCall": 0.73,
+    "creditRates": {
+     "perCall": 0.1
+    },
+    "rawModel": "[抗截断D]gemini-4-argon",
+    "rawGroup": "frequency",
+    "group": "frequency（按次分组具体查看模型广场）"
+   },
+   {
+    "mode": "call",
+    "perCall": 0.73,
+    "creditRates": {
+     "perCall": 0.1
+    },
+    "rawModel": "[D]gemini-4-argon",
+    "rawGroup": "frequency",
+    "group": "frequency（按次分组具体查看模型广场）"
+   }
+  ],
+  "claude-opus-5": [
+   {
+    "mode": "token",
+    "input": 9.125,
+    "output": 45.625,
+    "cacheRead": 0.9125,
+    "creditRates": {
+     "input": 1.25,
+     "output": 6.25,
+     "cacheRead": 0.125
+    },
+    "rawModel": "claude-opus-5",
+    "rawGroup": "claude-kiro",
+    "group": "claude-kiro（按量kiro渠道官方缓存，注意kiro5/5.5审核严格）"
+   },
+   {
+    "mode": "token",
+    "input": 14.6,
+    "output": 73,
+    "cacheRead": 1.46,
+    "creditRates": {
+     "input": 2,
+     "output": 10,
+     "cacheRead": 0.2
+    },
+    "rawModel": "claude-opus-5",
+    "rawGroup": "claude-俄罗斯cc",
+    "group": "claude-俄罗斯cc（按量老外渠道有少掺集中在opus5以上）"
+   },
+   {
+    "mode": "token",
+    "input": 29.2,
+    "output": 146,
+    "cacheRead": 2.92,
+    "creditRates": {
+     "input": 4,
+     "output": 20,
+     "cacheRead": 0.4
+    },
+    "rawModel": "claude-opus-5",
+    "rawGroup": "claude-ccweb",
+    "group": "claude-ccweb（按量claude满血网页版，带缓存）"
+   },
+   {
+    "mode": "token",
+    "input": 43.8,
+    "output": 219,
+    "cacheRead": 4.38,
+    "creditRates": {
+     "input": 6,
+     "output": 30,
+     "cacheRead": 0.6
+    },
+    "rawModel": "claude-opus-5",
+    "rawGroup": "claude-ccpro",
+    "group": "claude-ccpro（按量claude满血98%缓存命中率）"
+   },
+   {
+    "mode": "token",
+    "input": 54.75,
+    "output": 273.75,
+    "cacheRead": 5.475,
+    "creditRates": {
+     "input": 7.5,
+     "output": 37.5,
+     "cacheRead": 0.75
+    },
+    "rawModel": "claude-opus-5",
+    "rawGroup": "claude-ccmax2",
+    "group": "claude-ccmax2（按量claude强注入满血98%缓）"
+   },
+   {
+    "mode": "token",
+    "input": 65.7,
+    "output": 328.5,
+    "cacheRead": 6.57,
+    "creditRates": {
+     "input": 9,
+     "output": 45,
+     "cacheRead": 0.9
+    },
+    "rawModel": "claude-opus-5",
+    "rawGroup": "claude-ccmax",
+    "group": "claude-ccmax（按量claude无注入满血98%缓）"
+   },
+   {
+    "mode": "token",
+    "input": 91.25,
+    "output": 456.25,
+    "cacheRead": 9.125,
+    "creditRates": {
+     "input": 12.5,
+     "output": 62.5,
+     "cacheRead": 1.25
+    },
+    "rawModel": "claude-opus-5",
+    "rawGroup": "claude-awsb",
+    "group": "claude-awsb（按量AWS Bedrock直连满血99%缓）"
+   },
+   {
+    "mode": "call",
+    "perCall": 1.752,
+    "creditRates": {
+     "perCall": 0.24
+    },
+    "rawModel": "[B]claude-opus-5",
+    "rawGroup": "default",
+    "group": "default（默认分组按次齐全）"
+   },
+   {
+    "mode": "call",
+    "perCall": 1.752,
+    "creditRates": {
+     "perCall": 0.24
+    },
+    "rawModel": "[C]claude-opus-5",
+    "rawGroup": "default",
+    "group": "default（默认分组按次齐全）"
+   },
+   {
+    "mode": "call",
+    "perCall": 1.752,
+    "creditRates": {
+     "perCall": 0.24
+    },
+    "rawModel": "[C1]claude-opus-5",
+    "rawGroup": "default",
+    "group": "default（默认分组按次齐全）"
+   },
+   {
+    "mode": "call",
+    "perCall": 1.752,
+    "creditRates": {
+     "perCall": 0.24
+    },
+    "rawModel": "[E]claude-opus-5",
+    "rawGroup": "default",
+    "group": "default（默认分组按次齐全）"
+   },
+   {
+    "mode": "call",
+    "perCall": 1.752,
+    "creditRates": {
+     "perCall": 0.24
+    },
+    "rawModel": "[K]claude-opus-5",
+    "rawGroup": "default",
+    "group": "default（默认分组按次齐全）"
+   },
+   {
+    "mode": "call",
+    "perCall": 1.752,
+    "creditRates": {
+     "perCall": 0.24
+    },
+    "rawModel": "[N]claude-opus-5",
+    "rawGroup": "default",
+    "group": "default（默认分组按次齐全）"
+   },
+   {
+    "mode": "call",
+    "perCall": 1.752,
+    "creditRates": {
+     "perCall": 0.24
+    },
+    "rawModel": "[P]claude-opus-5",
+    "rawGroup": "default",
+    "group": "default（默认分组按次齐全）"
+   },
+   {
+    "mode": "call",
+    "perCall": 1.752,
+    "creditRates": {
+     "perCall": 0.24
+    },
+    "rawModel": "[B]claude-opus-5",
+    "rawGroup": "frequency",
+    "group": "frequency（按次分组具体查看模型广场）"
+   },
+   {
+    "mode": "call",
+    "perCall": 1.752,
+    "creditRates": {
+     "perCall": 0.24
+    },
+    "rawModel": "[C]claude-opus-5",
+    "rawGroup": "frequency",
+    "group": "frequency（按次分组具体查看模型广场）"
+   },
+   {
+    "mode": "call",
+    "perCall": 1.752,
+    "creditRates": {
+     "perCall": 0.24
+    },
+    "rawModel": "[C1]claude-opus-5",
+    "rawGroup": "frequency",
+    "group": "frequency（按次分组具体查看模型广场）"
+   },
+   {
+    "mode": "call",
+    "perCall": 1.752,
+    "creditRates": {
+     "perCall": 0.24
+    },
+    "rawModel": "[E]claude-opus-5",
+    "rawGroup": "frequency",
+    "group": "frequency（按次分组具体查看模型广场）"
+   },
+   {
+    "mode": "call",
+    "perCall": 1.752,
+    "creditRates": {
+     "perCall": 0.24
+    },
+    "rawModel": "[K]claude-opus-5",
+    "rawGroup": "frequency",
+    "group": "frequency（按次分组具体查看模型广场）"
+   },
+   {
+    "mode": "call",
+    "perCall": 1.752,
+    "creditRates": {
+     "perCall": 0.24
+    },
+    "rawModel": "[N]claude-opus-5",
+    "rawGroup": "frequency",
+    "group": "frequency（按次分组具体查看模型广场）"
+   },
+   {
+    "mode": "call",
+    "perCall": 1.752,
+    "creditRates": {
+     "perCall": 0.24
+    },
+    "rawModel": "[P]claude-opus-5",
+    "rawGroup": "frequency",
+    "group": "frequency（按次分组具体查看模型广场）"
+   },
+   {
+    "mode": "call",
+    "perCall": 2.19,
+    "creditRates": {
+     "perCall": 0.3
+    },
+    "rawModel": "[WK1]claude-opus-5",
+    "rawGroup": "default",
+    "group": "default（默认分组按次齐全）"
+   },
+   {
+    "mode": "call",
+    "perCall": 2.19,
+    "creditRates": {
+     "perCall": 0.3
+    },
+    "rawModel": "[WK1]claude-opus-5",
+    "rawGroup": "frequency",
+    "group": "frequency（按次分组具体查看模型广场）"
+   }
+  ],
+  "claude-sonnet-4-6": [
+   {
+    "mode": "token",
+    "input": 5.475,
+    "output": 27.375,
+    "cacheRead": 0.5475,
+    "creditRates": {
+     "input": 0.75,
+     "output": 3.75,
+     "cacheRead": 0.075
+    },
+    "rawModel": "claude-sonnet-4-6",
+    "rawGroup": "claude-kiro",
+    "group": "claude-kiro（按量kiro渠道官方缓存，注意kiro5/5.5审核严格）"
+   },
+   {
+    "mode": "token",
+    "input": 8.76,
+    "output": 43.8,
+    "cacheRead": 0.876,
+    "creditRates": {
+     "input": 1.2,
+     "output": 6,
+     "cacheRead": 0.12
+    },
+    "rawModel": "claude-sonnet-4-6",
+    "rawGroup": "claude-俄罗斯cc",
+    "group": "claude-俄罗斯cc（按量老外渠道有少掺集中在opus5以上）"
+   },
+   {
+    "mode": "token",
+    "input": 26.28,
+    "output": 131.4,
+    "cacheRead": 2.628,
+    "creditRates": {
+     "input": 3.6,
+     "output": 18,
+     "cacheRead": 0.36
+    },
+    "rawModel": "claude-sonnet-4-6",
+    "rawGroup": "claude-ccpro",
+    "group": "claude-ccpro（按量claude满血98%缓存命中率）"
+   },
+   {
+    "mode": "token",
+    "input": 32.85,
+    "output": 164.25,
+    "cacheRead": 3.285,
+    "creditRates": {
+     "input": 4.5,
+     "output": 22.5,
+     "cacheRead": 0.45
+    },
+    "rawModel": "claude-sonnet-4-6",
+    "rawGroup": "claude-ccmax2",
+    "group": "claude-ccmax2（按量claude强注入满血98%缓）"
+   },
+   {
+    "mode": "token",
+    "input": 39.42,
+    "output": 197.1,
+    "cacheRead": 3.942,
+    "creditRates": {
+     "input": 5.4,
+     "output": 27,
+     "cacheRead": 0.54
+    },
+    "rawModel": "claude-sonnet-4-6",
+    "rawGroup": "claude-ccmax",
+    "group": "claude-ccmax（按量claude无注入满血98%缓）"
+   },
+   {
+    "mode": "token",
+    "input": 54.75,
+    "output": 273.75,
+    "cacheRead": 5.475,
+    "creditRates": {
+     "input": 7.5,
+     "output": 37.5,
+     "cacheRead": 0.75
+    },
+    "rawModel": "claude-sonnet-4-6",
+    "rawGroup": "claude-awsb",
+    "group": "claude-awsb（按量AWS Bedrock直连满血99%缓）"
+   },
+   {
+    "mode": "call",
+    "perCall": 1.241,
+    "creditRates": {
+     "perCall": 0.17
+    },
+    "rawModel": "[B]claude-sonnet-4-6",
+    "rawGroup": "default",
+    "group": "default（默认分组按次齐全）"
+   },
+   {
+    "mode": "call",
+    "perCall": 1.241,
+    "creditRates": {
+     "perCall": 0.17
+    },
+    "rawModel": "[C]claude-sonnet-4-6",
+    "rawGroup": "default",
+    "group": "default（默认分组按次齐全）"
+   },
+   {
+    "mode": "call",
+    "perCall": 1.241,
+    "creditRates": {
+     "perCall": 0.17
+    },
+    "rawModel": "[C1]claude-sonnet-4-6",
+    "rawGroup": "default",
+    "group": "default（默认分组按次齐全）"
+   },
+   {
+    "mode": "call",
+    "perCall": 1.241,
+    "creditRates": {
+     "perCall": 0.17
+    },
+    "rawModel": "[E]claude-sonnet-4-6",
+    "rawGroup": "default",
+    "group": "default（默认分组按次齐全）"
+   },
+   {
+    "mode": "call",
+    "perCall": 1.241,
+    "creditRates": {
+     "perCall": 0.17
+    },
+    "rawModel": "[N]claude-sonnet-4-6",
+    "rawGroup": "default",
+    "group": "default（默认分组按次齐全）"
+   },
+   {
+    "mode": "call",
+    "perCall": 1.241,
+    "creditRates": {
+     "perCall": 0.17
+    },
+    "rawModel": "[P]claude-sonnet-4-6",
+    "rawGroup": "default",
+    "group": "default（默认分组按次齐全）"
+   },
+   {
+    "mode": "call",
+    "perCall": 1.241,
+    "creditRates": {
+     "perCall": 0.17
+    },
+    "rawModel": "[B]claude-sonnet-4-6",
+    "rawGroup": "frequency",
+    "group": "frequency（按次分组具体查看模型广场）"
+   },
+   {
+    "mode": "call",
+    "perCall": 1.241,
+    "creditRates": {
+     "perCall": 0.17
+    },
+    "rawModel": "[C]claude-sonnet-4-6",
+    "rawGroup": "frequency",
+    "group": "frequency（按次分组具体查看模型广场）"
+   },
+   {
+    "mode": "call",
+    "perCall": 1.241,
+    "creditRates": {
+     "perCall": 0.17
+    },
+    "rawModel": "[C1]claude-sonnet-4-6",
+    "rawGroup": "frequency",
+    "group": "frequency（按次分组具体查看模型广场）"
+   },
+   {
+    "mode": "call",
+    "perCall": 1.241,
+    "creditRates": {
+     "perCall": 0.17
+    },
+    "rawModel": "[E]claude-sonnet-4-6",
+    "rawGroup": "frequency",
+    "group": "frequency（按次分组具体查看模型广场）"
+   },
+   {
+    "mode": "call",
+    "perCall": 1.241,
+    "creditRates": {
+     "perCall": 0.17
+    },
+    "rawModel": "[N]claude-sonnet-4-6",
+    "rawGroup": "frequency",
+    "group": "frequency（按次分组具体查看模型广场）"
+   },
+   {
+    "mode": "call",
+    "perCall": 1.241,
+    "creditRates": {
+     "perCall": 0.17
+    },
+    "rawModel": "[P]claude-sonnet-4-6",
+    "rawGroup": "frequency",
+    "group": "frequency（按次分组具体查看模型广场）"
+   }
+  ],
+  "claude-opus-4-7-thinking": [
+   {
+    "mode": "token",
+    "input": 9.125,
+    "output": 45.625,
+    "cacheRead": 0.9125,
+    "creditRates": {
+     "input": 1.25,
+     "output": 6.25,
+     "cacheRead": 0.125
+    },
+    "rawModel": "claude-opus-4-7-thinking",
+    "rawGroup": "claude-kiro",
+    "group": "claude-kiro（按量kiro渠道官方缓存，注意kiro5/5.5审核严格）"
+   },
+   {
+    "mode": "call",
+    "perCall": 1.752,
+    "creditRates": {
+     "perCall": 0.24
+    },
+    "rawModel": "[C]claude-opus-4-7-thinking",
+    "rawGroup": "default",
+    "group": "default（默认分组按次齐全）"
+   },
+   {
+    "mode": "call",
+    "perCall": 1.752,
+    "creditRates": {
+     "perCall": 0.24
+    },
+    "rawModel": "[C1]claude-opus-4-7-thinking",
+    "rawGroup": "default",
+    "group": "default（默认分组按次齐全）"
+   },
+   {
+    "mode": "call",
+    "perCall": 1.752,
+    "creditRates": {
+     "perCall": 0.24
+    },
+    "rawModel": "[E]claude-opus-4-7-thinking",
+    "rawGroup": "default",
+    "group": "default（默认分组按次齐全）"
+   },
+   {
+    "mode": "call",
+    "perCall": 1.752,
+    "creditRates": {
+     "perCall": 0.24
+    },
+    "rawModel": "[K]claude-opus-4-7-thinking",
+    "rawGroup": "default",
+    "group": "default（默认分组按次齐全）"
+   },
+   {
+    "mode": "call",
+    "perCall": 1.752,
+    "creditRates": {
+     "perCall": 0.24
+    },
+    "rawModel": "[C]claude-opus-4-7-thinking",
+    "rawGroup": "frequency",
+    "group": "frequency（按次分组具体查看模型广场）"
+   },
+   {
+    "mode": "call",
+    "perCall": 1.752,
+    "creditRates": {
+     "perCall": 0.24
+    },
+    "rawModel": "[C1]claude-opus-4-7-thinking",
+    "rawGroup": "frequency",
+    "group": "frequency（按次分组具体查看模型广场）"
+   },
+   {
+    "mode": "call",
+    "perCall": 1.752,
+    "creditRates": {
+     "perCall": 0.24
+    },
+    "rawModel": "[E]claude-opus-4-7-thinking",
+    "rawGroup": "frequency",
+    "group": "frequency（按次分组具体查看模型广场）"
+   },
+   {
+    "mode": "call",
+    "perCall": 1.752,
+    "creditRates": {
+     "perCall": 0.24
+    },
+    "rawModel": "[K]claude-opus-4-7-thinking",
+    "rawGroup": "frequency",
+    "group": "frequency（按次分组具体查看模型广场）"
+   },
+   {
+    "mode": "call",
+    "perCall": 2.19,
+    "creditRates": {
+     "perCall": 0.3
+    },
+    "rawModel": "[WK1]claude-opus-4-7-thinking",
+    "rawGroup": "default",
+    "group": "default（默认分组按次齐全）"
+   },
+   {
+    "mode": "call",
+    "perCall": 2.19,
+    "creditRates": {
+     "perCall": 0.3
+    },
+    "rawModel": "[WK1]claude-opus-4-7-thinking",
+    "rawGroup": "frequency",
+    "group": "frequency（按次分组具体查看模型广场）"
+   }
+  ],
+  "gemini-4-neon": [
+   {
+    "mode": "call",
+    "perCall": 0.146,
+    "creditRates": {
+     "perCall": 0.02
+    },
+    "rawModel": "[抗截断A]gemini-4-neon",
+    "rawGroup": "default",
+    "group": "default（默认分组按次齐全）"
+   },
+   {
+    "mode": "call",
+    "perCall": 0.146,
+    "creditRates": {
+     "perCall": 0.02
+    },
+    "rawModel": "[抗截断A]gemini-4-neon",
+    "rawGroup": "frequency",
+    "group": "frequency（按次分组具体查看模型广场）"
+   },
+   {
+    "mode": "call",
+    "perCall": 0.73,
+    "creditRates": {
+     "perCall": 0.1
+    },
+    "rawModel": "[抗截断D]gemini-4-neon",
+    "rawGroup": "default",
+    "group": "default（默认分组按次齐全）"
+   },
+   {
+    "mode": "call",
+    "perCall": 0.73,
+    "creditRates": {
+     "perCall": 0.1
+    },
+    "rawModel": "[C]gemini-4-neon",
+    "rawGroup": "default",
+    "group": "default（默认分组按次齐全）"
+   },
+   {
+    "mode": "call",
+    "perCall": 0.73,
+    "creditRates": {
+     "perCall": 0.1
+    },
+    "rawModel": "[D]gemini-4-neon",
+    "rawGroup": "default",
+    "group": "default（默认分组按次齐全）"
+   },
+   {
+    "mode": "call",
+    "perCall": 0.73,
+    "creditRates": {
+     "perCall": 0.1
+    },
+    "rawModel": "[抗截断D]gemini-4-neon",
+    "rawGroup": "frequency",
+    "group": "frequency（按次分组具体查看模型广场）"
+   },
+   {
+    "mode": "call",
+    "perCall": 0.73,
+    "creditRates": {
+     "perCall": 0.1
+    },
+    "rawModel": "[C]gemini-4-neon",
+    "rawGroup": "frequency",
+    "group": "frequency（按次分组具体查看模型广场）"
+   },
+   {
+    "mode": "call",
+    "perCall": 0.73,
+    "creditRates": {
+     "perCall": 0.1
+    },
+    "rawModel": "[D]gemini-4-neon",
+    "rawGroup": "frequency",
+    "group": "frequency（按次分组具体查看模型广场）"
    }
   ],
   "gemini-3-5-flash-lite": [
@@ -832,61 +2425,1569 @@
     "mode": "token",
     "input": 3.285,
     "output": 27.375,
+    "cacheRead": 0.3285,
+    "creditRates": {
+     "input": 0.45,
+     "output": 3.75,
+     "cacheRead": 0.045
+    },
+    "rawModel": "gemini-3.5-flash-lite",
+    "rawGroup": "gemini-vex",
     "group": "gemini-vex（按量Google Vertex直连满血Gemini）"
-   }
-  ],
-  "gemini-carbon": [
-   {
-    "mode": "call",
-    "perCall": 0.219,
-    "group": "default（默认分组按次齐全）"
-   }
-  ],
-  "claude-fable-5-2": [
-   {
-    "mode": "token",
-    "input": 46.72,
-    "output": 233.6,
-    "group": "claude-ccweb（按量claude满血网页版，带缓存）"
-   }
-  ],
-  "claude-haiku-5-5": [
-   {
-    "mode": "token",
-    "input": 219,
-    "output": 219,
-    "group": "claude-kiro（按量kiro渠道官方缓存，注意kiro5/5.5审核严格）"
    }
   ],
   "claude-sonnet-5-5": [
    {
     "mode": "token",
+    "input": 5.475,
+    "output": 27.375,
+    "cacheRead": 0.5475,
+    "creditRates": {
+     "input": 0.75,
+     "output": 3.75,
+     "cacheRead": 0.075
+    },
+    "rawModel": "claude-sonnet-5-5",
+    "rawGroup": "claude-kiro",
+    "group": "claude-kiro（按量kiro渠道官方缓存，注意kiro5/5.5审核严格）"
+   },
+   {
+    "mode": "token",
     "input": 8.76,
     "output": 43.8,
+    "cacheRead": 0.876,
+    "creditRates": {
+     "input": 1.2,
+     "output": 6,
+     "cacheRead": 0.12
+    },
+    "rawModel": "claude-sonnet-5-5",
+    "rawGroup": "claude-俄罗斯cc",
     "group": "claude-俄罗斯cc（按量老外渠道有少掺集中在opus5以上）"
+   },
+   {
+    "mode": "token",
+    "input": 17.52,
+    "output": 87.6,
+    "cacheRead": 1.752,
+    "creditRates": {
+     "input": 2.4,
+     "output": 12,
+     "cacheRead": 0.24
+    },
+    "rawModel": "claude-sonnet-5-5",
+    "rawGroup": "claude-ccweb",
+    "group": "claude-ccweb（按量claude满血网页版，带缓存）"
+   },
+   {
+    "mode": "token",
+    "input": 26.28,
+    "output": 131.4,
+    "cacheRead": 2.628,
+    "creditRates": {
+     "input": 3.6,
+     "output": 18,
+     "cacheRead": 0.36
+    },
+    "rawModel": "claude-sonnet-5-5",
+    "rawGroup": "claude-ccpro",
+    "group": "claude-ccpro（按量claude满血98%缓存命中率）"
+   },
+   {
+    "mode": "token",
+    "input": 32.85,
+    "output": 164.25,
+    "cacheRead": 3.285,
+    "creditRates": {
+     "input": 4.5,
+     "output": 22.5,
+     "cacheRead": 0.45
+    },
+    "rawModel": "claude-sonnet-5-5",
+    "rawGroup": "claude-ccmax2",
+    "group": "claude-ccmax2（按量claude强注入满血98%缓）"
+   },
+   {
+    "mode": "token",
+    "input": 39.42,
+    "output": 197.1,
+    "cacheRead": 3.942,
+    "creditRates": {
+     "input": 5.4,
+     "output": 27,
+     "cacheRead": 0.54
+    },
+    "rawModel": "claude-sonnet-5-5",
+    "rawGroup": "claude-ccmax",
+    "group": "claude-ccmax（按量claude无注入满血98%缓）"
    }
   ],
-  "claude-hybrid3": [
+  "claude-opus-4-6": [
+   {
+    "mode": "token",
+    "input": 9.125,
+    "output": 45.625,
+    "cacheRead": 0.9125,
+    "creditRates": {
+     "input": 1.25,
+     "output": 6.25,
+     "cacheRead": 0.125
+    },
+    "rawModel": "claude-opus-4-6",
+    "rawGroup": "claude-kiro",
+    "group": "claude-kiro（按量kiro渠道官方缓存，注意kiro5/5.5审核严格）"
+   },
+   {
+    "mode": "token",
+    "input": 14.6,
+    "output": 73,
+    "cacheRead": 1.46,
+    "creditRates": {
+     "input": 2,
+     "output": 10,
+     "cacheRead": 0.2
+    },
+    "rawModel": "claude-opus-4-6",
+    "rawGroup": "claude-俄罗斯cc",
+    "group": "claude-俄罗斯cc（按量老外渠道有少掺集中在opus5以上）"
+   },
+   {
+    "mode": "token",
+    "input": 43.8,
+    "output": 219,
+    "cacheRead": 4.38,
+    "creditRates": {
+     "input": 6,
+     "output": 30,
+     "cacheRead": 0.6
+    },
+    "rawModel": "claude-opus-4-6",
+    "rawGroup": "claude-ccpro",
+    "group": "claude-ccpro（按量claude满血98%缓存命中率）"
+   },
+   {
+    "mode": "token",
+    "input": 54.75,
+    "output": 273.75,
+    "cacheRead": 5.475,
+    "creditRates": {
+     "input": 7.5,
+     "output": 37.5,
+     "cacheRead": 0.75
+    },
+    "rawModel": "claude-opus-4-6",
+    "rawGroup": "claude-ccmax2",
+    "group": "claude-ccmax2（按量claude强注入满血98%缓）"
+   },
+   {
+    "mode": "token",
+    "input": 65.7,
+    "output": 328.5,
+    "cacheRead": 6.57,
+    "creditRates": {
+     "input": 9,
+     "output": 45,
+     "cacheRead": 0.9
+    },
+    "rawModel": "claude-opus-4-6",
+    "rawGroup": "claude-ccmax",
+    "group": "claude-ccmax（按量claude无注入满血98%缓）"
+   },
+   {
+    "mode": "token",
+    "input": 91.25,
+    "output": 456.25,
+    "cacheRead": 9.125,
+    "creditRates": {
+     "input": 12.5,
+     "output": 62.5,
+     "cacheRead": 1.25
+    },
+    "rawModel": "claude-opus-4-6",
+    "rawGroup": "claude-awsb",
+    "group": "claude-awsb（按量AWS Bedrock直连满血99%缓）"
+   },
+   {
+    "mode": "call",
+    "perCall": 1.752,
+    "creditRates": {
+     "perCall": 0.24
+    },
+    "rawModel": "[B]claude-opus-4-6",
+    "rawGroup": "default",
+    "group": "default（默认分组按次齐全）"
+   },
+   {
+    "mode": "call",
+    "perCall": 1.752,
+    "creditRates": {
+     "perCall": 0.24
+    },
+    "rawModel": "[C]claude-opus-4-6",
+    "rawGroup": "default",
+    "group": "default（默认分组按次齐全）"
+   },
+   {
+    "mode": "call",
+    "perCall": 1.752,
+    "creditRates": {
+     "perCall": 0.24
+    },
+    "rawModel": "[C1]claude-opus-4-6",
+    "rawGroup": "default",
+    "group": "default（默认分组按次齐全）"
+   },
+   {
+    "mode": "call",
+    "perCall": 1.752,
+    "creditRates": {
+     "perCall": 0.24
+    },
+    "rawModel": "[E]claude-opus-4-6",
+    "rawGroup": "default",
+    "group": "default（默认分组按次齐全）"
+   },
+   {
+    "mode": "call",
+    "perCall": 1.752,
+    "creditRates": {
+     "perCall": 0.24
+    },
+    "rawModel": "[K]claude-opus-4-6",
+    "rawGroup": "default",
+    "group": "default（默认分组按次齐全）"
+   },
+   {
+    "mode": "call",
+    "perCall": 1.752,
+    "creditRates": {
+     "perCall": 0.24
+    },
+    "rawModel": "[N]claude-opus-4-6",
+    "rawGroup": "default",
+    "group": "default（默认分组按次齐全）"
+   },
+   {
+    "mode": "call",
+    "perCall": 1.752,
+    "creditRates": {
+     "perCall": 0.24
+    },
+    "rawModel": "[P]claude-opus-4-6",
+    "rawGroup": "default",
+    "group": "default（默认分组按次齐全）"
+   },
+   {
+    "mode": "call",
+    "perCall": 1.752,
+    "creditRates": {
+     "perCall": 0.24
+    },
+    "rawModel": "[B]claude-opus-4-6",
+    "rawGroup": "frequency",
+    "group": "frequency（按次分组具体查看模型广场）"
+   },
+   {
+    "mode": "call",
+    "perCall": 1.752,
+    "creditRates": {
+     "perCall": 0.24
+    },
+    "rawModel": "[C]claude-opus-4-6",
+    "rawGroup": "frequency",
+    "group": "frequency（按次分组具体查看模型广场）"
+   },
+   {
+    "mode": "call",
+    "perCall": 1.752,
+    "creditRates": {
+     "perCall": 0.24
+    },
+    "rawModel": "[C1]claude-opus-4-6",
+    "rawGroup": "frequency",
+    "group": "frequency（按次分组具体查看模型广场）"
+   },
+   {
+    "mode": "call",
+    "perCall": 1.752,
+    "creditRates": {
+     "perCall": 0.24
+    },
+    "rawModel": "[E]claude-opus-4-6",
+    "rawGroup": "frequency",
+    "group": "frequency（按次分组具体查看模型广场）"
+   },
+   {
+    "mode": "call",
+    "perCall": 1.752,
+    "creditRates": {
+     "perCall": 0.24
+    },
+    "rawModel": "[K]claude-opus-4-6",
+    "rawGroup": "frequency",
+    "group": "frequency（按次分组具体查看模型广场）"
+   },
+   {
+    "mode": "call",
+    "perCall": 1.752,
+    "creditRates": {
+     "perCall": 0.24
+    },
+    "rawModel": "[N]claude-opus-4-6",
+    "rawGroup": "frequency",
+    "group": "frequency（按次分组具体查看模型广场）"
+   },
+   {
+    "mode": "call",
+    "perCall": 1.752,
+    "creditRates": {
+     "perCall": 0.24
+    },
+    "rawModel": "[P]claude-opus-4-6",
+    "rawGroup": "frequency",
+    "group": "frequency（按次分组具体查看模型广场）"
+   },
+   {
+    "mode": "call",
+    "perCall": 2.19,
+    "creditRates": {
+     "perCall": 0.3
+    },
+    "rawModel": "[WK1]claude-opus-4-6",
+    "rawGroup": "default",
+    "group": "default（默认分组按次齐全）"
+   },
+   {
+    "mode": "call",
+    "perCall": 2.19,
+    "creditRates": {
+     "perCall": 0.3
+    },
+    "rawModel": "[WK1]claude-opus-4-6",
+    "rawGroup": "frequency",
+    "group": "frequency（按次分组具体查看模型广场）"
+   }
+  ],
+  "gemini-3-6-flash": [
+   {
+    "mode": "token",
+    "input": 8.2125,
+    "output": 41.0625,
+    "cacheRead": 0.82125,
+    "creditRates": {
+     "input": 1.125,
+     "output": 5.625,
+     "cacheRead": 0.1125
+    },
+    "rawModel": "gemini-3.6-flash",
+    "rawGroup": "gemini-vex",
+    "group": "gemini-vex（按量Google Vertex直连满血Gemini）"
+   },
    {
     "mode": "call",
     "perCall": 0.219,
+    "creditRates": {
+     "perCall": 0.03
+    },
+    "rawModel": "[C]gemini-3.6-flash",
+    "rawGroup": "default",
     "group": "default（默认分组按次齐全）"
+   },
+   {
+    "mode": "call",
+    "perCall": 0.219,
+    "creditRates": {
+     "perCall": 0.03
+    },
+    "rawModel": "[C]gemini-3.6-flash",
+    "rawGroup": "frequency",
+    "group": "frequency（按次分组具体查看模型广场）"
    }
   ],
-  "claude-haiku-4-5-thinking": [
+  "claude-opus-4-5-thinking": [
    {
     "mode": "token",
-    "input": 219,
-    "output": 1095,
+    "input": 136.875,
+    "output": 684.375,
+    "cacheRead": null,
+    "creditRates": {
+     "input": 18.75,
+     "output": 93.75,
+     "cacheRead": null
+    },
+    "rawModel": "claude-opus-4-5-thinking",
+    "rawGroup": "claude-kiro",
     "group": "claude-kiro（按量kiro渠道官方缓存，注意kiro5/5.5审核严格）"
+   },
+   {
+    "mode": "call",
+    "perCall": 1.752,
+    "creditRates": {
+     "perCall": 0.24
+    },
+    "rawModel": "[C]claude-opus-4-5-thinking",
+    "rawGroup": "default",
+    "group": "default（默认分组按次齐全）"
+   },
+   {
+    "mode": "call",
+    "perCall": 1.752,
+    "creditRates": {
+     "perCall": 0.24
+    },
+    "rawModel": "[C1]claude-opus-4-5-thinking",
+    "rawGroup": "default",
+    "group": "default（默认分组按次齐全）"
+   },
+   {
+    "mode": "call",
+    "perCall": 1.752,
+    "creditRates": {
+     "perCall": 0.24
+    },
+    "rawModel": "[E]claude-opus-4-5-thinking",
+    "rawGroup": "default",
+    "group": "default（默认分组按次齐全）"
+   },
+   {
+    "mode": "call",
+    "perCall": 1.752,
+    "creditRates": {
+     "perCall": 0.24
+    },
+    "rawModel": "[K]claude-opus-4-5-thinking",
+    "rawGroup": "default",
+    "group": "default（默认分组按次齐全）"
+   },
+   {
+    "mode": "call",
+    "perCall": 1.752,
+    "creditRates": {
+     "perCall": 0.24
+    },
+    "rawModel": "[C]claude-opus-4-5-thinking",
+    "rawGroup": "frequency",
+    "group": "frequency（按次分组具体查看模型广场）"
+   },
+   {
+    "mode": "call",
+    "perCall": 1.752,
+    "creditRates": {
+     "perCall": 0.24
+    },
+    "rawModel": "[C1]claude-opus-4-5-thinking",
+    "rawGroup": "frequency",
+    "group": "frequency（按次分组具体查看模型广场）"
+   },
+   {
+    "mode": "call",
+    "perCall": 1.752,
+    "creditRates": {
+     "perCall": 0.24
+    },
+    "rawModel": "[E]claude-opus-4-5-thinking",
+    "rawGroup": "frequency",
+    "group": "frequency（按次分组具体查看模型广场）"
+   },
+   {
+    "mode": "call",
+    "perCall": 1.752,
+    "creditRates": {
+     "perCall": 0.24
+    },
+    "rawModel": "[K]claude-opus-4-5-thinking",
+    "rawGroup": "frequency",
+    "group": "frequency（按次分组具体查看模型广场）"
+   },
+   {
+    "mode": "call",
+    "perCall": 2.19,
+    "creditRates": {
+     "perCall": 0.3
+    },
+    "rawModel": "[WK1]claude-opus-4-5-thinking",
+    "rawGroup": "default",
+    "group": "default（默认分组按次齐全）"
+   },
+   {
+    "mode": "call",
+    "perCall": 2.19,
+    "creditRates": {
+     "perCall": 0.3
+    },
+    "rawModel": "[WK1]claude-opus-4-5-thinking",
+    "rawGroup": "frequency",
+    "group": "frequency（按次分组具体查看模型广场）"
    }
   ],
-  "claude-sonnet-5-5-thinking": [
+  "claude-opus-5-5": [
+   {
+    "mode": "token",
+    "input": 7.3,
+    "output": 36.5,
+    "cacheRead": 0.365,
+    "creditRates": {
+     "input": 1,
+     "output": 5,
+     "cacheRead": 0.05
+    },
+    "rawModel": "claude-opus-5-5",
+    "rawGroup": "claude-kiro",
+    "group": "claude-kiro（按量kiro渠道官方缓存，注意kiro5/5.5审核严格）"
+   },
+   {
+    "mode": "token",
+    "input": 11.68,
+    "output": 58.4,
+    "cacheRead": 0.584,
+    "creditRates": {
+     "input": 1.6,
+     "output": 8,
+     "cacheRead": 0.08
+    },
+    "rawModel": "claude-opus-5-5",
+    "rawGroup": "claude-俄罗斯cc",
+    "group": "claude-俄罗斯cc（按量老外渠道有少掺集中在opus5以上）"
+   },
+   {
+    "mode": "token",
+    "input": 23.36,
+    "output": 116.8,
+    "cacheRead": 1.168,
+    "creditRates": {
+     "input": 3.2,
+     "output": 16,
+     "cacheRead": 0.16
+    },
+    "rawModel": "claude-opus-5-5",
+    "rawGroup": "claude-ccweb",
+    "group": "claude-ccweb（按量claude满血网页版，带缓存）"
+   },
+   {
+    "mode": "token",
+    "input": 35.04,
+    "output": 175.2,
+    "cacheRead": 1.752,
+    "creditRates": {
+     "input": 4.8,
+     "output": 24,
+     "cacheRead": 0.24
+    },
+    "rawModel": "claude-opus-5-5",
+    "rawGroup": "claude-ccpro",
+    "group": "claude-ccpro（按量claude满血98%缓存命中率）"
+   },
+   {
+    "mode": "token",
+    "input": 43.8,
+    "output": 219,
+    "cacheRead": 2.19,
+    "creditRates": {
+     "input": 6,
+     "output": 30,
+     "cacheRead": 0.3
+    },
+    "rawModel": "claude-opus-5-5",
+    "rawGroup": "claude-ccmax2",
+    "group": "claude-ccmax2（按量claude强注入满血98%缓）"
+   },
+   {
+    "mode": "token",
+    "input": 52.56,
+    "output": 262.8,
+    "cacheRead": 2.628,
+    "creditRates": {
+     "input": 7.2,
+     "output": 36,
+     "cacheRead": 0.36
+    },
+    "rawModel": "claude-opus-5-5",
+    "rawGroup": "claude-ccmax",
+    "group": "claude-ccmax（按量claude无注入满血98%缓）"
+   },
+   {
+    "mode": "call",
+    "perCall": 1.752,
+    "creditRates": {
+     "perCall": 0.24
+    },
+    "rawModel": "[C]claude-opus-5-5",
+    "rawGroup": "default",
+    "group": "default（默认分组按次齐全）"
+   },
+   {
+    "mode": "call",
+    "perCall": 1.752,
+    "creditRates": {
+     "perCall": 0.24
+    },
+    "rawModel": "[C1]claude-opus-5-5",
+    "rawGroup": "default",
+    "group": "default（默认分组按次齐全）"
+   },
+   {
+    "mode": "call",
+    "perCall": 1.752,
+    "creditRates": {
+     "perCall": 0.24
+    },
+    "rawModel": "[E]claude-opus-5-5",
+    "rawGroup": "default",
+    "group": "default（默认分组按次齐全）"
+   },
+   {
+    "mode": "call",
+    "perCall": 1.752,
+    "creditRates": {
+     "perCall": 0.24
+    },
+    "rawModel": "[N]claude-opus-5-5",
+    "rawGroup": "default",
+    "group": "default（默认分组按次齐全）"
+   },
+   {
+    "mode": "call",
+    "perCall": 1.752,
+    "creditRates": {
+     "perCall": 0.24
+    },
+    "rawModel": "[P]claude-opus-5-5",
+    "rawGroup": "default",
+    "group": "default（默认分组按次齐全）"
+   },
+   {
+    "mode": "call",
+    "perCall": 1.752,
+    "creditRates": {
+     "perCall": 0.24
+    },
+    "rawModel": "[C]claude-opus-5-5",
+    "rawGroup": "frequency",
+    "group": "frequency（按次分组具体查看模型广场）"
+   },
+   {
+    "mode": "call",
+    "perCall": 1.752,
+    "creditRates": {
+     "perCall": 0.24
+    },
+    "rawModel": "[C1]claude-opus-5-5",
+    "rawGroup": "frequency",
+    "group": "frequency（按次分组具体查看模型广场）"
+   },
+   {
+    "mode": "call",
+    "perCall": 1.752,
+    "creditRates": {
+     "perCall": 0.24
+    },
+    "rawModel": "[E]claude-opus-5-5",
+    "rawGroup": "frequency",
+    "group": "frequency（按次分组具体查看模型广场）"
+   },
+   {
+    "mode": "call",
+    "perCall": 1.752,
+    "creditRates": {
+     "perCall": 0.24
+    },
+    "rawModel": "[N]claude-opus-5-5",
+    "rawGroup": "frequency",
+    "group": "frequency（按次分组具体查看模型广场）"
+   },
+   {
+    "mode": "call",
+    "perCall": 1.752,
+    "creditRates": {
+     "perCall": 0.24
+    },
+    "rawModel": "[P]claude-opus-5-5",
+    "rawGroup": "frequency",
+    "group": "frequency（按次分组具体查看模型广场）"
+   },
+   {
+    "mode": "call",
+    "perCall": 2.19,
+    "creditRates": {
+     "perCall": 0.3
+    },
+    "rawModel": "[WK1]claude-opus-5-5",
+    "rawGroup": "default",
+    "group": "default（默认分组按次齐全）"
+   },
+   {
+    "mode": "call",
+    "perCall": 2.19,
+    "creditRates": {
+     "perCall": 0.3
+    },
+    "rawModel": "[WK1]claude-opus-5-5",
+    "rawGroup": "frequency",
+    "group": "frequency（按次分组具体查看模型广场）"
+   }
+  ],
+  "claude-opus-5-5-thinking": [
+   {
+    "mode": "token",
+    "input": 136.875,
+    "output": 136.875,
+    "cacheRead": null,
+    "creditRates": {
+     "input": 18.75,
+     "output": 18.75,
+     "cacheRead": null
+    },
+    "rawModel": "claude-opus-5-5-thinking",
+    "rawGroup": "claude-kiro",
+    "group": "claude-kiro（按量kiro渠道官方缓存，注意kiro5/5.5审核严格）"
+   },
+   {
+    "mode": "call",
+    "perCall": 1.752,
+    "creditRates": {
+     "perCall": 0.24
+    },
+    "rawModel": "[C]claude-opus-5-5-thinking",
+    "rawGroup": "default",
+    "group": "default（默认分组按次齐全）"
+   },
+   {
+    "mode": "call",
+    "perCall": 1.752,
+    "creditRates": {
+     "perCall": 0.24
+    },
+    "rawModel": "[C1]claude-opus-5-5-thinking",
+    "rawGroup": "default",
+    "group": "default（默认分组按次齐全）"
+   },
+   {
+    "mode": "call",
+    "perCall": 1.752,
+    "creditRates": {
+     "perCall": 0.24
+    },
+    "rawModel": "[E]claude-opus-5-5-thinking",
+    "rawGroup": "default",
+    "group": "default（默认分组按次齐全）"
+   },
+   {
+    "mode": "call",
+    "perCall": 1.752,
+    "creditRates": {
+     "perCall": 0.24
+    },
+    "rawModel": "[N]claude-opus-5-5-thinking",
+    "rawGroup": "default",
+    "group": "default（默认分组按次齐全）"
+   },
+   {
+    "mode": "call",
+    "perCall": 1.752,
+    "creditRates": {
+     "perCall": 0.24
+    },
+    "rawModel": "[P]claude-opus-5-5-thinking",
+    "rawGroup": "default",
+    "group": "default（默认分组按次齐全）"
+   },
+   {
+    "mode": "call",
+    "perCall": 1.752,
+    "creditRates": {
+     "perCall": 0.24
+    },
+    "rawModel": "[C]claude-opus-5-5-thinking",
+    "rawGroup": "frequency",
+    "group": "frequency（按次分组具体查看模型广场）"
+   },
+   {
+    "mode": "call",
+    "perCall": 1.752,
+    "creditRates": {
+     "perCall": 0.24
+    },
+    "rawModel": "[C1]claude-opus-5-5-thinking",
+    "rawGroup": "frequency",
+    "group": "frequency（按次分组具体查看模型广场）"
+   },
+   {
+    "mode": "call",
+    "perCall": 1.752,
+    "creditRates": {
+     "perCall": 0.24
+    },
+    "rawModel": "[E]claude-opus-5-5-thinking",
+    "rawGroup": "frequency",
+    "group": "frequency（按次分组具体查看模型广场）"
+   },
+   {
+    "mode": "call",
+    "perCall": 1.752,
+    "creditRates": {
+     "perCall": 0.24
+    },
+    "rawModel": "[N]claude-opus-5-5-thinking",
+    "rawGroup": "frequency",
+    "group": "frequency（按次分组具体查看模型广场）"
+   },
+   {
+    "mode": "call",
+    "perCall": 1.752,
+    "creditRates": {
+     "perCall": 0.24
+    },
+    "rawModel": "[P]claude-opus-5-5-thinking",
+    "rawGroup": "frequency",
+    "group": "frequency（按次分组具体查看模型广场）"
+   },
+   {
+    "mode": "call",
+    "perCall": 2.19,
+    "creditRates": {
+     "perCall": 0.3
+    },
+    "rawModel": "[WK1] claude-opus-5-5-thinking",
+    "rawGroup": "default",
+    "group": "default（默认分组按次齐全）"
+   },
+   {
+    "mode": "call",
+    "perCall": 2.19,
+    "creditRates": {
+     "perCall": 0.3
+    },
+    "rawModel": "[WK1] claude-opus-5-5-thinking",
+    "rawGroup": "frequency",
+    "group": "frequency（按次分组具体查看模型广场）"
+   }
+  ],
+  "claude-fable-5-thinking": [
+   {
+    "mode": "token",
+    "input": 985.5,
+    "output": 985.5,
+    "cacheRead": null,
+    "creditRates": {
+     "input": 135,
+     "output": 135,
+     "cacheRead": null
+    },
+    "rawModel": "claude-fable-5-thinking",
+    "rawGroup": "claude-ccmax",
+    "group": "claude-ccmax（按量claude无注入满血98%缓）"
+   }
+  ],
+  "claude-sonnet-5": [
+   {
+    "mode": "token",
+    "input": 5.475,
+    "output": 27.375,
+    "cacheRead": 0.5475,
+    "creditRates": {
+     "input": 0.75,
+     "output": 3.75,
+     "cacheRead": 0.075
+    },
+    "rawModel": "claude-sonnet-5",
+    "rawGroup": "claude-kiro",
+    "group": "claude-kiro（按量kiro渠道官方缓存，注意kiro5/5.5审核严格）"
+   },
    {
     "mode": "token",
     "input": 8.76,
     "output": 43.8,
+    "cacheRead": 0.876,
+    "creditRates": {
+     "input": 1.2,
+     "output": 6,
+     "cacheRead": 0.12
+    },
+    "rawModel": "claude-sonnet-5",
+    "rawGroup": "claude-俄罗斯cc",
+    "group": "claude-俄罗斯cc（按量老外渠道有少掺集中在opus5以上）"
+   },
+   {
+    "mode": "token",
+    "input": 17.52,
+    "output": 87.6,
+    "cacheRead": 1.752,
+    "creditRates": {
+     "input": 2.4,
+     "output": 12,
+     "cacheRead": 0.24
+    },
+    "rawModel": "claude-sonnet-5",
+    "rawGroup": "claude-ccweb",
+    "group": "claude-ccweb（按量claude满血网页版，带缓存）"
+   },
+   {
+    "mode": "token",
+    "input": 26.28,
+    "output": 131.4,
+    "cacheRead": 2.628,
+    "creditRates": {
+     "input": 3.6,
+     "output": 18,
+     "cacheRead": 0.36
+    },
+    "rawModel": "claude-sonnet-5",
+    "rawGroup": "claude-ccpro",
+    "group": "claude-ccpro（按量claude满血98%缓存命中率）"
+   },
+   {
+    "mode": "token",
+    "input": 32.85,
+    "output": 164.25,
+    "cacheRead": 3.285,
+    "creditRates": {
+     "input": 4.5,
+     "output": 22.5,
+     "cacheRead": 0.45
+    },
+    "rawModel": "claude-sonnet-5",
+    "rawGroup": "claude-ccmax2",
+    "group": "claude-ccmax2（按量claude强注入满血98%缓）"
+   },
+   {
+    "mode": "token",
+    "input": 39.42,
+    "output": 197.1,
+    "cacheRead": 3.942,
+    "creditRates": {
+     "input": 5.4,
+     "output": 27,
+     "cacheRead": 0.54
+    },
+    "rawModel": "claude-sonnet-5",
+    "rawGroup": "claude-ccmax",
+    "group": "claude-ccmax（按量claude无注入满血98%缓）"
+   },
+   {
+    "mode": "token",
+    "input": 54.75,
+    "output": 273.75,
+    "cacheRead": 5.475,
+    "creditRates": {
+     "input": 7.5,
+     "output": 37.5,
+     "cacheRead": 0.75
+    },
+    "rawModel": "claude-sonnet-5",
+    "rawGroup": "claude-awsb",
+    "group": "claude-awsb（按量AWS Bedrock直连满血99%缓）"
+   },
+   {
+    "mode": "call",
+    "perCall": 1.241,
+    "creditRates": {
+     "perCall": 0.17
+    },
+    "rawModel": "[B]claude-sonnet-5",
+    "rawGroup": "default",
+    "group": "default（默认分组按次齐全）"
+   },
+   {
+    "mode": "call",
+    "perCall": 1.241,
+    "creditRates": {
+     "perCall": 0.17
+    },
+    "rawModel": "[C]claude-sonnet-5",
+    "rawGroup": "default",
+    "group": "default（默认分组按次齐全）"
+   },
+   {
+    "mode": "call",
+    "perCall": 1.241,
+    "creditRates": {
+     "perCall": 0.17
+    },
+    "rawModel": "[C1]claude-sonnet-5",
+    "rawGroup": "default",
+    "group": "default（默认分组按次齐全）"
+   },
+   {
+    "mode": "call",
+    "perCall": 1.241,
+    "creditRates": {
+     "perCall": 0.17
+    },
+    "rawModel": "[E]claude-sonnet-5",
+    "rawGroup": "default",
+    "group": "default（默认分组按次齐全）"
+   },
+   {
+    "mode": "call",
+    "perCall": 1.241,
+    "creditRates": {
+     "perCall": 0.17
+    },
+    "rawModel": "[N]claude-sonnet-5",
+    "rawGroup": "default",
+    "group": "default（默认分组按次齐全）"
+   },
+   {
+    "mode": "call",
+    "perCall": 1.241,
+    "creditRates": {
+     "perCall": 0.17
+    },
+    "rawModel": "[P]claude-sonnet-5",
+    "rawGroup": "default",
+    "group": "default（默认分组按次齐全）"
+   },
+   {
+    "mode": "call",
+    "perCall": 1.241,
+    "creditRates": {
+     "perCall": 0.17
+    },
+    "rawModel": "[B]claude-sonnet-5",
+    "rawGroup": "frequency",
+    "group": "frequency（按次分组具体查看模型广场）"
+   },
+   {
+    "mode": "call",
+    "perCall": 1.241,
+    "creditRates": {
+     "perCall": 0.17
+    },
+    "rawModel": "[C]claude-sonnet-5",
+    "rawGroup": "frequency",
+    "group": "frequency（按次分组具体查看模型广场）"
+   },
+   {
+    "mode": "call",
+    "perCall": 1.241,
+    "creditRates": {
+     "perCall": 0.17
+    },
+    "rawModel": "[C1]claude-sonnet-5",
+    "rawGroup": "frequency",
+    "group": "frequency（按次分组具体查看模型广场）"
+   },
+   {
+    "mode": "call",
+    "perCall": 1.241,
+    "creditRates": {
+     "perCall": 0.17
+    },
+    "rawModel": "[E]claude-sonnet-5",
+    "rawGroup": "frequency",
+    "group": "frequency（按次分组具体查看模型广场）"
+   },
+   {
+    "mode": "call",
+    "perCall": 1.241,
+    "creditRates": {
+     "perCall": 0.17
+    },
+    "rawModel": "[N]claude-sonnet-5",
+    "rawGroup": "frequency",
+    "group": "frequency（按次分组具体查看模型广场）"
+   },
+   {
+    "mode": "call",
+    "perCall": 1.241,
+    "creditRates": {
+     "perCall": 0.17
+    },
+    "rawModel": "[P]claude-sonnet-5",
+    "rawGroup": "frequency",
+    "group": "frequency（按次分组具体查看模型广场）"
+   }
+  ],
+  "claude-opus-4-8-thinking": [
+   {
+    "mode": "token",
+    "input": 9.125,
+    "output": 45.625,
+    "cacheRead": 0.9125,
+    "creditRates": {
+     "input": 1.25,
+     "output": 6.25,
+     "cacheRead": 0.125
+    },
+    "rawModel": "claude-opus-4-8-thinking",
+    "rawGroup": "claude-kiro",
     "group": "claude-kiro（按量kiro渠道官方缓存，注意kiro5/5.5审核严格）"
+   },
+   {
+    "mode": "call",
+    "perCall": 1.752,
+    "creditRates": {
+     "perCall": 0.24
+    },
+    "rawModel": "[C]claude-opus-4.8-thinking",
+    "rawGroup": "default",
+    "group": "default（默认分组按次齐全）"
+   },
+   {
+    "mode": "call",
+    "perCall": 1.752,
+    "creditRates": {
+     "perCall": 0.24
+    },
+    "rawModel": "[C1]claude-opus-4.8-thinking",
+    "rawGroup": "default",
+    "group": "default（默认分组按次齐全）"
+   },
+   {
+    "mode": "call",
+    "perCall": 1.752,
+    "creditRates": {
+     "perCall": 0.24
+    },
+    "rawModel": "[E]claude-opus-4.8-thinking",
+    "rawGroup": "default",
+    "group": "default（默认分组按次齐全）"
+   },
+   {
+    "mode": "call",
+    "perCall": 1.752,
+    "creditRates": {
+     "perCall": 0.24
+    },
+    "rawModel": "[K]claude-opus-4.8-thinking",
+    "rawGroup": "default",
+    "group": "default（默认分组按次齐全）"
+   },
+   {
+    "mode": "call",
+    "perCall": 1.752,
+    "creditRates": {
+     "perCall": 0.24
+    },
+    "rawModel": "[C]claude-opus-4.8-thinking",
+    "rawGroup": "frequency",
+    "group": "frequency（按次分组具体查看模型广场）"
+   },
+   {
+    "mode": "call",
+    "perCall": 1.752,
+    "creditRates": {
+     "perCall": 0.24
+    },
+    "rawModel": "[C1]claude-opus-4.8-thinking",
+    "rawGroup": "frequency",
+    "group": "frequency（按次分组具体查看模型广场）"
+   },
+   {
+    "mode": "call",
+    "perCall": 1.752,
+    "creditRates": {
+     "perCall": 0.24
+    },
+    "rawModel": "[E]claude-opus-4.8-thinking",
+    "rawGroup": "frequency",
+    "group": "frequency（按次分组具体查看模型广场）"
+   },
+   {
+    "mode": "call",
+    "perCall": 1.752,
+    "creditRates": {
+     "perCall": 0.24
+    },
+    "rawModel": "[K]claude-opus-4.8-thinking",
+    "rawGroup": "frequency",
+    "group": "frequency（按次分组具体查看模型广场）"
+   },
+   {
+    "mode": "call",
+    "perCall": 2.19,
+    "creditRates": {
+     "perCall": 0.3
+    },
+    "rawModel": "[WK1]claude-opus-4-8-thinking",
+    "rawGroup": "default",
+    "group": "default（默认分组按次齐全）"
+   },
+   {
+    "mode": "call",
+    "perCall": 2.19,
+    "creditRates": {
+     "perCall": 0.3
+    },
+    "rawModel": "[WK1]claude-opus-4-8-thinking",
+    "rawGroup": "frequency",
+    "group": "frequency（按次分组具体查看模型广场）"
+   }
+  ],
+  "gemini-3-1-pro-preview": [
+   {
+    "mode": "token",
+    "input": 21.9,
+    "output": 131.4,
+    "cacheRead": 2.19,
+    "creditRates": {
+     "input": 3,
+     "output": 18,
+     "cacheRead": 0.3
+    },
+    "rawModel": "gemini-3.1-pro-preview",
+    "rawGroup": "gemini-vex",
+    "group": "gemini-vex（按量Google Vertex直连满血Gemini）"
+   },
+   {
+    "mode": "call",
+    "perCall": 0.146,
+    "creditRates": {
+     "perCall": 0.02
+    },
+    "rawModel": "[抗截断A]gemini-3.1-pro-preview",
+    "rawGroup": "default",
+    "group": "default（默认分组按次齐全）"
+   },
+   {
+    "mode": "call",
+    "perCall": 0.146,
+    "creditRates": {
+     "perCall": 0.02
+    },
+    "rawModel": "[抗截断A]gemini-3.1-pro-preview",
+    "rawGroup": "frequency",
+    "group": "frequency（按次分组具体查看模型广场）"
+   },
+   {
+    "mode": "call",
+    "perCall": 0.365,
+    "creditRates": {
+     "perCall": 0.05
+    },
+    "rawModel": "[C]gemini-3.1-pro-preview",
+    "rawGroup": "default",
+    "group": "default（默认分组按次齐全）"
+   },
+   {
+    "mode": "call",
+    "perCall": 0.365,
+    "creditRates": {
+     "perCall": 0.05
+    },
+    "rawModel": "[C]gemini-3.1-pro-preview",
+    "rawGroup": "frequency",
+    "group": "frequency（按次分组具体查看模型广场）"
+   },
+   {
+    "mode": "call",
+    "perCall": 0.438,
+    "creditRates": {
+     "perCall": 0.06
+    },
+    "rawModel": "[D]gemini-3.1-pro-preview",
+    "rawGroup": "default",
+    "group": "default（默认分组按次齐全）"
+   },
+   {
+    "mode": "call",
+    "perCall": 0.438,
+    "creditRates": {
+     "perCall": 0.06
+    },
+    "rawModel": "[D]gemini-3.1-pro-preview",
+    "rawGroup": "frequency",
+    "group": "frequency（按次分组具体查看模型广场）"
+   }
+  ],
+  "claude-haiku-5-5-thinking": [
+   {
+    "mode": "token",
+    "input": 0.1825,
+    "output": 0.9125,
+    "cacheRead": 0.01825,
+    "creditRates": {
+     "input": 0.025,
+     "output": 0.125,
+     "cacheRead": 0.0025
+    },
+    "tiers": [
+     {
+      "maxTokens": 100000,
+      "input": 0.1825,
+      "output": 0.9125,
+      "cacheRead": 0.01825,
+      "creditRates": {
+       "input": 0.025,
+       "output": 0.125,
+       "cacheRead": 0.0025
+      }
+     },
+     {
+      "maxTokens": null,
+      "input": 0.9125,
+      "output": 4.5625,
+      "cacheRead": 0.09125,
+      "creditRates": {
+       "input": 0.125,
+       "output": 0.625,
+       "cacheRead": 0.0125
+      }
+     }
+    ],
+    "rawModel": "claude-haiku-5-5-thinking",
+    "rawGroup": "claude-kiro",
+    "group": "claude-kiro（按量kiro渠道官方缓存，注意kiro5/5.5审核严格）"
+   }
+  ],
+  "claude-sonnet-4-6-thinking": [
+   {
+    "mode": "token",
+    "input": 5.475,
+    "output": 27.375,
+    "cacheRead": 0.5475,
+    "creditRates": {
+     "input": 0.75,
+     "output": 3.75,
+     "cacheRead": 0.075
+    },
+    "rawModel": "claude-sonnet-4-6-thinking",
+    "rawGroup": "claude-kiro",
+    "group": "claude-kiro（按量kiro渠道官方缓存，注意kiro5/5.5审核严格）"
+   },
+   {
+    "mode": "call",
+    "perCall": 1.241,
+    "creditRates": {
+     "perCall": 0.17
+    },
+    "rawModel": "[C]claude-sonnet-4-6-thinking",
+    "rawGroup": "default",
+    "group": "default（默认分组按次齐全）"
+   },
+   {
+    "mode": "call",
+    "perCall": 1.241,
+    "creditRates": {
+     "perCall": 0.17
+    },
+    "rawModel": "[C1]claude-sonnet-4-6-thinking",
+    "rawGroup": "default",
+    "group": "default（默认分组按次齐全）"
+   },
+   {
+    "mode": "call",
+    "perCall": 1.241,
+    "creditRates": {
+     "perCall": 0.17
+    },
+    "rawModel": "[E]claude-sonnet-4-6-thinking",
+    "rawGroup": "default",
+    "group": "default（默认分组按次齐全）"
+   },
+   {
+    "mode": "call",
+    "perCall": 1.241,
+    "creditRates": {
+     "perCall": 0.17
+    },
+    "rawModel": "[C]claude-sonnet-4-6-thinking",
+    "rawGroup": "frequency",
+    "group": "frequency（按次分组具体查看模型广场）"
+   },
+   {
+    "mode": "call",
+    "perCall": 1.241,
+    "creditRates": {
+     "perCall": 0.17
+    },
+    "rawModel": "[C1]claude-sonnet-4-6-thinking",
+    "rawGroup": "frequency",
+    "group": "frequency（按次分组具体查看模型广场）"
+   },
+   {
+    "mode": "call",
+    "perCall": 1.241,
+    "creditRates": {
+     "perCall": 0.17
+    },
+    "rawModel": "[E]claude-sonnet-4-6-thinking",
+    "rawGroup": "frequency",
+    "group": "frequency（按次分组具体查看模型广场）"
+   }
+  ],
+  "claude-opus-4-6-thinking": [
+   {
+    "mode": "token",
+    "input": 9.125,
+    "output": 45.625,
+    "cacheRead": 0.9125,
+    "creditRates": {
+     "input": 1.25,
+     "output": 6.25,
+     "cacheRead": 0.125
+    },
+    "rawModel": "claude-opus-4-6-thinking",
+    "rawGroup": "claude-kiro",
+    "group": "claude-kiro（按量kiro渠道官方缓存，注意kiro5/5.5审核严格）"
+   },
+   {
+    "mode": "call",
+    "perCall": 1.752,
+    "creditRates": {
+     "perCall": 0.24
+    },
+    "rawModel": "[C]claude-opus-4-6-thinking",
+    "rawGroup": "default",
+    "group": "default（默认分组按次齐全）"
+   },
+   {
+    "mode": "call",
+    "perCall": 1.752,
+    "creditRates": {
+     "perCall": 0.24
+    },
+    "rawModel": "[C1]claude-opus-4-6-thinking",
+    "rawGroup": "default",
+    "group": "default（默认分组按次齐全）"
+   },
+   {
+    "mode": "call",
+    "perCall": 1.752,
+    "creditRates": {
+     "perCall": 0.24
+    },
+    "rawModel": "[E]claude-opus-4-6-thinking",
+    "rawGroup": "default",
+    "group": "default（默认分组按次齐全）"
+   },
+   {
+    "mode": "call",
+    "perCall": 1.752,
+    "creditRates": {
+     "perCall": 0.24
+    },
+    "rawModel": "[K]claude-opus-4-6-thinking",
+    "rawGroup": "default",
+    "group": "default（默认分组按次齐全）"
+   },
+   {
+    "mode": "call",
+    "perCall": 1.752,
+    "creditRates": {
+     "perCall": 0.24
+    },
+    "rawModel": "[C]claude-opus-4-6-thinking",
+    "rawGroup": "frequency",
+    "group": "frequency（按次分组具体查看模型广场）"
+   },
+   {
+    "mode": "call",
+    "perCall": 1.752,
+    "creditRates": {
+     "perCall": 0.24
+    },
+    "rawModel": "[C1]claude-opus-4-6-thinking",
+    "rawGroup": "frequency",
+    "group": "frequency（按次分组具体查看模型广场）"
+   },
+   {
+    "mode": "call",
+    "perCall": 1.752,
+    "creditRates": {
+     "perCall": 0.24
+    },
+    "rawModel": "[E]claude-opus-4-6-thinking",
+    "rawGroup": "frequency",
+    "group": "frequency（按次分组具体查看模型广场）"
+   },
+   {
+    "mode": "call",
+    "perCall": 1.752,
+    "creditRates": {
+     "perCall": 0.24
+    },
+    "rawModel": "[K]claude-opus-4-6-thinking",
+    "rawGroup": "frequency",
+    "group": "frequency（按次分组具体查看模型广场）"
+   },
+   {
+    "mode": "call",
+    "perCall": 2.19,
+    "creditRates": {
+     "perCall": 0.3
+    },
+    "rawModel": "[WK1]claude-opus-4-6-thinking",
+    "rawGroup": "default",
+    "group": "default（默认分组按次齐全）"
+   },
+   {
+    "mode": "call",
+    "perCall": 2.19,
+    "creditRates": {
+     "perCall": 0.3
+    },
+    "rawModel": "[WK1]claude-opus-4-6-thinking",
+    "rawGroup": "frequency",
+    "group": "frequency（按次分组具体查看模型广场）"
+   }
+  ],
+  "gemini-3-7-flash": [
+   {
+    "mode": "token",
+    "input": 8.2125,
+    "output": 41.0625,
+    "cacheRead": 0.82125,
+    "creditRates": {
+     "input": 1.125,
+     "output": 5.625,
+     "cacheRead": 0.1125
+    },
+    "rawModel": "gemini-3.7-flash",
+    "rawGroup": "gemini-vex",
+    "group": "gemini-vex（按量Google Vertex直连满血Gemini）"
+   },
+   {
+    "mode": "token",
+    "input": 10.95,
+    "output": 54.75,
+    "cacheRead": 1.095,
+    "creditRates": {
+     "input": 1.5,
+     "output": 7.5,
+     "cacheRead": 0.15
+    },
+    "rawModel": "gemini-3.7-flash",
+    "rawGroup": "gemini-official",
+    "group": "gemini-official（按量gemini官方模型满血高缓）"
+   }
+  ],
+  "gemini-4-argon-search": [
+   {
+    "mode": "call",
+    "perCall": 0.73,
+    "creditRates": {
+     "perCall": 0.1
+    },
+    "rawModel": "[D]gemini-4-argon-search",
+    "rawGroup": "default",
+    "group": "default（默认分组按次齐全）"
+   },
+   {
+    "mode": "call",
+    "perCall": 0.73,
+    "creditRates": {
+     "perCall": 0.1
+    },
+    "rawModel": "[D]gemini-4-argon-search",
+    "rawGroup": "frequency",
+    "group": "frequency（按次分组具体查看模型广场）"
+   }
+  ],
+  "gemini-3-7-flash-cache": [
+   {
+    "mode": "token",
+    "input": 10.95,
+    "output": 54.75,
+    "cacheRead": 1.095,
+    "creditRates": {
+     "input": 1.5,
+     "output": 7.5,
+     "cacheRead": 0.15
+    },
+    "rawModel": "gemini-3.7-flash-cache",
+    "rawGroup": "gemini-official",
+    "group": "gemini-official（按量gemini官方模型满血高缓）"
    }
   ],
   "gemini-4-argon-cache": [
@@ -894,28 +3995,795 @@
     "mode": "token",
     "input": 29.2,
     "output": 146,
+    "cacheRead": 2.92,
+    "creditRates": {
+     "input": 4,
+     "output": 20,
+     "cacheRead": 0.4
+    },
+    "rawModel": "gemini-4-argon-cache",
+    "rawGroup": "gemini-official",
     "group": "gemini-official（按量gemini官方模型满血高缓）"
    }
   ],
-  "claude-hybrid-5": [
+  "claude-opus-4-7": [
+   {
+    "mode": "token",
+    "input": 9.125,
+    "output": 45.625,
+    "cacheRead": 0.9125,
+    "creditRates": {
+     "input": 1.25,
+     "output": 6.25,
+     "cacheRead": 0.125
+    },
+    "rawModel": "claude-opus-4-7",
+    "rawGroup": "claude-kiro",
+    "group": "claude-kiro（按量kiro渠道官方缓存，注意kiro5/5.5审核严格）"
+   },
+   {
+    "mode": "token",
+    "input": 14.6,
+    "output": 73,
+    "cacheRead": 1.46,
+    "creditRates": {
+     "input": 2,
+     "output": 10,
+     "cacheRead": 0.2
+    },
+    "rawModel": "claude-opus-4-7",
+    "rawGroup": "claude-俄罗斯cc",
+    "group": "claude-俄罗斯cc（按量老外渠道有少掺集中在opus5以上）"
+   },
+   {
+    "mode": "token",
+    "input": 43.8,
+    "output": 219,
+    "cacheRead": 4.38,
+    "creditRates": {
+     "input": 6,
+     "output": 30,
+     "cacheRead": 0.6
+    },
+    "rawModel": "claude-opus-4-7",
+    "rawGroup": "claude-ccpro",
+    "group": "claude-ccpro（按量claude满血98%缓存命中率）"
+   },
+   {
+    "mode": "token",
+    "input": 54.75,
+    "output": 273.75,
+    "cacheRead": 5.475,
+    "creditRates": {
+     "input": 7.5,
+     "output": 37.5,
+     "cacheRead": 0.75
+    },
+    "rawModel": "claude-opus-4-7",
+    "rawGroup": "claude-ccmax2",
+    "group": "claude-ccmax2（按量claude强注入满血98%缓）"
+   },
+   {
+    "mode": "token",
+    "input": 65.7,
+    "output": 328.5,
+    "cacheRead": 6.57,
+    "creditRates": {
+     "input": 9,
+     "output": 45,
+     "cacheRead": 0.9
+    },
+    "rawModel": "claude-opus-4-7",
+    "rawGroup": "claude-ccmax",
+    "group": "claude-ccmax（按量claude无注入满血98%缓）"
+   },
+   {
+    "mode": "token",
+    "input": 91.25,
+    "output": 456.25,
+    "cacheRead": 9.125,
+    "creditRates": {
+     "input": 12.5,
+     "output": 62.5,
+     "cacheRead": 1.25
+    },
+    "rawModel": "claude-opus-4-7",
+    "rawGroup": "claude-awsb",
+    "group": "claude-awsb（按量AWS Bedrock直连满血99%缓）"
+   },
+   {
+    "mode": "call",
+    "perCall": 1.752,
+    "creditRates": {
+     "perCall": 0.24
+    },
+    "rawModel": "[B]claude-opus-4-7",
+    "rawGroup": "default",
+    "group": "default（默认分组按次齐全）"
+   },
+   {
+    "mode": "call",
+    "perCall": 1.752,
+    "creditRates": {
+     "perCall": 0.24
+    },
+    "rawModel": "[C]claude-opus-4-7",
+    "rawGroup": "default",
+    "group": "default（默认分组按次齐全）"
+   },
+   {
+    "mode": "call",
+    "perCall": 1.752,
+    "creditRates": {
+     "perCall": 0.24
+    },
+    "rawModel": "[C1]claude-opus-4-7",
+    "rawGroup": "default",
+    "group": "default（默认分组按次齐全）"
+   },
+   {
+    "mode": "call",
+    "perCall": 1.752,
+    "creditRates": {
+     "perCall": 0.24
+    },
+    "rawModel": "[E]claude-opus-4-7",
+    "rawGroup": "default",
+    "group": "default（默认分组按次齐全）"
+   },
+   {
+    "mode": "call",
+    "perCall": 1.752,
+    "creditRates": {
+     "perCall": 0.24
+    },
+    "rawModel": "[K]claude-opus-4-7",
+    "rawGroup": "default",
+    "group": "default（默认分组按次齐全）"
+   },
+   {
+    "mode": "call",
+    "perCall": 1.752,
+    "creditRates": {
+     "perCall": 0.24
+    },
+    "rawModel": "[N]claude-opus-4-7",
+    "rawGroup": "default",
+    "group": "default（默认分组按次齐全）"
+   },
+   {
+    "mode": "call",
+    "perCall": 1.752,
+    "creditRates": {
+     "perCall": 0.24
+    },
+    "rawModel": "[P]claude-opus-4-7",
+    "rawGroup": "default",
+    "group": "default（默认分组按次齐全）"
+   },
+   {
+    "mode": "call",
+    "perCall": 1.752,
+    "creditRates": {
+     "perCall": 0.24
+    },
+    "rawModel": "[B]claude-opus-4-7",
+    "rawGroup": "frequency",
+    "group": "frequency（按次分组具体查看模型广场）"
+   },
+   {
+    "mode": "call",
+    "perCall": 1.752,
+    "creditRates": {
+     "perCall": 0.24
+    },
+    "rawModel": "[C]claude-opus-4-7",
+    "rawGroup": "frequency",
+    "group": "frequency（按次分组具体查看模型广场）"
+   },
+   {
+    "mode": "call",
+    "perCall": 1.752,
+    "creditRates": {
+     "perCall": 0.24
+    },
+    "rawModel": "[C1]claude-opus-4-7",
+    "rawGroup": "frequency",
+    "group": "frequency（按次分组具体查看模型广场）"
+   },
+   {
+    "mode": "call",
+    "perCall": 1.752,
+    "creditRates": {
+     "perCall": 0.24
+    },
+    "rawModel": "[E]claude-opus-4-7",
+    "rawGroup": "frequency",
+    "group": "frequency（按次分组具体查看模型广场）"
+   },
+   {
+    "mode": "call",
+    "perCall": 1.752,
+    "creditRates": {
+     "perCall": 0.24
+    },
+    "rawModel": "[K]claude-opus-4-7",
+    "rawGroup": "frequency",
+    "group": "frequency（按次分组具体查看模型广场）"
+   },
+   {
+    "mode": "call",
+    "perCall": 1.752,
+    "creditRates": {
+     "perCall": 0.24
+    },
+    "rawModel": "[N]claude-opus-4-7",
+    "rawGroup": "frequency",
+    "group": "frequency（按次分组具体查看模型广场）"
+   },
+   {
+    "mode": "call",
+    "perCall": 1.752,
+    "creditRates": {
+     "perCall": 0.24
+    },
+    "rawModel": "[P]claude-opus-4-7",
+    "rawGroup": "frequency",
+    "group": "frequency（按次分组具体查看模型广场）"
+   },
+   {
+    "mode": "call",
+    "perCall": 2.19,
+    "creditRates": {
+     "perCall": 0.3
+    },
+    "rawModel": "[WK1]claude-opus-4-7",
+    "rawGroup": "default",
+    "group": "default（默认分组按次齐全）"
+   },
+   {
+    "mode": "call",
+    "perCall": 2.19,
+    "creditRates": {
+     "perCall": 0.3
+    },
+    "rawModel": "[WK1]claude-opus-4-7",
+    "rawGroup": "frequency",
+    "group": "frequency（按次分组具体查看模型广场）"
+   }
+  ],
+  "gemini-4-hydrogen-search": [
+   {
+    "mode": "call",
+    "perCall": 0.438,
+    "creditRates": {
+     "perCall": 0.06
+    },
+    "rawModel": "[D]gemini-4-hydrogen-search",
+    "rawGroup": "default",
+    "group": "default（默认分组按次齐全）"
+   },
+   {
+    "mode": "call",
+    "perCall": 0.438,
+    "creditRates": {
+     "perCall": 0.06
+    },
+    "rawModel": "[D]gemini-4-hydrogen-search",
+    "rawGroup": "frequency",
+    "group": "frequency（按次分组具体查看模型广场）"
+   }
+  ],
+  "claude-sonnet-4-5-thinking": [
+   {
+    "mode": "token",
+    "input": 136.875,
+    "output": 684.375,
+    "cacheRead": null,
+    "creditRates": {
+     "input": 18.75,
+     "output": 93.75,
+     "cacheRead": null
+    },
+    "rawModel": "claude-sonnet-4-5-thinking",
+    "rawGroup": "claude-kiro",
+    "group": "claude-kiro（按量kiro渠道官方缓存，注意kiro5/5.5审核严格）"
+   },
+   {
+    "mode": "call",
+    "perCall": 1.241,
+    "creditRates": {
+     "perCall": 0.17
+    },
+    "rawModel": "[C]claude-sonnet-4-5-thinking",
+    "rawGroup": "default",
+    "group": "default（默认分组按次齐全）"
+   },
+   {
+    "mode": "call",
+    "perCall": 1.241,
+    "creditRates": {
+     "perCall": 0.17
+    },
+    "rawModel": "[C1]claude-sonnet-4-5-thinking",
+    "rawGroup": "default",
+    "group": "default（默认分组按次齐全）"
+   },
+   {
+    "mode": "call",
+    "perCall": 1.241,
+    "creditRates": {
+     "perCall": 0.17
+    },
+    "rawModel": "[E]claude-sonnet-4-5-thinking",
+    "rawGroup": "default",
+    "group": "default（默认分组按次齐全）"
+   },
+   {
+    "mode": "call",
+    "perCall": 1.241,
+    "creditRates": {
+     "perCall": 0.17
+    },
+    "rawModel": "[C]claude-sonnet-4-5-thinking",
+    "rawGroup": "frequency",
+    "group": "frequency（按次分组具体查看模型广场）"
+   },
+   {
+    "mode": "call",
+    "perCall": 1.241,
+    "creditRates": {
+     "perCall": 0.17
+    },
+    "rawModel": "[C1]claude-sonnet-4-5-thinking",
+    "rawGroup": "frequency",
+    "group": "frequency（按次分组具体查看模型广场）"
+   },
+   {
+    "mode": "call",
+    "perCall": 1.241,
+    "creditRates": {
+     "perCall": 0.17
+    },
+    "rawModel": "[E]claude-sonnet-4-5-thinking",
+    "rawGroup": "frequency",
+    "group": "frequency（按次分组具体查看模型广场）"
+   }
+  ],
+  "claude-sonnet-4-5": [
+   {
+    "mode": "token",
+    "input": 4.38,
+    "output": 21.9,
+    "cacheRead": 0.438,
+    "creditRates": {
+     "input": 0.6,
+     "output": 3,
+     "cacheRead": 0.06
+    },
+    "rawModel": "claude-sonnet-4-5",
+    "rawGroup": "claude-kiro",
+    "group": "claude-kiro（按量kiro渠道官方缓存，注意kiro5/5.5审核严格）"
+   },
+   {
+    "mode": "token",
+    "input": 26.28,
+    "output": 131.4,
+    "cacheRead": 2.628,
+    "creditRates": {
+     "input": 3.6,
+     "output": 18,
+     "cacheRead": 0.36
+    },
+    "rawModel": "claude-sonnet-4-5-20250929",
+    "rawGroup": "claude-ccpro",
+    "group": "claude-ccpro（按量claude满血98%缓存命中率）"
+   },
+   {
+    "mode": "token",
+    "input": 31.536,
+    "output": 157.68,
+    "cacheRead": 3.1536,
+    "creditRates": {
+     "input": 4.32,
+     "output": 21.6,
+     "cacheRead": 0.432
+    },
+    "rawModel": "claude-sonnet-4-5",
+    "rawGroup": "claude-ccmax",
+    "group": "claude-ccmax（按量claude无注入满血98%缓）"
+   },
+   {
+    "mode": "token",
+    "input": 32.85,
+    "output": 164.25,
+    "cacheRead": 3.285,
+    "creditRates": {
+     "input": 4.5,
+     "output": 22.5,
+     "cacheRead": 0.45
+    },
+    "rawModel": "claude-sonnet-4-5-20250929",
+    "rawGroup": "claude-ccmax2",
+    "group": "claude-ccmax2（按量claude强注入满血98%缓）"
+   },
+   {
+    "mode": "token",
+    "input": 39.42,
+    "output": 197.1,
+    "cacheRead": 3.942,
+    "creditRates": {
+     "input": 5.4,
+     "output": 27,
+     "cacheRead": 0.54
+    },
+    "rawModel": "claude-sonnet-4-5-20250929",
+    "rawGroup": "claude-ccmax",
+    "group": "claude-ccmax（按量claude无注入满血98%缓）"
+   },
+   {
+    "mode": "token",
+    "input": 54.75,
+    "output": 273.75,
+    "cacheRead": 5.475,
+    "creditRates": {
+     "input": 7.5,
+     "output": 37.5,
+     "cacheRead": 0.75
+    },
+    "rawModel": "claude-sonnet-4-5-20250929",
+    "rawGroup": "claude-awsb",
+    "group": "claude-awsb（按量AWS Bedrock直连满血99%缓）"
+   },
+   {
+    "mode": "call",
+    "perCall": 1.241,
+    "creditRates": {
+     "perCall": 0.17
+    },
+    "rawModel": "[B]claude-sonnet-4-5",
+    "rawGroup": "default",
+    "group": "default（默认分组按次齐全）"
+   },
+   {
+    "mode": "call",
+    "perCall": 1.241,
+    "creditRates": {
+     "perCall": 0.17
+    },
+    "rawModel": "[C]claude-sonnet-4-5",
+    "rawGroup": "default",
+    "group": "default（默认分组按次齐全）"
+   },
+   {
+    "mode": "call",
+    "perCall": 1.241,
+    "creditRates": {
+     "perCall": 0.17
+    },
+    "rawModel": "[C1]claude-sonnet-4-5",
+    "rawGroup": "default",
+    "group": "default（默认分组按次齐全）"
+   },
+   {
+    "mode": "call",
+    "perCall": 1.241,
+    "creditRates": {
+     "perCall": 0.17
+    },
+    "rawModel": "[E]claude-sonnet-4-5",
+    "rawGroup": "default",
+    "group": "default（默认分组按次齐全）"
+   },
+   {
+    "mode": "call",
+    "perCall": 1.241,
+    "creditRates": {
+     "perCall": 0.17
+    },
+    "rawModel": "[N]claude-sonnet-4-5",
+    "rawGroup": "default",
+    "group": "default（默认分组按次齐全）"
+   },
+   {
+    "mode": "call",
+    "perCall": 1.241,
+    "creditRates": {
+     "perCall": 0.17
+    },
+    "rawModel": "[P]claude-sonnet-4-5",
+    "rawGroup": "default",
+    "group": "default（默认分组按次齐全）"
+   },
+   {
+    "mode": "call",
+    "perCall": 1.241,
+    "creditRates": {
+     "perCall": 0.17
+    },
+    "rawModel": "[B]claude-sonnet-4-5",
+    "rawGroup": "frequency",
+    "group": "frequency（按次分组具体查看模型广场）"
+   },
+   {
+    "mode": "call",
+    "perCall": 1.241,
+    "creditRates": {
+     "perCall": 0.17
+    },
+    "rawModel": "[C]claude-sonnet-4-5",
+    "rawGroup": "frequency",
+    "group": "frequency（按次分组具体查看模型广场）"
+   },
+   {
+    "mode": "call",
+    "perCall": 1.241,
+    "creditRates": {
+     "perCall": 0.17
+    },
+    "rawModel": "[C1]claude-sonnet-4-5",
+    "rawGroup": "frequency",
+    "group": "frequency（按次分组具体查看模型广场）"
+   },
+   {
+    "mode": "call",
+    "perCall": 1.241,
+    "creditRates": {
+     "perCall": 0.17
+    },
+    "rawModel": "[E]claude-sonnet-4-5",
+    "rawGroup": "frequency",
+    "group": "frequency（按次分组具体查看模型广场）"
+   },
+   {
+    "mode": "call",
+    "perCall": 1.241,
+    "creditRates": {
+     "perCall": 0.17
+    },
+    "rawModel": "[N]claude-sonnet-4-5",
+    "rawGroup": "frequency",
+    "group": "frequency（按次分组具体查看模型广场）"
+   },
+   {
+    "mode": "call",
+    "perCall": 1.241,
+    "creditRates": {
+     "perCall": 0.17
+    },
+    "rawModel": "[P]claude-sonnet-4-5",
+    "rawGroup": "frequency",
+    "group": "frequency（按次分组具体查看模型广场）"
+   }
+  ],
+  "gemini-4-carbon": [
+   {
+    "mode": "token",
+    "input": 21.9,
+    "output": 109.5,
+    "cacheRead": 1.095,
+    "creditRates": {
+     "input": 3,
+     "output": 15,
+     "cacheRead": 0.15
+    },
+    "rawModel": "gemini-4-carbon",
+    "rawGroup": "gemini-vex",
+    "group": "gemini-vex（按量Google Vertex直连满血Gemini）"
+   },
+   {
+    "mode": "token",
+    "input": 29.2,
+    "output": 146,
+    "cacheRead": 1.46,
+    "creditRates": {
+     "input": 4,
+     "output": 20,
+     "cacheRead": 0.2
+    },
+    "rawModel": "gemini-4-carbon",
+    "rawGroup": "gemini-official",
+    "group": "gemini-official（按量gemini官方模型满血高缓）"
+   },
+   {
+    "mode": "call",
+    "perCall": 0.73,
+    "creditRates": {
+     "perCall": 0.1
+    },
+    "rawModel": "[抗截断D]gemini-4-carbon",
+    "rawGroup": "default",
+    "group": "default（默认分组按次齐全）"
+   },
+   {
+    "mode": "call",
+    "perCall": 0.73,
+    "creditRates": {
+     "perCall": 0.1
+    },
+    "rawModel": "[D]gemini-4-carbon",
+    "rawGroup": "default",
+    "group": "default（默认分组按次齐全）"
+   },
+   {
+    "mode": "call",
+    "perCall": 0.73,
+    "creditRates": {
+     "perCall": 0.1
+    },
+    "rawModel": "[抗截断D]gemini-4-carbon",
+    "rawGroup": "frequency",
+    "group": "frequency（按次分组具体查看模型广场）"
+   },
+   {
+    "mode": "call",
+    "perCall": 0.73,
+    "creditRates": {
+     "perCall": 0.1
+    },
+    "rawModel": "[D]gemini-4-carbon",
+    "rawGroup": "frequency",
+    "group": "frequency（按次分组具体查看模型广场）"
+   }
+  ],
+  "claude-fable-5-1": [
+   {
+    "mode": "token",
+    "input": 58.4,
+    "output": 292,
+    "cacheRead": 1.46,
+    "creditRates": {
+     "input": 8,
+     "output": 40,
+     "cacheRead": 0.2
+    },
+    "rawModel": "claude-fable-5-1",
+    "rawGroup": "claude-ccweb",
+    "group": "claude-ccweb（按量claude满血网页版，带缓存）"
+   },
+   {
+    "mode": "token",
+    "input": 131.4,
+    "output": 657,
+    "cacheRead": 3.285,
+    "creditRates": {
+     "input": 18,
+     "output": 90,
+     "cacheRead": 0.45
+    },
+    "rawModel": "claude-fable-5-1",
+    "rawGroup": "claude-ccmax",
+    "group": "claude-ccmax（按量claude无注入满血98%缓）"
+   }
+  ],
+  "gemini-4-hydrogen": [
+   {
+    "mode": "token",
+    "input": 16.425,
+    "output": 82.125,
+    "cacheRead": 0.82125,
+    "creditRates": {
+     "input": 2.25,
+     "output": 11.25,
+     "cacheRead": 0.1125
+    },
+    "rawModel": "gemini-4-hydrogen",
+    "rawGroup": "gemini-vex",
+    "group": "gemini-vex（按量Google Vertex直连满血Gemini）"
+   },
+   {
+    "mode": "token",
+    "input": 21.9,
+    "output": 109.5,
+    "cacheRead": 1.095,
+    "creditRates": {
+     "input": 3,
+     "output": 15,
+     "cacheRead": 0.15
+    },
+    "rawModel": "gemini-4-hydrogen",
+    "rawGroup": "gemini-official",
+    "group": "gemini-official（按量gemini官方模型满血高缓）"
+   },
+   {
+    "mode": "call",
+    "perCall": 0.073,
+    "creditRates": {
+     "perCall": 0.01
+    },
+    "rawModel": "[抗截断A]gemini-4-hydrogen",
+    "rawGroup": "default",
+    "group": "default（默认分组按次齐全）"
+   },
+   {
+    "mode": "call",
+    "perCall": 0.073,
+    "creditRates": {
+     "perCall": 0.01
+    },
+    "rawModel": "[抗截断A]gemini-4-hydrogen",
+    "rawGroup": "frequency",
+    "group": "frequency（按次分组具体查看模型广场）"
+   },
+   {
+    "mode": "call",
+    "perCall": 0.1095,
+    "creditRates": {
+     "perCall": 0.015
+    },
+    "rawModel": "[B]gemini-4-hydrogen",
+    "rawGroup": "default",
+    "group": "default（默认分组按次齐全）"
+   },
+   {
+    "mode": "call",
+    "perCall": 0.1095,
+    "creditRates": {
+     "perCall": 0.015
+    },
+    "rawModel": "[B]gemini-4-hydrogen",
+    "rawGroup": "frequency",
+    "group": "frequency（按次分组具体查看模型广场）"
+   },
    {
     "mode": "call",
     "perCall": 0.365,
+    "creditRates": {
+     "perCall": 0.05
+    },
+    "rawModel": "[C]gemini-4-hydrogen",
+    "rawGroup": "default",
     "group": "default（默认分组按次齐全）"
-   }
-  ],
-  "gemini-3-1-pro-preview-search": [
+   },
+   {
+    "mode": "call",
+    "perCall": 0.365,
+    "creditRates": {
+     "perCall": 0.05
+    },
+    "rawModel": "[C]gemini-4-hydrogen",
+    "rawGroup": "frequency",
+    "group": "frequency（按次分组具体查看模型广场）"
+   },
    {
     "mode": "call",
     "perCall": 0.438,
+    "creditRates": {
+     "perCall": 0.06
+    },
+    "rawModel": "[D]gemini-4-hydrogen",
+    "rawGroup": "default",
     "group": "default（默认分组按次齐全）"
-   }
-  ],
-  "gemini-3-8-flash-search": [
+   },
    {
     "mode": "call",
     "perCall": 0.438,
+    "creditRates": {
+     "perCall": 0.06
+    },
+    "rawModel": "[D]gemini-4-hydrogen",
+    "rawGroup": "frequency",
+    "group": "frequency（按次分组具体查看模型广场）"
+   },
+   {
+    "mode": "call",
+    "perCall": 0.73,
+    "creditRates": {
+     "perCall": 0.1
+    },
+    "rawModel": "[抗截断D]gemini-4-hydrogen",
+    "rawGroup": "default",
     "group": "default（默认分组按次齐全）"
+   },
+   {
+    "mode": "call",
+    "perCall": 0.73,
+    "creditRates": {
+     "perCall": 0.1
+    },
+    "rawModel": "[抗截断D]gemini-4-hydrogen",
+    "rawGroup": "frequency",
+    "group": "frequency（按次分组具体查看模型广场）"
    }
   ],
   "gpt-3-5-turbo-instruct": [
@@ -923,7 +4791,691 @@
     "mode": "token",
     "input": 10.95,
     "output": 21.9,
+    "cacheRead": null,
+    "creditRates": {
+     "input": 1.5,
+     "output": 3,
+     "cacheRead": null
+    },
+    "rawModel": "gpt-3.5-turbo-instruct",
+    "rawGroup": "default",
     "group": "default（默认分组按次齐全）"
+   }
+  ],
+  "claude-haiku-4-5": [
+   {
+    "mode": "token",
+    "input": 1.825,
+    "output": 9.125,
+    "cacheRead": 0.1825,
+    "creditRates": {
+     "input": 0.25,
+     "output": 1.25,
+     "cacheRead": 0.025
+    },
+    "rawModel": "claude-haiku-4-5",
+    "rawGroup": "claude-kiro",
+    "group": "claude-kiro（按量kiro渠道官方缓存，注意kiro5/5.5审核严格）"
+   },
+   {
+    "mode": "token",
+    "input": 5.84,
+    "output": 29.2,
+    "cacheRead": 0.584,
+    "creditRates": {
+     "input": 0.8,
+     "output": 4,
+     "cacheRead": 0.08
+    },
+    "rawModel": "claude-haiku-4-5-20251001",
+    "rawGroup": "claude-ccweb",
+    "group": "claude-ccweb（按量claude满血网页版，带缓存）"
+   },
+   {
+    "mode": "token",
+    "input": 8.76,
+    "output": 43.8,
+    "cacheRead": 0.876,
+    "creditRates": {
+     "input": 1.2,
+     "output": 6,
+     "cacheRead": 0.12
+    },
+    "rawModel": "claude-haiku-4-5-20251001",
+    "rawGroup": "claude-ccpro",
+    "group": "claude-ccpro（按量claude满血98%缓存命中率）"
+   },
+   {
+    "mode": "token",
+    "input": 10.95,
+    "output": 54.75,
+    "cacheRead": 1.095,
+    "creditRates": {
+     "input": 1.5,
+     "output": 7.5,
+     "cacheRead": 0.15
+    },
+    "rawModel": "claude-haiku-4-5-20251001",
+    "rawGroup": "claude-ccmax2",
+    "group": "claude-ccmax2（按量claude强注入满血98%缓）"
+   },
+   {
+    "mode": "token",
+    "input": 13.14,
+    "output": 65.7,
+    "cacheRead": 1.314,
+    "creditRates": {
+     "input": 1.8,
+     "output": 9,
+     "cacheRead": 0.18
+    },
+    "rawModel": "claude-haiku-4-5",
+    "rawGroup": "claude-ccmax",
+    "group": "claude-ccmax（按量claude无注入满血98%缓）"
+   },
+   {
+    "mode": "token",
+    "input": 18.25,
+    "output": 91.25,
+    "cacheRead": 1.825,
+    "creditRates": {
+     "input": 2.5,
+     "output": 12.5,
+     "cacheRead": 0.25
+    },
+    "rawModel": "claude-haiku-4-5-20251001",
+    "rawGroup": "claude-awsb",
+    "group": "claude-awsb（按量AWS Bedrock直连满血99%缓）"
+   }
+  ],
+  "claude-hybrid4": [
+   {
+    "mode": "call",
+    "perCall": 0.1095,
+    "creditRates": {
+     "perCall": 0.015
+    },
+    "rawModel": "[A]claude-hybrid4",
+    "rawGroup": "default",
+    "group": "default（默认分组按次齐全）"
+   },
+   {
+    "mode": "call",
+    "perCall": 0.1095,
+    "creditRates": {
+     "perCall": 0.015
+    },
+    "rawModel": "[A]claude-hybrid4",
+    "rawGroup": "frequency",
+    "group": "frequency（按次分组具体查看模型广场）"
+   }
+  ],
+  "claude-hybrid-5": [
+   {
+    "mode": "call",
+    "perCall": 0.365,
+    "creditRates": {
+     "perCall": 0.05
+    },
+    "rawModel": "[A]claude-hybrid-5",
+    "rawGroup": "default",
+    "group": "default（默认分组按次齐全）"
+   },
+   {
+    "mode": "call",
+    "perCall": 0.365,
+    "creditRates": {
+     "perCall": 0.05
+    },
+    "rawModel": "[A]claude-hybrid-5",
+    "rawGroup": "frequency",
+    "group": "frequency（按次分组具体查看模型广场）"
+   }
+  ],
+  "gemini-3-5-flash": [
+   {
+    "mode": "token",
+    "input": 16.425,
+    "output": 98.55,
+    "cacheRead": 1.6425,
+    "creditRates": {
+     "input": 2.25,
+     "output": 13.5,
+     "cacheRead": 0.225
+    },
+    "rawModel": "gemini-3.5-flash",
+    "rawGroup": "gemini-vex",
+    "group": "gemini-vex（按量Google Vertex直连满血Gemini）"
+   }
+  ],
+  "gemini-4-argon-thinking": [
+   {
+    "mode": "call",
+    "perCall": 0.584,
+    "creditRates": {
+     "perCall": 0.08
+    },
+    "rawModel": "[C]gemini-4-argon-thinking",
+    "rawGroup": "default",
+    "group": "default（默认分组按次齐全）"
+   },
+   {
+    "mode": "call",
+    "perCall": 0.584,
+    "creditRates": {
+     "perCall": 0.08
+    },
+    "rawModel": "[C]gemini-4-argon-thinking",
+    "rawGroup": "frequency",
+    "group": "frequency（按次分组具体查看模型广场）"
+   }
+  ],
+  "gemini-3-flash-preview": [
+   {
+    "mode": "token",
+    "input": 5.475,
+    "output": 32.85,
+    "cacheRead": 0.5475,
+    "creditRates": {
+     "input": 0.75,
+     "output": 4.5,
+     "cacheRead": 0.075
+    },
+    "rawModel": "gemini-3-flash-preview",
+    "rawGroup": "gemini-vex",
+    "group": "gemini-vex（按量Google Vertex直连满血Gemini）"
+   }
+  ],
+  "claude-fable-5-2": [
+   {
+    "mode": "token",
+    "input": 46.72,
+    "output": 233.6,
+    "cacheRead": 1.168,
+    "creditRates": {
+     "input": 6.4,
+     "output": 32,
+     "cacheRead": 0.16
+    },
+    "rawModel": "claude-fable-5-2",
+    "rawGroup": "claude-ccweb",
+    "group": "claude-ccweb（按量claude满血网页版，带缓存）"
+   },
+   {
+    "mode": "token",
+    "input": 105.12,
+    "output": 525.6,
+    "cacheRead": 2.628,
+    "creditRates": {
+     "input": 14.4,
+     "output": 72,
+     "cacheRead": 0.36
+    },
+    "rawModel": "claude-fable-5-2",
+    "rawGroup": "claude-ccmax",
+    "group": "claude-ccmax（按量claude无注入满血98%缓）"
+   }
+  ],
+  "claude-sonnet-5-5-thinking": [
+   {
+    "mode": "token",
+    "input": 5.475,
+    "output": 27.375,
+    "cacheRead": 0.5475,
+    "creditRates": {
+     "input": 0.75,
+     "output": 3.75,
+     "cacheRead": 0.075
+    },
+    "rawModel": "claude-sonnet-5-5-thinking",
+    "rawGroup": "claude-kiro",
+    "group": "claude-kiro（按量kiro渠道官方缓存，注意kiro5/5.5审核严格）"
+   }
+  ],
+  "gemini-3-8-flash-search": [
+   {
+    "mode": "call",
+    "perCall": 0.438,
+    "creditRates": {
+     "perCall": 0.06
+    },
+    "rawModel": "[D]gemini-3.8-flash-search",
+    "rawGroup": "default",
+    "group": "default（默认分组按次齐全）"
+   },
+   {
+    "mode": "call",
+    "perCall": 0.438,
+    "creditRates": {
+     "perCall": 0.06
+    },
+    "rawModel": "[D]gemini-3.8-flash-search",
+    "rawGroup": "frequency",
+    "group": "frequency（按次分组具体查看模型广场）"
+   }
+  ],
+  "claude-hybrid2": [
+   {
+    "mode": "call",
+    "perCall": 0.219,
+    "creditRates": {
+     "perCall": 0.03
+    },
+    "rawModel": "[A]claude-hybrid2",
+    "rawGroup": "default",
+    "group": "default（默认分组按次齐全）"
+   },
+   {
+    "mode": "call",
+    "perCall": 0.219,
+    "creditRates": {
+     "perCall": 0.03
+    },
+    "rawModel": "[A]claude-hybrid2",
+    "rawGroup": "frequency",
+    "group": "frequency（按次分组具体查看模型广场）"
+   }
+  ],
+  "gemini-2-5-pro-search": [
+   {
+    "mode": "call",
+    "perCall": 0.438,
+    "creditRates": {
+     "perCall": 0.06
+    },
+    "rawModel": "[D]gemini-2.5-pro-search",
+    "rawGroup": "default",
+    "group": "default（默认分组按次齐全）"
+   },
+   {
+    "mode": "call",
+    "perCall": 0.438,
+    "creditRates": {
+     "perCall": 0.06
+    },
+    "rawModel": "[D]gemini-2.5-pro-search",
+    "rawGroup": "frequency",
+    "group": "frequency（按次分组具体查看模型广场）"
+   }
+  ],
+  "deepseek-v3-1": [
+   {
+    "mode": "call",
+    "perCall": 0,
+    "creditRates": {
+     "perCall": 0
+    },
+    "rawModel": "deepseek-v3.1",
+    "rawGroup": "free",
+    "group": "free（此分组所有模型免费）"
+   }
+  ],
+  "gemini-3-1-flash-lite": [
+   {
+    "mode": "token",
+    "input": 2.7375,
+    "output": 16.425,
+    "cacheRead": 0.27375,
+    "creditRates": {
+     "input": 0.375,
+     "output": 2.25,
+     "cacheRead": 0.0375
+    },
+    "rawModel": "gemini-3.1-flash-lite",
+    "rawGroup": "gemini-vex",
+    "group": "gemini-vex（按量Google Vertex直连满血Gemini）"
+   }
+  ],
+  "gemini-carbon": [
+   {
+    "mode": "call",
+    "perCall": 0.219,
+    "creditRates": {
+     "perCall": 0.03
+    },
+    "rawModel": "[B]gemini-carbon",
+    "rawGroup": "default",
+    "group": "default（默认分组按次齐全）"
+   },
+   {
+    "mode": "call",
+    "perCall": 0.219,
+    "creditRates": {
+     "perCall": 0.03
+    },
+    "rawModel": "[B]gemini-carbon",
+    "rawGroup": "frequency",
+    "group": "frequency（按次分组具体查看模型广场）"
+   }
+  ],
+  "gemini-4-carbon-cache": [
+   {
+    "mode": "token",
+    "input": 29.2,
+    "output": 146,
+    "cacheRead": 1.46,
+    "creditRates": {
+     "input": 4,
+     "output": 20,
+     "cacheRead": 0.2
+    },
+    "rawModel": "gemini-4-carbon-cache",
+    "rawGroup": "gemini-official",
+    "group": "gemini-official（按量gemini官方模型满血高缓）"
+   }
+  ],
+  "claude-fable-5": [
+   {
+    "mode": "token",
+    "input": 58.4,
+    "output": 292,
+    "cacheRead": 5.84,
+    "creditRates": {
+     "input": 8,
+     "output": 40,
+     "cacheRead": 0.8
+    },
+    "rawModel": "claude-fable-5",
+    "rawGroup": "claude-ccweb",
+    "group": "claude-ccweb（按量claude满血网页版，带缓存）"
+   },
+   {
+    "mode": "token",
+    "input": 131.4,
+    "output": 657,
+    "cacheRead": 13.14,
+    "creditRates": {
+     "input": 18,
+     "output": 90,
+     "cacheRead": 1.8
+    },
+    "rawModel": "claude-fable-5",
+    "rawGroup": "claude-ccmax",
+    "group": "claude-ccmax（按量claude无注入满血98%缓）"
+   },
+   {
+    "mode": "token",
+    "input": 182.5,
+    "output": 912.5,
+    "cacheRead": 18.25,
+    "creditRates": {
+     "input": 25,
+     "output": 125,
+     "cacheRead": 2.5
+    },
+    "rawModel": "claude-fable-5",
+    "rawGroup": "claude-awsb",
+    "group": "claude-awsb（按量AWS Bedrock直连满血99%缓）"
+   }
+  ],
+  "gemini-2-5-pro": [
+   {
+    "mode": "call",
+    "perCall": 0.438,
+    "creditRates": {
+     "perCall": 0.06
+    },
+    "rawModel": "[D]gemini-2.5-pro",
+    "rawGroup": "default",
+    "group": "default（默认分组按次齐全）"
+   },
+   {
+    "mode": "call",
+    "perCall": 0.438,
+    "creditRates": {
+     "perCall": 0.06
+    },
+    "rawModel": "[D]gemini-2.5-pro",
+    "rawGroup": "frequency",
+    "group": "frequency（按次分组具体查看模型广场）"
+   }
+  ],
+  "gemini-3-1-pro-preview-search": [
+   {
+    "mode": "call",
+    "perCall": 0.438,
+    "creditRates": {
+     "perCall": 0.06
+    },
+    "rawModel": "[D]gemini-3.1-pro-preview-search",
+    "rawGroup": "default",
+    "group": "default（默认分组按次齐全）"
+   },
+   {
+    "mode": "call",
+    "perCall": 0.438,
+    "creditRates": {
+     "perCall": 0.06
+    },
+    "rawModel": "[D]gemini-3.1-pro-preview-search",
+    "rawGroup": "frequency",
+    "group": "frequency（按次分组具体查看模型广场）"
+   }
+  ],
+  "claude-haiku-4-5-thinking": [
+   {
+    "mode": "token",
+    "input": 136.875,
+    "output": 684.375,
+    "cacheRead": null,
+    "creditRates": {
+     "input": 18.75,
+     "output": 93.75,
+     "cacheRead": null
+    },
+    "rawModel": "claude-haiku-4-5-thinking",
+    "rawGroup": "claude-kiro",
+    "group": "claude-kiro（按量kiro渠道官方缓存，注意kiro5/5.5审核严格）"
+   }
+  ],
+  "deepseek-v3-2": [
+   {
+    "mode": "call",
+    "perCall": 0,
+    "creditRates": {
+     "perCall": 0
+    },
+    "rawModel": "deepseek-v3.2",
+    "rawGroup": "free",
+    "group": "free（此分组所有模型免费）"
+   }
+  ],
+  "claude-hybrid3": [
+   {
+    "mode": "call",
+    "perCall": 0.219,
+    "creditRates": {
+     "perCall": 0.03
+    },
+    "rawModel": "[A]claude-hybrid3",
+    "rawGroup": "default",
+    "group": "default（默认分组按次齐全）"
+   },
+   {
+    "mode": "call",
+    "perCall": 0.219,
+    "creditRates": {
+     "perCall": 0.03
+    },
+    "rawModel": "[A]claude-hybrid3",
+    "rawGroup": "frequency",
+    "group": "frequency（按次分组具体查看模型广场）"
+   }
+  ],
+  "claude-haiku-5-5": [
+   {
+    "mode": "token",
+    "input": 0.1825,
+    "output": 0.9125,
+    "cacheRead": 0.01825,
+    "creditRates": {
+     "input": 0.025,
+     "output": 0.125,
+     "cacheRead": 0.0025
+    },
+    "tiers": [
+     {
+      "maxTokens": 100000,
+      "input": 0.1825,
+      "output": 0.9125,
+      "cacheRead": 0.01825,
+      "creditRates": {
+       "input": 0.025,
+       "output": 0.125,
+       "cacheRead": 0.0025
+      }
+     },
+     {
+      "maxTokens": null,
+      "input": 0.9125,
+      "output": 4.5625,
+      "cacheRead": 0.09125,
+      "creditRates": {
+       "input": 0.125,
+       "output": 0.625,
+       "cacheRead": 0.0125
+      }
+     }
+    ],
+    "rawModel": "claude-haiku-5-5",
+    "rawGroup": "claude-kiro",
+    "group": "claude-kiro（按量kiro渠道官方缓存，注意kiro5/5.5审核严格）"
+   },
+   {
+    "mode": "token",
+    "input": 0.876,
+    "output": 4.38,
+    "cacheRead": 0.0876,
+    "creditRates": {
+     "input": 0.12,
+     "output": 0.6,
+     "cacheRead": 0.012
+    },
+    "tiers": [
+     {
+      "maxTokens": 100000,
+      "input": 0.876,
+      "output": 4.38,
+      "cacheRead": 0.0876,
+      "creditRates": {
+       "input": 0.12,
+       "output": 0.6,
+       "cacheRead": 0.012
+      }
+     },
+     {
+      "maxTokens": null,
+      "input": 4.38,
+      "output": 21.9,
+      "cacheRead": 0.438,
+      "creditRates": {
+       "input": 0.6,
+       "output": 3,
+       "cacheRead": 0.06
+      }
+     }
+    ],
+    "rawModel": "claude-haiku-5-5",
+    "rawGroup": "claude-ccpro",
+    "group": "claude-ccpro（按量claude满血98%缓存命中率）"
+   },
+   {
+    "mode": "token",
+    "input": 1.095,
+    "output": 5.475,
+    "cacheRead": 0.1095,
+    "creditRates": {
+     "input": 0.15,
+     "output": 0.75,
+     "cacheRead": 0.015
+    },
+    "tiers": [
+     {
+      "maxTokens": 100000,
+      "input": 1.095,
+      "output": 5.475,
+      "cacheRead": 0.1095,
+      "creditRates": {
+       "input": 0.15,
+       "output": 0.75,
+       "cacheRead": 0.015
+      }
+     },
+     {
+      "maxTokens": null,
+      "input": 5.475,
+      "output": 27.375,
+      "cacheRead": 0.5475,
+      "creditRates": {
+       "input": 0.75,
+       "output": 3.75,
+       "cacheRead": 0.075
+      }
+     }
+    ],
+    "rawModel": "claude-haiku-5-5",
+    "rawGroup": "claude-ccmax2",
+    "group": "claude-ccmax2（按量claude强注入满血98%缓）"
+   },
+   {
+    "mode": "token",
+    "input": 1.314,
+    "output": 6.57,
+    "cacheRead": 0.1314,
+    "creditRates": {
+     "input": 0.18,
+     "output": 0.9,
+     "cacheRead": 0.018
+    },
+    "tiers": [
+     {
+      "maxTokens": 100000,
+      "input": 1.314,
+      "output": 6.57,
+      "cacheRead": 0.1314,
+      "creditRates": {
+       "input": 0.18,
+       "output": 0.9,
+       "cacheRead": 0.018
+      }
+     },
+     {
+      "maxTokens": null,
+      "input": 6.57,
+      "output": 32.85,
+      "cacheRead": 0.657,
+      "creditRates": {
+       "input": 0.9,
+       "output": 4.5,
+       "cacheRead": 0.09
+      }
+     }
+    ],
+    "rawModel": "claude-haiku-5-5",
+    "rawGroup": "claude-ccmax",
+    "group": "claude-ccmax（按量claude无注入满血98%缓）"
+   }
+  ],
+  "claude-hybrid-5-thinking": [
+   {
+    "mode": "call",
+    "perCall": 0.365,
+    "creditRates": {
+     "perCall": 0.05
+    },
+    "rawModel": "[A]claude-hybrid-5-thinking",
+    "rawGroup": "default",
+    "group": "default（默认分组按次齐全）"
+   },
+   {
+    "mode": "call",
+    "perCall": 0.365,
+    "creditRates": {
+     "perCall": 0.05
+    },
+    "rawModel": "[A]claude-hybrid-5-thinking",
+    "rawGroup": "frequency",
+    "group": "frequency（按次分组具体查看模型广场）"
    }
   ]
  }
