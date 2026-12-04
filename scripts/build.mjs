@@ -3,6 +3,7 @@
 // third failed day in a row it is delisted until it answers again.
 
 import { mkdir, readFile, writeFile } from 'node:fs/promises';
+import { DIRECT_PLATFORMS } from './direct-platforms.mjs';
 import { mapLimit } from './http.mjs';
 import { vendorOf } from './model-key.mjs';
 import { readSite } from './new-api.mjs';
@@ -25,7 +26,7 @@ async function refreshSites(sites, state) {
     const previous = state.sites?.[site.id] ?? {};
     const result = await readSite(site);
     if (result.ok) {
-      const snapshot = { checkedAt: today, recharge: result.recharge, offers: result.offers };
+      const snapshot = { checkedAt: today, recharge: result.recharge, offers: result.offers, offerTiers: result.offerTiers };
       await writeJson(`data/sites/${site.id}.json`, snapshot);
       return { site, snapshot, record: { lastOkAt: today, failStreak: 0 } };
     }
@@ -37,21 +38,31 @@ async function refreshSites(sites, state) {
 }
 
 function collectModels(results, official) {
+  const knownBySite = new Map(results.filter((r) => r.snapshot !== null).map((r) => [r.site.id, r.snapshot.recharge?.known === true]));
   const byKey = new Map();
   for (const { site, snapshot } of results) {
     if (snapshot === null) continue;
-    for (const [key, offer] of Object.entries(snapshot.offers)) {
+    const source = snapshot.offerTiers ?? Object.fromEntries(Object.entries(snapshot.offers ?? {}).map(([k, v]) => [k, [v]]));
+    for (const [key, tierList] of Object.entries(source)) {
       const list = byKey.get(key) ?? [];
-      list.push({ site: site.id, ...offer });
+      for (const offer of Array.isArray(tierList) ? tierList : [tierList]) {
+        list.push({ site: site.id, ...offer });
+      }
       byKey.set(key, list);
     }
   }
   const models = [];
   for (const [key, offers] of byKey) {
     const price = official[key] ?? null;
-    if (price === null && offers.length < 3) continue;
-    offers.sort((left, right) => (left.mode === right.mode ? 0 : left.mode === 'token' ? -1 : 1)
-      || (left.input ?? left.perCall) - (right.input ?? right.perCall));
+    const distinctSites = new Set(offers.map((o) => o.site)).size;
+    if (price === null && distinctSites < 3) continue;
+    offers.sort((left, right) => {
+      if (left.mode !== right.mode) return left.mode === 'token' ? -1 : 1;
+      const leftKnown = knownBySite.get(left.site) ? 0 : 1;
+      const rightKnown = knownBySite.get(right.site) ? 0 : 1;
+      if (leftKnown !== rightKnown) return leftKnown - rightKnown;
+      return (left.input ?? left.perCall) - (right.input ?? right.perCall);
+    });
     const vendor = vendorOf(key);
     models.push({
       key, vendor: vendor?.label ?? '', name: price?.name ?? key, official: price,
@@ -59,7 +70,7 @@ function collectModels(results, official) {
         ? { ...offer, ratio: Math.round((offer.input / price.input) * 100) / 100 } : offer),
     });
   }
-  const vendorOrder = ['GPT', 'Claude', 'Gemini', 'Grok', 'DeepSeek', 'Kimi', 'GLM', 'Qwen'];
+  const vendorOrder = ['Claude', 'GPT', 'Gemini', 'DeepSeek', 'Grok', 'Kimi', 'GLM', 'Qwen'];
   return models.sort((left, right) => vendorOrder.indexOf(left.vendor) - vendorOrder.indexOf(right.vendor)
     || right.offers.length - left.offers.length || left.key.localeCompare(right.key));
 }
@@ -78,6 +89,7 @@ async function main() {
     unit: '元 / 百万 token；按次模型为元 / 次',
     fx,
     officialSource: officialResult.ok ? 'OpenRouter 公开价目（官方原价）' : '本次未读到官方价',
+    directSites: DIRECT_PLATFORMS,
     sites: results.filter(({ snapshot }) => snapshot !== null).map(({ site, snapshot }) => ({
       id: site.id, name: site.name, url: site.url, checkedAt: snapshot.checkedAt,
       stale: snapshot.checkedAt !== today, recharge: snapshot.recharge, modelCount: Object.keys(snapshot.offers).length,
@@ -87,7 +99,7 @@ async function main() {
     models: collectModels(results, officialResult.official),
   });
   const listed = results.filter(({ snapshot }) => snapshot !== null).length;
-  console.log(`sites listed ${listed}/${sites.length}; official ${Object.keys(officialResult.official).length}; fx ${fx.usdCny}`);
+  console.log(`sites listed ${listed}/${sites.length}; direct ${DIRECT_PLATFORMS.length}; official ${Object.keys(officialResult.official).length}; fx ${fx.usdCny}`);
 }
 
 await main();

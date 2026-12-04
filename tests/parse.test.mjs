@@ -1,7 +1,7 @@
 import assert from 'node:assert/strict';
 import test from 'node:test';
 import { isChatModel, modelKey } from '../scripts/model-key.mjs';
-import { parsePricing, rechargeRate } from '../scripts/new-api.mjs';
+import { parsePricing, parsePricingTiers, rechargeRate } from '../scripts/new-api.mjs';
 
 test('model names from different sites meet on one key', () => {
   assert.equal(modelKey('anthropic/claude-opus-4.8'), 'claude-opus-4-8');
@@ -31,4 +31,17 @@ test('cheapest usable group wins, priced in yuan per million tokens', () => {
   assert.deepEqual(offers['claude-opus-4-8'], { mode: 'token', input: 15, output: 75, group: 'cheap（特价）' });
   assert.equal(offers['gpt-image-2'], undefined);
   assert.deepEqual(offers['kimi-k3'], { mode: 'call', perCall: 0.04, group: 'default' });
+});
+
+test('parsePricingTiers keeps both special low-price group and default mainstream group when distinct', () => {
+  const tiers = parsePricingTiers({
+    data: [
+      { model_name: 'claude-opus-4-8', quota_type: 0, model_ratio: 7.5, completion_ratio: 5, enable_groups: ['default', 'cheap'] },
+    ],
+    group_ratio: { default: 1, cheap: 0.5 },
+    usable_group: { cheap: '特价逆向', default: '默认稳定' },
+  }, { rate: 2, known: true });
+  assert.equal(tiers['claude-opus-4-8'].length, 2);
+  assert.deepEqual(tiers['claude-opus-4-8'][0], { mode: 'token', input: 15, output: 75, group: 'cheap（特价逆向）' });
+  assert.deepEqual(tiers['claude-opus-4-8'][1], { mode: 'token', input: 30, output: 150, group: 'default（默认稳定）' });
 });

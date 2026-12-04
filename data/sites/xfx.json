@@ -1,46 +1,24 @@
 {
- "checkedAt": "2026-12-03",
+ "checkedAt": "2026-12-04",
  "recharge": {
   "rate": 1,
   "known": false
  },
  "offers": {
-  "gemini-4-carbon": {
-   "mode": "call",
-   "perCall": 2,
-   "group": "default（只包含文本模型）"
-  },
-  "glm-5-3-flash": {
-   "mode": "token",
-   "input": 12.5,
-   "output": 43.75,
-   "group": "default（只包含文本模型）"
-  },
-  "gemini-3-8-flash": {
-   "mode": "call",
-   "perCall": 0.5,
-   "group": "default（只包含文本模型）"
-  },
-  "claude-opus-4-6": {
-   "mode": "token",
-   "input": 250,
-   "output": 1250,
-   "group": "default（只包含文本模型）"
-  },
-  "gpt-6-2-sol": {
-   "mode": "token",
-   "input": 25,
-   "output": 150,
-   "group": "default（只包含文本模型）"
-  },
   "gemini-3-1-pro-preview": {
    "mode": "call",
    "perCall": 1.5,
    "group": "default（只包含文本模型）"
   },
-  "gemini-4-neon": {
+  "gemini-4-hydrogen": {
    "mode": "call",
-   "perCall": 2,
+   "perCall": 0.75,
+   "group": "default（只包含文本模型）"
+  },
+  "grok-4-7": {
+   "mode": "token",
+   "input": 15,
+   "output": 45,
    "group": "default（只包含文本模型）"
   },
   "glm-5-2": {
@@ -48,15 +26,21 @@
    "perCall": 2.5,
    "group": "default（只包含文本模型）"
   },
-  "gpt-5-4": {
+  "gemini-3-8-flash": {
    "mode": "call",
-   "perCall": 3,
+   "perCall": 0.5,
    "group": "default（只包含文本模型）"
   },
-  "deepseek-v4-1-flash": {
+  "qwen-3-7-plus": {
    "mode": "token",
-   "input": 25,
-   "output": 100,
+   "input": 20,
+   "output": 60,
+   "group": "default（只包含文本模型）"
+  },
+  "claude-opus-5-5": {
+   "mode": "token",
+   "input": 250,
+   "output": 1250,
    "group": "default（只包含文本模型）"
   },
   "deepseek-v4-1-flash-1017": {
@@ -65,12 +49,117 @@
    "output": 100,
    "group": "default（只包含文本模型）"
   },
-  "gemini-4-hydrogen": {
+  "gpt-5-6-terra": {
+   "mode": "token",
+   "input": 25,
+   "output": 150,
+   "group": "default（只包含文本模型）"
+  },
+  "gemini-4-carbon": {
+   "mode": "call",
+   "perCall": 2,
+   "group": "default（只包含文本模型）"
+  },
+  "gemini-4-neon": {
+   "mode": "call",
+   "perCall": 2,
+   "group": "default（只包含文本模型）"
+  },
+  "claude-opus-4-6": {
+   "mode": "token",
+   "input": 250,
+   "output": 1250,
+   "group": "default（只包含文本模型）"
+  },
+  "gpt-6-1-sol": {
+   "mode": "token",
+   "input": 25,
+   "output": 150,
+   "group": "default（只包含文本模型）"
+  },
+  "deepseek-v4-pro": {
+   "mode": "call",
+   "perCall": 1.5,
+   "group": "default（只包含文本模型）"
+  },
+  "grok-4-6": {
+   "mode": "call",
+   "perCall": 1.5,
+   "group": "default（只包含文本模型）"
+  },
+  "gpt-6-2-sol": {
+   "mode": "token",
+   "input": 25,
+   "output": 150,
+   "group": "default（只包含文本模型）"
+  },
+  "glm-5-3": {
+   "mode": "call",
+   "perCall": 2.5,
+   "group": "default（只包含文本模型）"
+  },
+  "glm-5-3-flash": {
+   "mode": "token",
+   "input": 12.5,
+   "output": 43.75,
+   "group": "default（只包含文本模型）"
+  },
+  "deepseek-3-2": {
    "mode": "call",
    "perCall": 0.75,
    "group": "default（只包含文本模型）"
   },
-  "claude-opus-4-8": {
+  "qwen-3-7-max": {
+   "mode": "token",
+   "input": 100,
+   "output": 300,
+   "group": "default（只包含文本模型）"
+  },
+  "deepseek-v4-flash": {
+   "mode": "call",
+   "perCall": 1,
+   "group": "default（只包含文本模型）"
+  },
+  "deepseek-v4-1-flash": {
+   "mode": "token",
+   "input": 25,
+   "output": 100,
+   "group": "default（只包含文本模型）"
+  },
+  "gpt-6-astra": {
+   "mode": "token",
+   "input": 100,
+   "output": 500,
+   "group": "default（只包含文本模型）"
+  },
+  "gemini-4-argon": {
+   "mode": "call",
+   "perCall": 2,
+   "group": "default（只包含文本模型）"
+  },
+  "claude-fable-5-2": {
+   "mode": "token",
+   "input": 500,
+   "output": 2500,
+   "group": "default（只包含文本模型）"
+  },
+  "gpt-6-2-astra": {
+   "mode": "token",
+   "input": 100,
+   "output": 500,
+   "group": "default（只包含文本模型）"
+  },
+  "gpt-5-5": {
+   "mode": "call",
+   "perCall": 3,
+   "group": "default（只包含文本模型）"
+  },
+  "grok-4-5": {
+   "mode": "call",
+   "perCall": 1,
+   "group": "default（只包含文本模型）"
+  },
+  "claude-opus-5": {
    "mode": "call",
    "perCall": 8,
    "group": "default（只包含文本模型）"
@@ -80,78 +169,15 @@
    "perCall": 3,
    "group": "default（只包含文本模型）"
   },
-  "grok-4-7": {
-   "mode": "token",
-   "input": 15,
-   "output": 45,
-   "group": "default（只包含文本模型）"
-  },
-  "gpt-5-6-terra": {
-   "mode": "token",
-   "input": 25,
-   "output": 150,
-   "group": "default（只包含文本模型）"
-  },
-  "claude-fable-5-2": {
-   "mode": "token",
-   "input": 500,
-   "output": 2500,
-   "group": "default（只包含文本模型）"
-  },
-  "gpt-6-astra": {
-   "mode": "token",
-   "input": 100,
-   "output": 500,
-   "group": "default（只包含文本模型）"
-  },
-  "qwen-3-7-plus": {
-   "mode": "token",
-   "input": 20,
-   "output": 60,
-   "group": "default（只包含文本模型）"
-  },
-  "deepseek-v4-pro": {
-   "mode": "call",
-   "perCall": 1.5,
-   "group": "default（只包含文本模型）"
-  },
-  "glm-5-3": {
-   "mode": "call",
-   "perCall": 2.5,
-   "group": "default（只包含文本模型）"
-  },
-  "qwen-3-7-max": {
-   "mode": "token",
-   "input": 100,
-   "output": 300,
-   "group": "default（只包含文本模型）"
-  },
-  "claude-opus-5-5": {
-   "mode": "token",
-   "input": 250,
-   "output": 1250,
-   "group": "default（只包含文本模型）"
-  },
-  "gpt-5-5": {
-   "mode": "call",
-   "perCall": 3,
-   "group": "default（只包含文本模型）"
-  },
-  "gpt-6-1-sol": {
-   "mode": "token",
-   "input": 25,
-   "output": 150,
-   "group": "vip（包含文本和生图模型）"
-  },
   "claude-fable-5-1": {
    "mode": "token",
    "input": 500,
    "output": 2500,
    "group": "default（只包含文本模型）"
   },
-  "gemini-4-argon": {
+  "claude-sonnet-4-5": {
    "mode": "call",
-   "perCall": 2,
+   "perCall": 0.75,
    "group": "default（只包含文本模型）"
   },
   "gemini-4-carbon-search": {
@@ -159,41 +185,327 @@
    "perCall": 4.5,
    "group": "default（只包含文本模型）"
   },
-  "grok-4-5": {
-   "mode": "call",
-   "perCall": 1,
-   "group": "default（只包含文本模型）"
-  },
-  "grok-4-6": {
-   "mode": "call",
-   "perCall": 1.5,
-   "group": "default（只包含文本模型）"
-  },
-  "claude-opus-5": {
+  "claude-opus-4-8": {
    "mode": "call",
    "perCall": 8,
-   "group": "vip（包含文本和生图模型）"
-  },
-  "claude-sonnet-4-5": {
-   "mode": "call",
-   "perCall": 0.75,
    "group": "default（只包含文本模型）"
   },
-  "deepseek-3-2": {
+  "gpt-5-4": {
    "mode": "call",
-   "perCall": 0.75,
-   "group": "default（只包含文本模型）"
-  },
-  "gpt-6-2-astra": {
-   "mode": "token",
-   "input": 100,
-   "output": 500,
-   "group": "default（只包含文本模型）"
-  },
-  "deepseek-v4-flash": {
-   "mode": "call",
-   "perCall": 1,
+   "perCall": 3,
    "group": "default（只包含文本模型）"
   }
+ },
+ "offerTiers": {
+  "gemini-3-1-pro-preview": [
+   {
+    "mode": "call",
+    "perCall": 1.5,
+    "group": "default（只包含文本模型）"
+   },
+   {
+    "mode": "call",
+    "perCall": 3,
+    "group": "default（只包含文本模型）"
+   }
+  ],
+  "gemini-4-hydrogen": [
+   {
+    "mode": "call",
+    "perCall": 0.75,
+    "group": "default（只包含文本模型）"
+   },
+   {
+    "mode": "call",
+    "perCall": 2,
+    "group": "default（只包含文本模型）"
+   }
+  ],
+  "grok-4-7": [
+   {
+    "mode": "token",
+    "input": 15,
+    "output": 45,
+    "group": "default（只包含文本模型）"
+   }
+  ],
+  "glm-5-2": [
+   {
+    "mode": "call",
+    "perCall": 2.5,
+    "group": "default（只包含文本模型）"
+   }
+  ],
+  "gemini-3-8-flash": [
+   {
+    "mode": "call",
+    "perCall": 0.5,
+    "group": "default（只包含文本模型）"
+   },
+   {
+    "mode": "call",
+    "perCall": 1,
+    "group": "default（只包含文本模型）"
+   }
+  ],
+  "qwen-3-7-plus": [
+   {
+    "mode": "token",
+    "input": 20,
+    "output": 60,
+    "group": "default（只包含文本模型）"
+   }
+  ],
+  "claude-opus-5-5": [
+   {
+    "mode": "token",
+    "input": 250,
+    "output": 1250,
+    "group": "default（只包含文本模型）"
+   },
+   {
+    "mode": "call",
+    "perCall": 8,
+    "group": "default（只包含文本模型）"
+   }
+  ],
+  "deepseek-v4-1-flash-1017": [
+   {
+    "mode": "token",
+    "input": 25,
+    "output": 100,
+    "group": "default（只包含文本模型）"
+   }
+  ],
+  "gpt-5-6-terra": [
+   {
+    "mode": "token",
+    "input": 25,
+    "output": 150,
+    "group": "default（只包含文本模型）"
+   }
+  ],
+  "gemini-4-carbon": [
+   {
+    "mode": "call",
+    "perCall": 2,
+    "group": "default（只包含文本模型）"
+   },
+   {
+    "mode": "call",
+    "perCall": 4.5,
+    "group": "default（只包含文本模型）"
+   }
+  ],
+  "gemini-4-neon": [
+   {
+    "mode": "call",
+    "perCall": 2,
+    "group": "default（只包含文本模型）"
+   },
+   {
+    "mode": "call",
+    "perCall": 3.5,
+    "group": "default（只包含文本模型）"
+   }
+  ],
+  "claude-opus-4-6": [
+   {
+    "mode": "token",
+    "input": 250,
+    "output": 1250,
+    "group": "default（只包含文本模型）"
+   },
+   {
+    "mode": "call",
+    "perCall": 8,
+    "group": "default（只包含文本模型）"
+   }
+  ],
+  "gpt-6-1-sol": [
+   {
+    "mode": "token",
+    "input": 25,
+    "output": 150,
+    "group": "default（只包含文本模型）"
+   }
+  ],
+  "deepseek-v4-pro": [
+   {
+    "mode": "call",
+    "perCall": 1.5,
+    "group": "default（只包含文本模型）"
+   }
+  ],
+  "grok-4-6": [
+   {
+    "mode": "call",
+    "perCall": 1.5,
+    "group": "default（只包含文本模型）"
+   }
+  ],
+  "gpt-6-2-sol": [
+   {
+    "mode": "token",
+    "input": 25,
+    "output": 150,
+    "group": "default（只包含文本模型）"
+   }
+  ],
+  "glm-5-3": [
+   {
+    "mode": "call",
+    "perCall": 2.5,
+    "group": "default（只包含文本模型）"
+   }
+  ],
+  "glm-5-3-flash": [
+   {
+    "mode": "token",
+    "input": 12.5,
+    "output": 43.75,
+    "group": "default（只包含文本模型）"
+   },
+   {
+    "mode": "call",
+    "perCall": 1.5,
+    "group": "default（只包含文本模型）"
+   }
+  ],
+  "deepseek-3-2": [
+   {
+    "mode": "call",
+    "perCall": 0.75,
+    "group": "default（只包含文本模型）"
+   }
+  ],
+  "qwen-3-7-max": [
+   {
+    "mode": "token",
+    "input": 100,
+    "output": 300,
+    "group": "default（只包含文本模型）"
+   }
+  ],
+  "deepseek-v4-flash": [
+   {
+    "mode": "call",
+    "perCall": 1,
+    "group": "default（只包含文本模型）"
+   }
+  ],
+  "deepseek-v4-1-flash": [
+   {
+    "mode": "token",
+    "input": 25,
+    "output": 100,
+    "group": "default（只包含文本模型）"
+   },
+   {
+    "mode": "call",
+    "perCall": 1,
+    "group": "default（只包含文本模型）"
+   }
+  ],
+  "gpt-6-astra": [
+   {
+    "mode": "token",
+    "input": 100,
+    "output": 500,
+    "group": "default（只包含文本模型）"
+   }
+  ],
+  "gemini-4-argon": [
+   {
+    "mode": "call",
+    "perCall": 2,
+    "group": "default（只包含文本模型）"
+   },
+   {
+    "mode": "call",
+    "perCall": 3.5,
+    "group": "default（只包含文本模型）"
+   }
+  ],
+  "claude-fable-5-2": [
+   {
+    "mode": "token",
+    "input": 500,
+    "output": 2500,
+    "group": "default（只包含文本模型）"
+   }
+  ],
+  "gpt-6-2-astra": [
+   {
+    "mode": "token",
+    "input": 100,
+    "output": 500,
+    "group": "default（只包含文本模型）"
+   }
+  ],
+  "gpt-5-5": [
+   {
+    "mode": "call",
+    "perCall": 3,
+    "group": "default（只包含文本模型）"
+   }
+  ],
+  "grok-4-5": [
+   {
+    "mode": "call",
+    "perCall": 1,
+    "group": "default（只包含文本模型）"
+   }
+  ],
+  "claude-opus-5": [
+   {
+    "mode": "call",
+    "perCall": 8,
+    "group": "default（只包含文本模型）"
+   }
+  ],
+  "gemini-2-5-pro": [
+   {
+    "mode": "call",
+    "perCall": 3,
+    "group": "default（只包含文本模型）"
+   }
+  ],
+  "claude-fable-5-1": [
+   {
+    "mode": "token",
+    "input": 500,
+    "output": 2500,
+    "group": "default（只包含文本模型）"
+   }
+  ],
+  "claude-sonnet-4-5": [
+   {
+    "mode": "call",
+    "perCall": 0.75,
+    "group": "default（只包含文本模型）"
+   }
+  ],
+  "gemini-4-carbon-search": [
+   {
+    "mode": "call",
+    "perCall": 4.5,
+    "group": "default（只包含文本模型）"
+   }
+  ],
+  "claude-opus-4-8": [
+   {
+    "mode": "call",
+    "perCall": 8,
+    "group": "default（只包含文本模型）"
+   }
+  ],
+  "gpt-5-4": [
+   {
+    "mode": "call",
+    "perCall": 3,
+    "group": "default（只包含文本模型）"
+   }
+  ]
  }
 }
