@@ -37,13 +37,13 @@
    "lastOkAt": "2026-11-18",
    "lastFailureAt": "2026-12-05",
    "failStreak": 17,
-   "lastError": "ECONNRESET"
+   "lastError": "ERR_TLS_CERT_ALTNAME_INVALID"
   },
   "chintao": {
    "lastOkAt": null,
    "lastFailureAt": "2026-12-05",
    "failStreak": 70,
-   "lastError": "ECONNRESET"
+   "lastError": "ENOTFOUND"
   },
   "dawclaude": {
    "lastOkAt": "2026-12-05",
@@ -127,7 +127,7 @@
    "lastOkAt": "2026-11-27",
    "lastFailureAt": "2026-12-05",
    "failStreak": 8,
-   "lastError": "ECONNRESET"
+   "lastError": "ENOTFOUND"
   },
   "alading": {
    "lastOkAt": null,

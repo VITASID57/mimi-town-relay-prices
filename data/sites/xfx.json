@@ -6,240 +6,23 @@
   "known": true
  },
  "offers": {
-  "deepseek-v4-1-flash-1017": {
-   "mode": "unpriced",
-   "reason": "价格随时段变化",
-   "rawModel": "[按量]deepseek-v4.1-flash-1017",
-   "rawGroup": "default",
-   "group": "default（只包含文本模型）"
-  },
-  "qwen-3-7-plus": {
-   "mode": "token",
-   "input": 0.4,
-   "output": 1.2,
-   "cacheRead": 0.08,
-   "creditRates": {
-    "input": 20,
-    "output": 60,
-    "cacheRead": 4
-   },
-   "rawModel": "[按量]qwen-3.7-plus",
-   "rawGroup": "default",
-   "group": "default（只包含文本模型）"
-  },
-  "glm-5-3": {
-   "mode": "call",
-   "perCall": 0.05,
-   "creditRates": {
-    "perCall": 2.5
-   },
-   "rawModel": "glm-5.3",
-   "rawGroup": "default",
-   "group": "default（只包含文本模型）"
-  },
-  "gemini-3-1-pro-preview": {
-   "mode": "call",
-   "perCall": 0.03,
-   "creditRates": {
-    "perCall": 1.5
-   },
-   "rawModel": "[逆]gemini-3.1-pro-preview",
-   "rawGroup": "default",
-   "group": "default（只包含文本模型）"
-  },
-  "gemini-4-argon": {
+  "gemini-4-carbon": {
    "mode": "call",
    "perCall": 0.04,
    "creditRates": {
     "perCall": 2
    },
-   "rawModel": "[逆]gemini-4-argon",
+   "rawModel": "[逆]gemini-4-carbon",
    "rawGroup": "default",
    "group": "default（只包含文本模型）"
   },
-  "claude-opus-4-8": {
+  "claude-opus-5": {
    "mode": "call",
    "perCall": 0.16,
    "creditRates": {
     "perCall": 8
    },
-   "rawModel": "[kiro]claude-opus-4-8",
-   "rawGroup": "default",
-   "group": "default（只包含文本模型）"
-  },
-  "deepseek-3-2": {
-   "mode": "call",
-   "perCall": 0.015,
-   "creditRates": {
-    "perCall": 0.75
-   },
-   "rawModel": "[kiro]deepseek-3.2",
-   "rawGroup": "default",
-   "group": "default（只包含文本模型）"
-  },
-  "glm-5-3-flash": {
-   "mode": "token",
-   "input": 0.25,
-   "output": 0.875,
-   "cacheRead": 0.0716,
-   "creditRates": {
-    "input": 12.5,
-    "output": 43.75,
-    "cacheRead": 3.58
-   },
-   "rawModel": "[按量]glm-5.3-flash",
-   "rawGroup": "default",
-   "group": "default（只包含文本模型）"
-  },
-  "gpt-5-5": {
-   "mode": "call",
-   "perCall": 0.06,
-   "creditRates": {
-    "perCall": 3
-   },
-   "rawModel": "gpt-5.5",
-   "rawGroup": "default",
-   "group": "default（只包含文本模型）"
-  },
-  "gemini-4-hydrogen": {
-   "mode": "call",
-   "perCall": 0.015,
-   "creditRates": {
-    "perCall": 0.75
-   },
-   "rawModel": "[逆]gemini-4-hydrogen",
-   "rawGroup": "default",
-   "group": "default（只包含文本模型）"
-  },
-  "deepseek-v4-1-flash": {
-   "mode": "call",
-   "perCall": 0.02,
-   "creditRates": {
-    "perCall": 1
-   },
-   "rawModel": "deepseek-v4.1-flash",
-   "rawGroup": "default",
-   "group": "default（只包含文本模型）"
-  },
-  "gpt-6-1-sol": {
-   "mode": "token",
-   "input": 0.5,
-   "output": 3,
-   "cacheRead": 0.05,
-   "creditRates": {
-    "input": 25,
-    "output": 150,
-    "cacheRead": 2.5
-   },
-   "tiers": [
-    {
-     "maxTokens": 271999,
-     "input": 0.5,
-     "output": 3,
-     "cacheRead": 0.05,
-     "creditRates": {
-      "input": 25,
-      "output": 150,
-      "cacheRead": 2.5
-     }
-    },
-    {
-     "maxTokens": null,
-     "input": 1,
-     "output": 6,
-     "cacheRead": 0.1,
-     "creditRates": {
-      "input": 50,
-      "output": 300,
-      "cacheRead": 5
-     }
-    }
-   ],
-   "rawModel": "[按量]gpt-6.1-sol",
-   "rawGroup": "default",
-   "group": "default（只包含文本模型）"
-  },
-  "gemini-4-neon": {
-   "mode": "call",
-   "perCall": 0.04,
-   "creditRates": {
-    "perCall": 2
-   },
-   "rawModel": "[逆]gemini-4-neon",
-   "rawGroup": "default",
-   "group": "default（只包含文本模型）"
-  },
-  "deepseek-v4-flash": {
-   "mode": "call",
-   "perCall": 0.02,
-   "creditRates": {
-    "perCall": 1
-   },
-   "rawModel": "deepseek-v4-flash",
-   "rawGroup": "default",
-   "group": "default（只包含文本模型）"
-  },
-  "gemini-4-carbon-search": {
-   "mode": "call",
-   "perCall": 0.09,
-   "creditRates": {
-    "perCall": 4.5
-   },
-   "rawModel": "[ent]gemini-4-carbon-search",
-   "rawGroup": "default",
-   "group": "default（只包含文本模型）"
-  },
-  "glm-5-2": {
-   "mode": "call",
-   "perCall": 0.05,
-   "creditRates": {
-    "perCall": 2.5
-   },
-   "rawModel": "glm-5.2",
-   "rawGroup": "default",
-   "group": "default（只包含文本模型）"
-  },
-  "grok-4-5": {
-   "mode": "call",
-   "perCall": 0.02,
-   "creditRates": {
-    "perCall": 1
-   },
-   "rawModel": "grok-4.5",
-   "rawGroup": "default",
-   "group": "default（只包含文本模型）"
-  },
-  "claude-opus-5-5": {
-   "mode": "token",
-   "input": 5,
-   "output": 25,
-   "cacheRead": 0.5,
-   "creditRates": {
-    "input": 250,
-    "output": 1250,
-    "cacheRead": 25
-   },
-   "rawModel": "[按量]claude-opus-5-5",
-   "rawGroup": "default",
-   "group": "default（只包含文本模型）"
-  },
-  "gemini-3-8-flash": {
-   "mode": "call",
-   "perCall": 0.01,
-   "creditRates": {
-    "perCall": 0.5
-   },
-   "rawModel": "[逆]gemini-3.8-flash",
-   "rawGroup": "default",
-   "group": "default（只包含文本模型）"
-  },
-  "gemini-2-5-pro": {
-   "mode": "call",
-   "perCall": 0.06,
-   "creditRates": {
-    "perCall": 3
-   },
-   "rawModel": "[ent]gemini-2.5-pro",
+   "rawModel": "[kiro]claude-opus-5",
    "rawGroup": "default",
    "group": "default（只包含文本模型）"
   },
@@ -257,17 +40,84 @@
    "rawGroup": "default",
    "group": "default（只包含文本模型）"
   },
-  "qwen-3-7-max": {
-   "mode": "token",
-   "input": 2,
-   "output": 6,
-   "cacheRead": 0.2,
+  "grok-4-5": {
+   "mode": "call",
+   "perCall": 0.02,
    "creditRates": {
-    "input": 100,
-    "output": 300,
-    "cacheRead": 10
+    "perCall": 1
    },
-   "rawModel": "[按量]qwen-3.7-max",
+   "rawModel": "grok-4.5",
+   "rawGroup": "default",
+   "group": "default（只包含文本模型）"
+  },
+  "claude-opus-4-6": {
+   "mode": "token",
+   "input": 5,
+   "output": 25,
+   "cacheRead": 0.5,
+   "creditRates": {
+    "input": 250,
+    "output": 1250,
+    "cacheRead": 25
+   },
+   "rawModel": "[按量]claude-opus-4-6",
+   "rawGroup": "default",
+   "group": "default（只包含文本模型）"
+  },
+  "deepseek-v4-1-flash": {
+   "mode": "call",
+   "perCall": 0.02,
+   "creditRates": {
+    "perCall": 1
+   },
+   "rawModel": "deepseek-v4.1-flash",
+   "rawGroup": "default",
+   "group": "default（只包含文本模型）"
+  },
+  "gemini-4-neon": {
+   "mode": "call",
+   "perCall": 0.04,
+   "creditRates": {
+    "perCall": 2
+   },
+   "rawModel": "[逆]gemini-4-neon",
+   "rawGroup": "default",
+   "group": "default（只包含文本模型）"
+  },
+  "grok-4-6": {
+   "mode": "call",
+   "perCall": 0.03,
+   "creditRates": {
+    "perCall": 1.5
+   },
+   "rawModel": "grok-4.6",
+   "rawGroup": "default",
+   "group": "default（只包含文本模型）"
+  },
+  "gemini-4-hydrogen": {
+   "mode": "call",
+   "perCall": 0.015,
+   "creditRates": {
+    "perCall": 0.75
+   },
+   "rawModel": "[逆]gemini-4-hydrogen",
+   "rawGroup": "default",
+   "group": "default（只包含文本模型）"
+  },
+  "gemini-4-argon": {
+   "mode": "call",
+   "perCall": 0.04,
+   "creditRates": {
+    "perCall": 2
+   },
+   "rawModel": "[逆]gemini-4-argon",
+   "rawGroup": "default",
+   "group": "default（只包含文本模型）"
+  },
+  "deepseek-v4-1-flash-1017": {
+   "mode": "unpriced",
+   "reason": "价格随时段变化",
+   "rawModel": "[按量]deepseek-v4.1-flash-1017",
    "rawGroup": "default",
    "group": "default（只包含文本模型）"
   },
@@ -309,30 +159,6 @@
    "rawGroup": "default",
    "group": "default（只包含文本模型）"
   },
-  "gemini-4-carbon": {
-   "mode": "call",
-   "perCall": 0.04,
-   "creditRates": {
-    "perCall": 2
-   },
-   "rawModel": "[逆]gemini-4-carbon",
-   "rawGroup": "default",
-   "group": "default（只包含文本模型）"
-  },
-  "claude-opus-4-6": {
-   "mode": "token",
-   "input": 5,
-   "output": 25,
-   "cacheRead": 0.5,
-   "creditRates": {
-    "input": 250,
-    "output": 1250,
-    "cacheRead": 25
-   },
-   "rawModel": "[按量]claude-opus-4-6",
-   "rawGroup": "default",
-   "group": "default（只包含文本模型）"
-  },
   "gpt-6-astra": {
    "mode": "token",
    "input": 2,
@@ -371,37 +197,95 @@
    "rawGroup": "default",
    "group": "default（只包含文本模型）"
   },
-  "grok-4-7": {
-   "mode": "token",
-   "input": 0.3,
-   "output": 0.9,
-   "cacheRead": 0.0699999999998,
-   "creditRates": {
-    "input": 15,
-    "output": 45,
-    "cacheRead": 3.49999999999
-   },
-   "rawModel": "[按量]grok-4.7",
-   "rawGroup": "default",
-   "group": "default（只包含文本模型）"
-  },
-  "claude-opus-5": {
+  "claude-opus-4-8": {
    "mode": "call",
    "perCall": 0.16,
    "creditRates": {
     "perCall": 8
    },
-   "rawModel": "[kiro]claude-opus-5",
+   "rawModel": "[kiro]claude-opus-4-8",
    "rawGroup": "default",
    "group": "default（只包含文本模型）"
   },
-  "claude-sonnet-4-5": {
-   "mode": "call",
-   "perCall": 0.015,
+  "claude-fable-5-1": {
+   "mode": "token",
+   "input": 10,
+   "output": 50,
+   "cacheRead": 1,
    "creditRates": {
-    "perCall": 0.75
+    "input": 500,
+    "output": 2500,
+    "cacheRead": 50
    },
-   "rawModel": "[kiro]claude-sonnet-4-5",
+   "rawModel": "[按量]claude-fable-5-1",
+   "rawGroup": "default",
+   "group": "default（只包含文本模型）"
+  },
+  "deepseek-v4-flash": {
+   "mode": "call",
+   "perCall": 0.02,
+   "creditRates": {
+    "perCall": 1
+   },
+   "rawModel": "deepseek-v4-flash",
+   "rawGroup": "default",
+   "group": "default（只包含文本模型）"
+  },
+  "deepseek-v4-pro": {
+   "mode": "call",
+   "perCall": 0.03,
+   "creditRates": {
+    "perCall": 1.5
+   },
+   "rawModel": "deepseek-v4-pro",
+   "rawGroup": "default",
+   "group": "default（只包含文本模型）"
+  },
+  "gpt-5-5": {
+   "mode": "call",
+   "perCall": 0.06,
+   "creditRates": {
+    "perCall": 3
+   },
+   "rawModel": "gpt-5.5",
+   "rawGroup": "default",
+   "group": "default（只包含文本模型）"
+  },
+  "gpt-6-2-sol": {
+   "mode": "token",
+   "input": 0.5,
+   "output": 3,
+   "cacheRead": 0.05,
+   "creditRates": {
+    "input": 25,
+    "output": 150,
+    "cacheRead": 2.5
+   },
+   "tiers": [
+    {
+     "maxTokens": 271999,
+     "input": 0.5,
+     "output": 3,
+     "cacheRead": 0.05,
+     "creditRates": {
+      "input": 25,
+      "output": 150,
+      "cacheRead": 2.5
+     }
+    },
+    {
+     "maxTokens": null,
+     "input": 1,
+     "output": 6,
+     "cacheRead": 0.1,
+     "creditRates": {
+      "input": 50,
+      "output": 300,
+      "cacheRead": 5
+     }
+    }
+   ],
+   "rawModel": "[按量]gpt-6.2-sol",
    "rawGroup": "default",
    "group": "default（只包含文本模型）"
   },
@@ -412,6 +296,26 @@
     "perCall": 3
    },
    "rawModel": "gpt-5.4",
+   "rawGroup": "default",
+   "group": "default（只包含文本模型）"
+  },
+  "gemini-3-8-flash": {
+   "mode": "call",
+   "perCall": 0.01,
+   "creditRates": {
+    "perCall": 0.5
+   },
+   "rawModel": "[逆]gemini-3.8-flash",
+   "rawGroup": "default",
+   "group": "default（只包含文本模型）"
+  },
+  "gemini-4-carbon-search": {
+   "mode": "call",
+   "perCall": 0.09,
+   "creditRates": {
+    "perCall": 4.5
+   },
+   "rawModel": "[ent]gemini-4-carbon-search",
    "rawGroup": "default",
    "group": "default（只包含文本模型）"
   },
@@ -453,41 +357,55 @@
    "rawGroup": "default",
    "group": "default（只包含文本模型）"
   },
-  "deepseek-v4-pro": {
+  "gemini-2-5-pro": {
    "mode": "call",
-   "perCall": 0.03,
+   "perCall": 0.06,
    "creditRates": {
-    "perCall": 1.5
+    "perCall": 3
    },
-   "rawModel": "deepseek-v4-pro",
+   "rawModel": "[ent]gemini-2.5-pro",
    "rawGroup": "default",
    "group": "default（只包含文本模型）"
   },
-  "grok-4-6": {
-   "mode": "call",
-   "perCall": 0.03,
-   "creditRates": {
-    "perCall": 1.5
-   },
-   "rawModel": "grok-4.6",
-   "rawGroup": "default",
-   "group": "default（只包含文本模型）"
-  },
-  "claude-fable-5-1": {
+  "claude-opus-5-5": {
    "mode": "token",
-   "input": 10,
-   "output": 50,
-   "cacheRead": 1,
+   "input": 5,
+   "output": 25,
+   "cacheRead": 0.5,
    "creditRates": {
-    "input": 500,
-    "output": 2500,
-    "cacheRead": 50
+    "input": 250,
+    "output": 1250,
+    "cacheRead": 25
    },
-   "rawModel": "[按量]claude-fable-5-1",
+   "rawModel": "[按量]claude-opus-5-5",
    "rawGroup": "default",
    "group": "default（只包含文本模型）"
   },
-  "gpt-6-2-sol": {
+  "qwen-3-7-plus": {
+   "mode": "token",
+   "input": 0.4,
+   "output": 1.2,
+   "cacheRead": 0.08,
+   "creditRates": {
+    "input": 20,
+    "output": 60,
+    "cacheRead": 4
+   },
+   "rawModel": "[按量]qwen-3.7-plus",
+   "rawGroup": "default",
+   "group": "default（只包含文本模型）"
+  },
+  "deepseek-3-2": {
+   "mode": "call",
+   "perCall": 0.015,
+   "creditRates": {
+    "perCall": 0.75
+   },
+   "rawModel": "[kiro]deepseek-3.2",
+   "rawGroup": "default",
+   "group": "default（只包含文本模型）"
+  },
+  "gpt-6-1-sol": {
    "mode": "token",
    "input": 0.5,
    "output": 3,
@@ -521,130 +439,102 @@
      }
     }
    ],
-   "rawModel": "[按量]gpt-6.2-sol",
+   "rawModel": "[按量]gpt-6.1-sol",
+   "rawGroup": "default",
+   "group": "default（只包含文本模型）"
+  },
+  "glm-5-3-flash": {
+   "mode": "token",
+   "input": 0.25,
+   "output": 0.875,
+   "cacheRead": 0.0716,
+   "creditRates": {
+    "input": 12.5,
+    "output": 43.75,
+    "cacheRead": 3.58
+   },
+   "rawModel": "[按量]glm-5.3-flash",
+   "rawGroup": "default",
+   "group": "default（只包含文本模型）"
+  },
+  "qwen-3-7-max": {
+   "mode": "token",
+   "input": 2,
+   "output": 6,
+   "cacheRead": 0.2,
+   "creditRates": {
+    "input": 100,
+    "output": 300,
+    "cacheRead": 10
+   },
+   "rawModel": "[按量]qwen-3.7-max",
+   "rawGroup": "default",
+   "group": "default（只包含文本模型）"
+  },
+  "grok-4-7": {
+   "mode": "token",
+   "input": 0.3,
+   "output": 0.9,
+   "cacheRead": 0.0699999999998,
+   "creditRates": {
+    "input": 15,
+    "output": 45,
+    "cacheRead": 3.49999999999
+   },
+   "rawModel": "[按量]grok-4.7",
+   "rawGroup": "default",
+   "group": "default（只包含文本模型）"
+  },
+  "gemini-3-1-pro-preview": {
+   "mode": "call",
+   "perCall": 0.03,
+   "creditRates": {
+    "perCall": 1.5
+   },
+   "rawModel": "[逆]gemini-3.1-pro-preview",
+   "rawGroup": "default",
+   "group": "default（只包含文本模型）"
+  },
+  "claude-sonnet-4-5": {
+   "mode": "call",
+   "perCall": 0.015,
+   "creditRates": {
+    "perCall": 0.75
+   },
+   "rawModel": "[kiro]claude-sonnet-4-5",
+   "rawGroup": "default",
+   "group": "default（只包含文本模型）"
+  },
+  "glm-5-2": {
+   "mode": "call",
+   "perCall": 0.05,
+   "creditRates": {
+    "perCall": 2.5
+   },
+   "rawModel": "glm-5.2",
+   "rawGroup": "default",
+   "group": "default（只包含文本模型）"
+  },
+  "glm-5-3": {
+   "mode": "call",
+   "perCall": 0.05,
+   "creditRates": {
+    "perCall": 2.5
+   },
+   "rawModel": "glm-5.3",
    "rawGroup": "default",
    "group": "default（只包含文本模型）"
   }
  },
  "offerTiers": {
-  "deepseek-v4-1-flash-1017": [
-   {
-    "mode": "unpriced",
-    "reason": "价格随时段变化",
-    "rawModel": "[按量]deepseek-v4.1-flash-1017",
-    "rawGroup": "default",
-    "group": "default（只包含文本模型）"
-   },
-   {
-    "mode": "unpriced",
-    "reason": "价格随时段变化",
-    "rawModel": "[按量]deepseek-v4.1-flash-1017",
-    "rawGroup": "vip",
-    "group": "vip（包含文本和生图模型）"
-   }
-  ],
-  "qwen-3-7-plus": [
-   {
-    "mode": "token",
-    "input": 0.4,
-    "output": 1.2,
-    "cacheRead": 0.08,
-    "creditRates": {
-     "input": 20,
-     "output": 60,
-     "cacheRead": 4
-    },
-    "rawModel": "[按量]qwen-3.7-plus",
-    "rawGroup": "default",
-    "group": "default（只包含文本模型）"
-   },
-   {
-    "mode": "token",
-    "input": 0.4,
-    "output": 1.2,
-    "cacheRead": 0.08,
-    "creditRates": {
-     "input": 20,
-     "output": 60,
-     "cacheRead": 4
-    },
-    "rawModel": "[按量]qwen-3.7-plus",
-    "rawGroup": "vip",
-    "group": "vip（包含文本和生图模型）"
-   }
-  ],
-  "glm-5-3": [
-   {
-    "mode": "call",
-    "perCall": 0.05,
-    "creditRates": {
-     "perCall": 2.5
-    },
-    "rawModel": "glm-5.3",
-    "rawGroup": "default",
-    "group": "default（只包含文本模型）"
-   },
-   {
-    "mode": "call",
-    "perCall": 0.05,
-    "creditRates": {
-     "perCall": 2.5
-    },
-    "rawModel": "glm-5.3",
-    "rawGroup": "vip",
-    "group": "vip（包含文本和生图模型）"
-   }
-  ],
-  "gemini-3-1-pro-preview": [
-   {
-    "mode": "call",
-    "perCall": 0.03,
-    "creditRates": {
-     "perCall": 1.5
-    },
-    "rawModel": "[逆]gemini-3.1-pro-preview",
-    "rawGroup": "default",
-    "group": "default（只包含文本模型）"
-   },
-   {
-    "mode": "call",
-    "perCall": 0.03,
-    "creditRates": {
-     "perCall": 1.5
-    },
-    "rawModel": "[逆]gemini-3.1-pro-preview",
-    "rawGroup": "vip",
-    "group": "vip（包含文本和生图模型）"
-   },
-   {
-    "mode": "call",
-    "perCall": 0.06,
-    "creditRates": {
-     "perCall": 3
-    },
-    "rawModel": "[ent]gemini-3.1-pro-preview",
-    "rawGroup": "default",
-    "group": "default（只包含文本模型）"
-   },
-   {
-    "mode": "call",
-    "perCall": 0.06,
-    "creditRates": {
-     "perCall": 3
-    },
-    "rawModel": "[ent]gemini-3.1-pro-preview",
-    "rawGroup": "vip",
-    "group": "vip（包含文本和生图模型）"
-   }
-  ],
-  "gemini-4-argon": [
+  "gemini-4-carbon": [
    {
     "mode": "call",
     "perCall": 0.04,
     "creditRates": {
      "perCall": 2
     },
-    "rawModel": "[逆]gemini-4-argon",
+    "rawModel": "[逆]gemini-4-carbon",
     "rawGroup": "default",
     "group": "default（只包含文本模型）"
    },
@@ -654,7 +544,229 @@
     "creditRates": {
      "perCall": 2
     },
-    "rawModel": "[逆]gemini-4-argon",
+    "rawModel": "[逆]gemini-4-carbon",
+    "rawGroup": "vip",
+    "group": "vip（包含文本和生图模型）"
+   },
+   {
+    "mode": "call",
+    "perCall": 0.09,
+    "creditRates": {
+     "perCall": 4.5
+    },
+    "rawModel": "[ent]gemini-4-carbon",
+    "rawGroup": "default",
+    "group": "default（只包含文本模型）"
+   },
+   {
+    "mode": "call",
+    "perCall": 0.09,
+    "creditRates": {
+     "perCall": 4.5
+    },
+    "rawModel": "[ent]gemini-4-carbon",
+    "rawGroup": "vip",
+    "group": "vip（包含文本和生图模型）"
+   }
+  ],
+  "claude-opus-5": [
+   {
+    "mode": "call",
+    "perCall": 0.16,
+    "creditRates": {
+     "perCall": 8
+    },
+    "rawModel": "[kiro]claude-opus-5",
+    "rawGroup": "default",
+    "group": "default（只包含文本模型）"
+   },
+   {
+    "mode": "call",
+    "perCall": 0.16,
+    "creditRates": {
+     "perCall": 8
+    },
+    "rawModel": "[kiro]claude-opus-5",
+    "rawGroup": "vip",
+    "group": "vip（包含文本和生图模型）"
+   }
+  ],
+  "claude-fable-5-2": [
+   {
+    "mode": "token",
+    "input": 10,
+    "output": 50,
+    "cacheRead": 1,
+    "creditRates": {
+     "input": 500,
+     "output": 2500,
+     "cacheRead": 50
+    },
+    "rawModel": "[按量]claude-fable-5-2",
+    "rawGroup": "default",
+    "group": "default（只包含文本模型）"
+   },
+   {
+    "mode": "token",
+    "input": 10,
+    "output": 50,
+    "cacheRead": 1,
+    "creditRates": {
+     "input": 500,
+     "output": 2500,
+     "cacheRead": 50
+    },
+    "rawModel": "[按量]claude-fable-5-2",
+    "rawGroup": "vip",
+    "group": "vip（包含文本和生图模型）"
+   }
+  ],
+  "grok-4-5": [
+   {
+    "mode": "call",
+    "perCall": 0.02,
+    "creditRates": {
+     "perCall": 1
+    },
+    "rawModel": "grok-4.5",
+    "rawGroup": "default",
+    "group": "default（只包含文本模型）"
+   },
+   {
+    "mode": "call",
+    "perCall": 0.02,
+    "creditRates": {
+     "perCall": 1
+    },
+    "rawModel": "grok-4.5",
+    "rawGroup": "vip",
+    "group": "vip（包含文本和生图模型）"
+   }
+  ],
+  "claude-opus-4-6": [
+   {
+    "mode": "token",
+    "input": 5,
+    "output": 25,
+    "cacheRead": 0.5,
+    "creditRates": {
+     "input": 250,
+     "output": 1250,
+     "cacheRead": 25
+    },
+    "rawModel": "[按量]claude-opus-4-6",
+    "rawGroup": "default",
+    "group": "default（只包含文本模型）"
+   },
+   {
+    "mode": "token",
+    "input": 5,
+    "output": 25,
+    "cacheRead": 0.5,
+    "creditRates": {
+     "input": 250,
+     "output": 1250,
+     "cacheRead": 25
+    },
+    "rawModel": "[按量]claude-opus-4-6",
+    "rawGroup": "vip",
+    "group": "vip（包含文本和生图模型）"
+   },
+   {
+    "mode": "call",
+    "perCall": 0.16,
+    "creditRates": {
+     "perCall": 8
+    },
+    "rawModel": "[kiro]claude-opus-4-6",
+    "rawGroup": "default",
+    "group": "default（只包含文本模型）"
+   },
+   {
+    "mode": "call",
+    "perCall": 0.16,
+    "creditRates": {
+     "perCall": 8
+    },
+    "rawModel": "[kiro]claude-opus-4-6",
+    "rawGroup": "vip",
+    "group": "vip（包含文本和生图模型）"
+   },
+   {
+    "mode": "call",
+    "perCall": 0.2,
+    "creditRates": {
+     "perCall": 10
+    },
+    "rawModel": "[aws]claude-opus-4-6",
+    "rawGroup": "default",
+    "group": "default（只包含文本模型）"
+   },
+   {
+    "mode": "call",
+    "perCall": 0.2,
+    "creditRates": {
+     "perCall": 10
+    },
+    "rawModel": "[aws]claude-opus-4-6",
+    "rawGroup": "vip",
+    "group": "vip（包含文本和生图模型）"
+   }
+  ],
+  "deepseek-v4-1-flash": [
+   {
+    "mode": "call",
+    "perCall": 0.02,
+    "creditRates": {
+     "perCall": 1
+    },
+    "rawModel": "deepseek-v4.1-flash",
+    "rawGroup": "default",
+    "group": "default（只包含文本模型）"
+   },
+   {
+    "mode": "call",
+    "perCall": 0.02,
+    "creditRates": {
+     "perCall": 1
+    },
+    "rawModel": "deepseek-v4.1-flash",
+    "rawGroup": "vip",
+    "group": "vip（包含文本和生图模型）"
+   },
+   {
+    "mode": "unpriced",
+    "reason": "价格随时段变化",
+    "rawModel": "[按量]deepseek-v4.1-flash",
+    "rawGroup": "default",
+    "group": "default（只包含文本模型）"
+   },
+   {
+    "mode": "unpriced",
+    "reason": "价格随时段变化",
+    "rawModel": "[按量]deepseek-v4.1-flash",
+    "rawGroup": "vip",
+    "group": "vip（包含文本和生图模型）"
+   }
+  ],
+  "gemini-4-neon": [
+   {
+    "mode": "call",
+    "perCall": 0.04,
+    "creditRates": {
+     "perCall": 2
+    },
+    "rawModel": "[逆]gemini-4-neon",
+    "rawGroup": "default",
+    "group": "default（只包含文本模型）"
+   },
+   {
+    "mode": "call",
+    "perCall": 0.04,
+    "creditRates": {
+     "perCall": 2
+    },
+    "rawModel": "[逆]gemini-4-neon",
     "rawGroup": "vip",
     "group": "vip（包含文本和生图模型）"
    },
@@ -664,7 +776,7 @@
     "creditRates": {
      "perCall": 3.5
     },
-    "rawModel": "[ent]gemini-4-argon",
+    "rawModel": "[ent]gemini-4-neon",
     "rawGroup": "default",
     "group": "default（只包含文本模型）"
    },
@@ -674,91 +786,19 @@
     "creditRates": {
      "perCall": 3.5
     },
-    "rawModel": "[ent]gemini-4-argon",
+    "rawModel": "[ent]gemini-4-neon",
     "rawGroup": "vip",
     "group": "vip（包含文本和生图模型）"
    }
   ],
-  "claude-opus-4-8": [
-   {
-    "mode": "call",
-    "perCall": 0.16,
-    "creditRates": {
-     "perCall": 8
-    },
-    "rawModel": "[kiro]claude-opus-4-8",
-    "rawGroup": "default",
-    "group": "default（只包含文本模型）"
-   },
-   {
-    "mode": "call",
-    "perCall": 0.16,
-    "creditRates": {
-     "perCall": 8
-    },
-    "rawModel": "[kiro]claude-opus-4-8",
-    "rawGroup": "vip",
-    "group": "vip（包含文本和生图模型）"
-   }
-  ],
-  "deepseek-3-2": [
-   {
-    "mode": "call",
-    "perCall": 0.015,
-    "creditRates": {
-     "perCall": 0.75
-    },
-    "rawModel": "[kiro]deepseek-3.2",
-    "rawGroup": "default",
-    "group": "default（只包含文本模型）"
-   },
-   {
-    "mode": "call",
-    "perCall": 0.015,
-    "creditRates": {
-     "perCall": 0.75
-    },
-    "rawModel": "[kiro]deepseek-3.2",
-    "rawGroup": "vip",
-    "group": "vip（包含文本和生图模型）"
-   }
-  ],
-  "glm-5-3-flash": [
-   {
-    "mode": "token",
-    "input": 0.25,
-    "output": 0.875,
-    "cacheRead": 0.0716,
-    "creditRates": {
-     "input": 12.5,
-     "output": 43.75,
-     "cacheRead": 3.58
-    },
-    "rawModel": "[按量]glm-5.3-flash",
-    "rawGroup": "default",
-    "group": "default（只包含文本模型）"
-   },
-   {
-    "mode": "token",
-    "input": 0.25,
-    "output": 0.875,
-    "cacheRead": 0.0716,
-    "creditRates": {
-     "input": 12.5,
-     "output": 43.75,
-     "cacheRead": 3.58
-    },
-    "rawModel": "[按量]glm-5.3-flash",
-    "rawGroup": "vip",
-    "group": "vip（包含文本和生图模型）"
-   },
+  "grok-4-6": [
    {
     "mode": "call",
     "perCall": 0.03,
     "creditRates": {
      "perCall": 1.5
     },
-    "rawModel": "glm-5.3-flash",
+    "rawModel": "grok-4.6",
     "rawGroup": "default",
     "group": "default（只包含文本模型）"
    },
@@ -768,29 +808,7 @@
     "creditRates": {
      "perCall": 1.5
     },
-    "rawModel": "glm-5.3-flash",
-    "rawGroup": "vip",
-    "group": "vip（包含文本和生图模型）"
-   }
-  ],
-  "gpt-5-5": [
-   {
-    "mode": "call",
-    "perCall": 0.06,
-    "creditRates": {
-     "perCall": 3
-    },
-    "rawModel": "gpt-5.5",
-    "rawGroup": "default",
-    "group": "default（只包含文本模型）"
-   },
-   {
-    "mode": "call",
-    "perCall": 0.06,
-    "creditRates": {
-     "perCall": 3
-    },
-    "rawModel": "gpt-5.5",
+    "rawModel": "grok-4.6",
     "rawGroup": "vip",
     "group": "vip（包含文本和生图模型）"
    }
@@ -842,16 +860,6 @@
     "creditRates": {
      "perCall": 2
     },
-    "rawModel": "[play]gemini-4-hydrogen",
-    "rawGroup": "default",
-    "group": "default（只包含文本模型）"
-   },
-   {
-    "mode": "call",
-    "perCall": 0.04,
-    "creditRates": {
-     "perCall": 2
-    },
     "rawModel": "[ais]gemini-4-hydrogen",
     "rawGroup": "vip",
     "group": "vip（包含文本和生图模型）"
@@ -868,16 +876,6 @@
    },
    {
     "mode": "call",
-    "perCall": 0.04,
-    "creditRates": {
-     "perCall": 2
-    },
-    "rawModel": "[play]gemini-4-hydrogen",
-    "rawGroup": "vip",
-    "group": "vip（包含文本和生图模型）"
-   },
-   {
-    "mode": "call",
     "perCall": 0.07,
     "creditRates": {
      "perCall": 3.5
@@ -897,128 +895,14 @@
     "group": "vip（包含文本和生图模型）"
    }
   ],
-  "deepseek-v4-1-flash": [
-   {
-    "mode": "call",
-    "perCall": 0.02,
-    "creditRates": {
-     "perCall": 1
-    },
-    "rawModel": "deepseek-v4.1-flash",
-    "rawGroup": "default",
-    "group": "default（只包含文本模型）"
-   },
-   {
-    "mode": "call",
-    "perCall": 0.02,
-    "creditRates": {
-     "perCall": 1
-    },
-    "rawModel": "deepseek-v4.1-flash",
-    "rawGroup": "vip",
-    "group": "vip（包含文本和生图模型）"
-   },
-   {
-    "mode": "unpriced",
-    "reason": "价格随时段变化",
-    "rawModel": "[按量]deepseek-v4.1-flash",
-    "rawGroup": "default",
-    "group": "default（只包含文本模型）"
-   },
-   {
-    "mode": "unpriced",
-    "reason": "价格随时段变化",
-    "rawModel": "[按量]deepseek-v4.1-flash",
-    "rawGroup": "vip",
-    "group": "vip（包含文本和生图模型）"
-   }
-  ],
-  "gpt-6-1-sol": [
-   {
-    "mode": "token",
-    "input": 0.5,
-    "output": 3,
-    "cacheRead": 0.05,
-    "creditRates": {
-     "input": 25,
-     "output": 150,
-     "cacheRead": 2.5
-    },
-    "tiers": [
-     {
-      "maxTokens": 271999,
-      "input": 0.5,
-      "output": 3,
-      "cacheRead": 0.05,
-      "creditRates": {
-       "input": 25,
-       "output": 150,
-       "cacheRead": 2.5
-      }
-     },
-     {
-      "maxTokens": null,
-      "input": 1,
-      "output": 6,
-      "cacheRead": 0.1,
-      "creditRates": {
-       "input": 50,
-       "output": 300,
-       "cacheRead": 5
-      }
-     }
-    ],
-    "rawModel": "[按量]gpt-6.1-sol",
-    "rawGroup": "default",
-    "group": "default（只包含文本模型）"
-   },
-   {
-    "mode": "token",
-    "input": 0.5,
-    "output": 3,
-    "cacheRead": 0.05,
-    "creditRates": {
-     "input": 25,
-     "output": 150,
-     "cacheRead": 2.5
-    },
-    "tiers": [
-     {
-      "maxTokens": 271999,
-      "input": 0.5,
-      "output": 3,
-      "cacheRead": 0.05,
-      "creditRates": {
-       "input": 25,
-       "output": 150,
-       "cacheRead": 2.5
-      }
-     },
-     {
-      "maxTokens": null,
-      "input": 1,
-      "output": 6,
-      "cacheRead": 0.1,
-      "creditRates": {
-       "input": 50,
-       "output": 300,
-       "cacheRead": 5
-      }
-     }
-    ],
-    "rawModel": "[按量]gpt-6.1-sol",
-    "rawGroup": "vip",
-    "group": "vip（包含文本和生图模型）"
-   }
-  ],
-  "gemini-4-neon": [
+  "gemini-4-argon": [
    {
     "mode": "call",
     "perCall": 0.04,
     "creditRates": {
      "perCall": 2
     },
-    "rawModel": "[逆]gemini-4-neon",
+    "rawModel": "[逆]gemini-4-argon",
     "rawGroup": "default",
     "group": "default（只包含文本模型）"
    },
@@ -1028,7 +912,7 @@
     "creditRates": {
      "perCall": 2
     },
-    "rawModel": "[逆]gemini-4-neon",
+    "rawModel": "[逆]gemini-4-argon",
     "rawGroup": "vip",
     "group": "vip（包含文本和生图模型）"
    },
@@ -1038,7 +922,7 @@
     "creditRates": {
      "perCall": 3.5
     },
-    "rawModel": "[ent]gemini-4-neon",
+    "rawModel": "[ent]gemini-4-argon",
     "rawGroup": "default",
     "group": "default（只包含文本模型）"
    },
@@ -1048,269 +932,23 @@
     "creditRates": {
      "perCall": 3.5
     },
-    "rawModel": "[ent]gemini-4-neon",
+    "rawModel": "[ent]gemini-4-argon",
     "rawGroup": "vip",
     "group": "vip（包含文本和生图模型）"
    }
   ],
-  "deepseek-v4-flash": [
+  "deepseek-v4-1-flash-1017": [
    {
-    "mode": "call",
-    "perCall": 0.02,
-    "creditRates": {
-     "perCall": 1
-    },
-    "rawModel": "deepseek-v4-flash",
+    "mode": "unpriced",
+    "reason": "价格随时段变化",
+    "rawModel": "[按量]deepseek-v4.1-flash-1017",
     "rawGroup": "default",
     "group": "default（只包含文本模型）"
    },
    {
-    "mode": "call",
-    "perCall": 0.02,
-    "creditRates": {
-     "perCall": 1
-    },
-    "rawModel": "deepseek-v4-flash",
-    "rawGroup": "vip",
-    "group": "vip（包含文本和生图模型）"
-   }
-  ],
-  "gemini-4-carbon-search": [
-   {
-    "mode": "call",
-    "perCall": 0.09,
-    "creditRates": {
-     "perCall": 4.5
-    },
-    "rawModel": "[ent]gemini-4-carbon-search",
-    "rawGroup": "default",
-    "group": "default（只包含文本模型）"
-   },
-   {
-    "mode": "call",
-    "perCall": 0.09,
-    "creditRates": {
-     "perCall": 4.5
-    },
-    "rawModel": "[ent]gemini-4-carbon-search",
-    "rawGroup": "vip",
-    "group": "vip（包含文本和生图模型）"
-   }
-  ],
-  "glm-5-2": [
-   {
-    "mode": "call",
-    "perCall": 0.05,
-    "creditRates": {
-     "perCall": 2.5
-    },
-    "rawModel": "glm-5.2",
-    "rawGroup": "default",
-    "group": "default（只包含文本模型）"
-   },
-   {
-    "mode": "call",
-    "perCall": 0.05,
-    "creditRates": {
-     "perCall": 2.5
-    },
-    "rawModel": "glm-5.2",
-    "rawGroup": "vip",
-    "group": "vip（包含文本和生图模型）"
-   }
-  ],
-  "grok-4-5": [
-   {
-    "mode": "call",
-    "perCall": 0.02,
-    "creditRates": {
-     "perCall": 1
-    },
-    "rawModel": "grok-4.5",
-    "rawGroup": "default",
-    "group": "default（只包含文本模型）"
-   },
-   {
-    "mode": "call",
-    "perCall": 0.02,
-    "creditRates": {
-     "perCall": 1
-    },
-    "rawModel": "grok-4.5",
-    "rawGroup": "vip",
-    "group": "vip（包含文本和生图模型）"
-   }
-  ],
-  "claude-opus-5-5": [
-   {
-    "mode": "token",
-    "input": 5,
-    "output": 25,
-    "cacheRead": 0.5,
-    "creditRates": {
-     "input": 250,
-     "output": 1250,
-     "cacheRead": 25
-    },
-    "rawModel": "[按量]claude-opus-5-5",
-    "rawGroup": "default",
-    "group": "default（只包含文本模型）"
-   },
-   {
-    "mode": "token",
-    "input": 5,
-    "output": 25,
-    "cacheRead": 0.5,
-    "creditRates": {
-     "input": 250,
-     "output": 1250,
-     "cacheRead": 25
-    },
-    "rawModel": "[按量]claude-opus-5-5",
-    "rawGroup": "vip",
-    "group": "vip（包含文本和生图模型）"
-   },
-   {
-    "mode": "call",
-    "perCall": 0.16,
-    "creditRates": {
-     "perCall": 8
-    },
-    "rawModel": "[kiro]claude-opus-5-5",
-    "rawGroup": "default",
-    "group": "default（只包含文本模型）"
-   },
-   {
-    "mode": "call",
-    "perCall": 0.16,
-    "creditRates": {
-     "perCall": 8
-    },
-    "rawModel": "[kiro]claude-opus-5-5",
-    "rawGroup": "vip",
-    "group": "vip（包含文本和生图模型）"
-   }
-  ],
-  "gemini-3-8-flash": [
-   {
-    "mode": "call",
-    "perCall": 0.01,
-    "creditRates": {
-     "perCall": 0.5
-    },
-    "rawModel": "[逆]gemini-3.8-flash",
-    "rawGroup": "default",
-    "group": "default（只包含文本模型）"
-   },
-   {
-    "mode": "call",
-    "perCall": 0.01,
-    "creditRates": {
-     "perCall": 0.5
-    },
-    "rawModel": "[逆]gemini-3.8-flash",
-    "rawGroup": "vip",
-    "group": "vip（包含文本和生图模型）"
-   },
-   {
-    "mode": "call",
-    "perCall": 0.02,
-    "creditRates": {
-     "perCall": 1
-    },
-    "rawModel": "[ais]gemini-3.8-flash",
-    "rawGroup": "default",
-    "group": "default（只包含文本模型）"
-   },
-   {
-    "mode": "call",
-    "perCall": 0.02,
-    "creditRates": {
-     "perCall": 1
-    },
-    "rawModel": "[ais]gemini-3.8-flash",
-    "rawGroup": "vip",
-    "group": "vip（包含文本和生图模型）"
-   }
-  ],
-  "gemini-2-5-pro": [
-   {
-    "mode": "call",
-    "perCall": 0.06,
-    "creditRates": {
-     "perCall": 3
-    },
-    "rawModel": "[ent]gemini-2.5-pro",
-    "rawGroup": "default",
-    "group": "default（只包含文本模型）"
-   },
-   {
-    "mode": "call",
-    "perCall": 0.06,
-    "creditRates": {
-     "perCall": 3
-    },
-    "rawModel": "[ent]gemini-2.5-pro",
-    "rawGroup": "vip",
-    "group": "vip（包含文本和生图模型）"
-   }
-  ],
-  "claude-fable-5-2": [
-   {
-    "mode": "token",
-    "input": 10,
-    "output": 50,
-    "cacheRead": 1,
-    "creditRates": {
-     "input": 500,
-     "output": 2500,
-     "cacheRead": 50
-    },
-    "rawModel": "[按量]claude-fable-5-2",
-    "rawGroup": "default",
-    "group": "default（只包含文本模型）"
-   },
-   {
-    "mode": "token",
-    "input": 10,
-    "output": 50,
-    "cacheRead": 1,
-    "creditRates": {
-     "input": 500,
-     "output": 2500,
-     "cacheRead": 50
-    },
-    "rawModel": "[按量]claude-fable-5-2",
-    "rawGroup": "vip",
-    "group": "vip（包含文本和生图模型）"
-   }
-  ],
-  "qwen-3-7-max": [
-   {
-    "mode": "token",
-    "input": 2,
-    "output": 6,
-    "cacheRead": 0.2,
-    "creditRates": {
-     "input": 100,
-     "output": 300,
-     "cacheRead": 10
-    },
-    "rawModel": "[按量]qwen-3.7-max",
-    "rawGroup": "default",
-    "group": "default（只包含文本模型）"
-   },
-   {
-    "mode": "token",
-    "input": 2,
-    "output": 6,
-    "cacheRead": 0.2,
-    "creditRates": {
-     "input": 100,
-     "output": 300,
-     "cacheRead": 10
-    },
-    "rawModel": "[按量]qwen-3.7-max",
+    "mode": "unpriced",
+    "reason": "价格随时段变化",
+    "rawModel": "[按量]deepseek-v4.1-flash-1017",
     "rawGroup": "vip",
     "group": "vip（包含文本和生图模型）"
    }
@@ -1393,118 +1031,6 @@
     "group": "vip（包含文本和生图模型）"
    }
   ],
-  "gemini-4-carbon": [
-   {
-    "mode": "call",
-    "perCall": 0.04,
-    "creditRates": {
-     "perCall": 2
-    },
-    "rawModel": "[逆]gemini-4-carbon",
-    "rawGroup": "default",
-    "group": "default（只包含文本模型）"
-   },
-   {
-    "mode": "call",
-    "perCall": 0.04,
-    "creditRates": {
-     "perCall": 2
-    },
-    "rawModel": "[逆]gemini-4-carbon",
-    "rawGroup": "vip",
-    "group": "vip（包含文本和生图模型）"
-   },
-   {
-    "mode": "call",
-    "perCall": 0.09,
-    "creditRates": {
-     "perCall": 4.5
-    },
-    "rawModel": "[ent]gemini-4-carbon",
-    "rawGroup": "default",
-    "group": "default（只包含文本模型）"
-   },
-   {
-    "mode": "call",
-    "perCall": 0.09,
-    "creditRates": {
-     "perCall": 4.5
-    },
-    "rawModel": "[ent]gemini-4-carbon",
-    "rawGroup": "vip",
-    "group": "vip（包含文本和生图模型）"
-   }
-  ],
-  "claude-opus-4-6": [
-   {
-    "mode": "token",
-    "input": 5,
-    "output": 25,
-    "cacheRead": 0.5,
-    "creditRates": {
-     "input": 250,
-     "output": 1250,
-     "cacheRead": 25
-    },
-    "rawModel": "[按量]claude-opus-4-6",
-    "rawGroup": "default",
-    "group": "default（只包含文本模型）"
-   },
-   {
-    "mode": "token",
-    "input": 5,
-    "output": 25,
-    "cacheRead": 0.5,
-    "creditRates": {
-     "input": 250,
-     "output": 1250,
-     "cacheRead": 25
-    },
-    "rawModel": "[按量]claude-opus-4-6",
-    "rawGroup": "vip",
-    "group": "vip（包含文本和生图模型）"
-   },
-   {
-    "mode": "call",
-    "perCall": 0.16,
-    "creditRates": {
-     "perCall": 8
-    },
-    "rawModel": "[kiro]claude-opus-4-6",
-    "rawGroup": "default",
-    "group": "default（只包含文本模型）"
-   },
-   {
-    "mode": "call",
-    "perCall": 0.16,
-    "creditRates": {
-     "perCall": 8
-    },
-    "rawModel": "[kiro]claude-opus-4-6",
-    "rawGroup": "vip",
-    "group": "vip（包含文本和生图模型）"
-   },
-   {
-    "mode": "call",
-    "perCall": 0.2,
-    "creditRates": {
-     "perCall": 10
-    },
-    "rawModel": "[aws]claude-opus-4-6",
-    "rawGroup": "default",
-    "group": "default（只包含文本模型）"
-   },
-   {
-    "mode": "call",
-    "perCall": 0.2,
-    "creditRates": {
-     "perCall": 10
-    },
-    "rawModel": "[aws]claude-opus-4-6",
-    "rawGroup": "vip",
-    "group": "vip（包含文本和生图模型）"
-   }
-  ],
   "gpt-6-astra": [
    {
     "mode": "token",
@@ -1583,44 +1109,14 @@
     "group": "vip（包含文本和生图模型）"
    }
   ],
-  "grok-4-7": [
-   {
-    "mode": "token",
-    "input": 0.3,
-    "output": 0.9,
-    "cacheRead": 0.0699999999998,
-    "creditRates": {
-     "input": 15,
-     "output": 45,
-     "cacheRead": 3.49999999999
-    },
-    "rawModel": "[按量]grok-4.7",
-    "rawGroup": "default",
-    "group": "default（只包含文本模型）"
-   },
-   {
-    "mode": "token",
-    "input": 0.3,
-    "output": 0.9,
-    "cacheRead": 0.0699999999998,
-    "creditRates": {
-     "input": 15,
-     "output": 45,
-     "cacheRead": 3.49999999999
-    },
-    "rawModel": "[按量]grok-4.7",
-    "rawGroup": "vip",
-    "group": "vip（包含文本和生图模型）"
-   }
-  ],
-  "claude-opus-5": [
+  "claude-opus-4-8": [
    {
     "mode": "call",
     "perCall": 0.16,
     "creditRates": {
      "perCall": 8
     },
-    "rawModel": "[kiro]claude-opus-5",
+    "rawModel": "[kiro]claude-opus-4-8",
     "rawGroup": "default",
     "group": "default（只包含文本模型）"
    },
@@ -1630,29 +1126,181 @@
     "creditRates": {
      "perCall": 8
     },
-    "rawModel": "[kiro]claude-opus-5",
+    "rawModel": "[kiro]claude-opus-4-8",
     "rawGroup": "vip",
     "group": "vip（包含文本和生图模型）"
    }
   ],
-  "claude-sonnet-4-5": [
+  "claude-fable-5-1": [
+   {
+    "mode": "token",
+    "input": 10,
+    "output": 50,
+    "cacheRead": 1,
+    "creditRates": {
+     "input": 500,
+     "output": 2500,
+     "cacheRead": 50
+    },
+    "rawModel": "[按量]claude-fable-5-1",
+    "rawGroup": "default",
+    "group": "default（只包含文本模型）"
+   },
+   {
+    "mode": "token",
+    "input": 10,
+    "output": 50,
+    "cacheRead": 1,
+    "creditRates": {
+     "input": 500,
+     "output": 2500,
+     "cacheRead": 50
+    },
+    "rawModel": "[按量]claude-fable-5-1",
+    "rawGroup": "vip",
+    "group": "vip（包含文本和生图模型）"
+   }
+  ],
+  "deepseek-v4-flash": [
    {
     "mode": "call",
-    "perCall": 0.015,
+    "perCall": 0.02,
     "creditRates": {
-     "perCall": 0.75
+     "perCall": 1
     },
-    "rawModel": "[kiro]claude-sonnet-4-5",
+    "rawModel": "deepseek-v4-flash",
     "rawGroup": "default",
     "group": "default（只包含文本模型）"
    },
    {
     "mode": "call",
-    "perCall": 0.015,
+    "perCall": 0.02,
     "creditRates": {
-     "perCall": 0.75
+     "perCall": 1
     },
-    "rawModel": "[kiro]claude-sonnet-4-5",
+    "rawModel": "deepseek-v4-flash",
+    "rawGroup": "vip",
+    "group": "vip（包含文本和生图模型）"
+   }
+  ],
+  "deepseek-v4-pro": [
+   {
+    "mode": "call",
+    "perCall": 0.03,
+    "creditRates": {
+     "perCall": 1.5
+    },
+    "rawModel": "deepseek-v4-pro",
+    "rawGroup": "default",
+    "group": "default（只包含文本模型）"
+   },
+   {
+    "mode": "call",
+    "perCall": 0.03,
+    "creditRates": {
+     "perCall": 1.5
+    },
+    "rawModel": "deepseek-v4-pro",
+    "rawGroup": "vip",
+    "group": "vip（包含文本和生图模型）"
+   }
+  ],
+  "gpt-5-5": [
+   {
+    "mode": "call",
+    "perCall": 0.06,
+    "creditRates": {
+     "perCall": 3
+    },
+    "rawModel": "gpt-5.5",
+    "rawGroup": "default",
+    "group": "default（只包含文本模型）"
+   },
+   {
+    "mode": "call",
+    "perCall": 0.06,
+    "creditRates": {
+     "perCall": 3
+    },
+    "rawModel": "gpt-5.5",
+    "rawGroup": "vip",
+    "group": "vip（包含文本和生图模型）"
+   }
+  ],
+  "gpt-6-2-sol": [
+   {
+    "mode": "token",
+    "input": 0.5,
+    "output": 3,
+    "cacheRead": 0.05,
+    "creditRates": {
+     "input": 25,
+     "output": 150,
+     "cacheRead": 2.5
+    },
+    "tiers": [
+     {
+      "maxTokens": 271999,
+      "input": 0.5,
+      "output": 3,
+      "cacheRead": 0.05,
+      "creditRates": {
+       "input": 25,
+       "output": 150,
+       "cacheRead": 2.5
+      }
+     },
+     {
+      "maxTokens": null,
+      "input": 1,
+      "output": 6,
+      "cacheRead": 0.1,
+      "creditRates": {
+       "input": 50,
+       "output": 300,
+       "cacheRead": 5
+      }
+     }
+    ],
+    "rawModel": "[按量]gpt-6.2-sol",
+    "rawGroup": "default",
+    "group": "default（只包含文本模型）"
+   },
+   {
+    "mode": "token",
+    "input": 0.5,
+    "output": 3,
+    "cacheRead": 0.05,
+    "creditRates": {
+     "input": 25,
+     "output": 150,
+     "cacheRead": 2.5
+    },
+    "tiers": [
+     {
+      "maxTokens": 271999,
+      "input": 0.5,
+      "output": 3,
+      "cacheRead": 0.05,
+      "creditRates": {
+       "input": 25,
+       "output": 150,
+       "cacheRead": 2.5
+      }
+     },
+     {
+      "maxTokens": null,
+      "input": 1,
+      "output": 6,
+      "cacheRead": 0.1,
+      "creditRates": {
+       "input": 50,
+       "output": 300,
+       "cacheRead": 5
+      }
+     }
+    ],
+    "rawModel": "[按量]gpt-6.2-sol",
     "rawGroup": "vip",
     "group": "vip（包含文本和生图模型）"
    }
@@ -1675,6 +1323,70 @@
      "perCall": 3
     },
     "rawModel": "gpt-5.4",
+    "rawGroup": "vip",
+    "group": "vip（包含文本和生图模型）"
+   }
+  ],
+  "gemini-3-8-flash": [
+   {
+    "mode": "call",
+    "perCall": 0.01,
+    "creditRates": {
+     "perCall": 0.5
+    },
+    "rawModel": "[逆]gemini-3.8-flash",
+    "rawGroup": "default",
+    "group": "default（只包含文本模型）"
+   },
+   {
+    "mode": "call",
+    "perCall": 0.01,
+    "creditRates": {
+     "perCall": 0.5
+    },
+    "rawModel": "[逆]gemini-3.8-flash",
+    "rawGroup": "vip",
+    "group": "vip（包含文本和生图模型）"
+   },
+   {
+    "mode": "call",
+    "perCall": 0.02,
+    "creditRates": {
+     "perCall": 1
+    },
+    "rawModel": "[ais]gemini-3.8-flash",
+    "rawGroup": "default",
+    "group": "default（只包含文本模型）"
+   },
+   {
+    "mode": "call",
+    "perCall": 0.02,
+    "creditRates": {
+     "perCall": 1
+    },
+    "rawModel": "[ais]gemini-3.8-flash",
+    "rawGroup": "vip",
+    "group": "vip（包含文本和生图模型）"
+   }
+  ],
+  "gemini-4-carbon-search": [
+   {
+    "mode": "call",
+    "perCall": 0.09,
+    "creditRates": {
+     "perCall": 4.5
+    },
+    "rawModel": "[ent]gemini-4-carbon-search",
+    "rawGroup": "default",
+    "group": "default（只包含文本模型）"
+   },
+   {
+    "mode": "call",
+    "perCall": 0.09,
+    "creditRates": {
+     "perCall": 4.5
+    },
+    "rawModel": "[ent]gemini-4-carbon-search",
     "rawGroup": "vip",
     "group": "vip（包含文本和生图模型）"
    }
@@ -1757,81 +1469,131 @@
     "group": "vip（包含文本和生图模型）"
    }
   ],
-  "deepseek-v4-pro": [
+  "gemini-2-5-pro": [
    {
     "mode": "call",
-    "perCall": 0.03,
+    "perCall": 0.06,
     "creditRates": {
-     "perCall": 1.5
+     "perCall": 3
     },
-    "rawModel": "deepseek-v4-pro",
+    "rawModel": "[ent]gemini-2.5-pro",
     "rawGroup": "default",
     "group": "default（只包含文本模型）"
    },
    {
     "mode": "call",
-    "perCall": 0.03,
+    "perCall": 0.06,
     "creditRates": {
-     "perCall": 1.5
+     "perCall": 3
     },
-    "rawModel": "deepseek-v4-pro",
+    "rawModel": "[ent]gemini-2.5-pro",
     "rawGroup": "vip",
     "group": "vip（包含文本和生图模型）"
    }
   ],
-  "grok-4-6": [
-   {
-    "mode": "call",
-    "perCall": 0.03,
-    "creditRates": {
-     "perCall": 1.5
-    },
-    "rawModel": "grok-4.6",
-    "rawGroup": "default",
-    "group": "default（只包含文本模型）"
-   },
-   {
-    "mode": "call",
-    "perCall": 0.03,
-    "creditRates": {
-     "perCall": 1.5
-    },
-    "rawModel": "grok-4.6",
-    "rawGroup": "vip",
-    "group": "vip（包含文本和生图模型）"
-   }
-  ],
-  "claude-fable-5-1": [
+  "claude-opus-5-5": [
    {
     "mode": "token",
-    "input": 10,
-    "output": 50,
-    "cacheRead": 1,
+    "input": 5,
+    "output": 25,
+    "cacheRead": 0.5,
     "creditRates": {
-     "input": 500,
-     "output": 2500,
-     "cacheRead": 50
+     "input": 250,
+     "output": 1250,
+     "cacheRead": 25
     },
-    "rawModel": "[按量]claude-fable-5-1",
+    "rawModel": "[按量]claude-opus-5-5",
     "rawGroup": "default",
     "group": "default（只包含文本模型）"
    },
    {
     "mode": "token",
-    "input": 10,
-    "output": 50,
-    "cacheRead": 1,
+    "input": 5,
+    "output": 25,
+    "cacheRead": 0.5,
     "creditRates": {
-     "input": 500,
-     "output": 2500,
-     "cacheRead": 50
+     "input": 250,
+     "output": 1250,
+     "cacheRead": 25
     },
-    "rawModel": "[按量]claude-fable-5-1",
+    "rawModel": "[按量]claude-opus-5-5",
+    "rawGroup": "vip",
+    "group": "vip（包含文本和生图模型）"
+   },
+   {
+    "mode": "call",
+    "perCall": 0.16,
+    "creditRates": {
+     "perCall": 8
+    },
+    "rawModel": "[kiro]claude-opus-5-5",
+    "rawGroup": "default",
+    "group": "default（只包含文本模型）"
+   },
+   {
+    "mode": "call",
+    "perCall": 0.16,
+    "creditRates": {
+     "perCall": 8
+    },
+    "rawModel": "[kiro]claude-opus-5-5",
     "rawGroup": "vip",
     "group": "vip（包含文本和生图模型）"
    }
   ],
-  "gpt-6-2-sol": [
+  "qwen-3-7-plus": [
+   {
+    "mode": "token",
+    "input": 0.4,
+    "output": 1.2,
+    "cacheRead": 0.08,
+    "creditRates": {
+     "input": 20,
+     "output": 60,
+     "cacheRead": 4
+    },
+    "rawModel": "[按量]qwen-3.7-plus",
+    "rawGroup": "default",
+    "group": "default（只包含文本模型）"
+   },
+   {
+    "mode": "token",
+    "input": 0.4,
+    "output": 1.2,
+    "cacheRead": 0.08,
+    "creditRates": {
+     "input": 20,
+     "output": 60,
+     "cacheRead": 4
+    },
+    "rawModel": "[按量]qwen-3.7-plus",
+    "rawGroup": "vip",
+    "group": "vip（包含文本和生图模型）"
+   }
+  ],
+  "deepseek-3-2": [
+   {
+    "mode": "call",
+    "perCall": 0.015,
+    "creditRates": {
+     "perCall": 0.75
+    },
+    "rawModel": "[kiro]deepseek-3.2",
+    "rawGroup": "default",
+    "group": "default（只包含文本模型）"
+   },
+   {
+    "mode": "call",
+    "perCall": 0.015,
+    "creditRates": {
+     "perCall": 0.75
+    },
+    "rawModel": "[kiro]deepseek-3.2",
+    "rawGroup": "vip",
+    "group": "vip（包含文本和生图模型）"
+   }
+  ],
+  "gpt-6-1-sol": [
    {
     "mode": "token",
     "input": 0.5,
@@ -1866,7 +1628,7 @@
       }
      }
     ],
-    "rawModel": "[按量]gpt-6.2-sol",
+    "rawModel": "[按量]gpt-6.1-sol",
     "rawGroup": "default",
     "group": "default（只包含文本模型）"
    },
@@ -1904,7 +1666,225 @@
       }
      }
     ],
-    "rawModel": "[按量]gpt-6.2-sol",
+    "rawModel": "[按量]gpt-6.1-sol",
+    "rawGroup": "vip",
+    "group": "vip（包含文本和生图模型）"
+   }
+  ],
+  "glm-5-3-flash": [
+   {
+    "mode": "token",
+    "input": 0.25,
+    "output": 0.875,
+    "cacheRead": 0.0716,
+    "creditRates": {
+     "input": 12.5,
+     "output": 43.75,
+     "cacheRead": 3.58
+    },
+    "rawModel": "[按量]glm-5.3-flash",
+    "rawGroup": "default",
+    "group": "default（只包含文本模型）"
+   },
+   {
+    "mode": "token",
+    "input": 0.25,
+    "output": 0.875,
+    "cacheRead": 0.0716,
+    "creditRates": {
+     "input": 12.5,
+     "output": 43.75,
+     "cacheRead": 3.58
+    },
+    "rawModel": "[按量]glm-5.3-flash",
+    "rawGroup": "vip",
+    "group": "vip（包含文本和生图模型）"
+   },
+   {
+    "mode": "call",
+    "perCall": 0.03,
+    "creditRates": {
+     "perCall": 1.5
+    },
+    "rawModel": "glm-5.3-flash",
+    "rawGroup": "default",
+    "group": "default（只包含文本模型）"
+   },
+   {
+    "mode": "call",
+    "perCall": 0.03,
+    "creditRates": {
+     "perCall": 1.5
+    },
+    "rawModel": "glm-5.3-flash",
+    "rawGroup": "vip",
+    "group": "vip（包含文本和生图模型）"
+   }
+  ],
+  "qwen-3-7-max": [
+   {
+    "mode": "token",
+    "input": 2,
+    "output": 6,
+    "cacheRead": 0.2,
+    "creditRates": {
+     "input": 100,
+     "output": 300,
+     "cacheRead": 10
+    },
+    "rawModel": "[按量]qwen-3.7-max",
+    "rawGroup": "default",
+    "group": "default（只包含文本模型）"
+   },
+   {
+    "mode": "token",
+    "input": 2,
+    "output": 6,
+    "cacheRead": 0.2,
+    "creditRates": {
+     "input": 100,
+     "output": 300,
+     "cacheRead": 10
+    },
+    "rawModel": "[按量]qwen-3.7-max",
+    "rawGroup": "vip",
+    "group": "vip（包含文本和生图模型）"
+   }
+  ],
+  "grok-4-7": [
+   {
+    "mode": "token",
+    "input": 0.3,
+    "output": 0.9,
+    "cacheRead": 0.0699999999998,
+    "creditRates": {
+     "input": 15,
+     "output": 45,
+     "cacheRead": 3.49999999999
+    },
+    "rawModel": "[按量]grok-4.7",
+    "rawGroup": "default",
+    "group": "default（只包含文本模型）"
+   },
+   {
+    "mode": "token",
+    "input": 0.3,
+    "output": 0.9,
+    "cacheRead": 0.0699999999998,
+    "creditRates": {
+     "input": 15,
+     "output": 45,
+     "cacheRead": 3.49999999999
+    },
+    "rawModel": "[按量]grok-4.7",
+    "rawGroup": "vip",
+    "group": "vip（包含文本和生图模型）"
+   }
+  ],
+  "gemini-3-1-pro-preview": [
+   {
+    "mode": "call",
+    "perCall": 0.03,
+    "creditRates": {
+     "perCall": 1.5
+    },
+    "rawModel": "[逆]gemini-3.1-pro-preview",
+    "rawGroup": "default",
+    "group": "default（只包含文本模型）"
+   },
+   {
+    "mode": "call",
+    "perCall": 0.03,
+    "creditRates": {
+     "perCall": 1.5
+    },
+    "rawModel": "[逆]gemini-3.1-pro-preview",
+    "rawGroup": "vip",
+    "group": "vip（包含文本和生图模型）"
+   },
+   {
+    "mode": "call",
+    "perCall": 0.06,
+    "creditRates": {
+     "perCall": 3
+    },
+    "rawModel": "[ent]gemini-3.1-pro-preview",
+    "rawGroup": "default",
+    "group": "default（只包含文本模型）"
+   },
+   {
+    "mode": "call",
+    "perCall": 0.06,
+    "creditRates": {
+     "perCall": 3
+    },
+    "rawModel": "[ent]gemini-3.1-pro-preview",
+    "rawGroup": "vip",
+    "group": "vip（包含文本和生图模型）"
+   }
+  ],
+  "claude-sonnet-4-5": [
+   {
+    "mode": "call",
+    "perCall": 0.015,
+    "creditRates": {
+     "perCall": 0.75
+    },
+    "rawModel": "[kiro]claude-sonnet-4-5",
+    "rawGroup": "default",
+    "group": "default（只包含文本模型）"
+   },
+   {
+    "mode": "call",
+    "perCall": 0.015,
+    "creditRates": {
+     "perCall": 0.75
+    },
+    "rawModel": "[kiro]claude-sonnet-4-5",
+    "rawGroup": "vip",
+    "group": "vip（包含文本和生图模型）"
+   }
+  ],
+  "glm-5-2": [
+   {
+    "mode": "call",
+    "perCall": 0.05,
+    "creditRates": {
+     "perCall": 2.5
+    },
+    "rawModel": "glm-5.2",
+    "rawGroup": "default",
+    "group": "default（只包含文本模型）"
+   },
+   {
+    "mode": "call",
+    "perCall": 0.05,
+    "creditRates": {
+     "perCall": 2.5
+    },
+    "rawModel": "glm-5.2",
+    "rawGroup": "vip",
+    "group": "vip（包含文本和生图模型）"
+   }
+  ],
+  "glm-5-3": [
+   {
+    "mode": "call",
+    "perCall": 0.05,
+    "creditRates": {
+     "perCall": 2.5
+    },
+    "rawModel": "glm-5.3",
+    "rawGroup": "default",
+    "group": "default（只包含文本模型）"
+   },
+   {
+    "mode": "call",
+    "perCall": 0.05,
+    "creditRates": {
+     "perCall": 2.5
+    },
+    "rawModel": "glm-5.3",
     "rawGroup": "vip",
     "group": "vip（包含文本和生图模型）"
    }
