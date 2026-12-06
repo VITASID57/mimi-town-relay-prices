@@ -1,38 +1,331 @@
 {
  "pricingVersion": 2,
- "checkedAt": "2026-12-05",
+ "checkedAt": "2026-12-06",
  "recharge": {
   "rate": 1,
   "known": true
  },
  "offers": {
-  "claude-opus-5": {
+  "glm-5-3-flash": {
    "mode": "token",
-   "input": 2,
-   "output": 10,
-   "cacheRead": 0.2,
+   "input": 0.045,
+   "output": 0.15,
+   "cacheRead": 0.009,
    "creditRates": {
-    "input": 2,
-    "output": 10,
-    "cacheRead": 0.2
+    "input": 0.045,
+    "output": 0.15,
+    "cacheRead": 0.009
    },
-   "rawModel": "claude-opus-5",
+   "rawModel": "glm-5.3-flash",
+   "rawGroup": "Zhipu",
+   "group": "Zhipu（智谱官渠（有外审 🈲nsfw））"
+  },
+  "glm-5-1": {
+   "mode": "token",
+   "input": 1.8,
+   "output": 7.2,
+   "cacheRead": 0.36,
+   "creditRates": {
+    "input": 1.8,
+    "output": 7.2,
+    "cacheRead": 0.36
+   },
+   "rawModel": "glm-5.1",
+   "rawGroup": "百炼",
+   "group": "百炼（阿里云百炼（有外审 🈲nsfw）qwen/ glm/ deepseek/ MiniMax/ kimi）"
+  },
+  "gpt-5-6-luna": {
+   "mode": "token",
+   "input": 0,
+   "output": 0,
+   "cacheRead": 0,
+   "creditRates": {
+    "input": 0,
+    "output": 0,
+    "cacheRead": 0
+   },
+   "rawModel": "gpt-5.6-luna:free",
+   "rawGroup": "Free",
+   "group": "Free（Free分组）"
+  },
+  "deepseek-v4-flash-260425": {
+   "mode": "token",
+   "input": 0.4,
+   "output": 0.8,
+   "cacheRead": 0.08,
+   "creditRates": {
+    "input": 0.4,
+    "output": 0.8,
+    "cacheRead": 0.08
+   },
+   "rawModel": "deepseek-v4-flash-260425",
+   "rawGroup": "Doubao",
+   "group": "Doubao（火山引擎 doubao/glm/deepseek）"
+  },
+  "kimi-k2-7-code": {
+   "mode": "token",
+   "input": 1.95,
+   "output": 8.1,
+   "cacheRead": 0.39,
+   "creditRates": {
+    "input": 1.95,
+    "output": 8.1,
+    "cacheRead": 0.39
+   },
+   "rawModel": "kimi-k2.7-code",
+   "rawGroup": "百炼",
+   "group": "百炼（阿里云百炼（有外审 🈲nsfw）qwen/ glm/ deepseek/ MiniMax/ kimi）"
+  },
+  "gpt-6-2-astra": {
+   "mode": "token",
+   "input": 1.2,
+   "output": 6,
+   "cacheRead": 0.06,
+   "creditRates": {
+    "input": 1.2,
+    "output": 6,
+    "cacheRead": 0.06
+   },
+   "rawModel": "gpt-6.2-astra",
+   "rawGroup": "OpenAI",
+   "group": "OpenAI（OpenAI分组）"
+  },
+  "gemini-3-6-flash": {
+   "mode": "token",
+   "input": 0.225,
+   "output": 1.125,
+   "cacheRead": 0.0225,
+   "creditRates": {
+    "input": 0.225,
+    "output": 1.125,
+    "cacheRead": 0.0225
+   },
+   "rawModel": "gemini-3.6-flash",
+   "rawGroup": "Gemini（特价）",
+   "group": "Gemini（特价）（特价分组（企业CLI/官转/反重力/Vertex））"
+  },
+  "gemini-4-argon": {
+   "mode": "token",
+   "input": 0.6,
+   "output": 3,
+   "cacheRead": 0.03,
+   "creditRates": {
+    "input": 0.6,
+    "output": 3,
+    "cacheRead": 0.03
+   },
+   "rawModel": "gemini-4-argon",
+   "rawGroup": "Gemini（特价）",
+   "group": "Gemini（特价）（特价分组（企业CLI/官转/反重力/Vertex））"
+  },
+  "deepseek-v4-flash": {
+   "mode": "token",
+   "input": 0.5,
+   "output": 1,
+   "cacheRead": 0.01,
+   "creditRates": {
+    "input": 0.5,
+    "output": 1,
+    "cacheRead": 0.01
+   },
+   "rawModel": "deepseek-ai/DeepSeek-V4-Flash",
+   "rawGroup": "SiliconFlow",
+   "group": "SiliconFlow（硅基流动  glm/ deepseek/ MiniMax/ kimi）"
+  },
+  "claude-sonnet-4-5": {
+   "mode": "token",
+   "input": 1.2,
+   "output": 6,
+   "cacheRead": 0.12,
+   "creditRates": {
+    "input": 1.2,
+    "output": 6,
+    "cacheRead": 0.12
+   },
+   "rawModel": "claude-sonnet-4-5",
    "rawGroup": "Claude（特价）",
    "group": "Claude（特价）（特价分组(awsq/kiro/官转/反重力/Vertex/逆向  )）"
   },
-  "kimi-k3": {
+  "deepseek-r1": {
    "mode": "token",
-   "input": 0.9,
-   "output": 4.5,
-   "cacheRead": 0.09,
+   "input": 2,
+   "output": 8,
+   "cacheRead": 2,
    "creditRates": {
-    "input": 0.9,
-    "output": 4.5,
-    "cacheRead": 0.09
+    "input": 2,
+    "output": 8,
+    "cacheRead": 2
    },
-   "rawModel": "kimi-k3",
+   "rawModel": "deepseek-ai/DeepSeek-R1",
+   "rawGroup": "SiliconFlow",
+   "group": "SiliconFlow（硅基流动  glm/ deepseek/ MiniMax/ kimi）"
+  },
+  "glm-5-2": {
+   "mode": "token",
+   "input": 2.4,
+   "output": 8.4,
+   "cacheRead": 0.48,
+   "creditRates": {
+    "input": 2.4,
+    "output": 8.4,
+    "cacheRead": 0.48
+   },
+   "rawModel": "glm-5.2",
    "rawGroup": "百炼",
    "group": "百炼（阿里云百炼（有外审 🈲nsfw）qwen/ glm/ deepseek/ MiniMax/ kimi）"
+  },
+  "gpt-5-6-sol": {
+   "mode": "token",
+   "input": 0.6,
+   "output": 3,
+   "cacheRead": 0.06,
+   "creditRates": {
+    "input": 0.6,
+    "output": 3,
+    "cacheRead": 0.06
+   },
+   "tiers": [
+    {
+     "maxTokens": 272000,
+     "input": 0.6,
+     "output": 3,
+     "cacheRead": 0.06,
+     "creditRates": {
+      "input": 0.6,
+      "output": 3,
+      "cacheRead": 0.06
+     }
+    },
+    {
+     "maxTokens": null,
+     "input": 1.2,
+     "output": 4.5,
+     "cacheRead": 0.12,
+     "creditRates": {
+      "input": 1.2,
+      "output": 4.5,
+      "cacheRead": 0.12
+     }
+    }
+   ],
+   "rawModel": "gpt-5.6-sol",
+   "rawGroup": "OpenAI",
+   "group": "OpenAI（OpenAI分组）"
+  },
+  "deepseek-v4-pro-260425": {
+   "mode": "token",
+   "input": 4.8,
+   "output": 9.6,
+   "cacheRead": 0.4,
+   "creditRates": {
+    "input": 4.8,
+    "output": 9.6,
+    "cacheRead": 0.4
+   },
+   "rawModel": "deepseek-v4-pro-260425",
+   "rawGroup": "Doubao",
+   "group": "Doubao（火山引擎 doubao/glm/deepseek）"
+  },
+  "gemini-3-flash-preview": {
+   "mode": "token",
+   "input": 0.15,
+   "output": 0.9,
+   "cacheRead": 0.015,
+   "creditRates": {
+    "input": 0.15,
+    "output": 0.9,
+    "cacheRead": 0.015
+   },
+   "rawModel": "gemini-3-flash-preview",
+   "rawGroup": "Gemini（特价）",
+   "group": "Gemini（特价）（特价分组（企业CLI/官转/反重力/Vertex））"
+  },
+  "gemini-3-8-flash": {
+   "mode": "token",
+   "input": 0.225,
+   "output": 1.125,
+   "cacheRead": 0.0225,
+   "creditRates": {
+    "input": 0.225,
+    "output": 1.125,
+    "cacheRead": 0.0225
+   },
+   "rawModel": "gemini-3.8-flash",
+   "rawGroup": "Gemini（特价）",
+   "group": "Gemini（特价）（特价分组（企业CLI/官转/反重力/Vertex））"
+  },
+  "gpt-5-6-terra": {
+   "mode": "token",
+   "input": 0,
+   "output": 0,
+   "cacheRead": 0,
+   "creditRates": {
+    "input": 0,
+    "output": 0,
+    "cacheRead": 0
+   },
+   "tiers": [
+    {
+     "maxTokens": 272000,
+     "input": 0,
+     "output": 0,
+     "cacheRead": 0,
+     "creditRates": {
+      "input": 0,
+      "output": 0,
+      "cacheRead": 0
+     }
+    },
+    {
+     "maxTokens": null,
+     "input": 0,
+     "output": 0,
+     "cacheRead": 0,
+     "creditRates": {
+      "input": 0,
+      "output": 0,
+      "cacheRead": 0
+     }
+    }
+   ],
+   "rawModel": "gpt-5.6-terra",
+   "rawGroup": "Free",
+   "group": "Free（Free分组）"
+  },
+  "deepseek-v4-1-flash": {
+   "mode": "unpriced",
+   "reason": "计费公式包含未能核实的条件或用量",
+   "rawModel": "deepseek-ai/DeepSeek-V4.1-Flash",
+   "rawGroup": "SiliconFlow",
+   "group": "SiliconFlow（硅基流动  glm/ deepseek/ MiniMax/ kimi）"
+  },
+  "claude-haiku-4-5": {
+   "mode": "token",
+   "input": 0.4,
+   "output": 2,
+   "cacheRead": 0.04,
+   "creditRates": {
+    "input": 0.4,
+    "output": 2,
+    "cacheRead": 0.04
+   },
+   "rawModel": "claude-haiku-4-5",
+   "rawGroup": "Claude（特价）",
+   "group": "Claude（特价）（特价分组(awsq/kiro/官转/反重力/Vertex/逆向  )）"
+  },
+  "claude-fable-5-1": {
+   "mode": "token",
+   "input": 4,
+   "output": 20,
+   "cacheRead": 0.1,
+   "creditRates": {
+    "input": 4,
+    "output": 20,
+    "cacheRead": 0.1
+   },
+   "rawModel": "claude-fable-5-1",
+   "rawGroup": "Claude（特价）",
+   "group": "Claude（特价）（特价分组(awsq/kiro/官转/反重力/Vertex/逆向  )）"
   },
   "glm-5-4": {
    "mode": "token",
@@ -62,113 +355,68 @@
    "rawGroup": "百炼",
    "group": "百炼（阿里云百炼（有外审 🈲nsfw）qwen/ glm/ deepseek/ MiniMax/ kimi）"
   },
-  "qwen3-8-max": {
+  "gpt-6-2-sol": {
    "mode": "token",
-   "input": 0.6,
-   "output": 1.8,
-   "cacheRead": 0.075,
+   "input": 0.3,
+   "output": 1.5,
+   "cacheRead": 0.015,
    "creditRates": {
-    "input": 0.6,
-    "output": 1.8,
-    "cacheRead": 0.075
+    "input": 0.3,
+    "output": 1.5,
+    "cacheRead": 0.015
    },
-   "rawModel": "qwen3.8-max",
+   "rawModel": "gpt-6.2-sol",
+   "rawGroup": "OpenAI",
+   "group": "OpenAI（OpenAI分组）"
+  },
+  "deepseek-v4-flash-0731": {
+   "mode": "unpriced",
+   "reason": "计费公式包含未能核实的条件或用量",
+   "rawModel": "deepseek-v4-flash-0731",
+   "rawGroup": "Doubao",
+   "group": "Doubao（火山引擎 doubao/glm/deepseek）"
+  },
+  "gemini-4-neon": {
+   "mode": "token",
+   "input": 0.9,
+   "output": 4.5,
+   "cacheRead": 0.045,
+   "creditRates": {
+    "input": 0.9,
+    "output": 4.5,
+    "cacheRead": 0.045
+   },
+   "rawModel": "gemini-4-neon",
+   "rawGroup": "Gemini（特价）",
+   "group": "Gemini（特价）（特价分组（企业CLI/官转/反重力/Vertex））"
+  },
+  "kimi-k2-6": {
+   "mode": "token",
+   "input": 1.95,
+   "output": 8.1,
+   "cacheRead": 0.33,
+   "creditRates": {
+    "input": 1.95,
+    "output": 8.1,
+    "cacheRead": 0.33
+   },
+   "rawModel": "kimi-k2.6",
    "rawGroup": "百炼",
    "group": "百炼（阿里云百炼（有外审 🈲nsfw）qwen/ glm/ deepseek/ MiniMax/ kimi）"
   },
-  "gemini-3-1-pro-preview": {
+  "claude-sonnet-5": {
    "mode": "token",
-   "input": 0.6,
-   "output": 3.6,
-   "cacheRead": 0.06,
+   "input": 0.8,
+   "output": 4,
+   "cacheRead": 0.08,
    "creditRates": {
-    "input": 0.6,
-    "output": 3.6,
-    "cacheRead": 0.06
+    "input": 0.8,
+    "output": 4,
+    "cacheRead": 0.08
    },
-   "tiers": [
-    {
-     "maxTokens": 200000,
-     "input": 0.6,
-     "output": 3.6,
-     "cacheRead": 0.06,
-     "creditRates": {
-      "input": 0.6,
-      "output": 3.6,
-      "cacheRead": 0.06
-     }
-    },
-    {
-     "maxTokens": null,
-     "input": 1.2,
-     "output": 5.4,
-     "cacheRead": 0.12,
-     "creditRates": {
-      "input": 1.2,
-      "output": 5.4,
-      "cacheRead": 0.12
-     }
-    }
-   ],
-   "rawModel": "gemini-3.1-pro-preview",
-   "rawGroup": "Gemini（特价）",
-   "group": "Gemini（特价）（特价分组（企业CLI/官转/反重力/Vertex））"
-  },
-  "gemini-3-1-flash-lite": {
-   "mode": "token",
-   "input": 0.075,
-   "output": 0.45,
-   "cacheRead": 0.0075,
-   "creditRates": {
-    "input": 0.075,
-    "output": 0.45,
-    "cacheRead": 0.0075
-   },
-   "rawModel": "gemini-3.1-flash-lite",
-   "rawGroup": "Gemini（特价）",
-   "group": "Gemini（特价）（特价分组（企业CLI/官转/反重力/Vertex））"
-  },
-  "gemini-3-8-flash": {
-   "mode": "token",
-   "input": 0.225,
-   "output": 1.125,
-   "cacheRead": 0.0225,
-   "creditRates": {
-    "input": 0.225,
-    "output": 1.125,
-    "cacheRead": 0.0225
-   },
-   "rawModel": "gemini-3.8-flash",
-   "rawGroup": "Gemini（特价）",
-   "group": "Gemini（特价）（特价分组（企业CLI/官转/反重力/Vertex））"
-  },
-  "gemini-3-5-flash-lite": {
-   "mode": "token",
-   "input": 0.09,
-   "output": 0.75,
-   "cacheRead": 0.009,
-   "creditRates": {
-    "input": 0.09,
-    "output": 0.75,
-    "cacheRead": 0.009
-   },
-   "rawModel": "gemini-3.5-flash-lite",
-   "rawGroup": "Gemini（特价）",
-   "group": "Gemini（特价）（特价分组（企业CLI/官转/反重力/Vertex））"
-  },
-  "deepseek-v4-flash": {
-   "mode": "token",
-   "input": 0.5,
-   "output": 1,
-   "cacheRead": 0.01,
-   "creditRates": {
-    "input": 0.5,
-    "output": 1,
-    "cacheRead": 0.01
-   },
-   "rawModel": "deepseek-ai/DeepSeek-V4-Flash",
-   "rawGroup": "SiliconFlow",
-   "group": "SiliconFlow（硅基流动  glm/ deepseek/ MiniMax/ kimi）"
+   "rawModel": "claude-sonnet-5",
+   "rawGroup": "Claude（特价）",
+   "group": "Claude（特价）（特价分组(awsq/kiro/官转/反重力/Vertex/逆向  )）"
   },
   "gpt-6-astra": {
    "mode": "token",
@@ -208,7 +456,14 @@
    "rawGroup": "OpenAI",
    "group": "OpenAI（OpenAI分组）"
   },
-  "gemini-3-6-flash": {
+  "kimi-k3-1-pro": {
+   "mode": "unpriced",
+   "reason": "计费公式包含未能核实的条件或用量",
+   "rawModel": "kimi-k3-1-pro",
+   "rawGroup": "Doubao",
+   "group": "Doubao（火山引擎 doubao/glm/deepseek）"
+  },
+  "gemini-3-7-flash": {
    "mode": "token",
    "input": 0.225,
    "output": 1.125,
@@ -218,21 +473,7 @@
     "output": 1.125,
     "cacheRead": 0.0225
    },
-   "rawModel": "gemini-3.6-flash",
-   "rawGroup": "Gemini（特价）",
-   "group": "Gemini（特价）（特价分组（企业CLI/官转/反重力/Vertex））"
-  },
-  "gemini-4-hydrogen": {
-   "mode": "token",
-   "input": 0.45,
-   "output": 2.25,
-   "cacheRead": 0.0225,
-   "creditRates": {
-    "input": 0.45,
-    "output": 2.25,
-    "cacheRead": 0.0225
-   },
-   "rawModel": "gemini-4-hydrogen",
+   "rawModel": "gemini-3.7-flash",
    "rawGroup": "Gemini（特价）",
    "group": "Gemini（特价）（特价分组（企业CLI/官转/反重力/Vertex））"
   },
@@ -250,7 +491,202 @@
    "rawGroup": "Claude（特价）",
    "group": "Claude（特价）（特价分组(awsq/kiro/官转/反重力/Vertex/逆向  )）"
   },
-  "claude-sonnet-4-5": {
+  "qwen3-7-max": {
+   "mode": "token",
+   "input": 3.6,
+   "output": 10.8,
+   "cacheRead": 0.72,
+   "creditRates": {
+    "input": 3.6,
+    "output": 10.8,
+    "cacheRead": 0.72
+   },
+   "rawModel": "qwen3.7-max",
+   "rawGroup": "百炼",
+   "group": "百炼（阿里云百炼（有外审 🈲nsfw）qwen/ glm/ deepseek/ MiniMax/ kimi）"
+  },
+  "deepseek-v4-pro": {
+   "mode": "token",
+   "input": 0.9,
+   "output": 1.8,
+   "cacheRead": 0.0075,
+   "creditRates": {
+    "input": 0.9,
+    "output": 1.8,
+    "cacheRead": 0.0075
+   },
+   "rawModel": "deepseek-v4-pro",
+   "rawGroup": "百炼",
+   "group": "百炼（阿里云百炼（有外审 🈲nsfw）qwen/ glm/ deepseek/ MiniMax/ kimi）"
+  },
+  "gpt-6-luna": {
+   "mode": "token",
+   "input": 0,
+   "output": 0,
+   "cacheRead": 0,
+   "creditRates": {
+    "input": 0,
+    "output": 0,
+    "cacheRead": 0
+   },
+   "rawModel": "gpt-6-luna:free",
+   "rawGroup": "Free",
+   "group": "Free（Free分组）"
+  },
+  "gemini-3-5-flash-lite": {
+   "mode": "token",
+   "input": 0.09,
+   "output": 0.75,
+   "cacheRead": 0.009,
+   "creditRates": {
+    "input": 0.09,
+    "output": 0.75,
+    "cacheRead": 0.009
+   },
+   "rawModel": "gemini-3.5-flash-lite",
+   "rawGroup": "Gemini（特价）",
+   "group": "Gemini（特价）（特价分组（企业CLI/官转/反重力/Vertex））"
+  },
+  "kimi-k2-5": {
+   "mode": "token",
+   "input": 1.6,
+   "output": 8.4,
+   "cacheRead": 0.28,
+   "creditRates": {
+    "input": 1.6,
+    "output": 8.4,
+    "cacheRead": 0.28
+   },
+   "rawModel": "kimi-k2.5",
+   "rawGroup": "Moonshot",
+   "group": "Moonshot（Moonshot官渠）"
+  },
+  "gemini-3-5-flash": {
+   "mode": "token",
+   "input": 0.45,
+   "output": 2.7,
+   "cacheRead": 0.045,
+   "creditRates": {
+    "input": 0.45,
+    "output": 2.7,
+    "cacheRead": 0.045
+   },
+   "rawModel": "gemini-3.5-flash",
+   "rawGroup": "Gemini（特价）",
+   "group": "Gemini（特价）（特价分组（企业CLI/官转/反重力/Vertex））"
+  },
+  "claude-haiku-5-5": {
+   "mode": "token",
+   "input": 0.04,
+   "output": 0.2,
+   "cacheRead": 0.004,
+   "creditRates": {
+    "input": 0.04,
+    "output": 0.2,
+    "cacheRead": 0.004
+   },
+   "tiers": [
+    {
+     "maxTokens": 100000,
+     "input": 0.04,
+     "output": 0.2,
+     "cacheRead": 0.004,
+     "creditRates": {
+      "input": 0.04,
+      "output": 0.2,
+      "cacheRead": 0.004
+     }
+    },
+    {
+     "maxTokens": null,
+     "input": 0.2,
+     "output": 1,
+     "cacheRead": 0.02,
+     "creditRates": {
+      "input": 0.2,
+      "output": 1,
+      "cacheRead": 0.02
+     }
+    }
+   ],
+   "rawModel": "claude-haiku-5-5",
+   "rawGroup": "Claude（特价）",
+   "group": "Claude（特价）（特价分组(awsq/kiro/官转/反重力/Vertex/逆向  )）"
+  },
+  "qwen3-8-max": {
+   "mode": "token",
+   "input": 0.6,
+   "output": 1.8,
+   "cacheRead": 0.075,
+   "creditRates": {
+    "input": 0.6,
+    "output": 1.8,
+    "cacheRead": 0.075
+   },
+   "rawModel": "qwen3.8-max",
+   "rawGroup": "百炼",
+   "group": "百炼（阿里云百炼（有外审 🈲nsfw）qwen/ glm/ deepseek/ MiniMax/ kimi）"
+  },
+  "deepseek-v4-1-flash-1017": {
+   "mode": "unpriced",
+   "reason": "计费公式包含未能核实的条件或用量",
+   "rawModel": "deepseek-v4.1-flash-1017",
+   "rawGroup": "Doubao",
+   "group": "Doubao（火山引擎 doubao/glm/deepseek）"
+  },
+  "gemini-3-1-pro-preview": {
+   "mode": "token",
+   "input": 0.6,
+   "output": 3.6,
+   "cacheRead": 0.06,
+   "creditRates": {
+    "input": 0.6,
+    "output": 3.6,
+    "cacheRead": 0.06
+   },
+   "tiers": [
+    {
+     "maxTokens": 200000,
+     "input": 0.6,
+     "output": 3.6,
+     "cacheRead": 0.06,
+     "creditRates": {
+      "input": 0.6,
+      "output": 3.6,
+      "cacheRead": 0.06
+     }
+    },
+    {
+     "maxTokens": null,
+     "input": 1.2,
+     "output": 5.4,
+     "cacheRead": 0.12,
+     "creditRates": {
+      "input": 1.2,
+      "output": 5.4,
+      "cacheRead": 0.12
+     }
+    }
+   ],
+   "rawModel": "gemini-3.1-pro-preview",
+   "rawGroup": "Gemini（特价）",
+   "group": "Gemini（特价）（特价分组（企业CLI/官转/反重力/Vertex））"
+  },
+  "claude-opus-4-7": {
+   "mode": "token",
+   "input": 2,
+   "output": 10,
+   "cacheRead": 0.2,
+   "creditRates": {
+    "input": 2,
+    "output": 10,
+    "cacheRead": 0.2
+   },
+   "rawModel": "claude-opus-4-7",
+   "rawGroup": "Claude（特价）",
+   "group": "Claude（特价）（特价分组(awsq/kiro/官转/反重力/Vertex/逆向  )）"
+  },
+  "claude-sonnet-4-6": {
    "mode": "token",
    "input": 1.2,
    "output": 6,
@@ -260,21 +696,178 @@
     "output": 6,
     "cacheRead": 0.12
    },
-   "rawModel": "claude-sonnet-4-5",
+   "rawModel": "claude-sonnet-4-6",
    "rawGroup": "Claude（特价）",
    "group": "Claude（特价）（特价分组(awsq/kiro/官转/反重力/Vertex/逆向  )）"
   },
-  "kimi-k2-6": {
+  "gpt-6-1-sol": {
    "mode": "token",
-   "input": 1.95,
-   "output": 8.1,
-   "cacheRead": 0.33,
+   "input": 0.3,
+   "output": 1.5,
+   "cacheRead": 0.015,
    "creditRates": {
-    "input": 1.95,
-    "output": 8.1,
-    "cacheRead": 0.33
+    "input": 0.3,
+    "output": 1.5,
+    "cacheRead": 0.015
    },
-   "rawModel": "kimi-k2.6",
+   "tiers": [
+    {
+     "maxTokens": 272000,
+     "input": 0.3,
+     "output": 1.5,
+     "cacheRead": 0.015,
+     "creditRates": {
+      "input": 0.3,
+      "output": 1.5,
+      "cacheRead": 0.015
+     }
+    },
+    {
+     "maxTokens": null,
+     "input": 0.6,
+     "output": 2.25,
+     "cacheRead": 0.03,
+     "creditRates": {
+      "input": 0.6,
+      "output": 2.25,
+      "cacheRead": 0.03
+     }
+    }
+   ],
+   "rawModel": "gpt-6.1-sol",
+   "rawGroup": "OpenAI",
+   "group": "OpenAI（OpenAI分组）"
+  },
+  "deepseek-v4-pro-0813": {
+   "mode": "unpriced",
+   "reason": "计费公式包含未能核实的条件或用量",
+   "rawModel": "deepseek-v4-pro-0813",
+   "rawGroup": "DeepSeek",
+   "group": "DeepSeek（DeepSeek官渠）"
+  },
+  "claude-fable-5": {
+   "mode": "token",
+   "input": 4,
+   "output": 20,
+   "cacheRead": 0.4,
+   "creditRates": {
+    "input": 4,
+    "output": 20,
+    "cacheRead": 0.4
+   },
+   "rawModel": "claude-fable-5",
+   "rawGroup": "Claude（特价）",
+   "group": "Claude（特价）（特价分组(awsq/kiro/官转/反重力/Vertex/逆向  )）"
+  },
+  "claude-fable-5-2": {
+   "mode": "token",
+   "input": 3.2,
+   "output": 16,
+   "cacheRead": 0.08,
+   "creditRates": {
+    "input": 3.2,
+    "output": 16,
+    "cacheRead": 0.08
+   },
+   "rawModel": "claude-fable-5-2",
+   "rawGroup": "Claude（特价）",
+   "group": "Claude（特价）（特价分组(awsq/kiro/官转/反重力/Vertex/逆向  )）"
+  },
+  "claude-opus-4-6": {
+   "mode": "token",
+   "input": 2,
+   "output": 10,
+   "cacheRead": 0.2,
+   "creditRates": {
+    "input": 2,
+    "output": 10,
+    "cacheRead": 0.2
+   },
+   "rawModel": "claude-opus-4-6",
+   "rawGroup": "Claude（特价）",
+   "group": "Claude（特价）（特价分组(awsq/kiro/官转/反重力/Vertex/逆向  )）"
+  },
+  "gemini-3-1-flash-lite": {
+   "mode": "token",
+   "input": 0.075,
+   "output": 0.45,
+   "cacheRead": 0.0075,
+   "creditRates": {
+    "input": 0.075,
+    "output": 0.45,
+    "cacheRead": 0.0075
+   },
+   "rawModel": "gemini-3.1-flash-lite",
+   "rawGroup": "Gemini（特价）",
+   "group": "Gemini（特价）（特价分组（企业CLI/官转/反重力/Vertex））"
+  },
+  "claude-opus-4-8": {
+   "mode": "token",
+   "input": 2,
+   "output": 10,
+   "cacheRead": 0.2,
+   "creditRates": {
+    "input": 2,
+    "output": 10,
+    "cacheRead": 0.2
+   },
+   "rawModel": "claude-opus-4-8",
+   "rawGroup": "Claude（特价）",
+   "group": "Claude（特价）（特价分组(awsq/kiro/官转/反重力/Vertex/逆向  )）"
+  },
+  "claude-opus-5": {
+   "mode": "token",
+   "input": 2,
+   "output": 10,
+   "cacheRead": 0.2,
+   "creditRates": {
+    "input": 2,
+    "output": 10,
+    "cacheRead": 0.2
+   },
+   "rawModel": "claude-opus-5",
+   "rawGroup": "Claude（特价）",
+   "group": "Claude（特价）（特价分组(awsq/kiro/官转/反重力/Vertex/逆向  )）"
+  },
+  "gemini-4-carbon": {
+   "mode": "token",
+   "input": 1.2,
+   "output": 6,
+   "cacheRead": 0.06,
+   "creditRates": {
+    "input": 1.2,
+    "output": 6,
+    "cacheRead": 0.06
+   },
+   "rawModel": "gemini-4-carbon",
+   "rawGroup": "Gemini（特价）",
+   "group": "Gemini（特价）（特价分组（企业CLI/官转/反重力/Vertex））"
+  },
+  "glm-5-3": {
+   "mode": "token",
+   "input": 2.4,
+   "output": 7.2,
+   "cacheRead": 0.6,
+   "creditRates": {
+    "input": 2.4,
+    "output": 7.2,
+    "cacheRead": 0.6
+   },
+   "rawModel": "glm-5.3",
+   "rawGroup": "Zhipu",
+   "group": "Zhipu（智谱官渠（有外审 🈲nsfw））"
+  },
+  "qwen3-7-plus": {
+   "mode": "token",
+   "input": 0.6,
+   "output": 2.4,
+   "cacheRead": 0.12,
+   "creditRates": {
+    "input": 0.6,
+    "output": 2.4,
+    "cacheRead": 0.12
+   },
+   "rawModel": "qwen3.7-plus",
    "rawGroup": "百炼",
    "group": "百炼（阿里云百炼（有外审 🈲nsfw）qwen/ glm/ deepseek/ MiniMax/ kimi）"
   },
@@ -316,199 +909,21 @@
    "rawGroup": "OpenAI",
    "group": "OpenAI（OpenAI分组）"
   },
-  "claude-fable-5-1": {
+  "gemini-4-hydrogen": {
    "mode": "token",
-   "input": 4,
-   "output": 20,
-   "cacheRead": 0.1,
-   "creditRates": {
-    "input": 4,
-    "output": 20,
-    "cacheRead": 0.1
-   },
-   "rawModel": "claude-fable-5-1",
-   "rawGroup": "Claude（特价）",
-   "group": "Claude（特价）（特价分组(awsq/kiro/官转/反重力/Vertex/逆向  )）"
-  },
-  "qwen3-7-max": {
-   "mode": "token",
-   "input": 3.6,
-   "output": 10.8,
-   "cacheRead": 0.72,
-   "creditRates": {
-    "input": 3.6,
-    "output": 10.8,
-    "cacheRead": 0.72
-   },
-   "rawModel": "qwen3.7-max",
-   "rawGroup": "百炼",
-   "group": "百炼（阿里云百炼（有外审 🈲nsfw）qwen/ glm/ deepseek/ MiniMax/ kimi）"
-  },
-  "gpt-5-6-luna": {
-   "mode": "token",
-   "input": 0,
-   "output": 0,
-   "cacheRead": 0,
-   "creditRates": {
-    "input": 0,
-    "output": 0,
-    "cacheRead": 0
-   },
-   "rawModel": "gpt-5.6-luna:free",
-   "rawGroup": "Free",
-   "group": "Free（Free分组）"
-  },
-  "gpt-5-6-terra": {
-   "mode": "token",
-   "input": 0,
-   "output": 0,
-   "cacheRead": 0,
-   "creditRates": {
-    "input": 0,
-    "output": 0,
-    "cacheRead": 0
-   },
-   "tiers": [
-    {
-     "maxTokens": 272000,
-     "input": 0,
-     "output": 0,
-     "cacheRead": 0,
-     "creditRates": {
-      "input": 0,
-      "output": 0,
-      "cacheRead": 0
-     }
-    },
-    {
-     "maxTokens": null,
-     "input": 0,
-     "output": 0,
-     "cacheRead": 0,
-     "creditRates": {
-      "input": 0,
-      "output": 0,
-      "cacheRead": 0
-     }
-    }
-   ],
-   "rawModel": "gpt-5.6-terra",
-   "rawGroup": "Free",
-   "group": "Free（Free分组）"
-  },
-  "gemini-3-flash-preview": {
-   "mode": "token",
-   "input": 0.15,
-   "output": 0.9,
-   "cacheRead": 0.015,
-   "creditRates": {
-    "input": 0.15,
-    "output": 0.9,
-    "cacheRead": 0.015
-   },
-   "rawModel": "gemini-3-flash-preview",
-   "rawGroup": "Gemini（特价）",
-   "group": "Gemini（特价）（特价分组（企业CLI/官转/反重力/Vertex））"
-  },
-  "glm-5-2": {
-   "mode": "token",
-   "input": 2.4,
-   "output": 8.4,
-   "cacheRead": 0.48,
-   "creditRates": {
-    "input": 2.4,
-    "output": 8.4,
-    "cacheRead": 0.48
-   },
-   "rawModel": "glm-5.2",
-   "rawGroup": "百炼",
-   "group": "百炼（阿里云百炼（有外审 🈲nsfw）qwen/ glm/ deepseek/ MiniMax/ kimi）"
-  },
-  "gemini-4-argon": {
-   "mode": "token",
-   "input": 0.6,
-   "output": 3,
-   "cacheRead": 0.03,
-   "creditRates": {
-    "input": 0.6,
-    "output": 3,
-    "cacheRead": 0.03
-   },
-   "rawModel": "gemini-4-argon",
-   "rawGroup": "Gemini（特价）",
-   "group": "Gemini（特价）（特价分组（企业CLI/官转/反重力/Vertex））"
-  },
-  "deepseek-v4-pro": {
-   "mode": "token",
-   "input": 0.9,
-   "output": 1.8,
-   "cacheRead": 0.0075,
-   "creditRates": {
-    "input": 0.9,
-    "output": 1.8,
-    "cacheRead": 0.0075
-   },
-   "rawModel": "deepseek-v4-pro",
-   "rawGroup": "百炼",
-   "group": "百炼（阿里云百炼（有外审 🈲nsfw）qwen/ glm/ deepseek/ MiniMax/ kimi）"
-  },
-  "kimi-k2-7-code": {
-   "mode": "token",
-   "input": 1.95,
-   "output": 8.1,
-   "cacheRead": 0.39,
-   "creditRates": {
-    "input": 1.95,
-    "output": 8.1,
-    "cacheRead": 0.39
-   },
-   "rawModel": "kimi-k2.7-code",
-   "rawGroup": "百炼",
-   "group": "百炼（阿里云百炼（有外审 🈲nsfw）qwen/ glm/ deepseek/ MiniMax/ kimi）"
-  },
-  "glm-5-3-flash": {
-   "mode": "token",
-   "input": 0.045,
-   "output": 0.15,
-   "cacheRead": 0.009,
-   "creditRates": {
-    "input": 0.045,
-    "output": 0.15,
-    "cacheRead": 0.009
-   },
-   "rawModel": "glm-5.3-flash",
-   "rawGroup": "Zhipu",
-   "group": "Zhipu（智谱官渠（有外审 🈲nsfw））"
-  },
-  "gpt-6-luna": {
-   "mode": "token",
-   "input": 0,
-   "output": 0,
-   "cacheRead": 0,
-   "creditRates": {
-    "input": 0,
-    "output": 0,
-    "cacheRead": 0
-   },
-   "rawModel": "gpt-6-luna:free",
-   "rawGroup": "Free",
-   "group": "Free（Free分组）"
-  },
-  "gemini-3-7-flash": {
-   "mode": "token",
-   "input": 0.225,
-   "output": 1.125,
+   "input": 0.45,
+   "output": 2.25,
    "cacheRead": 0.0225,
    "creditRates": {
-    "input": 0.225,
-    "output": 1.125,
+    "input": 0.45,
+    "output": 2.25,
     "cacheRead": 0.0225
    },
-   "rawModel": "gemini-3.7-flash",
+   "rawModel": "gemini-4-hydrogen",
    "rawGroup": "Gemini（特价）",
    "group": "Gemini（特价）（特价分组（企业CLI/官转/反重力/Vertex））"
   },
-  "claude-opus-4-7": {
+  "claude-opus-4-5": {
    "mode": "token",
    "input": 2,
    "output": 10,
@@ -518,115 +933,7 @@
     "output": 10,
     "cacheRead": 0.2
    },
-   "rawModel": "claude-opus-4-7",
-   "rawGroup": "Claude（特价）",
-   "group": "Claude（特价）（特价分组(awsq/kiro/官转/反重力/Vertex/逆向  )）"
-  },
-  "claude-fable-5-2": {
-   "mode": "token",
-   "input": 3.2,
-   "output": 16,
-   "cacheRead": 0.08,
-   "creditRates": {
-    "input": 3.2,
-    "output": 16,
-    "cacheRead": 0.08
-   },
-   "rawModel": "claude-fable-5-2",
-   "rawGroup": "Claude（特价）",
-   "group": "Claude（特价）（特价分组(awsq/kiro/官转/反重力/Vertex/逆向  )）"
-  },
-  "deepseek-r1": {
-   "mode": "token",
-   "input": 2,
-   "output": 8,
-   "cacheRead": 2,
-   "creditRates": {
-    "input": 2,
-    "output": 8,
-    "cacheRead": 2
-   },
-   "rawModel": "deepseek-ai/DeepSeek-R1",
-   "rawGroup": "SiliconFlow",
-   "group": "SiliconFlow（硅基流动  glm/ deepseek/ MiniMax/ kimi）"
-  },
-  "gpt-5-6-sol": {
-   "mode": "token",
-   "input": 0.6,
-   "output": 3,
-   "cacheRead": 0.06,
-   "creditRates": {
-    "input": 0.6,
-    "output": 3,
-    "cacheRead": 0.06
-   },
-   "tiers": [
-    {
-     "maxTokens": 272000,
-     "input": 0.6,
-     "output": 3,
-     "cacheRead": 0.06,
-     "creditRates": {
-      "input": 0.6,
-      "output": 3,
-      "cacheRead": 0.06
-     }
-    },
-    {
-     "maxTokens": null,
-     "input": 1.2,
-     "output": 4.5,
-     "cacheRead": 0.12,
-     "creditRates": {
-      "input": 1.2,
-      "output": 4.5,
-      "cacheRead": 0.12
-     }
-    }
-   ],
-   "rawModel": "gpt-5.6-sol",
-   "rawGroup": "OpenAI",
-   "group": "OpenAI（OpenAI分组）"
-  },
-  "gpt-6-2-astra": {
-   "mode": "token",
-   "input": 1.2,
-   "output": 6,
-   "cacheRead": 0.06,
-   "creditRates": {
-    "input": 1.2,
-    "output": 6,
-    "cacheRead": 0.06
-   },
-   "rawModel": "gpt-6.2-astra",
-   "rawGroup": "OpenAI",
-   "group": "OpenAI（OpenAI分组）"
-  },
-  "deepseek-v4-flash-260425": {
-   "mode": "token",
-   "input": 0.4,
-   "output": 0.8,
-   "cacheRead": 0.08,
-   "creditRates": {
-    "input": 0.4,
-    "output": 0.8,
-    "cacheRead": 0.08
-   },
-   "rawModel": "deepseek-v4-flash-260425",
-   "rawGroup": "Doubao",
-   "group": "Doubao（火山引擎 doubao/glm/deepseek）"
-  },
-  "claude-haiku-4-5": {
-   "mode": "token",
-   "input": 0.4,
-   "output": 2,
-   "cacheRead": 0.04,
-   "creditRates": {
-    "input": 0.4,
-    "output": 2,
-    "cacheRead": 0.04
-   },
-   "rawModel": "claude-haiku-4-5",
+   "rawModel": "claude-opus-4-5",
    "rawGroup": "Claude（特价）",
    "group": "Claude（特价）（特价分组(awsq/kiro/官转/反重力/Vertex/逆向  )）"
   },
@@ -682,47 +989,19 @@
    "rawGroup": "OpenAI",
    "group": "OpenAI（OpenAI分组）"
   },
-  "deepseek-v4-pro-0813": {
-   "mode": "unpriced",
-   "reason": "计费公式包含未能核实的条件或用量",
-   "rawModel": "deepseek-v4-pro-0813",
-   "rawGroup": "DeepSeek",
-   "group": "DeepSeek（DeepSeek官渠）"
-  },
-  "kimi-k3-1-pro": {
-   "mode": "unpriced",
-   "reason": "计费公式包含未能核实的条件或用量",
-   "rawModel": "kimi-k3-1-pro",
-   "rawGroup": "Doubao",
-   "group": "Doubao（火山引擎 doubao/glm/deepseek）"
-  },
-  "claude-opus-4-8": {
+  "kimi-k3": {
    "mode": "token",
-   "input": 2,
-   "output": 10,
-   "cacheRead": 0.2,
+   "input": 0.9,
+   "output": 4.5,
+   "cacheRead": 0.09,
    "creditRates": {
-    "input": 2,
-    "output": 10,
-    "cacheRead": 0.2
+    "input": 0.9,
+    "output": 4.5,
+    "cacheRead": 0.09
    },
-   "rawModel": "claude-opus-4-8",
-   "rawGroup": "Claude（特价）",
-   "group": "Claude（特价）（特价分组(awsq/kiro/官转/反重力/Vertex/逆向  )）"
-  },
-  "claude-opus-4-5": {
-   "mode": "token",
-   "input": 2,
-   "output": 10,
-   "cacheRead": 0.2,
-   "creditRates": {
-    "input": 2,
-    "output": 10,
-    "cacheRead": 0.2
-   },
-   "rawModel": "claude-opus-4-5",
-   "rawGroup": "Claude（特价）",
-   "group": "Claude（特价）（特价分组(awsq/kiro/官转/反重力/Vertex/逆向  )）"
+   "rawModel": "kimi-k3",
+   "rawGroup": "百炼",
+   "group": "百炼（阿里云百炼（有外审 🈲nsfw）qwen/ glm/ deepseek/ MiniMax/ kimi）"
   },
   "deepseek-v3-2": {
    "mode": "token",
@@ -737,850 +1016,53 @@
    "rawModel": "Pro/deepseek-ai/DeepSeek-V3.2",
    "rawGroup": "SiliconFlow",
    "group": "SiliconFlow（硅基流动  glm/ deepseek/ MiniMax/ kimi）"
-  },
-  "glm-5-1": {
-   "mode": "token",
-   "input": 1.8,
-   "output": 7.2,
-   "cacheRead": 0.36,
-   "creditRates": {
-    "input": 1.8,
-    "output": 7.2,
-    "cacheRead": 0.36
-   },
-   "rawModel": "glm-5.1",
-   "rawGroup": "百炼",
-   "group": "百炼（阿里云百炼（有外审 🈲nsfw）qwen/ glm/ deepseek/ MiniMax/ kimi）"
-  },
-  "glm-5-3": {
-   "mode": "token",
-   "input": 2.4,
-   "output": 7.2,
-   "cacheRead": 0.6,
-   "creditRates": {
-    "input": 2.4,
-    "output": 7.2,
-    "cacheRead": 0.6
-   },
-   "rawModel": "glm-5.3",
-   "rawGroup": "Zhipu",
-   "group": "Zhipu（智谱官渠（有外审 🈲nsfw））"
-  },
-  "deepseek-v4-flash-0731": {
-   "mode": "unpriced",
-   "reason": "计费公式包含未能核实的条件或用量",
-   "rawModel": "deepseek-v4-flash-0731",
-   "rawGroup": "Doubao",
-   "group": "Doubao（火山引擎 doubao/glm/deepseek）"
-  },
-  "claude-sonnet-5": {
-   "mode": "token",
-   "input": 0.8,
-   "output": 4,
-   "cacheRead": 0.08,
-   "creditRates": {
-    "input": 0.8,
-    "output": 4,
-    "cacheRead": 0.08
-   },
-   "rawModel": "claude-sonnet-5",
-   "rawGroup": "Claude（特价）",
-   "group": "Claude（特价）（特价分组(awsq/kiro/官转/反重力/Vertex/逆向  )）"
-  },
-  "gpt-6-2-sol": {
-   "mode": "token",
-   "input": 0.3,
-   "output": 1.5,
-   "cacheRead": 0.015,
-   "creditRates": {
-    "input": 0.3,
-    "output": 1.5,
-    "cacheRead": 0.015
-   },
-   "rawModel": "gpt-6.2-sol",
-   "rawGroup": "OpenAI",
-   "group": "OpenAI（OpenAI分组）"
-  },
-  "gemini-4-neon": {
-   "mode": "token",
-   "input": 0.9,
-   "output": 4.5,
-   "cacheRead": 0.045,
-   "creditRates": {
-    "input": 0.9,
-    "output": 4.5,
-    "cacheRead": 0.045
-   },
-   "rawModel": "gemini-4-neon",
-   "rawGroup": "Gemini（特价）",
-   "group": "Gemini（特价）（特价分组（企业CLI/官转/反重力/Vertex））"
-  },
-  "gpt-6-1-sol": {
-   "mode": "token",
-   "input": 0.3,
-   "output": 1.5,
-   "cacheRead": 0.015,
-   "creditRates": {
-    "input": 0.3,
-    "output": 1.5,
-    "cacheRead": 0.015
-   },
-   "tiers": [
-    {
-     "maxTokens": 272000,
-     "input": 0.3,
-     "output": 1.5,
-     "cacheRead": 0.015,
-     "creditRates": {
-      "input": 0.3,
-      "output": 1.5,
-      "cacheRead": 0.015
-     }
-    },
-    {
-     "maxTokens": null,
-     "input": 0.6,
-     "output": 2.25,
-     "cacheRead": 0.03,
-     "creditRates": {
-      "input": 0.6,
-      "output": 2.25,
-      "cacheRead": 0.03
-     }
-    }
-   ],
-   "rawModel": "gpt-6.1-sol",
-   "rawGroup": "OpenAI",
-   "group": "OpenAI（OpenAI分组）"
-  },
-  "kimi-k2-5": {
-   "mode": "token",
-   "input": 1.6,
-   "output": 8.4,
-   "cacheRead": 0.28,
-   "creditRates": {
-    "input": 1.6,
-    "output": 8.4,
-    "cacheRead": 0.28
-   },
-   "rawModel": "kimi-k2.5",
-   "rawGroup": "Moonshot",
-   "group": "Moonshot（Moonshot官渠）"
-  },
-  "claude-fable-5": {
-   "mode": "token",
-   "input": 4,
-   "output": 20,
-   "cacheRead": 0.4,
-   "creditRates": {
-    "input": 4,
-    "output": 20,
-    "cacheRead": 0.4
-   },
-   "rawModel": "claude-fable-5",
-   "rawGroup": "Claude（特价）",
-   "group": "Claude（特价）（特价分组(awsq/kiro/官转/反重力/Vertex/逆向  )）"
-  },
-  "claude-opus-4-6": {
-   "mode": "token",
-   "input": 2,
-   "output": 10,
-   "cacheRead": 0.2,
-   "creditRates": {
-    "input": 2,
-    "output": 10,
-    "cacheRead": 0.2
-   },
-   "rawModel": "claude-opus-4-6",
-   "rawGroup": "Claude（特价）",
-   "group": "Claude（特价）（特价分组(awsq/kiro/官转/反重力/Vertex/逆向  )）"
-  },
-  "deepseek-v4-1-flash-1017": {
-   "mode": "unpriced",
-   "reason": "计费公式包含未能核实的条件或用量",
-   "rawModel": "deepseek-v4.1-flash-1017",
-   "rawGroup": "Doubao",
-   "group": "Doubao（火山引擎 doubao/glm/deepseek）"
-  },
-  "deepseek-v4-1-flash": {
-   "mode": "unpriced",
-   "reason": "计费公式包含未能核实的条件或用量",
-   "rawModel": "deepseek-ai/DeepSeek-V4.1-Flash",
-   "rawGroup": "SiliconFlow",
-   "group": "SiliconFlow（硅基流动  glm/ deepseek/ MiniMax/ kimi）"
-  },
-  "gemini-3-5-flash": {
-   "mode": "token",
-   "input": 0.45,
-   "output": 2.7,
-   "cacheRead": 0.045,
-   "creditRates": {
-    "input": 0.45,
-    "output": 2.7,
-    "cacheRead": 0.045
-   },
-   "rawModel": "gemini-3.5-flash",
-   "rawGroup": "Gemini（特价）",
-   "group": "Gemini（特价）（特价分组（企业CLI/官转/反重力/Vertex））"
-  },
-  "gemini-4-carbon": {
-   "mode": "token",
-   "input": 1.2,
-   "output": 6,
-   "cacheRead": 0.06,
-   "creditRates": {
-    "input": 1.2,
-    "output": 6,
-    "cacheRead": 0.06
-   },
-   "rawModel": "gemini-4-carbon",
-   "rawGroup": "Gemini（特价）",
-   "group": "Gemini（特价）（特价分组（企业CLI/官转/反重力/Vertex））"
-  },
-  "claude-sonnet-4-6": {
-   "mode": "token",
-   "input": 1.2,
-   "output": 6,
-   "cacheRead": 0.12,
-   "creditRates": {
-    "input": 1.2,
-    "output": 6,
-    "cacheRead": 0.12
-   },
-   "rawModel": "claude-sonnet-4-6",
-   "rawGroup": "Claude（特价）",
-   "group": "Claude（特价）（特价分组(awsq/kiro/官转/反重力/Vertex/逆向  )）"
-  },
-  "claude-haiku-5-5": {
-   "mode": "token",
-   "input": 0.04,
-   "output": 0.2,
-   "cacheRead": 0.004,
-   "creditRates": {
-    "input": 0.04,
-    "output": 0.2,
-    "cacheRead": 0.004
-   },
-   "tiers": [
-    {
-     "maxTokens": 100000,
-     "input": 0.04,
-     "output": 0.2,
-     "cacheRead": 0.004,
-     "creditRates": {
-      "input": 0.04,
-      "output": 0.2,
-      "cacheRead": 0.004
-     }
-    },
-    {
-     "maxTokens": null,
-     "input": 0.2,
-     "output": 1,
-     "cacheRead": 0.02,
-     "creditRates": {
-      "input": 0.2,
-      "output": 1,
-      "cacheRead": 0.02
-     }
-    }
-   ],
-   "rawModel": "claude-haiku-5-5",
-   "rawGroup": "Claude（特价）",
-   "group": "Claude（特价）（特价分组(awsq/kiro/官转/反重力/Vertex/逆向  )）"
-  },
-  "qwen3-7-plus": {
-   "mode": "token",
-   "input": 0.6,
-   "output": 2.4,
-   "cacheRead": 0.12,
-   "creditRates": {
-    "input": 0.6,
-    "output": 2.4,
-    "cacheRead": 0.12
-   },
-   "rawModel": "qwen3.7-plus",
-   "rawGroup": "百炼",
-   "group": "百炼（阿里云百炼（有外审 🈲nsfw）qwen/ glm/ deepseek/ MiniMax/ kimi）"
-  },
-  "deepseek-v4-pro-260425": {
-   "mode": "token",
-   "input": 4.8,
-   "output": 9.6,
-   "cacheRead": 0.4,
-   "creditRates": {
-    "input": 4.8,
-    "output": 9.6,
-    "cacheRead": 0.4
-   },
-   "rawModel": "deepseek-v4-pro-260425",
-   "rawGroup": "Doubao",
-   "group": "Doubao（火山引擎 doubao/glm/deepseek）"
   }
  },
  "offerTiers": {
-  "claude-opus-5": [
+  "glm-5-3-flash": [
    {
     "mode": "token",
-    "input": 2,
-    "output": 10,
-    "cacheRead": 0.2,
+    "input": 0.045,
+    "output": 0.15,
+    "cacheRead": 0.009,
     "creditRates": {
-     "input": 2,
-     "output": 10,
-     "cacheRead": 0.2
+     "input": 0.045,
+     "output": 0.15,
+     "cacheRead": 0.009
     },
-    "rawModel": "claude-opus-5",
-    "rawGroup": "Claude（特价）",
-    "group": "Claude（特价）（特价分组(awsq/kiro/官转/反重力/Vertex/逆向  )）"
-   }
-  ],
-  "kimi-k3": [
-   {
-    "mode": "token",
-    "input": 0.9,
-    "output": 4.5,
-    "cacheRead": 0.09,
-    "creditRates": {
-     "input": 0.9,
-     "output": 4.5,
-     "cacheRead": 0.09
-    },
-    "rawModel": "kimi-k3",
-    "rawGroup": "百炼",
-    "group": "百炼（阿里云百炼（有外审 🈲nsfw）qwen/ glm/ deepseek/ MiniMax/ kimi）"
-   },
-   {
-    "mode": "token",
-    "input": 1.2,
-    "output": 6,
-    "cacheRead": 0.12,
-    "creditRates": {
-     "input": 1.2,
-     "output": 6,
-     "cacheRead": 0.12
-    },
-    "rawModel": "kimi-k3",
-    "rawGroup": "Moonshot",
-    "group": "Moonshot（Moonshot官渠）"
-   }
-  ],
-  "glm-5-4": [
-   {
-    "mode": "token",
-    "input": 2.4,
-    "output": 7.2,
-    "cacheRead": 0.6,
-    "creditRates": {
-     "input": 2.4,
-     "output": 7.2,
-     "cacheRead": 0.6
-    },
-    "rawModel": "glm-5.4",
+    "rawModel": "glm-5.3-flash",
     "rawGroup": "Zhipu",
     "group": "Zhipu（智谱官渠（有外审 🈲nsfw））"
    }
   ],
-  "glm-5": [
+  "glm-5-1": [
    {
     "mode": "token",
-    "input": 1.2,
-    "output": 5.4,
-    "cacheRead": 0.24,
+    "input": 1.8,
+    "output": 7.2,
+    "cacheRead": 0.36,
     "creditRates": {
-     "input": 1.2,
-     "output": 5.4,
-     "cacheRead": 0.24
+     "input": 1.8,
+     "output": 7.2,
+     "cacheRead": 0.36
     },
-    "rawModel": "glm-5",
+    "rawModel": "glm-5.1",
     "rawGroup": "百炼",
     "group": "百炼（阿里云百炼（有外审 🈲nsfw）qwen/ glm/ deepseek/ MiniMax/ kimi）"
-   }
-  ],
-  "qwen3-8-max": [
-   {
-    "mode": "token",
-    "input": 0.6,
-    "output": 1.8,
-    "cacheRead": 0.075,
-    "creditRates": {
-     "input": 0.6,
-     "output": 1.8,
-     "cacheRead": 0.075
-    },
-    "rawModel": "qwen3.8-max",
-    "rawGroup": "百炼",
-    "group": "百炼（阿里云百炼（有外审 🈲nsfw）qwen/ glm/ deepseek/ MiniMax/ kimi）"
-   }
-  ],
-  "gemini-3-1-pro-preview": [
-   {
-    "mode": "token",
-    "input": 0.6,
-    "output": 3.6,
-    "cacheRead": 0.06,
-    "creditRates": {
-     "input": 0.6,
-     "output": 3.6,
-     "cacheRead": 0.06
-    },
-    "tiers": [
-     {
-      "maxTokens": 200000,
-      "input": 0.6,
-      "output": 3.6,
-      "cacheRead": 0.06,
-      "creditRates": {
-       "input": 0.6,
-       "output": 3.6,
-       "cacheRead": 0.06
-      }
-     },
-     {
-      "maxTokens": null,
-      "input": 1.2,
-      "output": 5.4,
-      "cacheRead": 0.12,
-      "creditRates": {
-       "input": 1.2,
-       "output": 5.4,
-       "cacheRead": 0.12
-      }
-     }
-    ],
-    "rawModel": "gemini-3.1-pro-preview",
-    "rawGroup": "Gemini（特价）",
-    "group": "Gemini（特价）（特价分组（企业CLI/官转/反重力/Vertex））"
    },
    {
     "mode": "token",
-    "input": 1.6,
-    "output": 9.6,
-    "cacheRead": 0.16,
+    "input": 3,
+    "output": 12,
+    "cacheRead": 0.65,
     "creditRates": {
-     "input": 1.6,
-     "output": 9.6,
-     "cacheRead": 0.16
+     "input": 3,
+     "output": 12,
+     "cacheRead": 0.65
     },
-    "tiers": [
-     {
-      "maxTokens": 200000,
-      "input": 1.6,
-      "output": 9.6,
-      "cacheRead": 0.16,
-      "creditRates": {
-       "input": 1.6,
-       "output": 9.6,
-       "cacheRead": 0.16
-      }
-     },
-     {
-      "maxTokens": null,
-      "input": 3.2,
-      "output": 14.4,
-      "cacheRead": 0.32,
-      "creditRates": {
-       "input": 3.2,
-       "output": 14.4,
-       "cacheRead": 0.32
-      }
-     }
-    ],
-    "rawModel": "gemini-3.1-pro-preview",
-    "rawGroup": "Gemini（Vertex AI）",
-    "group": "Gemini（Vertex AI）（Gemini（企业CLI/官转/Vertex））"
-   }
-  ],
-  "gemini-3-1-flash-lite": [
-   {
-    "mode": "token",
-    "input": 0.075,
-    "output": 0.45,
-    "cacheRead": 0.0075,
-    "creditRates": {
-     "input": 0.075,
-     "output": 0.45,
-     "cacheRead": 0.0075
-    },
-    "rawModel": "gemini-3.1-flash-lite",
-    "rawGroup": "Gemini（特价）",
-    "group": "Gemini（特价）（特价分组（企业CLI/官转/反重力/Vertex））"
-   },
-   {
-    "mode": "token",
-    "input": 0.2,
-    "output": 1.2,
-    "cacheRead": 0.02,
-    "creditRates": {
-     "input": 0.2,
-     "output": 1.2,
-     "cacheRead": 0.02
-    },
-    "rawModel": "gemini-3.1-flash-lite",
-    "rawGroup": "Gemini（Vertex AI）",
-    "group": "Gemini（Vertex AI）（Gemini（企业CLI/官转/Vertex））"
-   }
-  ],
-  "gemini-3-8-flash": [
-   {
-    "mode": "token",
-    "input": 0.225,
-    "output": 1.125,
-    "cacheRead": 0.0225,
-    "creditRates": {
-     "input": 0.225,
-     "output": 1.125,
-     "cacheRead": 0.0225
-    },
-    "rawModel": "gemini-3.8-flash",
-    "rawGroup": "Gemini（特价）",
-    "group": "Gemini（特价）（特价分组（企业CLI/官转/反重力/Vertex））"
-   },
-   {
-    "mode": "token",
-    "input": 0.6,
-    "output": 3,
-    "cacheRead": 0.06,
-    "creditRates": {
-     "input": 0.6,
-     "output": 3,
-     "cacheRead": 0.06
-    },
-    "rawModel": "gemini-3.8-flash",
-    "rawGroup": "Gemini（Vertex AI）",
-    "group": "Gemini（Vertex AI）（Gemini（企业CLI/官转/Vertex））"
-   },
-   {
-    "mode": "token",
-    "input": 60,
-    "output": 240,
-    "cacheRead": null,
-    "creditRates": {
-     "input": 60,
-     "output": 240,
-     "cacheRead": null
-    },
-    "rawModel": "gemini-3-8-flash",
-    "rawGroup": "Gemini（Vertex AI）",
-    "group": "Gemini（Vertex AI）（Gemini（企业CLI/官转/Vertex））"
-   }
-  ],
-  "gemini-3-5-flash-lite": [
-   {
-    "mode": "token",
-    "input": 0.09,
-    "output": 0.75,
-    "cacheRead": 0.009,
-    "creditRates": {
-     "input": 0.09,
-     "output": 0.75,
-     "cacheRead": 0.009
-    },
-    "rawModel": "gemini-3.5-flash-lite",
-    "rawGroup": "Gemini（特价）",
-    "group": "Gemini（特价）（特价分组（企业CLI/官转/反重力/Vertex））"
-   }
-  ],
-  "deepseek-v4-flash": [
-   {
-    "mode": "token",
-    "input": 0.5,
-    "output": 1,
-    "cacheRead": 0.01,
-    "creditRates": {
-     "input": 0.5,
-     "output": 1,
-     "cacheRead": 0.01
-    },
-    "rawModel": "deepseek-ai/DeepSeek-V4-Flash",
+    "rawModel": "Pro/zai-org/GLM-5.1",
     "rawGroup": "SiliconFlow",
     "group": "SiliconFlow（硅基流动  glm/ deepseek/ MiniMax/ kimi）"
-   }
-  ],
-  "gpt-6-astra": [
-   {
-    "mode": "token",
-    "input": 1.5,
-    "output": 7.5,
-    "cacheRead": 0.15,
-    "creditRates": {
-     "input": 1.5,
-     "output": 7.5,
-     "cacheRead": 0.15
-    },
-    "tiers": [
-     {
-      "maxTokens": 272000,
-      "input": 1.5,
-      "output": 7.5,
-      "cacheRead": 0.15,
-      "creditRates": {
-       "input": 1.5,
-       "output": 7.5,
-       "cacheRead": 0.15
-      }
-     },
-     {
-      "maxTokens": null,
-      "input": 3,
-      "output": 11.25,
-      "cacheRead": 0.3,
-      "creditRates": {
-       "input": 3,
-       "output": 11.25,
-       "cacheRead": 0.3
-      }
-     }
-    ],
-    "rawModel": "gpt-6-astra",
-    "rawGroup": "OpenAI",
-    "group": "OpenAI（OpenAI分组）"
-   },
-   {
-    "mode": "token",
-    "input": 10,
-    "output": 50,
-    "cacheRead": 1,
-    "creditRates": {
-     "input": 10,
-     "output": 50,
-     "cacheRead": 1
-    },
-    "tiers": [
-     {
-      "maxTokens": 272000,
-      "input": 10,
-      "output": 50,
-      "cacheRead": 1,
-      "creditRates": {
-       "input": 10,
-       "output": 50,
-       "cacheRead": 1
-      }
-     },
-     {
-      "maxTokens": null,
-      "input": 20,
-      "output": 75,
-      "cacheRead": 2,
-      "creditRates": {
-       "input": 20,
-       "output": 75,
-       "cacheRead": 2
-      }
-     }
-    ],
-    "rawModel": "gpt-6-astra",
-    "rawGroup": "OpenAI官Key",
-    "group": "OpenAI官Key（OpenAI官Key）"
-   }
-  ],
-  "gemini-3-6-flash": [
-   {
-    "mode": "token",
-    "input": 0.225,
-    "output": 1.125,
-    "cacheRead": 0.0225,
-    "creditRates": {
-     "input": 0.225,
-     "output": 1.125,
-     "cacheRead": 0.0225
-    },
-    "rawModel": "gemini-3.6-flash",
-    "rawGroup": "Gemini（特价）",
-    "group": "Gemini（特价）（特价分组（企业CLI/官转/反重力/Vertex））"
-   },
-   {
-    "mode": "token",
-    "input": 0.6,
-    "output": 3,
-    "cacheRead": 0.06,
-    "creditRates": {
-     "input": 0.6,
-     "output": 3,
-     "cacheRead": 0.06
-    },
-    "rawModel": "gemini-3.6-flash",
-    "rawGroup": "Gemini（Vertex AI）",
-    "group": "Gemini（Vertex AI）（Gemini（企业CLI/官转/Vertex））"
-   }
-  ],
-  "gemini-4-hydrogen": [
-   {
-    "mode": "token",
-    "input": 0.45,
-    "output": 2.25,
-    "cacheRead": 0.0225,
-    "creditRates": {
-     "input": 0.45,
-     "output": 2.25,
-     "cacheRead": 0.0225
-    },
-    "rawModel": "gemini-4-hydrogen",
-    "rawGroup": "Gemini（特价）",
-    "group": "Gemini（特价）（特价分组（企业CLI/官转/反重力/Vertex））"
-   },
-   {
-    "mode": "token",
-    "input": 1.2,
-    "output": 6,
-    "cacheRead": 0.06,
-    "creditRates": {
-     "input": 1.2,
-     "output": 6,
-     "cacheRead": 0.06
-    },
-    "rawModel": "gemini-4-hydrogen",
-    "rawGroup": "Gemini（Vertex AI）",
-    "group": "Gemini（Vertex AI）（Gemini（企业CLI/官转/Vertex））"
-   }
-  ],
-  "claude-sonnet-5-5": [
-   {
-    "mode": "token",
-    "input": 0.8,
-    "output": 4,
-    "cacheRead": 0.04,
-    "creditRates": {
-     "input": 0.8,
-     "output": 4,
-     "cacheRead": 0.04
-    },
-    "rawModel": "claude-sonnet-5-5",
-    "rawGroup": "Claude（特价）",
-    "group": "Claude（特价）（特价分组(awsq/kiro/官转/反重力/Vertex/逆向  )）"
-   }
-  ],
-  "claude-sonnet-4-5": [
-   {
-    "mode": "token",
-    "input": 1.2,
-    "output": 6,
-    "cacheRead": 0.12,
-    "creditRates": {
-     "input": 1.2,
-     "output": 6,
-     "cacheRead": 0.12
-    },
-    "rawModel": "claude-sonnet-4-5",
-    "rawGroup": "Claude（特价）",
-    "group": "Claude（特价）（特价分组(awsq/kiro/官转/反重力/Vertex/逆向  )）"
-   }
-  ],
-  "kimi-k2-6": [
-   {
-    "mode": "token",
-    "input": 1.95,
-    "output": 8.1,
-    "cacheRead": 0.33,
-    "creditRates": {
-     "input": 1.95,
-     "output": 8.1,
-     "cacheRead": 0.33
-    },
-    "rawModel": "kimi-k2.6",
-    "rawGroup": "百炼",
-    "group": "百炼（阿里云百炼（有外审 🈲nsfw）qwen/ glm/ deepseek/ MiniMax/ kimi）"
-   },
-   {
-    "mode": "token",
-    "input": 2.6,
-    "output": 10.8,
-    "cacheRead": 0.44,
-    "creditRates": {
-     "input": 2.6,
-     "output": 10.8,
-     "cacheRead": 0.44
-    },
-    "rawModel": "kimi-k2.6",
-    "rawGroup": "Moonshot",
-    "group": "Moonshot（Moonshot官渠）"
-   },
-   {
-    "mode": "token",
-    "input": 3.25,
-    "output": 13.5,
-    "cacheRead": 0.55,
-    "creditRates": {
-     "input": 3.25,
-     "output": 13.5,
-     "cacheRead": 0.55
-    },
-    "rawModel": "Pro/moonshotai/Kimi-K2.6",
-    "rawGroup": "SiliconFlow",
-    "group": "SiliconFlow（硅基流动  glm/ deepseek/ MiniMax/ kimi）"
-   }
-  ],
-  "gpt-6-1-terra": [
-   {
-    "mode": "token",
-    "input": 0.15,
-    "output": 0.75,
-    "cacheRead": 0.0075,
-    "creditRates": {
-     "input": 0.15,
-     "output": 0.75,
-     "cacheRead": 0.0075
-    },
-    "tiers": [
-     {
-      "maxTokens": 272000,
-      "input": 0.15,
-      "output": 0.75,
-      "cacheRead": 0.0075,
-      "creditRates": {
-       "input": 0.15,
-       "output": 0.75,
-       "cacheRead": 0.0075
-      }
-     },
-     {
-      "maxTokens": null,
-      "input": 0.3,
-      "output": 1.125,
-      "cacheRead": 0.015,
-      "creditRates": {
-       "input": 0.3,
-       "output": 1.125,
-       "cacheRead": 0.015
-      }
-     }
-    ],
-    "rawModel": "gpt-6.1-terra",
-    "rawGroup": "OpenAI",
-    "group": "OpenAI（OpenAI分组）"
-   }
-  ],
-  "claude-fable-5-1": [
-   {
-    "mode": "token",
-    "input": 4,
-    "output": 20,
-    "cacheRead": 0.1,
-    "creditRates": {
-     "input": 4,
-     "output": 20,
-     "cacheRead": 0.1
-    },
-    "rawModel": "claude-fable-5-1",
-    "rawGroup": "Claude（特价）",
-    "group": "Claude（特价）（特价分组(awsq/kiro/官转/反重力/Vertex/逆向  )）"
-   }
-  ],
-  "qwen3-7-max": [
-   {
-    "mode": "token",
-    "input": 3.6,
-    "output": 10.8,
-    "cacheRead": 0.72,
-    "creditRates": {
-     "input": 3.6,
-     "output": 10.8,
-     "cacheRead": 0.72
-    },
-    "rawModel": "qwen3.7-max",
-    "rawGroup": "百炼",
-    "group": "百炼（阿里云百炼（有外审 🈲nsfw）qwen/ glm/ deepseek/ MiniMax/ kimi）"
    }
   ],
   "gpt-5-6-luna": [
@@ -1673,6 +1155,416 @@
     "rawModel": "gpt-5.6-luna",
     "rawGroup": "OpenAI官Key",
     "group": "OpenAI官Key（OpenAI官Key）"
+   }
+  ],
+  "deepseek-v4-flash-260425": [
+   {
+    "mode": "token",
+    "input": 0.4,
+    "output": 0.8,
+    "cacheRead": 0.08,
+    "creditRates": {
+     "input": 0.4,
+     "output": 0.8,
+     "cacheRead": 0.08
+    },
+    "rawModel": "deepseek-v4-flash-260425",
+    "rawGroup": "Doubao",
+    "group": "Doubao（火山引擎 doubao/glm/deepseek）"
+   }
+  ],
+  "kimi-k2-7-code": [
+   {
+    "mode": "token",
+    "input": 1.95,
+    "output": 8.1,
+    "cacheRead": 0.39,
+    "creditRates": {
+     "input": 1.95,
+     "output": 8.1,
+     "cacheRead": 0.39
+    },
+    "rawModel": "kimi-k2.7-code",
+    "rawGroup": "百炼",
+    "group": "百炼（阿里云百炼（有外审 🈲nsfw）qwen/ glm/ deepseek/ MiniMax/ kimi）"
+   },
+   {
+    "mode": "token",
+    "input": 2.6,
+    "output": 10.8,
+    "cacheRead": 0.52,
+    "creditRates": {
+     "input": 2.6,
+     "output": 10.8,
+     "cacheRead": 0.52
+    },
+    "rawModel": "kimi-k2.7-code",
+    "rawGroup": "Moonshot",
+    "group": "Moonshot（Moonshot官渠）"
+   },
+   {
+    "mode": "token",
+    "input": 3.25,
+    "output": 13.5,
+    "cacheRead": 0.65,
+    "creditRates": {
+     "input": 3.25,
+     "output": 13.5,
+     "cacheRead": 0.65
+    },
+    "rawModel": "moonshotai/Kimi-K2.7-Code",
+    "rawGroup": "SiliconFlow",
+    "group": "SiliconFlow（硅基流动  glm/ deepseek/ MiniMax/ kimi）"
+   }
+  ],
+  "gpt-6-2-astra": [
+   {
+    "mode": "token",
+    "input": 1.2,
+    "output": 6,
+    "cacheRead": 0.06,
+    "creditRates": {
+     "input": 1.2,
+     "output": 6,
+     "cacheRead": 0.06
+    },
+    "rawModel": "gpt-6.2-astra",
+    "rawGroup": "OpenAI",
+    "group": "OpenAI（OpenAI分组）"
+   }
+  ],
+  "gemini-3-6-flash": [
+   {
+    "mode": "token",
+    "input": 0.225,
+    "output": 1.125,
+    "cacheRead": 0.0225,
+    "creditRates": {
+     "input": 0.225,
+     "output": 1.125,
+     "cacheRead": 0.0225
+    },
+    "rawModel": "gemini-3.6-flash",
+    "rawGroup": "Gemini（特价）",
+    "group": "Gemini（特价）（特价分组（企业CLI/官转/反重力/Vertex））"
+   },
+   {
+    "mode": "token",
+    "input": 0.6,
+    "output": 3,
+    "cacheRead": 0.06,
+    "creditRates": {
+     "input": 0.6,
+     "output": 3,
+     "cacheRead": 0.06
+    },
+    "rawModel": "gemini-3.6-flash",
+    "rawGroup": "Gemini（Vertex AI）",
+    "group": "Gemini（Vertex AI）（Gemini（企业CLI/官转/Vertex））"
+   }
+  ],
+  "gemini-4-argon": [
+   {
+    "mode": "token",
+    "input": 0.6,
+    "output": 3,
+    "cacheRead": 0.03,
+    "creditRates": {
+     "input": 0.6,
+     "output": 3,
+     "cacheRead": 0.03
+    },
+    "rawModel": "gemini-4-argon",
+    "rawGroup": "Gemini（特价）",
+    "group": "Gemini（特价）（特价分组（企业CLI/官转/反重力/Vertex））"
+   },
+   {
+    "mode": "token",
+    "input": 1.6,
+    "output": 8,
+    "cacheRead": 0.08,
+    "creditRates": {
+     "input": 1.6,
+     "output": 8,
+     "cacheRead": 0.08
+    },
+    "rawModel": "gemini-4-argon",
+    "rawGroup": "Gemini（Vertex AI）",
+    "group": "Gemini（Vertex AI）（Gemini（企业CLI/官转/Vertex））"
+   }
+  ],
+  "deepseek-v4-flash": [
+   {
+    "mode": "token",
+    "input": 0.5,
+    "output": 1,
+    "cacheRead": 0.01,
+    "creditRates": {
+     "input": 0.5,
+     "output": 1,
+     "cacheRead": 0.01
+    },
+    "rawModel": "deepseek-ai/DeepSeek-V4-Flash",
+    "rawGroup": "SiliconFlow",
+    "group": "SiliconFlow（硅基流动  glm/ deepseek/ MiniMax/ kimi）"
+   }
+  ],
+  "claude-sonnet-4-5": [
+   {
+    "mode": "token",
+    "input": 1.2,
+    "output": 6,
+    "cacheRead": 0.12,
+    "creditRates": {
+     "input": 1.2,
+     "output": 6,
+     "cacheRead": 0.12
+    },
+    "rawModel": "claude-sonnet-4-5",
+    "rawGroup": "Claude（特价）",
+    "group": "Claude（特价）（特价分组(awsq/kiro/官转/反重力/Vertex/逆向  )）"
+   }
+  ],
+  "deepseek-r1": [
+   {
+    "mode": "token",
+    "input": 2,
+    "output": 8,
+    "cacheRead": 2,
+    "creditRates": {
+     "input": 2,
+     "output": 8,
+     "cacheRead": 2
+    },
+    "rawModel": "deepseek-ai/DeepSeek-R1",
+    "rawGroup": "SiliconFlow",
+    "group": "SiliconFlow（硅基流动  glm/ deepseek/ MiniMax/ kimi）"
+   },
+   {
+    "mode": "token",
+    "input": 2,
+    "output": 8,
+    "cacheRead": 2,
+    "creditRates": {
+     "input": 2,
+     "output": 8,
+     "cacheRead": 2
+    },
+    "rawModel": "Pro/deepseek-ai/DeepSeek-R1",
+    "rawGroup": "SiliconFlow",
+    "group": "SiliconFlow（硅基流动  glm/ deepseek/ MiniMax/ kimi）"
+   }
+  ],
+  "glm-5-2": [
+   {
+    "mode": "token",
+    "input": 2.4,
+    "output": 8.4,
+    "cacheRead": 0.48,
+    "creditRates": {
+     "input": 2.4,
+     "output": 8.4,
+     "cacheRead": 0.48
+    },
+    "rawModel": "glm-5.2",
+    "rawGroup": "百炼",
+    "group": "百炼（阿里云百炼（有外审 🈲nsfw）qwen/ glm/ deepseek/ MiniMax/ kimi）"
+   },
+   {
+    "mode": "token",
+    "input": 3.2,
+    "output": 11.2,
+    "cacheRead": 0.64,
+    "creditRates": {
+     "input": 3.2,
+     "output": 11.2,
+     "cacheRead": 0.64
+    },
+    "rawModel": "glm-5.2",
+    "rawGroup": "Doubao",
+    "group": "Doubao（火山引擎 doubao/glm/deepseek）"
+   },
+   {
+    "mode": "token",
+    "input": 4,
+    "output": 14,
+    "cacheRead": 1,
+    "creditRates": {
+     "input": 4,
+     "output": 14,
+     "cacheRead": 1
+    },
+    "rawModel": "zai-org/GLM-5.2",
+    "rawGroup": "SiliconFlow",
+    "group": "SiliconFlow（硅基流动  glm/ deepseek/ MiniMax/ kimi）"
+   }
+  ],
+  "gpt-5-6-sol": [
+   {
+    "mode": "token",
+    "input": 0.6,
+    "output": 3,
+    "cacheRead": 0.06,
+    "creditRates": {
+     "input": 0.6,
+     "output": 3,
+     "cacheRead": 0.06
+    },
+    "tiers": [
+     {
+      "maxTokens": 272000,
+      "input": 0.6,
+      "output": 3,
+      "cacheRead": 0.06,
+      "creditRates": {
+       "input": 0.6,
+       "output": 3,
+       "cacheRead": 0.06
+      }
+     },
+     {
+      "maxTokens": null,
+      "input": 1.2,
+      "output": 4.5,
+      "cacheRead": 0.12,
+      "creditRates": {
+       "input": 1.2,
+       "output": 4.5,
+       "cacheRead": 0.12
+      }
+     }
+    ],
+    "rawModel": "gpt-5.6-sol",
+    "rawGroup": "OpenAI",
+    "group": "OpenAI（OpenAI分组）"
+   },
+   {
+    "mode": "token",
+    "input": 4,
+    "output": 20,
+    "cacheRead": 0.4,
+    "creditRates": {
+     "input": 4,
+     "output": 20,
+     "cacheRead": 0.4
+    },
+    "tiers": [
+     {
+      "maxTokens": 272000,
+      "input": 4,
+      "output": 20,
+      "cacheRead": 0.4,
+      "creditRates": {
+       "input": 4,
+       "output": 20,
+       "cacheRead": 0.4
+      }
+     },
+     {
+      "maxTokens": null,
+      "input": 8,
+      "output": 30,
+      "cacheRead": 0.8,
+      "creditRates": {
+       "input": 8,
+       "output": 30,
+       "cacheRead": 0.8
+      }
+     }
+    ],
+    "rawModel": "gpt-5.6-sol",
+    "rawGroup": "OpenAI官Key",
+    "group": "OpenAI官Key（OpenAI官Key）"
+   }
+  ],
+  "deepseek-v4-pro-260425": [
+   {
+    "mode": "token",
+    "input": 4.8,
+    "output": 9.6,
+    "cacheRead": 0.4,
+    "creditRates": {
+     "input": 4.8,
+     "output": 9.6,
+     "cacheRead": 0.4
+    },
+    "rawModel": "deepseek-v4-pro-260425",
+    "rawGroup": "Doubao",
+    "group": "Doubao（火山引擎 doubao/glm/deepseek）"
+   }
+  ],
+  "gemini-3-flash-preview": [
+   {
+    "mode": "token",
+    "input": 0.15,
+    "output": 0.9,
+    "cacheRead": 0.015,
+    "creditRates": {
+     "input": 0.15,
+     "output": 0.9,
+     "cacheRead": 0.015
+    },
+    "rawModel": "gemini-3-flash-preview",
+    "rawGroup": "Gemini（特价）",
+    "group": "Gemini（特价）（特价分组（企业CLI/官转/反重力/Vertex））"
+   },
+   {
+    "mode": "token",
+    "input": 0.4,
+    "output": 2.4,
+    "cacheRead": 0.04,
+    "creditRates": {
+     "input": 0.4,
+     "output": 2.4,
+     "cacheRead": 0.04
+    },
+    "rawModel": "gemini-3-flash-preview",
+    "rawGroup": "Gemini（Vertex AI）",
+    "group": "Gemini（Vertex AI）（Gemini（企业CLI/官转/Vertex））"
+   }
+  ],
+  "gemini-3-8-flash": [
+   {
+    "mode": "token",
+    "input": 0.225,
+    "output": 1.125,
+    "cacheRead": 0.0225,
+    "creditRates": {
+     "input": 0.225,
+     "output": 1.125,
+     "cacheRead": 0.0225
+    },
+    "rawModel": "gemini-3.8-flash",
+    "rawGroup": "Gemini（特价）",
+    "group": "Gemini（特价）（特价分组（企业CLI/官转/反重力/Vertex））"
+   },
+   {
+    "mode": "token",
+    "input": 0.6,
+    "output": 3,
+    "cacheRead": 0.06,
+    "creditRates": {
+     "input": 0.6,
+     "output": 3,
+     "cacheRead": 0.06
+    },
+    "rawModel": "gemini-3.8-flash",
+    "rawGroup": "Gemini（Vertex AI）",
+    "group": "Gemini（Vertex AI）（Gemini（企业CLI/官转/Vertex））"
+   },
+   {
+    "mode": "token",
+    "input": 60,
+    "output": 240,
+    "cacheRead": null,
+    "creditRates": {
+     "input": 60,
+     "output": 240,
+     "cacheRead": null
+    },
+    "rawModel": "gemini-3-8-flash",
+    "rawGroup": "Gemini（Vertex AI）",
+    "group": "Gemini（Vertex AI）（Gemini（企业CLI/官转/Vertex））"
    }
   ],
   "gpt-5-6-terra": [
@@ -1791,108 +1683,355 @@
     "group": "OpenAI官Key（OpenAI官Key）"
    }
   ],
-  "gemini-3-flash-preview": [
+  "deepseek-v4-1-flash": [
+   {
+    "mode": "unpriced",
+    "reason": "计费公式包含未能核实的条件或用量",
+    "rawModel": "deepseek-ai/DeepSeek-V4.1-Flash",
+    "rawGroup": "SiliconFlow",
+    "group": "SiliconFlow（硅基流动  glm/ deepseek/ MiniMax/ kimi）"
+   },
+   {
+    "mode": "unpriced",
+    "reason": "计费公式包含未能核实的条件或用量",
+    "rawModel": "deepseek-v4.1-flash",
+    "rawGroup": "DeepSeek",
+    "group": "DeepSeek（DeepSeek官渠）"
+   },
+   {
+    "mode": "unpriced",
+    "reason": "计费公式包含未能核实的条件或用量",
+    "rawModel": "deepseek-v4.1-flash",
+    "rawGroup": "Doubao",
+    "group": "Doubao（火山引擎 doubao/glm/deepseek）"
+   },
+   {
+    "mode": "unpriced",
+    "reason": "计费公式包含未能核实的条件或用量",
+    "rawModel": "deepseek-v4.1-flash",
+    "rawGroup": "百炼",
+    "group": "百炼（阿里云百炼（有外审 🈲nsfw）qwen/ glm/ deepseek/ MiniMax/ kimi）"
+   }
+  ],
+  "claude-haiku-4-5": [
    {
     "mode": "token",
-    "input": 0.15,
-    "output": 0.9,
+    "input": 0.4,
+    "output": 2,
+    "cacheRead": 0.04,
+    "creditRates": {
+     "input": 0.4,
+     "output": 2,
+     "cacheRead": 0.04
+    },
+    "rawModel": "claude-haiku-4-5",
+    "rawGroup": "Claude（特价）",
+    "group": "Claude（特价）（特价分组(awsq/kiro/官转/反重力/Vertex/逆向  )）"
+   }
+  ],
+  "claude-fable-5-1": [
+   {
+    "mode": "token",
+    "input": 4,
+    "output": 20,
+    "cacheRead": 0.1,
+    "creditRates": {
+     "input": 4,
+     "output": 20,
+     "cacheRead": 0.1
+    },
+    "rawModel": "claude-fable-5-1",
+    "rawGroup": "Claude（特价）",
+    "group": "Claude（特价）（特价分组(awsq/kiro/官转/反重力/Vertex/逆向  )）"
+   }
+  ],
+  "glm-5-4": [
+   {
+    "mode": "token",
+    "input": 2.4,
+    "output": 7.2,
+    "cacheRead": 0.6,
+    "creditRates": {
+     "input": 2.4,
+     "output": 7.2,
+     "cacheRead": 0.6
+    },
+    "rawModel": "glm-5.4",
+    "rawGroup": "Zhipu",
+    "group": "Zhipu（智谱官渠（有外审 🈲nsfw））"
+   }
+  ],
+  "glm-5": [
+   {
+    "mode": "token",
+    "input": 1.2,
+    "output": 5.4,
+    "cacheRead": 0.24,
+    "creditRates": {
+     "input": 1.2,
+     "output": 5.4,
+     "cacheRead": 0.24
+    },
+    "rawModel": "glm-5",
+    "rawGroup": "百炼",
+    "group": "百炼（阿里云百炼（有外审 🈲nsfw）qwen/ glm/ deepseek/ MiniMax/ kimi）"
+   }
+  ],
+  "gpt-6-2-sol": [
+   {
+    "mode": "token",
+    "input": 0.3,
+    "output": 1.5,
     "cacheRead": 0.015,
     "creditRates": {
-     "input": 0.15,
-     "output": 0.9,
+     "input": 0.3,
+     "output": 1.5,
      "cacheRead": 0.015
     },
-    "rawModel": "gemini-3-flash-preview",
+    "rawModel": "gpt-6.2-sol",
+    "rawGroup": "OpenAI",
+    "group": "OpenAI（OpenAI分组）"
+   }
+  ],
+  "deepseek-v4-flash-0731": [
+   {
+    "mode": "unpriced",
+    "reason": "计费公式包含未能核实的条件或用量",
+    "rawModel": "deepseek-v4-flash-0731",
+    "rawGroup": "Doubao",
+    "group": "Doubao（火山引擎 doubao/glm/deepseek）"
+   },
+   {
+    "mode": "unpriced",
+    "reason": "计费公式包含未能核实的条件或用量",
+    "rawModel": "deepseek-v4-flash-0731",
+    "rawGroup": "百炼",
+    "group": "百炼（阿里云百炼（有外审 🈲nsfw）qwen/ glm/ deepseek/ MiniMax/ kimi）"
+   }
+  ],
+  "gemini-4-neon": [
+   {
+    "mode": "token",
+    "input": 0.9,
+    "output": 4.5,
+    "cacheRead": 0.045,
+    "creditRates": {
+     "input": 0.9,
+     "output": 4.5,
+     "cacheRead": 0.045
+    },
+    "rawModel": "gemini-4-neon",
     "rawGroup": "Gemini（特价）",
     "group": "Gemini（特价）（特价分组（企业CLI/官转/反重力/Vertex））"
    },
    {
     "mode": "token",
-    "input": 0.4,
-    "output": 2.4,
-    "cacheRead": 0.04,
+    "input": 2.4,
+    "output": 12,
+    "cacheRead": 0.12,
     "creditRates": {
-     "input": 0.4,
-     "output": 2.4,
-     "cacheRead": 0.04
+     "input": 2.4,
+     "output": 12,
+     "cacheRead": 0.12
     },
-    "rawModel": "gemini-3-flash-preview",
+    "rawModel": "gemini-4-neon",
     "rawGroup": "Gemini（Vertex AI）",
     "group": "Gemini（Vertex AI）（Gemini（企业CLI/官转/Vertex））"
    }
   ],
-  "glm-5-2": [
+  "kimi-k2-6": [
    {
     "mode": "token",
-    "input": 2.4,
-    "output": 8.4,
-    "cacheRead": 0.48,
+    "input": 1.95,
+    "output": 8.1,
+    "cacheRead": 0.33,
     "creditRates": {
-     "input": 2.4,
-     "output": 8.4,
-     "cacheRead": 0.48
+     "input": 1.95,
+     "output": 8.1,
+     "cacheRead": 0.33
     },
-    "rawModel": "glm-5.2",
+    "rawModel": "kimi-k2.6",
     "rawGroup": "百炼",
     "group": "百炼（阿里云百炼（有外审 🈲nsfw）qwen/ glm/ deepseek/ MiniMax/ kimi）"
    },
    {
     "mode": "token",
-    "input": 3.2,
-    "output": 11.2,
-    "cacheRead": 0.64,
+    "input": 2.6,
+    "output": 10.8,
+    "cacheRead": 0.44,
     "creditRates": {
-     "input": 3.2,
-     "output": 11.2,
-     "cacheRead": 0.64
+     "input": 2.6,
+     "output": 10.8,
+     "cacheRead": 0.44
     },
-    "rawModel": "glm-5.2",
-    "rawGroup": "Doubao",
-    "group": "Doubao（火山引擎 doubao/glm/deepseek）"
+    "rawModel": "kimi-k2.6",
+    "rawGroup": "Moonshot",
+    "group": "Moonshot（Moonshot官渠）"
    },
    {
     "mode": "token",
-    "input": 4,
-    "output": 14,
-    "cacheRead": 1,
+    "input": 3.25,
+    "output": 13.5,
+    "cacheRead": 0.55,
     "creditRates": {
-     "input": 4,
-     "output": 14,
-     "cacheRead": 1
+     "input": 3.25,
+     "output": 13.5,
+     "cacheRead": 0.55
     },
-    "rawModel": "zai-org/GLM-5.2",
+    "rawModel": "Pro/moonshotai/Kimi-K2.6",
     "rawGroup": "SiliconFlow",
     "group": "SiliconFlow（硅基流动  glm/ deepseek/ MiniMax/ kimi）"
    }
   ],
-  "gemini-4-argon": [
+  "claude-sonnet-5": [
    {
     "mode": "token",
-    "input": 0.6,
-    "output": 3,
-    "cacheRead": 0.03,
+    "input": 0.8,
+    "output": 4,
+    "cacheRead": 0.08,
     "creditRates": {
-     "input": 0.6,
-     "output": 3,
-     "cacheRead": 0.03
+     "input": 0.8,
+     "output": 4,
+     "cacheRead": 0.08
     },
-    "rawModel": "gemini-4-argon",
-    "rawGroup": "Gemini（特价）",
-    "group": "Gemini（特价）（特价分组（企业CLI/官转/反重力/Vertex））"
+    "rawModel": "claude-sonnet-5",
+    "rawGroup": "Claude（特价）",
+    "group": "Claude（特价）（特价分组(awsq/kiro/官转/反重力/Vertex/逆向  )）"
+   }
+  ],
+  "gpt-6-astra": [
+   {
+    "mode": "token",
+    "input": 1.5,
+    "output": 7.5,
+    "cacheRead": 0.15,
+    "creditRates": {
+     "input": 1.5,
+     "output": 7.5,
+     "cacheRead": 0.15
+    },
+    "tiers": [
+     {
+      "maxTokens": 272000,
+      "input": 1.5,
+      "output": 7.5,
+      "cacheRead": 0.15,
+      "creditRates": {
+       "input": 1.5,
+       "output": 7.5,
+       "cacheRead": 0.15
+      }
+     },
+     {
+      "maxTokens": null,
+      "input": 3,
+      "output": 11.25,
+      "cacheRead": 0.3,
+      "creditRates": {
+       "input": 3,
+       "output": 11.25,
+       "cacheRead": 0.3
+      }
+     }
+    ],
+    "rawModel": "gpt-6-astra",
+    "rawGroup": "OpenAI",
+    "group": "OpenAI（OpenAI分组）"
    },
    {
     "mode": "token",
-    "input": 1.6,
-    "output": 8,
-    "cacheRead": 0.08,
+    "input": 10,
+    "output": 50,
+    "cacheRead": 1,
     "creditRates": {
-     "input": 1.6,
-     "output": 8,
-     "cacheRead": 0.08
+     "input": 10,
+     "output": 50,
+     "cacheRead": 1
     },
-    "rawModel": "gemini-4-argon",
-    "rawGroup": "Gemini（Vertex AI）",
-    "group": "Gemini（Vertex AI）（Gemini（企业CLI/官转/Vertex））"
+    "tiers": [
+     {
+      "maxTokens": 272000,
+      "input": 10,
+      "output": 50,
+      "cacheRead": 1,
+      "creditRates": {
+       "input": 10,
+       "output": 50,
+       "cacheRead": 1
+      }
+     },
+     {
+      "maxTokens": null,
+      "input": 20,
+      "output": 75,
+      "cacheRead": 2,
+      "creditRates": {
+       "input": 20,
+       "output": 75,
+       "cacheRead": 2
+      }
+     }
+    ],
+    "rawModel": "gpt-6-astra",
+    "rawGroup": "OpenAI官Key",
+    "group": "OpenAI官Key（OpenAI官Key）"
+   }
+  ],
+  "kimi-k3-1-pro": [
+   {
+    "mode": "unpriced",
+    "reason": "计费公式包含未能核实的条件或用量",
+    "rawModel": "kimi-k3-1-pro",
+    "rawGroup": "Doubao",
+    "group": "Doubao（火山引擎 doubao/glm/deepseek）"
+   }
+  ],
+  "gemini-3-7-flash": [
+   {
+    "mode": "token",
+    "input": 0.225,
+    "output": 1.125,
+    "cacheRead": 0.0225,
+    "creditRates": {
+     "input": 0.225,
+     "output": 1.125,
+     "cacheRead": 0.0225
+    },
+    "rawModel": "gemini-3.7-flash",
+    "rawGroup": "Gemini（特价）",
+    "group": "Gemini（特价）（特价分组（企业CLI/官转/反重力/Vertex））"
+   }
+  ],
+  "claude-sonnet-5-5": [
+   {
+    "mode": "token",
+    "input": 0.8,
+    "output": 4,
+    "cacheRead": 0.04,
+    "creditRates": {
+     "input": 0.8,
+     "output": 4,
+     "cacheRead": 0.04
+    },
+    "rawModel": "claude-sonnet-5-5",
+    "rawGroup": "Claude（特价）",
+    "group": "Claude（特价）（特价分组(awsq/kiro/官转/反重力/Vertex/逆向  )）"
+   }
+  ],
+  "qwen3-7-max": [
+   {
+    "mode": "token",
+    "input": 3.6,
+    "output": 10.8,
+    "cacheRead": 0.72,
+    "creditRates": {
+     "input": 3.6,
+     "output": 10.8,
+     "cacheRead": 0.72
+    },
+    "rawModel": "qwen3.7-max",
+    "rawGroup": "百炼",
+    "group": "百炼（阿里云百炼（有外审 🈲nsfw）qwen/ glm/ deepseek/ MiniMax/ kimi）"
    }
   ],
   "deepseek-v4-pro": [
@@ -1923,66 +2062,6 @@
     "rawModel": "deepseek-ai/DeepSeek-V4-Pro",
     "rawGroup": "SiliconFlow",
     "group": "SiliconFlow（硅基流动  glm/ deepseek/ MiniMax/ kimi）"
-   }
-  ],
-  "kimi-k2-7-code": [
-   {
-    "mode": "token",
-    "input": 1.95,
-    "output": 8.1,
-    "cacheRead": 0.39,
-    "creditRates": {
-     "input": 1.95,
-     "output": 8.1,
-     "cacheRead": 0.39
-    },
-    "rawModel": "kimi-k2.7-code",
-    "rawGroup": "百炼",
-    "group": "百炼（阿里云百炼（有外审 🈲nsfw）qwen/ glm/ deepseek/ MiniMax/ kimi）"
-   },
-   {
-    "mode": "token",
-    "input": 2.6,
-    "output": 10.8,
-    "cacheRead": 0.52,
-    "creditRates": {
-     "input": 2.6,
-     "output": 10.8,
-     "cacheRead": 0.52
-    },
-    "rawModel": "kimi-k2.7-code",
-    "rawGroup": "Moonshot",
-    "group": "Moonshot（Moonshot官渠）"
-   },
-   {
-    "mode": "token",
-    "input": 3.25,
-    "output": 13.5,
-    "cacheRead": 0.65,
-    "creditRates": {
-     "input": 3.25,
-     "output": 13.5,
-     "cacheRead": 0.65
-    },
-    "rawModel": "moonshotai/Kimi-K2.7-Code",
-    "rawGroup": "SiliconFlow",
-    "group": "SiliconFlow（硅基流动  glm/ deepseek/ MiniMax/ kimi）"
-   }
-  ],
-  "glm-5-3-flash": [
-   {
-    "mode": "token",
-    "input": 0.045,
-    "output": 0.15,
-    "cacheRead": 0.009,
-    "creditRates": {
-     "input": 0.045,
-     "output": 0.15,
-     "cacheRead": 0.009
-    },
-    "rawModel": "glm-5.3-flash",
-    "rawGroup": "Zhipu",
-    "group": "Zhipu（智谱官渠（有外审 🈲nsfw））"
    }
   ],
   "gpt-6-luna": [
@@ -2077,20 +2156,202 @@
     "group": "OpenAI官Key（OpenAI官Key）"
    }
   ],
-  "gemini-3-7-flash": [
+  "gemini-3-5-flash-lite": [
    {
     "mode": "token",
-    "input": 0.225,
-    "output": 1.125,
-    "cacheRead": 0.0225,
+    "input": 0.09,
+    "output": 0.75,
+    "cacheRead": 0.009,
     "creditRates": {
-     "input": 0.225,
-     "output": 1.125,
-     "cacheRead": 0.0225
+     "input": 0.09,
+     "output": 0.75,
+     "cacheRead": 0.009
     },
-    "rawModel": "gemini-3.7-flash",
+    "rawModel": "gemini-3.5-flash-lite",
     "rawGroup": "Gemini（特价）",
     "group": "Gemini（特价）（特价分组（企业CLI/官转/反重力/Vertex））"
+   }
+  ],
+  "kimi-k2-5": [
+   {
+    "mode": "token",
+    "input": 1.6,
+    "output": 8.4,
+    "cacheRead": 0.28,
+    "creditRates": {
+     "input": 1.6,
+     "output": 8.4,
+     "cacheRead": 0.28
+    },
+    "rawModel": "kimi-k2.5",
+    "rawGroup": "Moonshot",
+    "group": "Moonshot（Moonshot官渠）"
+   }
+  ],
+  "gemini-3-5-flash": [
+   {
+    "mode": "token",
+    "input": 0.45,
+    "output": 2.7,
+    "cacheRead": 0.045,
+    "creditRates": {
+     "input": 0.45,
+     "output": 2.7,
+     "cacheRead": 0.045
+    },
+    "rawModel": "gemini-3.5-flash",
+    "rawGroup": "Gemini（特价）",
+    "group": "Gemini（特价）（特价分组（企业CLI/官转/反重力/Vertex））"
+   }
+  ],
+  "claude-haiku-5-5": [
+   {
+    "mode": "token",
+    "input": 0.04,
+    "output": 0.2,
+    "cacheRead": 0.004,
+    "creditRates": {
+     "input": 0.04,
+     "output": 0.2,
+     "cacheRead": 0.004
+    },
+    "tiers": [
+     {
+      "maxTokens": 100000,
+      "input": 0.04,
+      "output": 0.2,
+      "cacheRead": 0.004,
+      "creditRates": {
+       "input": 0.04,
+       "output": 0.2,
+       "cacheRead": 0.004
+      }
+     },
+     {
+      "maxTokens": null,
+      "input": 0.2,
+      "output": 1,
+      "cacheRead": 0.02,
+      "creditRates": {
+       "input": 0.2,
+       "output": 1,
+       "cacheRead": 0.02
+      }
+     }
+    ],
+    "rawModel": "claude-haiku-5-5",
+    "rawGroup": "Claude（特价）",
+    "group": "Claude（特价）（特价分组(awsq/kiro/官转/反重力/Vertex/逆向  )）"
+   }
+  ],
+  "qwen3-8-max": [
+   {
+    "mode": "token",
+    "input": 0.6,
+    "output": 1.8,
+    "cacheRead": 0.075,
+    "creditRates": {
+     "input": 0.6,
+     "output": 1.8,
+     "cacheRead": 0.075
+    },
+    "rawModel": "qwen3.8-max",
+    "rawGroup": "百炼",
+    "group": "百炼（阿里云百炼（有外审 🈲nsfw）qwen/ glm/ deepseek/ MiniMax/ kimi）"
+   }
+  ],
+  "deepseek-v4-1-flash-1017": [
+   {
+    "mode": "unpriced",
+    "reason": "计费公式包含未能核实的条件或用量",
+    "rawModel": "deepseek-v4.1-flash-1017",
+    "rawGroup": "Doubao",
+    "group": "Doubao（火山引擎 doubao/glm/deepseek）"
+   },
+   {
+    "mode": "unpriced",
+    "reason": "计费公式包含未能核实的条件或用量",
+    "rawModel": "deepseek-v4.1-flash-1017",
+    "rawGroup": "百炼",
+    "group": "百炼（阿里云百炼（有外审 🈲nsfw）qwen/ glm/ deepseek/ MiniMax/ kimi）"
+   }
+  ],
+  "gemini-3-1-pro-preview": [
+   {
+    "mode": "token",
+    "input": 0.6,
+    "output": 3.6,
+    "cacheRead": 0.06,
+    "creditRates": {
+     "input": 0.6,
+     "output": 3.6,
+     "cacheRead": 0.06
+    },
+    "tiers": [
+     {
+      "maxTokens": 200000,
+      "input": 0.6,
+      "output": 3.6,
+      "cacheRead": 0.06,
+      "creditRates": {
+       "input": 0.6,
+       "output": 3.6,
+       "cacheRead": 0.06
+      }
+     },
+     {
+      "maxTokens": null,
+      "input": 1.2,
+      "output": 5.4,
+      "cacheRead": 0.12,
+      "creditRates": {
+       "input": 1.2,
+       "output": 5.4,
+       "cacheRead": 0.12
+      }
+     }
+    ],
+    "rawModel": "gemini-3.1-pro-preview",
+    "rawGroup": "Gemini（特价）",
+    "group": "Gemini（特价）（特价分组（企业CLI/官转/反重力/Vertex））"
+   },
+   {
+    "mode": "token",
+    "input": 1.6,
+    "output": 9.6,
+    "cacheRead": 0.16,
+    "creditRates": {
+     "input": 1.6,
+     "output": 9.6,
+     "cacheRead": 0.16
+    },
+    "tiers": [
+     {
+      "maxTokens": 200000,
+      "input": 1.6,
+      "output": 9.6,
+      "cacheRead": 0.16,
+      "creditRates": {
+       "input": 1.6,
+       "output": 9.6,
+       "cacheRead": 0.16
+      }
+     },
+     {
+      "maxTokens": null,
+      "input": 3.2,
+      "output": 14.4,
+      "cacheRead": 0.32,
+      "creditRates": {
+       "input": 3.2,
+       "output": 14.4,
+       "cacheRead": 0.32
+      }
+     }
+    ],
+    "rawModel": "gemini-3.1-pro-preview",
+    "rawGroup": "Gemini（Vertex AI）",
+    "group": "Gemini（Vertex AI）（Gemini（企业CLI/官转/Vertex））"
    }
   ],
   "claude-opus-4-7": [
@@ -2105,6 +2366,139 @@
      "cacheRead": 0.2
     },
     "rawModel": "claude-opus-4-7",
+    "rawGroup": "Claude（特价）",
+    "group": "Claude（特价）（特价分组(awsq/kiro/官转/反重力/Vertex/逆向  )）"
+   }
+  ],
+  "claude-sonnet-4-6": [
+   {
+    "mode": "token",
+    "input": 1.2,
+    "output": 6,
+    "cacheRead": 0.12,
+    "creditRates": {
+     "input": 1.2,
+     "output": 6,
+     "cacheRead": 0.12
+    },
+    "rawModel": "claude-sonnet-4-6",
+    "rawGroup": "Claude（特价）",
+    "group": "Claude（特价）（特价分组(awsq/kiro/官转/反重力/Vertex/逆向  )）"
+   }
+  ],
+  "gpt-6-1-sol": [
+   {
+    "mode": "token",
+    "input": 0.3,
+    "output": 1.5,
+    "cacheRead": 0.015,
+    "creditRates": {
+     "input": 0.3,
+     "output": 1.5,
+     "cacheRead": 0.015
+    },
+    "tiers": [
+     {
+      "maxTokens": 272000,
+      "input": 0.3,
+      "output": 1.5,
+      "cacheRead": 0.015,
+      "creditRates": {
+       "input": 0.3,
+       "output": 1.5,
+       "cacheRead": 0.015
+      }
+     },
+     {
+      "maxTokens": null,
+      "input": 0.6,
+      "output": 2.25,
+      "cacheRead": 0.03,
+      "creditRates": {
+       "input": 0.6,
+       "output": 2.25,
+       "cacheRead": 0.03
+      }
+     }
+    ],
+    "rawModel": "gpt-6.1-sol",
+    "rawGroup": "OpenAI",
+    "group": "OpenAI（OpenAI分组）"
+   },
+   {
+    "mode": "token",
+    "input": 2,
+    "output": 10,
+    "cacheRead": 0.1,
+    "creditRates": {
+     "input": 2,
+     "output": 10,
+     "cacheRead": 0.1
+    },
+    "tiers": [
+     {
+      "maxTokens": 272000,
+      "input": 2,
+      "output": 10,
+      "cacheRead": 0.1,
+      "creditRates": {
+       "input": 2,
+       "output": 10,
+       "cacheRead": 0.1
+      }
+     },
+     {
+      "maxTokens": null,
+      "input": 4,
+      "output": 15,
+      "cacheRead": 0.2,
+      "creditRates": {
+       "input": 4,
+       "output": 15,
+       "cacheRead": 0.2
+      }
+     }
+    ],
+    "rawModel": "gpt-6.1-sol",
+    "rawGroup": "OpenAI官Key",
+    "group": "OpenAI官Key（OpenAI官Key）"
+   }
+  ],
+  "deepseek-v4-pro-0813": [
+   {
+    "mode": "unpriced",
+    "reason": "计费公式包含未能核实的条件或用量",
+    "rawModel": "deepseek-v4-pro-0813",
+    "rawGroup": "DeepSeek",
+    "group": "DeepSeek（DeepSeek官渠）"
+   },
+   {
+    "mode": "unpriced",
+    "reason": "计费公式包含未能核实的条件或用量",
+    "rawModel": "deepseek-v4-pro-0813",
+    "rawGroup": "Doubao",
+    "group": "Doubao（火山引擎 doubao/glm/deepseek）"
+   },
+   {
+    "mode": "unpriced",
+    "reason": "计费公式包含未能核实的条件或用量",
+    "rawModel": "deepseek-v4-pro-0813",
+    "rawGroup": "百炼",
+    "group": "百炼（阿里云百炼（有外审 🈲nsfw）qwen/ glm/ deepseek/ MiniMax/ kimi）"
+   }
+  ],
+  "claude-fable-5": [
+   {
+    "mode": "token",
+    "input": 4,
+    "output": 20,
+    "cacheRead": 0.4,
+    "creditRates": {
+     "input": 4,
+     "output": 20,
+     "cacheRead": 0.4
+    },
+    "rawModel": "claude-fable-5",
     "rawGroup": "Claude（特价）",
     "group": "Claude（特价）（特价分组(awsq/kiro/官转/反重力/Vertex/逆向  )）"
    }
@@ -2125,115 +2519,85 @@
     "group": "Claude（特价）（特价分组(awsq/kiro/官转/反重力/Vertex/逆向  )）"
    }
   ],
-  "deepseek-r1": [
+  "claude-opus-4-6": [
    {
     "mode": "token",
     "input": 2,
-    "output": 8,
-    "cacheRead": 2,
+    "output": 10,
+    "cacheRead": 0.2,
     "creditRates": {
      "input": 2,
-     "output": 8,
-     "cacheRead": 2
+     "output": 10,
+     "cacheRead": 0.2
     },
-    "rawModel": "deepseek-ai/DeepSeek-R1",
-    "rawGroup": "SiliconFlow",
-    "group": "SiliconFlow（硅基流动  glm/ deepseek/ MiniMax/ kimi）"
+    "rawModel": "claude-opus-4-6",
+    "rawGroup": "Claude（特价）",
+    "group": "Claude（特价）（特价分组(awsq/kiro/官转/反重力/Vertex/逆向  )）"
+   }
+  ],
+  "gemini-3-1-flash-lite": [
+   {
+    "mode": "token",
+    "input": 0.075,
+    "output": 0.45,
+    "cacheRead": 0.0075,
+    "creditRates": {
+     "input": 0.075,
+     "output": 0.45,
+     "cacheRead": 0.0075
+    },
+    "rawModel": "gemini-3.1-flash-lite",
+    "rawGroup": "Gemini（特价）",
+    "group": "Gemini（特价）（特价分组（企业CLI/官转/反重力/Vertex））"
    },
+   {
+    "mode": "token",
+    "input": 0.2,
+    "output": 1.2,
+    "cacheRead": 0.02,
+    "creditRates": {
+     "input": 0.2,
+     "output": 1.2,
+     "cacheRead": 0.02
+    },
+    "rawModel": "gemini-3.1-flash-lite",
+    "rawGroup": "Gemini（Vertex AI）",
+    "group": "Gemini（Vertex AI）（Gemini（企业CLI/官转/Vertex））"
+   }
+  ],
+  "claude-opus-4-8": [
    {
     "mode": "token",
     "input": 2,
-    "output": 8,
-    "cacheRead": 2,
+    "output": 10,
+    "cacheRead": 0.2,
     "creditRates": {
      "input": 2,
-     "output": 8,
-     "cacheRead": 2
+     "output": 10,
+     "cacheRead": 0.2
     },
-    "rawModel": "Pro/deepseek-ai/DeepSeek-R1",
-    "rawGroup": "SiliconFlow",
-    "group": "SiliconFlow（硅基流动  glm/ deepseek/ MiniMax/ kimi）"
+    "rawModel": "claude-opus-4-8",
+    "rawGroup": "Claude（特价）",
+    "group": "Claude（特价）（特价分组(awsq/kiro/官转/反重力/Vertex/逆向  )）"
    }
   ],
-  "gpt-5-6-sol": [
+  "claude-opus-5": [
    {
     "mode": "token",
-    "input": 0.6,
-    "output": 3,
-    "cacheRead": 0.06,
+    "input": 2,
+    "output": 10,
+    "cacheRead": 0.2,
     "creditRates": {
-     "input": 0.6,
-     "output": 3,
-     "cacheRead": 0.06
+     "input": 2,
+     "output": 10,
+     "cacheRead": 0.2
     },
-    "tiers": [
-     {
-      "maxTokens": 272000,
-      "input": 0.6,
-      "output": 3,
-      "cacheRead": 0.06,
-      "creditRates": {
-       "input": 0.6,
-       "output": 3,
-       "cacheRead": 0.06
-      }
-     },
-     {
-      "maxTokens": null,
-      "input": 1.2,
-      "output": 4.5,
-      "cacheRead": 0.12,
-      "creditRates": {
-       "input": 1.2,
-       "output": 4.5,
-       "cacheRead": 0.12
-      }
-     }
-    ],
-    "rawModel": "gpt-5.6-sol",
-    "rawGroup": "OpenAI",
-    "group": "OpenAI（OpenAI分组）"
-   },
-   {
-    "mode": "token",
-    "input": 4,
-    "output": 20,
-    "cacheRead": 0.4,
-    "creditRates": {
-     "input": 4,
-     "output": 20,
-     "cacheRead": 0.4
-    },
-    "tiers": [
-     {
-      "maxTokens": 272000,
-      "input": 4,
-      "output": 20,
-      "cacheRead": 0.4,
-      "creditRates": {
-       "input": 4,
-       "output": 20,
-       "cacheRead": 0.4
-      }
-     },
-     {
-      "maxTokens": null,
-      "input": 8,
-      "output": 30,
-      "cacheRead": 0.8,
-      "creditRates": {
-       "input": 8,
-       "output": 30,
-       "cacheRead": 0.8
-      }
-     }
-    ],
-    "rawModel": "gpt-5.6-sol",
-    "rawGroup": "OpenAI官Key",
-    "group": "OpenAI官Key（OpenAI官Key）"
+    "rawModel": "claude-opus-5",
+    "rawGroup": "Claude（特价）",
+    "group": "Claude（特价）（特价分组(awsq/kiro/官转/反重力/Vertex/逆向  )）"
    }
   ],
-  "gpt-6-2-astra": [
+  "gemini-4-carbon": [
    {
     "mode": "token",
     "input": 1.2,
@@ -2244,39 +2608,160 @@
      "output": 6,
      "cacheRead": 0.06
     },
-    "rawModel": "gpt-6.2-astra",
+    "rawModel": "gemini-4-carbon",
+    "rawGroup": "Gemini（特价）",
+    "group": "Gemini（特价）（特价分组（企业CLI/官转/反重力/Vertex））"
+   },
+   {
+    "mode": "token",
+    "input": 3.2,
+    "output": 16,
+    "cacheRead": 0.16,
+    "creditRates": {
+     "input": 3.2,
+     "output": 16,
+     "cacheRead": 0.16
+    },
+    "rawModel": "gemini-4-carbon",
+    "rawGroup": "Gemini（Vertex AI）",
+    "group": "Gemini（Vertex AI）（Gemini（企业CLI/官转/Vertex））"
+   }
+  ],
+  "glm-5-3": [
+   {
+    "mode": "token",
+    "input": 2.4,
+    "output": 7.2,
+    "cacheRead": 0.6,
+    "creditRates": {
+     "input": 2.4,
+     "output": 7.2,
+     "cacheRead": 0.6
+    },
+    "rawModel": "glm-5.3",
+    "rawGroup": "Zhipu",
+    "group": "Zhipu（智谱官渠（有外审 🈲nsfw））"
+   },
+   {
+    "mode": "token",
+    "input": 2.4,
+    "output": 7.2,
+    "cacheRead": 0.6,
+    "creditRates": {
+     "input": 2.4,
+     "output": 7.2,
+     "cacheRead": 0.6
+    },
+    "rawModel": "glm-5.3",
+    "rawGroup": "百炼",
+    "group": "百炼（阿里云百炼（有外审 🈲nsfw）qwen/ glm/ deepseek/ MiniMax/ kimi）"
+   },
+   {
+    "mode": "unpriced",
+    "reason": "计费公式包含未能核实的条件或用量",
+    "rawModel": "zai-org/GLM-5.3",
+    "rawGroup": "SiliconFlow",
+    "group": "SiliconFlow（硅基流动  glm/ deepseek/ MiniMax/ kimi）"
+   }
+  ],
+  "qwen3-7-plus": [
+   {
+    "mode": "token",
+    "input": 0.6,
+    "output": 2.4,
+    "cacheRead": 0.12,
+    "creditRates": {
+     "input": 0.6,
+     "output": 2.4,
+     "cacheRead": 0.12
+    },
+    "rawModel": "qwen3.7-plus",
+    "rawGroup": "百炼",
+    "group": "百炼（阿里云百炼（有外审 🈲nsfw）qwen/ glm/ deepseek/ MiniMax/ kimi）"
+   }
+  ],
+  "gpt-6-1-terra": [
+   {
+    "mode": "token",
+    "input": 0.15,
+    "output": 0.75,
+    "cacheRead": 0.0075,
+    "creditRates": {
+     "input": 0.15,
+     "output": 0.75,
+     "cacheRead": 0.0075
+    },
+    "tiers": [
+     {
+      "maxTokens": 272000,
+      "input": 0.15,
+      "output": 0.75,
+      "cacheRead": 0.0075,
+      "creditRates": {
+       "input": 0.15,
+       "output": 0.75,
+       "cacheRead": 0.0075
+      }
+     },
+     {
+      "maxTokens": null,
+      "input": 0.3,
+      "output": 1.125,
+      "cacheRead": 0.015,
+      "creditRates": {
+       "input": 0.3,
+       "output": 1.125,
+       "cacheRead": 0.015
+      }
+     }
+    ],
+    "rawModel": "gpt-6.1-terra",
     "rawGroup": "OpenAI",
     "group": "OpenAI（OpenAI分组）"
    }
   ],
-  "deepseek-v4-flash-260425": [
+  "gemini-4-hydrogen": [
    {
     "mode": "token",
-    "input": 0.4,
-    "output": 0.8,
-    "cacheRead": 0.08,
+    "input": 0.45,
+    "output": 2.25,
+    "cacheRead": 0.0225,
     "creditRates": {
-     "input": 0.4,
-     "output": 0.8,
-     "cacheRead": 0.08
+     "input": 0.45,
+     "output": 2.25,
+     "cacheRead": 0.0225
     },
-    "rawModel": "deepseek-v4-flash-260425",
-    "rawGroup": "Doubao",
-    "group": "Doubao（火山引擎 doubao/glm/deepseek）"
+    "rawModel": "gemini-4-hydrogen",
+    "rawGroup": "Gemini（特价）",
+    "group": "Gemini（特价）（特价分组（企业CLI/官转/反重力/Vertex））"
+   },
+   {
+    "mode": "token",
+    "input": 1.2,
+    "output": 6,
+    "cacheRead": 0.06,
+    "creditRates": {
+     "input": 1.2,
+     "output": 6,
+     "cacheRead": 0.06
+    },
+    "rawModel": "gemini-4-hydrogen",
+    "rawGroup": "Gemini（Vertex AI）",
+    "group": "Gemini（Vertex AI）（Gemini（企业CLI/官转/Vertex））"
    }
   ],
-  "claude-haiku-4-5": [
+  "claude-opus-4-5": [
    {
     "mode": "token",
-    "input": 0.4,
-    "output": 2,
-    "cacheRead": 0.04,
+    "input": 2,
+    "output": 10,
+    "cacheRead": 0.2,
     "creditRates": {
-     "input": 0.4,
-     "output": 2,
-     "cacheRead": 0.04
+     "input": 2,
+     "output": 10,
+     "cacheRead": 0.2
     },
-    "rawModel": "claude-haiku-4-5",
+    "rawModel": "claude-opus-4-5",
     "rawGroup": "Claude（特价）",
     "group": "Claude（特价）（特价分组(awsq/kiro/官转/反重力/Vertex/逆向  )）"
    }
@@ -2375,68 +2860,34 @@
     "group": "OpenAI官Key（OpenAI官Key）"
    }
   ],
-  "deepseek-v4-pro-0813": [
+  "kimi-k3": [
    {
-    "mode": "unpriced",
-    "reason": "计费公式包含未能核实的条件或用量",
-    "rawModel": "deepseek-v4-pro-0813",
-    "rawGroup": "DeepSeek",
-    "group": "DeepSeek（DeepSeek官渠）"
-   },
-   {
-    "mode": "unpriced",
-    "reason": "计费公式包含未能核实的条件或用量",
-    "rawModel": "deepseek-v4-pro-0813",
-    "rawGroup": "Doubao",
-    "group": "Doubao（火山引擎 doubao/glm/deepseek）"
-   },
-   {
-    "mode": "unpriced",
-    "reason": "计费公式包含未能核实的条件或用量",
-    "rawModel": "deepseek-v4-pro-0813",
+    "mode": "token",
+    "input": 0.9,
+    "output": 4.5,
+    "cacheRead": 0.09,
+    "creditRates": {
+     "input": 0.9,
+     "output": 4.5,
+     "cacheRead": 0.09
+    },
+    "rawModel": "kimi-k3",
     "rawGroup": "百炼",
     "group": "百炼（阿里云百炼（有外审 🈲nsfw）qwen/ glm/ deepseek/ MiniMax/ kimi）"
-   }
-  ],
-  "kimi-k3-1-pro": [
-   {
-    "mode": "unpriced",
-    "reason": "计费公式包含未能核实的条件或用量",
-    "rawModel": "kimi-k3-1-pro",
-    "rawGroup": "Doubao",
-    "group": "Doubao（火山引擎 doubao/glm/deepseek）"
-   }
-  ],
-  "claude-opus-4-8": [
+   },
    {
     "mode": "token",
-    "input": 2,
-    "output": 10,
-    "cacheRead": 0.2,
+    "input": 1.2,
+    "output": 6,
+    "cacheRead": 0.12,
     "creditRates": {
-     "input": 2,
-     "output": 10,
-     "cacheRead": 0.2
+     "input": 1.2,
+     "output": 6,
+     "cacheRead": 0.12
     },
-    "rawModel": "claude-opus-4-8",
-    "rawGroup": "Claude（特价）",
-    "group": "Claude（特价）（特价分组(awsq/kiro/官转/反重力/Vertex/逆向  )）"
-   }
-  ],
-  "claude-opus-4-5": [
-   {
-    "mode": "token",
-    "input": 2,
-    "output": 10,
-    "cacheRead": 0.2,
-    "creditRates": {
-     "input": 2,
-     "output": 10,
-     "cacheRead": 0.2
-    },
-    "rawModel": "claude-opus-4-5",
-    "rawGroup": "Claude（特价）",
-    "group": "Claude（特价）（特价分组(awsq/kiro/官转/反重力/Vertex/逆向  )）"
+    "rawModel": "kimi-k3",
+    "rawGroup": "Moonshot",
+    "group": "Moonshot（Moonshot官渠）"
    }
   ],
   "deepseek-v3-2": [
@@ -2453,457 +2904,6 @@
     "rawModel": "Pro/deepseek-ai/DeepSeek-V3.2",
     "rawGroup": "SiliconFlow",
     "group": "SiliconFlow（硅基流动  glm/ deepseek/ MiniMax/ kimi）"
-   }
-  ],
-  "glm-5-1": [
-   {
-    "mode": "token",
-    "input": 1.8,
-    "output": 7.2,
-    "cacheRead": 0.36,
-    "creditRates": {
-     "input": 1.8,
-     "output": 7.2,
-     "cacheRead": 0.36
-    },
-    "rawModel": "glm-5.1",
-    "rawGroup": "百炼",
-    "group": "百炼（阿里云百炼（有外审 🈲nsfw）qwen/ glm/ deepseek/ MiniMax/ kimi）"
-   },
-   {
-    "mode": "token",
-    "input": 3,
-    "output": 12,
-    "cacheRead": 0.65,
-    "creditRates": {
-     "input": 3,
-     "output": 12,
-     "cacheRead": 0.65
-    },
-    "rawModel": "Pro/zai-org/GLM-5.1",
-    "rawGroup": "SiliconFlow",
-    "group": "SiliconFlow（硅基流动  glm/ deepseek/ MiniMax/ kimi）"
-   }
-  ],
-  "glm-5-3": [
-   {
-    "mode": "token",
-    "input": 2.4,
-    "output": 7.2,
-    "cacheRead": 0.6,
-    "creditRates": {
-     "input": 2.4,
-     "output": 7.2,
-     "cacheRead": 0.6
-    },
-    "rawModel": "glm-5.3",
-    "rawGroup": "Zhipu",
-    "group": "Zhipu（智谱官渠（有外审 🈲nsfw））"
-   },
-   {
-    "mode": "token",
-    "input": 2.4,
-    "output": 7.2,
-    "cacheRead": 0.6,
-    "creditRates": {
-     "input": 2.4,
-     "output": 7.2,
-     "cacheRead": 0.6
-    },
-    "rawModel": "glm-5.3",
-    "rawGroup": "百炼",
-    "group": "百炼（阿里云百炼（有外审 🈲nsfw）qwen/ glm/ deepseek/ MiniMax/ kimi）"
-   },
-   {
-    "mode": "unpriced",
-    "reason": "计费公式包含未能核实的条件或用量",
-    "rawModel": "zai-org/GLM-5.3",
-    "rawGroup": "SiliconFlow",
-    "group": "SiliconFlow（硅基流动  glm/ deepseek/ MiniMax/ kimi）"
-   }
-  ],
-  "deepseek-v4-flash-0731": [
-   {
-    "mode": "unpriced",
-    "reason": "计费公式包含未能核实的条件或用量",
-    "rawModel": "deepseek-v4-flash-0731",
-    "rawGroup": "Doubao",
-    "group": "Doubao（火山引擎 doubao/glm/deepseek）"
-   },
-   {
-    "mode": "unpriced",
-    "reason": "计费公式包含未能核实的条件或用量",
-    "rawModel": "deepseek-v4-flash-0731",
-    "rawGroup": "百炼",
-    "group": "百炼（阿里云百炼（有外审 🈲nsfw）qwen/ glm/ deepseek/ MiniMax/ kimi）"
-   }
-  ],
-  "claude-sonnet-5": [
-   {
-    "mode": "token",
-    "input": 0.8,
-    "output": 4,
-    "cacheRead": 0.08,
-    "creditRates": {
-     "input": 0.8,
-     "output": 4,
-     "cacheRead": 0.08
-    },
-    "rawModel": "claude-sonnet-5",
-    "rawGroup": "Claude（特价）",
-    "group": "Claude（特价）（特价分组(awsq/kiro/官转/反重力/Vertex/逆向  )）"
-   }
-  ],
-  "gpt-6-2-sol": [
-   {
-    "mode": "token",
-    "input": 0.3,
-    "output": 1.5,
-    "cacheRead": 0.015,
-    "creditRates": {
-     "input": 0.3,
-     "output": 1.5,
-     "cacheRead": 0.015
-    },
-    "rawModel": "gpt-6.2-sol",
-    "rawGroup": "OpenAI",
-    "group": "OpenAI（OpenAI分组）"
-   }
-  ],
-  "gemini-4-neon": [
-   {
-    "mode": "token",
-    "input": 0.9,
-    "output": 4.5,
-    "cacheRead": 0.045,
-    "creditRates": {
-     "input": 0.9,
-     "output": 4.5,
-     "cacheRead": 0.045
-    },
-    "rawModel": "gemini-4-neon",
-    "rawGroup": "Gemini（特价）",
-    "group": "Gemini（特价）（特价分组（企业CLI/官转/反重力/Vertex））"
-   },
-   {
-    "mode": "token",
-    "input": 2.4,
-    "output": 12,
-    "cacheRead": 0.12,
-    "creditRates": {
-     "input": 2.4,
-     "output": 12,
-     "cacheRead": 0.12
-    },
-    "rawModel": "gemini-4-neon",
-    "rawGroup": "Gemini（Vertex AI）",
-    "group": "Gemini（Vertex AI）（Gemini（企业CLI/官转/Vertex））"
-   }
-  ],
-  "gpt-6-1-sol": [
-   {
-    "mode": "token",
-    "input": 0.3,
-    "output": 1.5,
-    "cacheRead": 0.015,
-    "creditRates": {
-     "input": 0.3,
-     "output": 1.5,
-     "cacheRead": 0.015
-    },
-    "tiers": [
-     {
-      "maxTokens": 272000,
-      "input": 0.3,
-      "output": 1.5,
-      "cacheRead": 0.015,
-      "creditRates": {
-       "input": 0.3,
-       "output": 1.5,
-       "cacheRead": 0.015
-      }
-     },
-     {
-      "maxTokens": null,
-      "input": 0.6,
-      "output": 2.25,
-      "cacheRead": 0.03,
-      "creditRates": {
-       "input": 0.6,
-       "output": 2.25,
-       "cacheRead": 0.03
-      }
-     }
-    ],
-    "rawModel": "gpt-6.1-sol",
-    "rawGroup": "OpenAI",
-    "group": "OpenAI（OpenAI分组）"
-   },
-   {
-    "mode": "token",
-    "input": 2,
-    "output": 10,
-    "cacheRead": 0.1,
-    "creditRates": {
-     "input": 2,
-     "output": 10,
-     "cacheRead": 0.1
-    },
-    "tiers": [
-     {
-      "maxTokens": 272000,
-      "input": 2,
-      "output": 10,
-      "cacheRead": 0.1,
-      "creditRates": {
-       "input": 2,
-       "output": 10,
-       "cacheRead": 0.1
-      }
-     },
-     {
-      "maxTokens": null,
-      "input": 4,
-      "output": 15,
-      "cacheRead": 0.2,
-      "creditRates": {
-       "input": 4,
-       "output": 15,
-       "cacheRead": 0.2
-      }
-     }
-    ],
-    "rawModel": "gpt-6.1-sol",
-    "rawGroup": "OpenAI官Key",
-    "group": "OpenAI官Key（OpenAI官Key）"
-   }
-  ],
-  "kimi-k2-5": [
-   {
-    "mode": "token",
-    "input": 1.6,
-    "output": 8.4,
-    "cacheRead": 0.28,
-    "creditRates": {
-     "input": 1.6,
-     "output": 8.4,
-     "cacheRead": 0.28
-    },
-    "rawModel": "kimi-k2.5",
-    "rawGroup": "Moonshot",
-    "group": "Moonshot（Moonshot官渠）"
-   }
-  ],
-  "claude-fable-5": [
-   {
-    "mode": "token",
-    "input": 4,
-    "output": 20,
-    "cacheRead": 0.4,
-    "creditRates": {
-     "input": 4,
-     "output": 20,
-     "cacheRead": 0.4
-    },
-    "rawModel": "claude-fable-5",
-    "rawGroup": "Claude（特价）",
-    "group": "Claude（特价）（特价分组(awsq/kiro/官转/反重力/Vertex/逆向  )）"
-   }
-  ],
-  "claude-opus-4-6": [
-   {
-    "mode": "token",
-    "input": 2,
-    "output": 10,
-    "cacheRead": 0.2,
-    "creditRates": {
-     "input": 2,
-     "output": 10,
-     "cacheRead": 0.2
-    },
-    "rawModel": "claude-opus-4-6",
-    "rawGroup": "Claude（特价）",
-    "group": "Claude（特价）（特价分组(awsq/kiro/官转/反重力/Vertex/逆向  )）"
-   }
-  ],
-  "deepseek-v4-1-flash-1017": [
-   {
-    "mode": "unpriced",
-    "reason": "计费公式包含未能核实的条件或用量",
-    "rawModel": "deepseek-v4.1-flash-1017",
-    "rawGroup": "Doubao",
-    "group": "Doubao（火山引擎 doubao/glm/deepseek）"
-   },
-   {
-    "mode": "unpriced",
-    "reason": "计费公式包含未能核实的条件或用量",
-    "rawModel": "deepseek-v4.1-flash-1017",
-    "rawGroup": "百炼",
-    "group": "百炼（阿里云百炼（有外审 🈲nsfw）qwen/ glm/ deepseek/ MiniMax/ kimi）"
-   }
-  ],
-  "deepseek-v4-1-flash": [
-   {
-    "mode": "unpriced",
-    "reason": "计费公式包含未能核实的条件或用量",
-    "rawModel": "deepseek-ai/DeepSeek-V4.1-Flash",
-    "rawGroup": "SiliconFlow",
-    "group": "SiliconFlow（硅基流动  glm/ deepseek/ MiniMax/ kimi）"
-   },
-   {
-    "mode": "unpriced",
-    "reason": "计费公式包含未能核实的条件或用量",
-    "rawModel": "deepseek-v4.1-flash",
-    "rawGroup": "DeepSeek",
-    "group": "DeepSeek（DeepSeek官渠）"
-   },
-   {
-    "mode": "unpriced",
-    "reason": "计费公式包含未能核实的条件或用量",
-    "rawModel": "deepseek-v4.1-flash",
-    "rawGroup": "Doubao",
-    "group": "Doubao（火山引擎 doubao/glm/deepseek）"
-   },
-   {
-    "mode": "unpriced",
-    "reason": "计费公式包含未能核实的条件或用量",
-    "rawModel": "deepseek-v4.1-flash",
-    "rawGroup": "百炼",
-    "group": "百炼（阿里云百炼（有外审 🈲nsfw）qwen/ glm/ deepseek/ MiniMax/ kimi）"
-   }
-  ],
-  "gemini-3-5-flash": [
-   {
-    "mode": "token",
-    "input": 0.45,
-    "output": 2.7,
-    "cacheRead": 0.045,
-    "creditRates": {
-     "input": 0.45,
-     "output": 2.7,
-     "cacheRead": 0.045
-    },
-    "rawModel": "gemini-3.5-flash",
-    "rawGroup": "Gemini（特价）",
-    "group": "Gemini（特价）（特价分组（企业CLI/官转/反重力/Vertex））"
-   }
-  ],
-  "gemini-4-carbon": [
-   {
-    "mode": "token",
-    "input": 1.2,
-    "output": 6,
-    "cacheRead": 0.06,
-    "creditRates": {
-     "input": 1.2,
-     "output": 6,
-     "cacheRead": 0.06
-    },
-    "rawModel": "gemini-4-carbon",
-    "rawGroup": "Gemini（特价）",
-    "group": "Gemini（特价）（特价分组（企业CLI/官转/反重力/Vertex））"
-   },
-   {
-    "mode": "token",
-    "input": 3.2,
-    "output": 16,
-    "cacheRead": 0.16,
-    "creditRates": {
-     "input": 3.2,
-     "output": 16,
-     "cacheRead": 0.16
-    },
-    "rawModel": "gemini-4-carbon",
-    "rawGroup": "Gemini（Vertex AI）",
-    "group": "Gemini（Vertex AI）（Gemini（企业CLI/官转/Vertex））"
-   }
-  ],
-  "claude-sonnet-4-6": [
-   {
-    "mode": "token",
-    "input": 1.2,
-    "output": 6,
-    "cacheRead": 0.12,
-    "creditRates": {
-     "input": 1.2,
-     "output": 6,
-     "cacheRead": 0.12
-    },
-    "rawModel": "claude-sonnet-4-6",
-    "rawGroup": "Claude（特价）",
-    "group": "Claude（特价）（特价分组(awsq/kiro/官转/反重力/Vertex/逆向  )）"
-   }
-  ],
-  "claude-haiku-5-5": [
-   {
-    "mode": "token",
-    "input": 0.04,
-    "output": 0.2,
-    "cacheRead": 0.004,
-    "creditRates": {
-     "input": 0.04,
-     "output": 0.2,
-     "cacheRead": 0.004
-    },
-    "tiers": [
-     {
-      "maxTokens": 100000,
-      "input": 0.04,
-      "output": 0.2,
-      "cacheRead": 0.004,
-      "creditRates": {
-       "input": 0.04,
-       "output": 0.2,
-       "cacheRead": 0.004
-      }
-     },
-     {
-      "maxTokens": null,
-      "input": 0.2,
-      "output": 1,
-      "cacheRead": 0.02,
-      "creditRates": {
-       "input": 0.2,
-       "output": 1,
-       "cacheRead": 0.02
-      }
-     }
-    ],
-    "rawModel": "claude-haiku-5-5",
-    "rawGroup": "Claude（特价）",
-    "group": "Claude（特价）（特价分组(awsq/kiro/官转/反重力/Vertex/逆向  )）"
-   }
-  ],
-  "qwen3-7-plus": [
-   {
-    "mode": "token",
-    "input": 0.6,
-    "output": 2.4,
-    "cacheRead": 0.12,
-    "creditRates": {
-     "input": 0.6,
-     "output": 2.4,
-     "cacheRead": 0.12
-    },
-    "rawModel": "qwen3.7-plus",
-    "rawGroup": "百炼",
-    "group": "百炼（阿里云百炼（有外审 🈲nsfw）qwen/ glm/ deepseek/ MiniMax/ kimi）"
-   }
-  ],
-  "deepseek-v4-pro-260425": [
-   {
-    "mode": "token",
-    "input": 4.8,
-    "output": 9.6,
-    "cacheRead": 0.4,
-    "creditRates": {
-     "input": 4.8,
-     "output": 9.6,
-     "cacheRead": 0.4
-    },
-    "rawModel": "deepseek-v4-pro-260425",
-    "rawGroup": "Doubao",
-    "group": "Doubao（火山引擎 doubao/glm/deepseek）"
    }
   ]
  }
