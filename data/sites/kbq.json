@@ -1,95 +1,11 @@
 {
  "pricingVersion": 2,
- "checkedAt": "2026-12-06",
+ "checkedAt": "2026-12-07",
  "recharge": {
   "rate": 1,
   "known": true
  },
  "offers": {
-  "gemini-4-argon": {
-   "mode": "token",
-   "input": 4.8,
-   "output": 24,
-   "cacheRead": 0.24,
-   "creditRates": {
-    "input": 4.8,
-    "output": 24,
-    "cacheRead": 0.24
-   },
-   "rawModel": "[抗截断][特价纯血]gemini-4-argon",
-   "rawGroup": "default",
-   "group": "default（默认分组，一般就选这个）"
-  },
-  "claude-sonnet-5": {
-   "mode": "token",
-   "input": 1.8,
-   "output": 9,
-   "cacheRead": 0.18,
-   "creditRates": {
-    "input": 1.8,
-    "output": 9,
-    "cacheRead": 0.18
-   },
-   "rawModel": "[kiro量高缓]claude-sonnet-5",
-   "rawGroup": "default",
-   "group": "default（默认分组，一般就选这个）"
-  },
-  "claude-sonnet-4-6": {
-   "mode": "token",
-   "input": 2.7,
-   "output": 13.5,
-   "cacheRead": 0.27,
-   "creditRates": {
-    "input": 2.7,
-    "output": 13.5,
-    "cacheRead": 0.27
-   },
-   "rawModel": "[kiro量高缓]claude-sonnet-4-6",
-   "rawGroup": "default",
-   "group": "default（默认分组，一般就选这个）"
-  },
-  "claude-opus-4-7-thinking": {
-   "mode": "token",
-   "input": 4.5,
-   "output": 22.5,
-   "cacheRead": 0.45,
-   "creditRates": {
-    "input": 4.5,
-    "output": 22.5,
-    "cacheRead": 0.45
-   },
-   "rawModel": "[kiro量高缓]claude-opus-4-7-thinking",
-   "rawGroup": "default",
-   "group": "default（默认分组，一般就选这个）"
-  },
-  "claude-opus-4-5": {
-   "mode": "token",
-   "input": 9,
-   "output": 45,
-   "cacheRead": 0.9,
-   "creditRates": {
-    "input": 9,
-    "output": 45,
-    "cacheRead": 0.9
-   },
-   "rawModel": "[vertex]claude-opus-4-5",
-   "rawGroup": "default",
-   "group": "default（默认分组，一般就选这个）"
-  },
-  "claude-fable-5": {
-   "mode": "token",
-   "input": 15,
-   "output": 75,
-   "cacheRead": 1.5,
-   "creditRates": {
-    "input": 15,
-    "output": 75,
-    "cacheRead": 1.5
-   },
-   "rawModel": "[MAX-CC]claude-fable-5",
-   "rawGroup": "default",
-   "group": "default（默认分组，一般就选这个）"
-  },
   "deepseek-v4-1-flash": {
    "mode": "token",
    "input": 0.24,
@@ -104,21 +20,7 @@
    "rawGroup": "default",
    "group": "default（默认分组，一般就选这个）"
   },
-  "kimi-k3": {
-   "mode": "token",
-   "input": 2.4,
-   "output": 12,
-   "cacheRead": 0.24,
-   "creditRates": {
-    "input": 2.4,
-    "output": 12,
-    "cacheRead": 0.24
-   },
-   "rawModel": "[0.12]kimi-k3",
-   "rawGroup": "default",
-   "group": "default（默认分组，一般就选这个）"
-  },
-  "claude-opus-5": {
+  "claude-opus-4-8-thinking": {
    "mode": "token",
    "input": 4.5,
    "output": 22.5,
@@ -128,87 +30,49 @@
     "output": 22.5,
     "cacheRead": 0.45
    },
-   "rawModel": "[kiro量高缓]claude-opus-5",
+   "rawModel": "[kiro量高缓]claude-opus-4-8-thinking",
    "rawGroup": "default",
    "group": "default（默认分组，一般就选这个）"
   },
-  "claude-sonnet-5-5": {
+  "claude-fable-5-1": {
    "mode": "token",
-   "input": 1.8,
-   "output": 9,
-   "cacheRead": 0.09,
+   "input": 15,
+   "output": 75,
+   "cacheRead": 0.375,
    "creditRates": {
-    "input": 1.8,
-    "output": 9,
-    "cacheRead": 0.09
+    "input": 15,
+    "output": 75,
+    "cacheRead": 0.375
    },
-   "rawModel": "[kiro量高缓]claude-sonnet-5-5",
+   "rawModel": "[MAX-CC]claude-fable-5-1",
    "rawGroup": "default",
    "group": "default（默认分组，一般就选这个）"
   },
-  "glm-5-3-flash": {
-   "mode": "token",
-   "input": 0.096,
-   "output": 0.336,
-   "cacheRead": 0.0276,
-   "creditRates": {
-    "input": 0.096,
-    "output": 0.336,
-    "cacheRead": 0.0276
-   },
-   "rawModel": "[0.12]glm-5.3-flash",
-   "rawGroup": "default",
-   "group": "default（默认分组，一般就选这个）"
-  },
-  "gemini-4-hydrogen": {
-   "mode": "token",
-   "input": 0.9,
-   "output": 4.5,
-   "cacheRead": 0.09,
-   "creditRates": {
-    "input": 0.9,
-    "output": 4.5,
-    "cacheRead": 0.09
-   },
-   "rawModel": "[反重力量]gemini-4-hydrogen",
-   "rawGroup": "default",
-   "group": "default（默认分组，一般就选这个）"
-  },
-  "gpt-6-2-astra": {
+  "claude-opus-5-5": {
    "mode": "token",
    "input": 1.6,
    "output": 8,
-   "cacheRead": 0.08,
+   "cacheRead": 0.16,
    "creditRates": {
     "input": 1.6,
     "output": 8,
-    "cacheRead": 0.08
+    "cacheRead": 0.16
    },
-   "tiers": [
-    {
-     "maxTokens": 272000,
-     "input": 1.6,
-     "output": 8,
-     "cacheRead": 0.08,
-     "creditRates": {
-      "input": 1.6,
-      "output": 8,
-      "cacheRead": 0.08
-     }
-    },
-    {
-     "maxTokens": null,
-     "input": 3.2,
-     "output": 12,
-     "cacheRead": 0.16,
-     "creditRates": {
-      "input": 3.2,
-      "output": 12,
-      "cacheRead": 0.16
-     }
-    }
-   ],
-   "rawModel": "gpt-6.2-astra",
+   "rawModel": "[AG量]claude-opus-5-5",
+   "rawGroup": "default",
+   "group": "default（默认分组，一般就选这个）"
+  },
+  "deepseek-v4-pro-0813": {
+   "mode": "token",
+   "input": 1.08,
+   "output": 3.24,
+   "cacheRead": 0.036,
+   "creditRates": {
+    "input": 1.08,
+    "output": 3.24,
+    "cacheRead": 0.036
+   },
+   "rawModel": "[0.12]deepseek-v4-pro-0813",
    "rawGroup": "default",
    "group": "default（默认分组，一般就选这个）"
   },
@@ -250,190 +114,6 @@
    "rawGroup": "default",
    "group": "default（默认分组，一般就选这个）"
   },
-  "claude-opus-4-6": {
-   "mode": "token",
-   "input": 4.5,
-   "output": 22.5,
-   "cacheRead": 0.45,
-   "creditRates": {
-    "input": 4.5,
-    "output": 22.5,
-    "cacheRead": 0.45
-   },
-   "rawModel": "[kiro量高缓]claude-opus-4-6",
-   "rawGroup": "default",
-   "group": "default（默认分组，一般就选这个）"
-  },
-  "gpt-6-astra": {
-   "mode": "token",
-   "input": 2,
-   "output": 10,
-   "cacheRead": 0.2,
-   "creditRates": {
-    "input": 2,
-    "output": 10,
-    "cacheRead": 0.2
-   },
-   "tiers": [
-    {
-     "maxTokens": 272000,
-     "input": 2,
-     "output": 10,
-     "cacheRead": 0.2,
-     "creditRates": {
-      "input": 2,
-      "output": 10,
-      "cacheRead": 0.2
-     }
-    },
-    {
-     "maxTokens": null,
-     "input": 4,
-     "output": 15,
-     "cacheRead": 0.4,
-     "creditRates": {
-      "input": 4,
-      "output": 15,
-      "cacheRead": 0.4
-     }
-    }
-   ],
-   "rawModel": "gpt-6-astra",
-   "rawGroup": "default",
-   "group": "default（默认分组，一般就选这个）"
-  },
-  "claude-opus-4-6-thinking": {
-   "mode": "token",
-   "input": 4.5,
-   "output": 22.5,
-   "cacheRead": 0.45,
-   "creditRates": {
-    "input": 4.5,
-    "output": 22.5,
-    "cacheRead": 0.45
-   },
-   "rawModel": "[kiro量高缓]claude-opus-4-6-thinking",
-   "rawGroup": "default",
-   "group": "default（默认分组，一般就选这个）"
-  },
-  "gemini-4-carbon": {
-   "mode": "token",
-   "input": 2.4,
-   "output": 12,
-   "cacheRead": 0.12,
-   "creditRates": {
-    "input": 2.4,
-    "output": 12,
-    "cacheRead": 0.12
-   },
-   "rawModel": "[反重力量]gemini-4-carbon",
-   "rawGroup": "default",
-   "group": "default（默认分组，一般就选这个）"
-  },
-  "claude-sonnet-4-5": {
-   "mode": "call",
-   "perCall": 0.01,
-   "creditRates": {
-    "perCall": 0.01
-   },
-   "rawModel": "[kiro-free]claude-sonnet-4-5",
-   "rawGroup": "default",
-   "group": "default（默认分组，一般就选这个）"
-  },
-  "deepseek-v4-pro": {
-   "mode": "token",
-   "input": 2.08125,
-   "output": 6.24375,
-   "cacheRead": 0.0693749999993,
-   "creditRates": {
-    "input": 2.08125,
-    "output": 6.24375,
-    "cacheRead": 0.0693749999993
-   },
-   "rawModel": "[外审]deepseek-v4-pro",
-   "rawGroup": "default",
-   "group": "default（默认分组，一般就选这个）"
-  },
-  "claude-opus-4-7": {
-   "mode": "token",
-   "input": 4.5,
-   "output": 22.5,
-   "cacheRead": 0.45,
-   "creditRates": {
-    "input": 4.5,
-    "output": 22.5,
-    "cacheRead": 0.45
-   },
-   "rawModel": "[kiro量高缓]claude-opus-4-7",
-   "rawGroup": "default",
-   "group": "default（默认分组，一般就选这个）"
-  },
-  "gpt-6-1-sol": {
-   "mode": "token",
-   "input": 0.4,
-   "output": 2,
-   "cacheRead": 0.04,
-   "creditRates": {
-    "input": 0.4,
-    "output": 2,
-    "cacheRead": 0.04
-   },
-   "tiers": [
-    {
-     "maxTokens": 272000,
-     "input": 0.4,
-     "output": 2,
-     "cacheRead": 0.04,
-     "creditRates": {
-      "input": 0.4,
-      "output": 2,
-      "cacheRead": 0.04
-     }
-    },
-    {
-     "maxTokens": null,
-     "input": 0.8,
-     "output": 3,
-     "cacheRead": 0.08,
-     "creditRates": {
-      "input": 0.8,
-      "output": 3,
-      "cacheRead": 0.08
-     }
-    }
-   ],
-   "rawModel": "gpt-6.1-sol",
-   "rawGroup": "default",
-   "group": "default（默认分组，一般就选这个）"
-  },
-  "claude-opus-5-thinking": {
-   "mode": "token",
-   "input": 4.5,
-   "output": 22.5,
-   "cacheRead": 0.45,
-   "creditRates": {
-    "input": 4.5,
-    "output": 22.5,
-    "cacheRead": 0.45
-   },
-   "rawModel": "[kiro量高缓]claude-opus-5-thinking",
-   "rawGroup": "default",
-   "group": "default（默认分组，一般就选这个）"
-  },
-  "deepseek-3-2": {
-   "mode": "token",
-   "input": 0.6,
-   "output": 0.9,
-   "cacheRead": 0.05,
-   "creditRates": {
-    "input": 0.6,
-    "output": 0.9,
-    "cacheRead": 0.05
-   },
-   "rawModel": "[free量]deepseek-3.2",
-   "rawGroup": "default",
-   "group": "default（默认分组，一般就选这个）"
-  },
   "glm-5-3": {
    "mode": "token",
    "input": 0.96,
@@ -448,117 +128,125 @@
    "rawGroup": "default",
    "group": "default（默认分组，一般就选这个）"
   },
-  "gemini-3-1-flash-lite": {
-   "mode": "call",
-   "perCall": 0.005,
-   "creditRates": {
-    "perCall": 0.005
-   },
-   "rawModel": "[反重力次]gemini-3.1-flash-lite",
-   "rawGroup": "default",
-   "group": "default（默认分组，一般就选这个）"
-  },
-  "claude-sonnet-5-thinking": {
-   "mode": "call",
-   "perCall": 0.15,
-   "creditRates": {
-    "perCall": 0.15
-   },
-   "rawModel": "[高价稳定次kiro]claude-sonnet-5-thinking",
-   "rawGroup": "default",
-   "group": "default（默认分组，一般就选这个）"
-  },
-  "gpt-6-1-terra": {
+  "glm-5-3-flash": {
    "mode": "token",
-   "input": 0.2,
-   "output": 1,
-   "cacheRead": 0.01,
+   "input": 0.096,
+   "output": 0.336,
+   "cacheRead": 0.0276,
    "creditRates": {
-    "input": 0.2,
-    "output": 1,
-    "cacheRead": 0.01
+    "input": 0.096,
+    "output": 0.336,
+    "cacheRead": 0.0276
+   },
+   "rawModel": "[0.12]glm-5.3-flash",
+   "rawGroup": "default",
+   "group": "default（默认分组，一般就选这个）"
+  },
+  "gemini-4-hydrogen": {
+   "mode": "token",
+   "input": 0.9,
+   "output": 4.5,
+   "cacheRead": 0.09,
+   "creditRates": {
+    "input": 0.9,
+    "output": 4.5,
+    "cacheRead": 0.09
+   },
+   "rawModel": "[反重力量]gemini-4-hydrogen",
+   "rawGroup": "default",
+   "group": "default（默认分组，一般就选这个）"
+  },
+  "claude-opus-4-6": {
+   "mode": "token",
+   "input": 4.5,
+   "output": 22.5,
+   "cacheRead": 0.45,
+   "creditRates": {
+    "input": 4.5,
+    "output": 22.5,
+    "cacheRead": 0.45
+   },
+   "rawModel": "[kiro量高缓]claude-opus-4-6",
+   "rawGroup": "default",
+   "group": "default（默认分组，一般就选这个）"
+  },
+  "claude-opus-5": {
+   "mode": "token",
+   "input": 4.5,
+   "output": 22.5,
+   "cacheRead": 0.45,
+   "creditRates": {
+    "input": 4.5,
+    "output": 22.5,
+    "cacheRead": 0.45
+   },
+   "rawModel": "[kiro量高缓]claude-opus-5",
+   "rawGroup": "default",
+   "group": "default（默认分组，一般就选这个）"
+  },
+  "gpt-6-2-astra": {
+   "mode": "token",
+   "input": 1.6,
+   "output": 8,
+   "cacheRead": 0.08,
+   "creditRates": {
+    "input": 1.6,
+    "output": 8,
+    "cacheRead": 0.08
    },
    "tiers": [
     {
      "maxTokens": 272000,
-     "input": 0.2,
-     "output": 1,
-     "cacheRead": 0.01,
+     "input": 1.6,
+     "output": 8,
+     "cacheRead": 0.08,
      "creditRates": {
-      "input": 0.2,
-      "output": 1,
-      "cacheRead": 0.01
+      "input": 1.6,
+      "output": 8,
+      "cacheRead": 0.08
      }
     },
     {
      "maxTokens": null,
-     "input": 0.4,
-     "output": 1.5,
-     "cacheRead": 0.02,
+     "input": 3.2,
+     "output": 12,
+     "cacheRead": 0.16,
      "creditRates": {
-      "input": 0.4,
-      "output": 1.5,
-      "cacheRead": 0.02
+      "input": 3.2,
+      "output": 12,
+      "cacheRead": 0.16
      }
     }
    ],
-   "rawModel": "gpt-6.1-terra",
+   "rawModel": "gpt-6.2-astra",
    "rawGroup": "default",
    "group": "default（默认分组，一般就选这个）"
   },
-  "claude-opus-5-5-thinking": {
+  "deepseek-v4-1-flash-1017": {
    "mode": "token",
-   "input": 1.6,
-   "output": 8,
-   "cacheRead": 0.16,
+   "input": 0.604166666667,
+   "output": 2.41666666667,
+   "cacheRead": 0.0120833333333,
    "creditRates": {
-    "input": 1.6,
-    "output": 8,
-    "cacheRead": 0.16
+    "input": 0.604166666667,
+    "output": 2.41666666667,
+    "cacheRead": 0.0120833333333
    },
-   "rawModel": "[AG量]claude-opus-5-5-thinking",
+   "rawModel": "[0.5]deepseek-v4.1-flash-1017",
    "rawGroup": "default",
    "group": "default（默认分组，一般就选这个）"
   },
-  "gpt-4o-mini": {
+  "claude-sonnet-5": {
    "mode": "token",
-   "input": 75,
-   "output": 75,
-   "cacheRead": null,
+   "input": 1.8,
+   "output": 9,
+   "cacheRead": 0.18,
    "creditRates": {
-    "input": 75,
-    "output": 75,
-    "cacheRead": null
+    "input": 1.8,
+    "output": 9,
+    "cacheRead": 0.18
    },
-   "rawModel": "[官key]gpt-4o-mini",
-   "rawGroup": "default",
-   "group": "default（默认分组，一般就选这个）"
-  },
-  "gemini-3-8-flash": {
-   "mode": "token",
-   "input": 1.875,
-   "output": 9.375,
-   "cacheRead": 0.1875,
-   "creditRates": {
-    "input": 1.875,
-    "output": 9.375,
-    "cacheRead": 0.1875
-   },
-   "rawModel": "[vertex]gemini-3.8-flash",
-   "rawGroup": "default",
-   "group": "default（默认分组，一般就选这个）"
-  },
-  "gemini-3-7-flash": {
-   "mode": "token",
-   "input": 1.35,
-   "output": 6.75,
-   "cacheRead": 0.135,
-   "creditRates": {
-    "input": 1.35,
-    "output": 6.75,
-    "cacheRead": 0.135
-   },
-   "rawModel": "[vertex]gemini-3.7-flash",
+   "rawModel": "[kiro量高缓]claude-sonnet-5",
    "rawGroup": "default",
    "group": "default（默认分组，一般就选这个）"
   },
@@ -576,31 +264,257 @@
    "rawGroup": "default",
    "group": "default（默认分组，一般就选这个）"
   },
-  "glm-5-2": {
+  "deepseek-v4-flash-0731": {
    "mode": "token",
-   "input": 4.8,
-   "output": 16.8,
-   "cacheRead": 1.2,
+   "input": 0.36,
+   "output": 1.08,
+   "cacheRead": 0.012,
    "creditRates": {
-    "input": 4.8,
-    "output": 16.8,
-    "cacheRead": 1.2
+    "input": 0.36,
+    "output": 1.08,
+    "cacheRead": 0.012
    },
-   "rawModel": "[外审]glm-5.2",
+   "rawModel": "[0.12]deepseek-v4-flash-0731",
    "rawGroup": "default",
    "group": "default（默认分组，一般就选这个）"
   },
-  "grok-4-5": {
+  "gemini-4-carbon": {
    "mode": "token",
-   "input": 0.3,
-   "output": 0.9,
-   "cacheRead": 0.075,
+   "input": 2.4,
+   "output": 12,
+   "cacheRead": 0.12,
    "creditRates": {
-    "input": 0.3,
-    "output": 0.9,
-    "cacheRead": 0.075
+    "input": 2.4,
+    "output": 12,
+    "cacheRead": 0.12
    },
-   "rawModel": "grok-4.5",
+   "rawModel": "[反重力量]gemini-4-carbon",
+   "rawGroup": "default",
+   "group": "default（默认分组，一般就选这个）"
+  },
+  "kimi-k2-7": {
+   "mode": "token",
+   "input": 3.9,
+   "output": 16.2,
+   "cacheRead": 0.78,
+   "creditRates": {
+    "input": 3.9,
+    "output": 16.2,
+    "cacheRead": 0.78
+   },
+   "rawModel": "kimi-k2.7",
+   "rawGroup": "default",
+   "group": "default（默认分组，一般就选这个）"
+  },
+  "claude-fable-5": {
+   "mode": "token",
+   "input": 15,
+   "output": 75,
+   "cacheRead": 1.5,
+   "creditRates": {
+    "input": 15,
+    "output": 75,
+    "cacheRead": 1.5
+   },
+   "rawModel": "[MAX-CC]claude-fable-5",
+   "rawGroup": "default",
+   "group": "default（默认分组，一般就选这个）"
+  },
+  "claude-opus-4-7": {
+   "mode": "token",
+   "input": 4.5,
+   "output": 22.5,
+   "cacheRead": 0.45,
+   "creditRates": {
+    "input": 4.5,
+    "output": 22.5,
+    "cacheRead": 0.45
+   },
+   "rawModel": "[kiro量高缓]claude-opus-4-7",
+   "rawGroup": "default",
+   "group": "default（默认分组，一般就选这个）"
+  },
+  "gemini-3-8-flash-high": {
+   "mode": "token",
+   "input": 0.225,
+   "output": 1.125,
+   "cacheRead": 0.0225,
+   "creditRates": {
+    "input": 0.225,
+    "output": 1.125,
+    "cacheRead": 0.0225
+   },
+   "rawModel": "[反重力量]gemini-3.8-flash-high",
+   "rawGroup": "default",
+   "group": "default（默认分组，一般就选这个）"
+  },
+  "kimi-k3": {
+   "mode": "token",
+   "input": 2.4,
+   "output": 12,
+   "cacheRead": 0.24,
+   "creditRates": {
+    "input": 2.4,
+    "output": 12,
+    "cacheRead": 0.24
+   },
+   "rawModel": "[0.12]kimi-k3",
+   "rawGroup": "default",
+   "group": "default（默认分组，一般就选这个）"
+  },
+  "claude-opus-4-8": {
+   "mode": "token",
+   "input": 4.5,
+   "output": 22.5,
+   "cacheRead": 0.45,
+   "creditRates": {
+    "input": 4.5,
+    "output": 22.5,
+    "cacheRead": 0.45
+   },
+   "rawModel": "[kiro量高缓]claude-opus-4-8",
+   "rawGroup": "default",
+   "group": "default（默认分组，一般就选这个）"
+  },
+  "claude-sonnet-4-6": {
+   "mode": "token",
+   "input": 2.7,
+   "output": 13.5,
+   "cacheRead": 0.27,
+   "creditRates": {
+    "input": 2.7,
+    "output": 13.5,
+    "cacheRead": 0.27
+   },
+   "rawModel": "[kiro量高缓]claude-sonnet-4-6",
+   "rawGroup": "default",
+   "group": "default（默认分组，一般就选这个）"
+  },
+  "kimi-k3-1-pro": {
+   "mode": "token",
+   "input": 1.56,
+   "output": 8.16,
+   "cacheRead": 0.156,
+   "creditRates": {
+    "input": 1.56,
+    "output": 8.16,
+    "cacheRead": 0.156
+   },
+   "rawModel": "[0.12]kimi-k3.1-pro",
+   "rawGroup": "default",
+   "group": "default（默认分组，一般就选这个）"
+  },
+  "gemini-4-argon": {
+   "mode": "token",
+   "input": 4.8,
+   "output": 24,
+   "cacheRead": 0.24,
+   "creditRates": {
+    "input": 4.8,
+    "output": 24,
+    "cacheRead": 0.24
+   },
+   "rawModel": "[抗截断][特价纯血]gemini-4-argon",
+   "rawGroup": "default",
+   "group": "default（默认分组，一般就选这个）"
+  },
+  "gemini-3-8-flash": {
+   "mode": "call",
+   "perCall": 0.015,
+   "creditRates": {
+    "perCall": 0.015
+   },
+   "rawModel": "[混合次]gemini-3.8-flash",
+   "rawGroup": "default",
+   "group": "default（默认分组，一般就选这个）"
+  },
+  "claude-opus-4-6-thinking": {
+   "mode": "token",
+   "input": 4.5,
+   "output": 22.5,
+   "cacheRead": 0.45,
+   "creditRates": {
+    "input": 4.5,
+    "output": 22.5,
+    "cacheRead": 0.45
+   },
+   "rawModel": "[kiro量高缓]claude-opus-4-6-thinking",
+   "rawGroup": "default",
+   "group": "default（默认分组，一般就选这个）"
+  },
+  "claude-haiku-4-5": {
+   "mode": "call",
+   "perCall": 0.007,
+   "creditRates": {
+    "perCall": 0.007
+   },
+   "rawModel": "[kiro-free]claude-haiku-4.5",
+   "rawGroup": "default",
+   "group": "default（默认分组，一般就选这个）"
+  },
+  "claude-opus-5-5-thinking": {
+   "mode": "token",
+   "input": 1.6,
+   "output": 8,
+   "cacheRead": 0.16,
+   "creditRates": {
+    "input": 1.6,
+    "output": 8,
+    "cacheRead": 0.16
+   },
+   "rawModel": "[AG量]claude-opus-5-5-thinking",
+   "rawGroup": "default",
+   "group": "default（默认分组，一般就选这个）"
+  },
+  "glm-5-3-flashx": {
+   "mode": "token",
+   "input": 0.24,
+   "output": 0.84,
+   "cacheRead": 0.0684,
+   "creditRates": {
+    "input": 0.24,
+    "output": 0.84,
+    "cacheRead": 0.0684
+   },
+   "rawModel": "[0.12]glm-5.3-flashx",
+   "rawGroup": "default",
+   "group": "default（默认分组，一般就选这个）"
+  },
+  "claude-sonnet-4-5": {
+   "mode": "call",
+   "perCall": 0.01,
+   "creditRates": {
+    "perCall": 0.01
+   },
+   "rawModel": "[kiro-free]claude-sonnet-4-5",
+   "rawGroup": "default",
+   "group": "default（默认分组，一般就选这个）"
+  },
+  "deepseek-v4-flash": {
+   "mode": "token",
+   "input": 0.69375,
+   "output": 2.08125,
+   "cacheRead": 0.069375,
+   "creditRates": {
+    "input": 0.69375,
+    "output": 2.08125,
+    "cacheRead": 0.069375
+   },
+   "rawModel": "[外审]deepseek-v4-flash",
+   "rawGroup": "default",
+   "group": "default（默认分组，一般就选这个）"
+  },
+  "grok-4-7-build-fast": {
+   "mode": "token",
+   "input": 75,
+   "output": 75,
+   "cacheRead": null,
+   "creditRates": {
+    "input": 75,
+    "output": 75,
+    "cacheRead": null
+   },
+   "rawModel": "grok-4.7-build-fast",
    "rawGroup": "default",
    "group": "default（默认分组，一般就选这个）"
   },
@@ -642,6 +556,112 @@
    "rawGroup": "default",
    "group": "default（默认分组，一般就选这个）"
   },
+  "gpt-6-astra": {
+   "mode": "token",
+   "input": 2,
+   "output": 10,
+   "cacheRead": 0.2,
+   "creditRates": {
+    "input": 2,
+    "output": 10,
+    "cacheRead": 0.2
+   },
+   "tiers": [
+    {
+     "maxTokens": 272000,
+     "input": 2,
+     "output": 10,
+     "cacheRead": 0.2,
+     "creditRates": {
+      "input": 2,
+      "output": 10,
+      "cacheRead": 0.2
+     }
+    },
+    {
+     "maxTokens": null,
+     "input": 4,
+     "output": 15,
+     "cacheRead": 0.4,
+     "creditRates": {
+      "input": 4,
+      "output": 15,
+      "cacheRead": 0.4
+     }
+    }
+   ],
+   "rawModel": "gpt-6-astra",
+   "rawGroup": "default",
+   "group": "default（默认分组，一般就选这个）"
+  },
+  "claude-sonnet-4-6-thinking": {
+   "mode": "call",
+   "perCall": 0.15,
+   "creditRates": {
+    "perCall": 0.15
+   },
+   "rawModel": "[高价稳定次kiro]claude-sonnet-4-6-thinking",
+   "rawGroup": "default",
+   "group": "default（默认分组，一般就选这个）"
+  },
+  "gemini-3-1-pro-preview": {
+   "mode": "call",
+   "perCall": 0.05,
+   "creditRates": {
+    "perCall": 0.05
+   },
+   "rawModel": "[官逆]gemini-3.1-pro-preview",
+   "rawGroup": "default",
+   "group": "default（默认分组，一般就选这个）"
+  },
+  "claude-fable-5-1-thinking": {
+   "mode": "call",
+   "perCall": 0.65,
+   "creditRates": {
+    "perCall": 0.65
+   },
+   "rawModel": "[测试kiro]claude-fable-5-1-thinking",
+   "rawGroup": "default",
+   "group": "default（默认分组，一般就选这个）"
+  },
+  "deepseek-v4-pro": {
+   "mode": "token",
+   "input": 2.08125,
+   "output": 6.24375,
+   "cacheRead": 0.0693749999993,
+   "creditRates": {
+    "input": 2.08125,
+    "output": 6.24375,
+    "cacheRead": 0.0693749999993
+   },
+   "rawModel": "[外审]deepseek-v4-pro",
+   "rawGroup": "default",
+   "group": "default（默认分组，一般就选这个）"
+  },
+  "gemini-3-1-pro": {
+   "mode": "call",
+   "perCall": 0.01,
+   "creditRates": {
+    "perCall": 0.01
+   },
+   "rawModel": "[逆向]gemini-3.1-pro",
+   "rawGroup": "default",
+   "group": "default（默认分组，一般就选这个）"
+  },
+  "deepseek-v4-1-flash-expires-on-0910": {
+   "mode": "token",
+   "input": 0.24,
+   "output": 0.98,
+   "cacheRead": 0.006,
+   "creditRates": {
+    "input": 0.24,
+    "output": 0.98,
+    "cacheRead": 0.006
+   },
+   "rawModel": "[0.12]deepseek-v4.1-flash-expires-on-0910",
+   "rawGroup": "default",
+   "group": "default（默认分组，一般就选这个）"
+  },
   "glm-5-1": {
    "mode": "token",
    "input": 4.8,
@@ -656,31 +676,45 @@
    "rawGroup": "default",
    "group": "default（默认分组，一般就选这个）"
   },
-  "kimi-k3-1-pro": {
+  "qwen3-8-max": {
    "mode": "token",
-   "input": 1.56,
-   "output": 8.16,
-   "cacheRead": 0.156,
+   "input": 7.2,
+   "output": 21.6,
+   "cacheRead": 0.9,
    "creditRates": {
-    "input": 1.56,
-    "output": 8.16,
-    "cacheRead": 0.156
+    "input": 7.2,
+    "output": 21.6,
+    "cacheRead": 0.9
    },
-   "rawModel": "[0.12]kimi-k3.1-pro",
+   "rawModel": "qwen3.8-max",
    "rawGroup": "default",
    "group": "default（默认分组，一般就选这个）"
   },
-  "gemini-3-8-flash-high": {
+  "claude-opus-5-thinking": {
    "mode": "token",
-   "input": 0.225,
-   "output": 1.125,
-   "cacheRead": 0.0225,
+   "input": 4.5,
+   "output": 22.5,
+   "cacheRead": 0.45,
    "creditRates": {
-    "input": 0.225,
-    "output": 1.125,
-    "cacheRead": 0.0225
+    "input": 4.5,
+    "output": 22.5,
+    "cacheRead": 0.45
    },
-   "rawModel": "[反重力量]gemini-3.8-flash-high",
+   "rawModel": "[kiro量高缓]claude-opus-5-thinking",
+   "rawGroup": "default",
+   "group": "default（默认分组，一般就选这个）"
+  },
+  "grok-4-7": {
+   "mode": "token",
+   "input": 0.3,
+   "output": 0.9,
+   "cacheRead": 0.03,
+   "creditRates": {
+    "input": 0.3,
+    "output": 0.9,
+    "cacheRead": 0.03
+   },
+   "rawModel": "grok-4.7",
    "rawGroup": "default",
    "group": "default（默认分组，一般就选这个）"
   },
@@ -722,51 +756,31 @@
    "rawGroup": "default",
    "group": "default（默认分组，一般就选这个）"
   },
-  "gpt-6-2-sol": {
+  "deepseek-3-2": {
    "mode": "token",
-   "input": 0.4,
-   "output": 2,
-   "cacheRead": 0.02,
+   "input": 0.6,
+   "output": 0.9,
+   "cacheRead": 0.05,
    "creditRates": {
-    "input": 0.4,
-    "output": 2,
-    "cacheRead": 0.02
+    "input": 0.6,
+    "output": 0.9,
+    "cacheRead": 0.05
    },
-   "tiers": [
-    {
-     "maxTokens": 272000,
-     "input": 0.4,
-     "output": 2,
-     "cacheRead": 0.02,
-     "creditRates": {
-      "input": 0.4,
-      "output": 2,
-      "cacheRead": 0.02
-     }
-    },
-    {
-     "maxTokens": null,
-     "input": 0.8,
-     "output": 3,
-     "cacheRead": 0.04,
-     "creditRates": {
-      "input": 0.8,
-      "output": 3,
-      "cacheRead": 0.04
-     }
-    }
-   ],
-   "rawModel": "gpt-6.2-sol",
+   "rawModel": "[free量]deepseek-3.2",
    "rawGroup": "default",
    "group": "default（默认分组，一般就选这个）"
   },
-  "claude-fable-5-1-thinking": {
-   "mode": "call",
-   "perCall": 0.65,
+  "glm-5-2": {
+   "mode": "token",
+   "input": 4.8,
+   "output": 16.8,
+   "cacheRead": 1.2,
    "creditRates": {
-    "perCall": 0.65
+    "input": 4.8,
+    "output": 16.8,
+    "cacheRead": 1.2
    },
-   "rawModel": "[测试kiro]claude-fable-5-1-thinking",
+   "rawModel": "[外审]glm-5.2",
    "rawGroup": "default",
    "group": "default（默认分组，一般就选这个）"
   },
@@ -808,21 +822,7 @@
    "rawGroup": "default",
    "group": "default（默认分组，一般就选这个）"
   },
-  "qwen3-8-max": {
-   "mode": "token",
-   "input": 7.2,
-   "output": 21.6,
-   "cacheRead": 0.9,
-   "creditRates": {
-    "input": 7.2,
-    "output": 21.6,
-    "cacheRead": 0.9
-   },
-   "rawModel": "qwen3.8-max",
-   "rawGroup": "default",
-   "group": "default（默认分组，一般就选这个）"
-  },
-  "claude-opus-4-8": {
+  "claude-opus-4-7-thinking": {
    "mode": "token",
    "input": 4.5,
    "output": 22.5,
@@ -832,147 +832,111 @@
     "output": 22.5,
     "cacheRead": 0.45
    },
-   "rawModel": "[kiro量高缓]claude-opus-4-8",
+   "rawModel": "[kiro量高缓]claude-opus-4-7-thinking",
    "rawGroup": "default",
    "group": "default（默认分组，一般就选这个）"
   },
-  "claude-opus-5-5": {
+  "gpt-6-1-sol": {
    "mode": "token",
-   "input": 1.6,
-   "output": 8,
-   "cacheRead": 0.16,
+   "input": 0.4,
+   "output": 2,
+   "cacheRead": 0.04,
    "creditRates": {
-    "input": 1.6,
-    "output": 8,
-    "cacheRead": 0.16
+    "input": 0.4,
+    "output": 2,
+    "cacheRead": 0.04
    },
-   "rawModel": "[AG量]claude-opus-5-5",
+   "tiers": [
+    {
+     "maxTokens": 272000,
+     "input": 0.4,
+     "output": 2,
+     "cacheRead": 0.04,
+     "creditRates": {
+      "input": 0.4,
+      "output": 2,
+      "cacheRead": 0.04
+     }
+    },
+    {
+     "maxTokens": null,
+     "input": 0.8,
+     "output": 3,
+     "cacheRead": 0.08,
+     "creditRates": {
+      "input": 0.8,
+      "output": 3,
+      "cacheRead": 0.08
+     }
+    }
+   ],
+   "rawModel": "gpt-6.1-sol",
    "rawGroup": "default",
    "group": "default（默认分组，一般就选这个）"
   },
-  "claude-opus-4-8-thinking": {
+  "gpt-6-1-terra": {
    "mode": "token",
-   "input": 4.5,
-   "output": 22.5,
-   "cacheRead": 0.45,
+   "input": 0.2,
+   "output": 1,
+   "cacheRead": 0.01,
    "creditRates": {
-    "input": 4.5,
-    "output": 22.5,
-    "cacheRead": 0.45
+    "input": 0.2,
+    "output": 1,
+    "cacheRead": 0.01
    },
-   "rawModel": "[kiro量高缓]claude-opus-4-8-thinking",
+   "tiers": [
+    {
+     "maxTokens": 272000,
+     "input": 0.2,
+     "output": 1,
+     "cacheRead": 0.01,
+     "creditRates": {
+      "input": 0.2,
+      "output": 1,
+      "cacheRead": 0.01
+     }
+    },
+    {
+     "maxTokens": null,
+     "input": 0.4,
+     "output": 1.5,
+     "cacheRead": 0.02,
+     "creditRates": {
+      "input": 0.4,
+      "output": 1.5,
+      "cacheRead": 0.02
+     }
+    }
+   ],
+   "rawModel": "gpt-6.1-terra",
    "rawGroup": "default",
    "group": "default（默认分组，一般就选这个）"
   },
-  "gpt-4o": {
+  "qwen4-35b-a3b": {
    "mode": "token",
-   "input": 0.75,
+   "input": 1,
    "output": 3,
-   "cacheRead": 0.375,
+   "cacheRead": 0.2,
    "creditRates": {
-    "input": 0.75,
+    "input": 1,
     "output": 3,
-    "cacheRead": 0.375
+    "cacheRead": 0.2
    },
-   "rawModel": "[官key]gpt-4o",
+   "rawModel": "[特殊供应]Qwen4-35B-A3B",
    "rawGroup": "default",
    "group": "default（默认分组，一般就选这个）"
   },
-  "deepseek-v4-1-flash-1017": {
-   "mode": "token",
-   "input": 0.604166666667,
-   "output": 2.41666666667,
-   "cacheRead": 0.0120833333333,
-   "creditRates": {
-    "input": 0.604166666667,
-    "output": 2.41666666667,
-    "cacheRead": 0.0120833333333
-   },
-   "rawModel": "[0.5]deepseek-v4.1-flash-1017",
-   "rawGroup": "default",
-   "group": "default（默认分组，一般就选这个）"
-  },
-  "gemini-3-1-pro-preview": {
-   "mode": "token",
-   "input": 3.6,
-   "output": 21.6,
-   "cacheRead": 0.36,
-   "creditRates": {
-    "input": 3.6,
-    "output": 21.6,
-    "cacheRead": 0.36
-   },
-   "rawModel": "[vertex]gemini-3.1-pro-preview",
-   "rawGroup": "default",
-   "group": "default（默认分组，一般就选这个）"
-  },
-  "deepseek-v4-pro-0813": {
-   "mode": "token",
-   "input": 1.08,
-   "output": 3.24,
-   "cacheRead": 0.036,
-   "creditRates": {
-    "input": 1.08,
-    "output": 3.24,
-    "cacheRead": 0.036
-   },
-   "rawModel": "[0.12]deepseek-v4-pro-0813",
-   "rawGroup": "default",
-   "group": "default（默认分组，一般就选这个）"
-  },
-  "kimi-k2-7": {
-   "mode": "token",
-   "input": 3.9,
-   "output": 16.2,
-   "cacheRead": 0.78,
-   "creditRates": {
-    "input": 3.9,
-    "output": 16.2,
-    "cacheRead": 0.78
-   },
-   "rawModel": "kimi-k2.7",
-   "rawGroup": "default",
-   "group": "default（默认分组，一般就选这个）"
-  },
-  "claude-fable-5-1": {
-   "mode": "token",
-   "input": 15,
-   "output": 75,
-   "cacheRead": 0.375,
-   "creditRates": {
-    "input": 15,
-    "output": 75,
-    "cacheRead": 0.375
-   },
-   "rawModel": "[MAX-CC]claude-fable-5-1",
-   "rawGroup": "default",
-   "group": "default（默认分组，一般就选这个）"
-  },
-  "claude-haiku-4-5": {
+  "claude-sonnet-5-thinking": {
    "mode": "call",
-   "perCall": 0.007,
+   "perCall": 0.15,
    "creditRates": {
-    "perCall": 0.007
+    "perCall": 0.15
    },
-   "rawModel": "[kiro-free]claude-haiku-4.5",
+   "rawModel": "[高价稳定次kiro]claude-sonnet-5-thinking",
    "rawGroup": "default",
    "group": "default（默认分组，一般就选这个）"
   },
-  "qwen3-7-max": {
-   "mode": "token",
-   "input": 7.2,
-   "output": 21.6,
-   "cacheRead": 1.44,
-   "creditRates": {
-    "input": 7.2,
-    "output": 21.6,
-    "cacheRead": 1.44
-   },
-   "rawModel": "qwen3.7-max",
-   "rawGroup": "default",
-   "group": "default（默认分组，一般就选这个）"
-  },
-  "grok-4-7-build-fast": {
+  "gpt-4o-mini": {
    "mode": "token",
    "input": 75,
    "output": 75,
@@ -982,83 +946,35 @@
     "output": 75,
     "cacheRead": null
    },
-   "rawModel": "grok-4.7-build-fast",
+   "rawModel": "[官key]gpt-4o-mini",
    "rawGroup": "default",
    "group": "default（默认分组，一般就选这个）"
   },
-  "gemini-2-5-pro": {
-   "mode": "call",
-   "perCall": 0.06,
-   "creditRates": {
-    "perCall": 0.06
-   },
-   "rawModel": "[vertex逆次]gemini-2.5-pro",
-   "rawGroup": "default",
-   "group": "default（默认分组，一般就选这个）"
-  },
-  "deepseek-v4-flash-0731": {
+  "glm-5-4": {
    "mode": "token",
-   "input": 0.97,
-   "output": 2.905,
-   "cacheRead": 0.0324999999998,
+   "input": 0.96,
+   "output": 3.36,
+   "cacheRead": 0.24,
    "creditRates": {
-    "input": 0.97,
-    "output": 2.905,
-    "cacheRead": 0.0324999999998
+    "input": 0.96,
+    "output": 3.36,
+    "cacheRead": 0.24
    },
-   "rawModel": "[自部署]deepseek-v4-flash-0731",
+   "rawModel": "[0.12]glm-5.4",
    "rawGroup": "default",
    "group": "default（默认分组，一般就选这个）"
   },
-  "deepseek-v4-flash": {
+  "claude-opus-4-5": {
    "mode": "token",
-   "input": 0.69375,
-   "output": 2.08125,
-   "cacheRead": 0.069375,
+   "input": 9,
+   "output": 45,
+   "cacheRead": 0.9,
    "creditRates": {
-    "input": 0.69375,
-    "output": 2.08125,
-    "cacheRead": 0.069375
+    "input": 9,
+    "output": 45,
+    "cacheRead": 0.9
    },
-   "rawModel": "[外审]deepseek-v4-flash",
-   "rawGroup": "default",
-   "group": "default（默认分组，一般就选这个）"
-  },
-  "deepseek-v4-flash-vision-exp": {
-   "mode": "token",
-   "input": 0.69375,
-   "output": 2.08125,
-   "cacheRead": 0.069375,
-   "creditRates": {
-    "input": 0.69375,
-    "output": 2.08125,
-    "cacheRead": 0.069375
-   },
-   "rawModel": "[外审]deepseek-v4-flash-vision-exp",
-   "rawGroup": "default",
-   "group": "default（默认分组，一般就选这个）"
-  },
-  "deepseek-v4-1-flash-expires-on-0910": {
-   "mode": "token",
-   "input": 0.24,
-   "output": 0.98,
-   "cacheRead": 0.006,
-   "creditRates": {
-    "input": 0.24,
-    "output": 0.98,
-    "cacheRead": 0.006
-   },
-   "rawModel": "[0.12]deepseek-v4.1-flash-expires-on-0910",
-   "rawGroup": "default",
-   "group": "default（默认分组，一般就选这个）"
-  },
-  "claude-sonnet-4-6-thinking": {
-   "mode": "call",
-   "perCall": 0.15,
-   "creditRates": {
-    "perCall": 0.15
-   },
-   "rawModel": "[高价稳定次kiro]claude-sonnet-4-6-thinking",
+   "rawModel": "[vertex]claude-opus-4-5",
    "rawGroup": "default",
    "group": "default（默认分组，一般就选这个）"
   },
@@ -1076,45 +992,107 @@
    "rawGroup": "default",
    "group": "default（默认分组，一般就选这个）"
   },
-  "grok-4-7": {
+  "gpt-6-2-sol": {
+   "mode": "token",
+   "input": 0.4,
+   "output": 2,
+   "cacheRead": 0.02,
+   "creditRates": {
+    "input": 0.4,
+    "output": 2,
+    "cacheRead": 0.02
+   },
+   "tiers": [
+    {
+     "maxTokens": 272000,
+     "input": 0.4,
+     "output": 2,
+     "cacheRead": 0.02,
+     "creditRates": {
+      "input": 0.4,
+      "output": 2,
+      "cacheRead": 0.02
+     }
+    },
+    {
+     "maxTokens": null,
+     "input": 0.8,
+     "output": 3,
+     "cacheRead": 0.04,
+     "creditRates": {
+      "input": 0.8,
+      "output": 3,
+      "cacheRead": 0.04
+     }
+    }
+   ],
+   "rawModel": "gpt-6.2-sol",
+   "rawGroup": "default",
+   "group": "default（默认分组，一般就选这个）"
+  },
+  "qwen3-7-max": {
+   "mode": "token",
+   "input": 7.2,
+   "output": 21.6,
+   "cacheRead": 1.44,
+   "creditRates": {
+    "input": 7.2,
+    "output": 21.6,
+    "cacheRead": 1.44
+   },
+   "rawModel": "qwen3.7-max",
+   "rawGroup": "default",
+   "group": "default（默认分组，一般就选这个）"
+  },
+  "claude-sonnet-5-5": {
+   "mode": "token",
+   "input": 1.8,
+   "output": 9,
+   "cacheRead": 0.09,
+   "creditRates": {
+    "input": 1.8,
+    "output": 9,
+    "cacheRead": 0.09
+   },
+   "rawModel": "[kiro量高缓]claude-sonnet-5-5",
+   "rawGroup": "default",
+   "group": "default（默认分组，一般就选这个）"
+  },
+  "deepseek-v4-flash-vision-exp": {
+   "mode": "token",
+   "input": 0.69375,
+   "output": 2.08125,
+   "cacheRead": 0.069375,
+   "creditRates": {
+    "input": 0.69375,
+    "output": 2.08125,
+    "cacheRead": 0.069375
+   },
+   "rawModel": "[外审]deepseek-v4-flash-vision-exp",
+   "rawGroup": "default",
+   "group": "default（默认分组，一般就选这个）"
+  },
+  "grok-4-5": {
    "mode": "token",
    "input": 0.3,
    "output": 0.9,
-   "cacheRead": 0.03,
+   "cacheRead": 0.075,
    "creditRates": {
     "input": 0.3,
     "output": 0.9,
-    "cacheRead": 0.03
+    "cacheRead": 0.075
    },
-   "rawModel": "grok-4.7",
+   "rawModel": "grok-4.5",
    "rawGroup": "default",
    "group": "default（默认分组，一般就选这个）"
   },
-  "claude-fable-5-2": {
-   "mode": "token",
-   "input": 12,
-   "output": 60,
-   "cacheRead": 0.3,
+  "gemini-3-1-flash-lite": {
+   "mode": "call",
+   "perCall": 0.005,
    "creditRates": {
-    "input": 12,
-    "output": 60,
-    "cacheRead": 0.3
+    "perCall": 0.005
    },
-   "rawModel": "[MAX-CC]claude-fable-5-2",
-   "rawGroup": "default",
-   "group": "default（默认分组，一般就选这个）"
-  },
-  "glm-5-3-flashx": {
-   "mode": "token",
-   "input": 0.24,
-   "output": 0.84,
-   "cacheRead": 0.0684,
-   "creditRates": {
-    "input": 0.24,
-    "output": 0.84,
-    "cacheRead": 0.0684
-   },
-   "rawModel": "[0.12]glm-5.3-flashx",
+   "rawModel": "[反重力次]gemini-3.1-flash-lite",
    "rawGroup": "default",
    "group": "default（默认分组，一般就选这个）"
   },
@@ -1132,306 +1110,46 @@
    "rawGroup": "default",
    "group": "default（默认分组，一般就选这个）"
   },
-  "gemini-3-1-pro": {
+  "gemini-2-5-pro": {
    "mode": "call",
-   "perCall": 0.01,
+   "perCall": 0.06,
    "creditRates": {
-    "perCall": 0.01
+    "perCall": 0.06
    },
-   "rawModel": "[逆向]gemini-3.1-pro",
+   "rawModel": "[vertex逆次]gemini-2.5-pro",
+   "rawGroup": "default",
+   "group": "default（默认分组，一般就选这个）"
+  },
+  "gpt-4o": {
+   "mode": "token",
+   "input": 0.75,
+   "output": 3,
+   "cacheRead": 0.375,
+   "creditRates": {
+    "input": 0.75,
+    "output": 3,
+    "cacheRead": 0.375
+   },
+   "rawModel": "[官key]gpt-4o",
+   "rawGroup": "default",
+   "group": "default（默认分组，一般就选这个）"
+  },
+  "claude-fable-5-2": {
+   "mode": "token",
+   "input": 12,
+   "output": 60,
+   "cacheRead": 0.3,
+   "creditRates": {
+    "input": 12,
+    "output": 60,
+    "cacheRead": 0.3
+   },
+   "rawModel": "[MAX-CC]claude-fable-5-2",
    "rawGroup": "default",
    "group": "default（默认分组，一般就选这个）"
   }
  },
  "offerTiers": {
-  "gemini-4-argon": [
-   {
-    "mode": "token",
-    "input": 4.8,
-    "output": 24,
-    "cacheRead": 0.24,
-    "creditRates": {
-     "input": 4.8,
-     "output": 24,
-     "cacheRead": 0.24
-    },
-    "rawModel": "[抗截断][特价纯血]gemini-4-argon",
-    "rawGroup": "default",
-    "group": "default（默认分组，一般就选这个）"
-   },
-   {
-    "mode": "token",
-    "input": 4.8,
-    "output": 24,
-    "cacheRead": 0.24,
-    "creditRates": {
-     "input": 4.8,
-     "output": 24,
-     "cacheRead": 0.24
-    },
-    "rawModel": "[特价纯血]gemini-4-argon",
-    "rawGroup": "default",
-    "group": "default（默认分组，一般就选这个）"
-   },
-   {
-    "mode": "token",
-    "input": 10,
-    "output": 50,
-    "cacheRead": 0.5,
-    "creditRates": {
-     "input": 10,
-     "output": 50,
-     "cacheRead": 0.5
-    },
-    "rawModel": "[vertex]gemini-4-argon",
-    "rawGroup": "default",
-    "group": "default（默认分组，一般就选这个）"
-   },
-   {
-    "mode": "call",
-    "perCall": 0.06,
-    "creditRates": {
-     "perCall": 0.06
-    },
-    "rawModel": "[混合次]gemini-4-argon",
-    "rawGroup": "default",
-    "group": "default（默认分组，一般就选这个）"
-   },
-   {
-    "mode": "call",
-    "perCall": 0.08,
-    "creditRates": {
-     "perCall": 0.08
-    },
-    "rawModel": "[ais]gemini-4-argon",
-    "rawGroup": "default",
-    "group": "default（默认分组，一般就选这个）"
-   },
-   {
-    "mode": "call",
-    "perCall": 0.08,
-    "creditRates": {
-     "perCall": 0.08
-    },
-    "rawModel": "[抗截断][ais]gemini-4-argon",
-    "rawGroup": "default",
-    "group": "default（默认分组，一般就选这个）"
-   },
-   {
-    "mode": "call",
-    "perCall": 0.1,
-    "creditRates": {
-     "perCall": 0.1
-    },
-    "rawModel": "[vertex逆次]gemini-4-argon",
-    "rawGroup": "default",
-    "group": "default（默认分组，一般就选这个）"
-   }
-  ],
-  "claude-sonnet-5": [
-   {
-    "mode": "token",
-    "input": 1.8,
-    "output": 9,
-    "cacheRead": 0.18,
-    "creditRates": {
-     "input": 1.8,
-     "output": 9,
-     "cacheRead": 0.18
-    },
-    "rawModel": "[kiro量高缓]claude-sonnet-5",
-    "rawGroup": "default",
-    "group": "default（默认分组，一般就选这个）"
-   },
-   {
-    "mode": "token",
-    "input": 3,
-    "output": 15,
-    "cacheRead": 0.3,
-    "creditRates": {
-     "input": 3,
-     "output": 15,
-     "cacheRead": 0.3
-    },
-    "rawModel": "[MAX-CC]claude-sonnet-5",
-    "rawGroup": "default",
-    "group": "default（默认分组，一般就选这个）"
-   },
-   {
-    "mode": "token",
-    "input": 75,
-    "output": 75,
-    "cacheRead": null,
-    "creditRates": {
-     "input": 75,
-     "output": 75,
-     "cacheRead": null
-    },
-    "rawModel": "[vertex]claude-sonnet-5",
-    "rawGroup": "default",
-    "group": "default（默认分组，一般就选这个）"
-   },
-   {
-    "mode": "call",
-    "perCall": 0.15,
-    "creditRates": {
-     "perCall": 0.15
-    },
-    "rawModel": "[高价稳定次kiro]claude-sonnet-5",
-    "rawGroup": "default",
-    "group": "default（默认分组，一般就选这个）"
-   }
-  ],
-  "claude-sonnet-4-6": [
-   {
-    "mode": "token",
-    "input": 2.7,
-    "output": 13.5,
-    "cacheRead": 0.27,
-    "creditRates": {
-     "input": 2.7,
-     "output": 13.5,
-     "cacheRead": 0.27
-    },
-    "rawModel": "[kiro量高缓]claude-sonnet-4-6",
-    "rawGroup": "default",
-    "group": "default（默认分组，一般就选这个）"
-   },
-   {
-    "mode": "token",
-    "input": 4.5,
-    "output": 22.5,
-    "cacheRead": 0.45,
-    "creditRates": {
-     "input": 4.5,
-     "output": 22.5,
-     "cacheRead": 0.45
-    },
-    "rawModel": "[MAX-CC]claude-sonnet-4-6",
-    "rawGroup": "default",
-    "group": "default（默认分组，一般就选这个）"
-   },
-   {
-    "mode": "token",
-    "input": 75,
-    "output": 375,
-    "cacheRead": null,
-    "creditRates": {
-     "input": 75,
-     "output": 375,
-     "cacheRead": null
-    },
-    "rawModel": "[vertex]claude-sonnet-4-6",
-    "rawGroup": "default",
-    "group": "default（默认分组，一般就选这个）"
-   },
-   {
-    "mode": "call",
-    "perCall": 0.15,
-    "creditRates": {
-     "perCall": 0.15
-    },
-    "rawModel": "[高价稳定次kiro]claude-sonnet-4-6",
-    "rawGroup": "default",
-    "group": "default（默认分组，一般就选这个）"
-   }
-  ],
-  "claude-opus-4-7-thinking": [
-   {
-    "mode": "token",
-    "input": 4.5,
-    "output": 22.5,
-    "cacheRead": 0.45,
-    "creditRates": {
-     "input": 4.5,
-     "output": 22.5,
-     "cacheRead": 0.45
-    },
-    "rawModel": "[kiro量高缓]claude-opus-4-7-thinking",
-    "rawGroup": "default",
-    "group": "default（默认分组，一般就选这个）"
-   },
-   {
-    "mode": "token",
-    "input": 75,
-    "output": 375,
-    "cacheRead": null,
-    "creditRates": {
-     "input": 75,
-     "output": 375,
-     "cacheRead": null
-    },
-    "rawModel": "claude-opus-4-7-thinking",
-    "rawGroup": "default",
-    "group": "default（默认分组，一般就选这个）"
-   },
-   {
-    "mode": "call",
-    "perCall": 0.2,
-    "creditRates": {
-     "perCall": 0.2
-    },
-    "rawModel": "[高价稳定次kiro]claude-opus-4-7-thinking",
-    "rawGroup": "default",
-    "group": "default（默认分组，一般就选这个）"
-   }
-  ],
-  "claude-opus-4-5": [
-   {
-    "mode": "token",
-    "input": 9,
-    "output": 45,
-    "cacheRead": 0.9,
-    "creditRates": {
-     "input": 9,
-     "output": 45,
-     "cacheRead": 0.9
-    },
-    "rawModel": "[vertex]claude-opus-4-5",
-    "rawGroup": "default",
-    "group": "default（默认分组，一般就选这个）"
-   },
-   {
-    "mode": "token",
-    "input": 75,
-    "output": 375,
-    "cacheRead": null,
-    "creditRates": {
-     "input": 75,
-     "output": 375,
-     "cacheRead": null
-    },
-    "rawModel": "[vertex]claude-opus-4-5-20251101",
-    "rawGroup": "default",
-    "group": "default（默认分组，一般就选这个）"
-   },
-   {
-    "mode": "call",
-    "perCall": 0.8,
-    "creditRates": {
-     "perCall": 0.8
-    },
-    "rawModel": "[稳定 AWSB次]claude-opus-4-5",
-    "rawGroup": "default",
-    "group": "default（默认分组，一般就选这个）"
-   }
-  ],
-  "claude-fable-5": [
-   {
-    "mode": "token",
-    "input": 15,
-    "output": 75,
-    "cacheRead": 1.5,
-    "creditRates": {
-     "input": 15,
-     "output": 75,
-     "cacheRead": 1.5
-    },
-    "rawModel": "[MAX-CC]claude-fable-5",
-    "rawGroup": "default",
-    "group": "default（默认分组，一般就选这个）"
-   }
-  ],
   "deepseek-v4-1-flash": [
    {
     "mode": "token",
@@ -1486,51 +1204,7 @@
     "group": "default（默认分组，一般就选这个）"
    }
   ],
-  "kimi-k3": [
-   {
-    "mode": "token",
-    "input": 2.4,
-    "output": 12,
-    "cacheRead": 0.24,
-    "creditRates": {
-     "input": 2.4,
-     "output": 12,
-     "cacheRead": 0.24
-    },
-    "rawModel": "[0.12]kimi-k3",
-    "rawGroup": "default",
-    "group": "default（默认分组，一般就选这个）"
-   },
-   {
-    "mode": "token",
-    "input": 4,
-    "output": 20,
-    "cacheRead": 0.4,
-    "creditRates": {
-     "input": 4,
-     "output": 20,
-     "cacheRead": 0.4
-    },
-    "rawModel": "[0.2]kimi-k3",
-    "rawGroup": "default",
-    "group": "default（默认分组，一般就选这个）"
-   },
-   {
-    "mode": "token",
-    "input": 10,
-    "output": 50,
-    "cacheRead": 1,
-    "creditRates": {
-     "input": 10,
-     "output": 50,
-     "cacheRead": 1
-    },
-    "rawModel": "kimi-k3",
-    "rawGroup": "default",
-    "group": "default（默认分组，一般就选这个）"
-   }
-  ],
-  "claude-opus-5": [
+  "claude-opus-4-8-thinking": [
    {
     "mode": "token",
     "input": 4.5,
@@ -1541,35 +1215,21 @@
      "output": 22.5,
      "cacheRead": 0.45
     },
-    "rawModel": "[kiro量高缓]claude-opus-5",
-    "rawGroup": "default",
-    "group": "default（默认分组，一般就选这个）"
-   },
-   {
-    "mode": "token",
-    "input": 7.5,
-    "output": 37.5,
-    "cacheRead": 0.75,
-    "creditRates": {
-     "input": 7.5,
-     "output": 37.5,
-     "cacheRead": 0.75
-    },
-    "rawModel": "[MAX-CC]claude-opus-5",
+    "rawModel": "[kiro量高缓]claude-opus-4-8-thinking",
     "rawGroup": "default",
     "group": "default（默认分组，一般就选这个）"
    },
    {
     "mode": "token",
     "input": 75,
-    "output": 75,
+    "output": 375,
     "cacheRead": null,
     "creditRates": {
      "input": 75,
-     "output": 75,
+     "output": 375,
      "cacheRead": null
     },
-    "rawModel": "[vertex]claude-opus-5",
+    "rawModel": "claude-opus-4-8-thinking",
     "rawGroup": "default",
     "group": "default（默认分组，一般就选这个）"
    },
@@ -1579,57 +1239,63 @@
     "creditRates": {
      "perCall": 0.2
     },
-    "rawModel": "[高价稳定次kiro]claude-opus-5",
-    "rawGroup": "default",
-    "group": "default（默认分组，一般就选这个）"
-   },
-   {
-    "mode": "call",
-    "perCall": 0.8,
-    "creditRates": {
-     "perCall": 0.8
-    },
-    "rawModel": "[AWSB次]claude-opus-5",
-    "rawGroup": "default",
-    "group": "default（默认分组，一般就选这个）"
-   },
-   {
-    "mode": "call",
-    "perCall": 0.8,
-    "creditRates": {
-     "perCall": 0.8
-    },
-    "rawModel": "[MAX次]claude-opus-5",
+    "rawModel": "[高价稳定次kiro]claude-opus-4-8-thinking",
     "rawGroup": "default",
     "group": "default（默认分组，一般就选这个）"
    }
   ],
-  "claude-sonnet-5-5": [
+  "claude-fable-5-1": [
    {
     "mode": "token",
-    "input": 1.8,
-    "output": 9,
-    "cacheRead": 0.09,
+    "input": 15,
+    "output": 75,
+    "cacheRead": 0.375,
     "creditRates": {
-     "input": 1.8,
-     "output": 9,
-     "cacheRead": 0.09
+     "input": 15,
+     "output": 75,
+     "cacheRead": 0.375
     },
-    "rawModel": "[kiro量高缓]claude-sonnet-5-5",
+    "rawModel": "[MAX-CC]claude-fable-5-1",
+    "rawGroup": "default",
+    "group": "default（默认分组，一般就选这个）"
+   },
+   {
+    "mode": "call",
+    "perCall": 0.65,
+    "creditRates": {
+     "perCall": 0.65
+    },
+    "rawModel": "[测试kiro]claude-fable-5-1",
+    "rawGroup": "default",
+    "group": "default（默认分组，一般就选这个）"
+   }
+  ],
+  "claude-opus-5-5": [
+   {
+    "mode": "token",
+    "input": 1.6,
+    "output": 8,
+    "cacheRead": 0.16,
+    "creditRates": {
+     "input": 1.6,
+     "output": 8,
+     "cacheRead": 0.16
+    },
+    "rawModel": "[AG量]claude-opus-5-5",
     "rawGroup": "default",
     "group": "default（默认分组，一般就选这个）"
    },
    {
     "mode": "token",
-    "input": 3,
-    "output": 15,
-    "cacheRead": 0.15,
+    "input": 2.4,
+    "output": 12,
+    "cacheRead": 0.24,
     "creditRates": {
-     "input": 3,
-     "output": 15,
-     "cacheRead": 0.15
+     "input": 2.4,
+     "output": 12,
+     "cacheRead": 0.24
     },
-    "rawModel": "[MAX-CC]claude-sonnet-5-5",
+    "rawModel": "[稳定AG量]claude-opus-5-5",
     "rawGroup": "default",
     "group": "default（默认分组，一般就选这个）"
    },
@@ -1637,13 +1303,261 @@
     "mode": "token",
     "input": 3.6,
     "output": 18,
-    "cacheRead": 0.36,
+    "cacheRead": 0.18,
     "creditRates": {
      "input": 3.6,
      "output": 18,
-     "cacheRead": 0.36
+     "cacheRead": 0.18
     },
-    "rawModel": "[vertex]claude-sonnet-5-5",
+    "rawModel": "[kiro量高缓]claude-opus-5-5",
+    "rawGroup": "default",
+    "group": "default（默认分组，一般就选这个）"
+   },
+   {
+    "mode": "token",
+    "input": 6,
+    "output": 30,
+    "cacheRead": 0.3,
+    "creditRates": {
+     "input": 6,
+     "output": 30,
+     "cacheRead": 0.3
+    },
+    "rawModel": "[MAX-CC]claude-opus-5-5",
+    "rawGroup": "default",
+    "group": "default（默认分组，一般就选这个）"
+   },
+   {
+    "mode": "token",
+    "input": 7.2,
+    "output": 36,
+    "cacheRead": 0.72,
+    "creditRates": {
+     "input": 7.2,
+     "output": 36,
+     "cacheRead": 0.72
+    },
+    "rawModel": "[vertex]claude-opus-5-5",
+    "rawGroup": "default",
+    "group": "default（默认分组，一般就选这个）"
+   },
+   {
+    "mode": "call",
+    "perCall": 0.2,
+    "creditRates": {
+     "perCall": 0.2
+    },
+    "rawModel": "[高价稳定次kiro]claude-opus-5-5",
+    "rawGroup": "default",
+    "group": "default（默认分组，一般就选这个）"
+   },
+   {
+    "mode": "call",
+    "perCall": 0.8,
+    "creditRates": {
+     "perCall": 0.8
+    },
+    "rawModel": "[稳定 AWSB次]claude-opus-5-5",
+    "rawGroup": "default",
+    "group": "default（默认分组，一般就选这个）"
+   }
+  ],
+  "deepseek-v4-pro-0813": [
+   {
+    "mode": "token",
+    "input": 1.08,
+    "output": 3.24,
+    "cacheRead": 0.036,
+    "creditRates": {
+     "input": 1.08,
+     "output": 3.24,
+     "cacheRead": 0.036
+    },
+    "rawModel": "[0.12]deepseek-v4-pro-0813",
+    "rawGroup": "default",
+    "group": "default（默认分组，一般就选这个）"
+   },
+   {
+    "mode": "token",
+    "input": 2.905,
+    "output": 8.72,
+    "cacheRead": 0.0950000000014,
+    "creditRates": {
+     "input": 2.905,
+     "output": 8.72,
+     "cacheRead": 0.0950000000014
+    },
+    "rawModel": "[自部署]deepseek-v4-pro-0813",
+    "rawGroup": "default",
+    "group": "default（默认分组，一般就选这个）"
+   }
+  ],
+  "gpt-6-sol": [
+   {
+    "mode": "token",
+    "input": 0.4,
+    "output": 2,
+    "cacheRead": 0.04,
+    "creditRates": {
+     "input": 0.4,
+     "output": 2,
+     "cacheRead": 0.04
+    },
+    "tiers": [
+     {
+      "maxTokens": 272000,
+      "input": 0.4,
+      "output": 2,
+      "cacheRead": 0.04,
+      "creditRates": {
+       "input": 0.4,
+       "output": 2,
+       "cacheRead": 0.04
+      }
+     },
+     {
+      "maxTokens": null,
+      "input": 0.8,
+      "output": 3,
+      "cacheRead": 0.08,
+      "creditRates": {
+       "input": 0.8,
+       "output": 3,
+       "cacheRead": 0.08
+      }
+     }
+    ],
+    "rawModel": "gpt-6-sol",
+    "rawGroup": "default",
+    "group": "default（默认分组，一般就选这个）"
+   },
+   {
+    "mode": "token",
+    "input": 0.4,
+    "output": 2,
+    "cacheRead": 0.04,
+    "creditRates": {
+     "input": 0.4,
+     "output": 2,
+     "cacheRead": 0.04
+    },
+    "tiers": [
+     {
+      "maxTokens": 272000,
+      "input": 0.4,
+      "output": 2,
+      "cacheRead": 0.04,
+      "creditRates": {
+       "input": 0.4,
+       "output": 2,
+       "cacheRead": 0.04
+      }
+     },
+     {
+      "maxTokens": null,
+      "input": 0.8,
+      "output": 3,
+      "cacheRead": 0.08,
+      "creditRates": {
+       "input": 0.8,
+       "output": 3,
+       "cacheRead": 0.08
+      }
+     }
+    ],
+    "rawModel": "gpt-6-sol",
+    "rawGroup": "GPT-pro",
+    "group": "GPT-pro（只能用 GPT 模型）"
+   },
+   {
+    "mode": "token",
+    "input": 0.6,
+    "output": 3,
+    "cacheRead": 0.06,
+    "creditRates": {
+     "input": 0.6,
+     "output": 3,
+     "cacheRead": 0.06
+    },
+    "tiers": [
+     {
+      "maxTokens": 272000,
+      "input": 0.6,
+      "output": 3,
+      "cacheRead": 0.06,
+      "creditRates": {
+       "input": 0.6,
+       "output": 3,
+       "cacheRead": 0.06
+      }
+     },
+     {
+      "maxTokens": null,
+      "input": 1.2,
+      "output": 4.5,
+      "cacheRead": 0.12,
+      "creditRates": {
+       "input": 1.2,
+       "output": 4.5,
+       "cacheRead": 0.12
+      }
+     }
+    ],
+    "rawModel": "[官key]gpt-6-sol",
+    "rawGroup": "default",
+    "group": "default（默认分组，一般就选这个）"
+   }
+  ],
+  "glm-5-3": [
+   {
+    "mode": "token",
+    "input": 0.96,
+    "output": 3.36,
+    "cacheRead": 0.24,
+    "creditRates": {
+     "input": 0.96,
+     "output": 3.36,
+     "cacheRead": 0.24
+    },
+    "rawModel": "[0.12]glm-5.3",
+    "rawGroup": "default",
+    "group": "default（默认分组，一般就选这个）"
+   },
+   {
+    "mode": "token",
+    "input": 1.6,
+    "output": 5.6,
+    "cacheRead": 0.4,
+    "creditRates": {
+     "input": 1.6,
+     "output": 5.6,
+     "cacheRead": 0.4
+    },
+    "rawModel": "[0.2]glm-5.3",
+    "rawGroup": "default",
+    "group": "default（默认分组，一般就选这个）"
+   },
+   {
+    "mode": "token",
+    "input": 4.8,
+    "output": 16.8,
+    "cacheRead": 1.2,
+    "creditRates": {
+     "input": 4.8,
+     "output": 16.8,
+     "cacheRead": 1.2
+    },
+    "rawModel": "[外审]glm-5.3",
+    "rawGroup": "default",
+    "group": "default（默认分组，一般就选这个）"
+   },
+   {
+    "mode": "call",
+    "perCall": 0.04,
+    "creditRates": {
+     "perCall": 0.04
+    },
+    "rawModel": "[次]glm-5.3",
     "rawGroup": "default",
     "group": "default（默认分组，一般就选这个）"
    }
@@ -1774,20 +1688,6 @@
     "group": "default（默认分组，一般就选这个）"
    },
    {
-    "mode": "token",
-    "input": 3.75,
-    "output": 18.75,
-    "cacheRead": 0.1875,
-    "creditRates": {
-     "input": 3.75,
-     "output": 18.75,
-     "cacheRead": 0.1875
-    },
-    "rawModel": "[vertex]gemini-4-hydrogen",
-    "rawGroup": "default",
-    "group": "default（默认分组，一般就选这个）"
-   },
-   {
     "mode": "call",
     "perCall": 0.04,
     "creditRates": {
@@ -1834,6 +1734,184 @@
      "perCall": 0.08
     },
     "rawModel": "[vertex逆次]gemini-4-hydrogen",
+    "rawGroup": "default",
+    "group": "default（默认分组，一般就选这个）"
+   }
+  ],
+  "claude-opus-4-6": [
+   {
+    "mode": "token",
+    "input": 4.5,
+    "output": 22.5,
+    "cacheRead": 0.45,
+    "creditRates": {
+     "input": 4.5,
+     "output": 22.5,
+     "cacheRead": 0.45
+    },
+    "rawModel": "[kiro量高缓]claude-opus-4-6",
+    "rawGroup": "default",
+    "group": "default（默认分组，一般就选这个）"
+   },
+   {
+    "mode": "token",
+    "input": 7.5,
+    "output": 37.5,
+    "cacheRead": 0.75,
+    "creditRates": {
+     "input": 7.5,
+     "output": 37.5,
+     "cacheRead": 0.75
+    },
+    "rawModel": "[MAX-CC]claude-opus-4-6",
+    "rawGroup": "default",
+    "group": "default（默认分组，一般就选这个）"
+   },
+   {
+    "mode": "token",
+    "input": 9,
+    "output": 45,
+    "cacheRead": 0.9,
+    "creditRates": {
+     "input": 9,
+     "output": 45,
+     "cacheRead": 0.9
+    },
+    "rawModel": "[vertex]claude-opus-4-6",
+    "rawGroup": "default",
+    "group": "default（默认分组，一般就选这个）"
+   },
+   {
+    "mode": "call",
+    "perCall": 0.2,
+    "creditRates": {
+     "perCall": 0.2
+    },
+    "rawModel": "[高价稳定次kiro]claude-opus-4-6",
+    "rawGroup": "default",
+    "group": "default（默认分组，一般就选这个）"
+   },
+   {
+    "mode": "call",
+    "perCall": 0.45,
+    "creditRates": {
+     "perCall": 0.45
+    },
+    "rawModel": "[速刷 AWSB次]-claude-opus-4-6",
+    "rawGroup": "default",
+    "group": "default（默认分组，一般就选这个）"
+   },
+   {
+    "mode": "call",
+    "perCall": 0.6,
+    "creditRates": {
+     "perCall": 0.6
+    },
+    "rawModel": "[VER次]claude-opus-4-6",
+    "rawGroup": "default",
+    "group": "default（默认分组，一般就选这个）"
+   },
+   {
+    "mode": "call",
+    "perCall": 0.8,
+    "creditRates": {
+     "perCall": 0.8
+    },
+    "rawModel": "[AWSB次]claude-opus-4-6",
+    "rawGroup": "default",
+    "group": "default（默认分组，一般就选这个）"
+   },
+   {
+    "mode": "call",
+    "perCall": 0.8,
+    "creditRates": {
+     "perCall": 0.8
+    },
+    "rawModel": "[MAX次]claude-opus-4-6",
+    "rawGroup": "default",
+    "group": "default（默认分组，一般就选这个）"
+   },
+   {
+    "mode": "call",
+    "perCall": 0.8,
+    "creditRates": {
+     "perCall": 0.8
+    },
+    "rawModel": "[稳定 AWSB次]claude-opus-4-6",
+    "rawGroup": "default",
+    "group": "default（默认分组，一般就选这个）"
+   }
+  ],
+  "claude-opus-5": [
+   {
+    "mode": "token",
+    "input": 4.5,
+    "output": 22.5,
+    "cacheRead": 0.45,
+    "creditRates": {
+     "input": 4.5,
+     "output": 22.5,
+     "cacheRead": 0.45
+    },
+    "rawModel": "[kiro量高缓]claude-opus-5",
+    "rawGroup": "default",
+    "group": "default（默认分组，一般就选这个）"
+   },
+   {
+    "mode": "token",
+    "input": 7.5,
+    "output": 37.5,
+    "cacheRead": 0.75,
+    "creditRates": {
+     "input": 7.5,
+     "output": 37.5,
+     "cacheRead": 0.75
+    },
+    "rawModel": "[MAX-CC]claude-opus-5",
+    "rawGroup": "default",
+    "group": "default（默认分组，一般就选这个）"
+   },
+   {
+    "mode": "token",
+    "input": 75,
+    "output": 75,
+    "cacheRead": null,
+    "creditRates": {
+     "input": 75,
+     "output": 75,
+     "cacheRead": null
+    },
+    "rawModel": "[vertex]claude-opus-5",
+    "rawGroup": "default",
+    "group": "default（默认分组，一般就选这个）"
+   },
+   {
+    "mode": "call",
+    "perCall": 0.2,
+    "creditRates": {
+     "perCall": 0.2
+    },
+    "rawModel": "[高价稳定次kiro]claude-opus-5",
+    "rawGroup": "default",
+    "group": "default（默认分组，一般就选这个）"
+   },
+   {
+    "mode": "call",
+    "perCall": 0.8,
+    "creditRates": {
+     "perCall": 0.8
+    },
+    "rawModel": "[AWSB次]claude-opus-5",
+    "rawGroup": "default",
+    "group": "default（默认分组，一般就选这个）"
+   },
+   {
+    "mode": "call",
+    "perCall": 0.8,
+    "creditRates": {
+     "perCall": 0.8
+    },
+    "rawModel": "[MAX次]claude-opus-5",
     "rawGroup": "default",
     "group": "default（默认分组，一般就选这个）"
    }
@@ -1954,123 +2032,301 @@
     "group": "default（默认分组，一般就选这个）"
    }
   ],
-  "gpt-6-sol": [
+  "deepseek-v4-1-flash-1017": [
    {
     "mode": "token",
-    "input": 0.4,
-    "output": 2,
-    "cacheRead": 0.04,
+    "input": 0.604166666667,
+    "output": 2.41666666667,
+    "cacheRead": 0.0120833333333,
     "creditRates": {
-     "input": 0.4,
-     "output": 2,
-     "cacheRead": 0.04
+     "input": 0.604166666667,
+     "output": 2.41666666667,
+     "cacheRead": 0.0120833333333
     },
-    "tiers": [
-     {
-      "maxTokens": 272000,
-      "input": 0.4,
-      "output": 2,
-      "cacheRead": 0.04,
-      "creditRates": {
-       "input": 0.4,
-       "output": 2,
-       "cacheRead": 0.04
-      }
-     },
-     {
-      "maxTokens": null,
-      "input": 0.8,
-      "output": 3,
-      "cacheRead": 0.08,
-      "creditRates": {
-       "input": 0.8,
-       "output": 3,
-       "cacheRead": 0.08
-      }
-     }
-    ],
-    "rawModel": "gpt-6-sol",
+    "rawModel": "[0.5]deepseek-v4.1-flash-1017",
     "rawGroup": "default",
     "group": "default（默认分组，一般就选这个）"
    },
    {
     "mode": "token",
-    "input": 0.4,
-    "output": 2,
-    "cacheRead": 0.04,
+    "input": 1.5,
+    "output": 5,
+    "cacheRead": 0.36,
     "creditRates": {
-     "input": 0.4,
-     "output": 2,
-     "cacheRead": 0.04
+     "input": 1.5,
+     "output": 5,
+     "cacheRead": 0.36
     },
-    "tiers": [
-     {
-      "maxTokens": 272000,
-      "input": 0.4,
-      "output": 2,
-      "cacheRead": 0.04,
-      "creditRates": {
-       "input": 0.4,
-       "output": 2,
-       "cacheRead": 0.04
-      }
-     },
-     {
-      "maxTokens": null,
-      "input": 0.8,
-      "output": 3,
-      "cacheRead": 0.08,
-      "creditRates": {
-       "input": 0.8,
-       "output": 3,
-       "cacheRead": 0.08
-      }
-     }
-    ],
-    "rawModel": "gpt-6-sol",
-    "rawGroup": "GPT-pro",
-    "group": "GPT-pro（只能用 GPT 模型）"
-   },
-   {
-    "mode": "token",
-    "input": 0.6,
-    "output": 3,
-    "cacheRead": 0.06,
-    "creditRates": {
-     "input": 0.6,
-     "output": 3,
-     "cacheRead": 0.06
-    },
-    "tiers": [
-     {
-      "maxTokens": 272000,
-      "input": 0.6,
-      "output": 3,
-      "cacheRead": 0.06,
-      "creditRates": {
-       "input": 0.6,
-       "output": 3,
-       "cacheRead": 0.06
-      }
-     },
-     {
-      "maxTokens": null,
-      "input": 1.2,
-      "output": 4.5,
-      "cacheRead": 0.12,
-      "creditRates": {
-       "input": 1.2,
-       "output": 4.5,
-       "cacheRead": 0.12
-      }
-     }
-    ],
-    "rawModel": "[官key]gpt-6-sol",
+    "rawModel": "[特殊供应]deepseek-v4.1-flash-1017",
     "rawGroup": "default",
     "group": "default（默认分组，一般就选这个）"
    }
   ],
-  "claude-opus-4-6": [
+  "claude-sonnet-5": [
+   {
+    "mode": "token",
+    "input": 1.8,
+    "output": 9,
+    "cacheRead": 0.18,
+    "creditRates": {
+     "input": 1.8,
+     "output": 9,
+     "cacheRead": 0.18
+    },
+    "rawModel": "[kiro量高缓]claude-sonnet-5",
+    "rawGroup": "default",
+    "group": "default（默认分组，一般就选这个）"
+   },
+   {
+    "mode": "token",
+    "input": 3,
+    "output": 15,
+    "cacheRead": 0.3,
+    "creditRates": {
+     "input": 3,
+     "output": 15,
+     "cacheRead": 0.3
+    },
+    "rawModel": "[MAX-CC]claude-sonnet-5",
+    "rawGroup": "default",
+    "group": "default（默认分组，一般就选这个）"
+   },
+   {
+    "mode": "token",
+    "input": 75,
+    "output": 75,
+    "cacheRead": null,
+    "creditRates": {
+     "input": 75,
+     "output": 75,
+     "cacheRead": null
+    },
+    "rawModel": "[vertex]claude-sonnet-5",
+    "rawGroup": "default",
+    "group": "default（默认分组，一般就选这个）"
+   },
+   {
+    "mode": "call",
+    "perCall": 0.15,
+    "creditRates": {
+     "perCall": 0.15
+    },
+    "rawModel": "[高价稳定次kiro]claude-sonnet-5",
+    "rawGroup": "default",
+    "group": "default（默认分组，一般就选这个）"
+   }
+  ],
+  "gemini-4-neon": [
+   {
+    "mode": "token",
+    "input": 1.8,
+    "output": 9,
+    "cacheRead": 0.09,
+    "creditRates": {
+     "input": 1.8,
+     "output": 9,
+     "cacheRead": 0.09
+    },
+    "rawModel": "[反重力量]gemini-4-neon",
+    "rawGroup": "default",
+    "group": "default（默认分组，一般就选这个）"
+   },
+   {
+    "mode": "token",
+    "input": 3.6,
+    "output": 18,
+    "cacheRead": 0.18,
+    "creditRates": {
+     "input": 3.6,
+     "output": 18,
+     "cacheRead": 0.18
+    },
+    "rawModel": "[抗截断][特价纯血]gemini-4-neon",
+    "rawGroup": "default",
+    "group": "default（默认分组，一般就选这个）"
+   },
+   {
+    "mode": "token",
+    "input": 3.6,
+    "output": 18,
+    "cacheRead": 0.18,
+    "creditRates": {
+     "input": 3.6,
+     "output": 18,
+     "cacheRead": 0.18
+    },
+    "rawModel": "[特价纯血]gemini-4-neon",
+    "rawGroup": "default",
+    "group": "default（默认分组，一般就选这个）"
+   },
+   {
+    "mode": "call",
+    "perCall": 0.08,
+    "creditRates": {
+     "perCall": 0.08
+    },
+    "rawModel": "[ais]gemini-4-neon",
+    "rawGroup": "default",
+    "group": "default（默认分组，一般就选这个）"
+   },
+   {
+    "mode": "call",
+    "perCall": 0.08,
+    "creditRates": {
+     "perCall": 0.08
+    },
+    "rawModel": "[vertex逆次]gemini-4-neon",
+    "rawGroup": "default",
+    "group": "default（默认分组，一般就选这个）"
+   },
+   {
+    "mode": "call",
+    "perCall": 0.08,
+    "creditRates": {
+     "perCall": 0.08
+    },
+    "rawModel": "[抗截断][ais]gemini-4-neon",
+    "rawGroup": "default",
+    "group": "default（默认分组，一般就选这个）"
+   }
+  ],
+  "deepseek-v4-flash-0731": [
+   {
+    "mode": "token",
+    "input": 0.36,
+    "output": 1.08,
+    "cacheRead": 0.012,
+    "creditRates": {
+     "input": 0.36,
+     "output": 1.08,
+     "cacheRead": 0.012
+    },
+    "rawModel": "[0.12]deepseek-v4-flash-0731",
+    "rawGroup": "default",
+    "group": "default（默认分组，一般就选这个）"
+   },
+   {
+    "mode": "token",
+    "input": 0.97,
+    "output": 2.905,
+    "cacheRead": 0.0324999999998,
+    "creditRates": {
+     "input": 0.97,
+     "output": 2.905,
+     "cacheRead": 0.0324999999998
+    },
+    "rawModel": "[自部署]deepseek-v4-flash-0731",
+    "rawGroup": "default",
+    "group": "default（默认分组，一般就选这个）"
+   }
+  ],
+  "gemini-4-carbon": [
+   {
+    "mode": "token",
+    "input": 2.4,
+    "output": 12,
+    "cacheRead": 0.12,
+    "creditRates": {
+     "input": 2.4,
+     "output": 12,
+     "cacheRead": 0.12
+    },
+    "rawModel": "[反重力量]gemini-4-carbon",
+    "rawGroup": "default",
+    "group": "default（默认分组，一般就选这个）"
+   },
+   {
+    "mode": "token",
+    "input": 4.8,
+    "output": 24,
+    "cacheRead": 0.24,
+    "creditRates": {
+     "input": 4.8,
+     "output": 24,
+     "cacheRead": 0.24
+    },
+    "rawModel": "[抗截断][特价纯血]gemini-4-carbon",
+    "rawGroup": "default",
+    "group": "default（默认分组，一般就选这个）"
+   },
+   {
+    "mode": "token",
+    "input": 4.8,
+    "output": 24,
+    "cacheRead": 0.24,
+    "creditRates": {
+     "input": 4.8,
+     "output": 24,
+     "cacheRead": 0.24
+    },
+    "rawModel": "[特价纯血]gemini-4-carbon",
+    "rawGroup": "default",
+    "group": "default（默认分组，一般就选这个）"
+   },
+   {
+    "mode": "call",
+    "perCall": 0.08,
+    "creditRates": {
+     "perCall": 0.08
+    },
+    "rawModel": "[ais]gemini-4-carbon",
+    "rawGroup": "default",
+    "group": "default（默认分组，一般就选这个）"
+   },
+   {
+    "mode": "call",
+    "perCall": 0.08,
+    "creditRates": {
+     "perCall": 0.08
+    },
+    "rawModel": "[抗截断][ais]gemini-4-carbon",
+    "rawGroup": "default",
+    "group": "default（默认分组，一般就选这个）"
+   },
+   {
+    "mode": "call",
+    "perCall": 0.1,
+    "creditRates": {
+     "perCall": 0.1
+    },
+    "rawModel": "[vertex逆次]gemini-4-carbon",
+    "rawGroup": "default",
+    "group": "default（默认分组，一般就选这个）"
+   }
+  ],
+  "kimi-k2-7": [
+   {
+    "mode": "token",
+    "input": 3.9,
+    "output": 16.2,
+    "cacheRead": 0.78,
+    "creditRates": {
+     "input": 3.9,
+     "output": 16.2,
+     "cacheRead": 0.78
+    },
+    "rawModel": "kimi-k2.7",
+    "rawGroup": "default",
+    "group": "default（默认分组，一般就选这个）"
+   }
+  ],
+  "claude-fable-5": [
+   {
+    "mode": "token",
+    "input": 15,
+    "output": 75,
+    "cacheRead": 1.5,
+    "creditRates": {
+     "input": 15,
+     "output": 75,
+     "cacheRead": 1.5
+    },
+    "rawModel": "[MAX-CC]claude-fable-5",
+    "rawGroup": "default",
+    "group": "default（默认分组，一般就选这个）"
+   }
+  ],
+  "claude-opus-4-7": [
    {
     "mode": "token",
     "input": 4.5,
@@ -2081,7 +2337,7 @@
      "output": 22.5,
      "cacheRead": 0.45
     },
-    "rawModel": "[kiro量高缓]claude-opus-4-6",
+    "rawModel": "[kiro量高缓]claude-opus-4-7",
     "rawGroup": "default",
     "group": "default（默认分组，一般就选这个）"
    },
@@ -2095,21 +2351,21 @@
      "output": 37.5,
      "cacheRead": 0.75
     },
-    "rawModel": "[MAX-CC]claude-opus-4-6",
+    "rawModel": "[MAX-CC]claude-opus-4-7",
     "rawGroup": "default",
     "group": "default（默认分组，一般就选这个）"
    },
    {
     "mode": "token",
-    "input": 9,
-    "output": 45,
-    "cacheRead": 0.9,
+    "input": 75,
+    "output": 375,
+    "cacheRead": null,
     "creditRates": {
-     "input": 9,
-     "output": 45,
-     "cacheRead": 0.9
+     "input": 75,
+     "output": 375,
+     "cacheRead": null
     },
-    "rawModel": "[vertex]claude-opus-4-6",
+    "rawModel": "[vertex]claude-opus-4-7",
     "rawGroup": "default",
     "group": "default（默认分组，一般就选这个）"
    },
@@ -2119,27 +2375,7 @@
     "creditRates": {
      "perCall": 0.2
     },
-    "rawModel": "[高价稳定次kiro]claude-opus-4-6",
-    "rawGroup": "default",
-    "group": "default（默认分组，一般就选这个）"
-   },
-   {
-    "mode": "call",
-    "perCall": 0.45,
-    "creditRates": {
-     "perCall": 0.45
-    },
-    "rawModel": "[速刷 AWSB次]-claude-opus-4-6",
-    "rawGroup": "default",
-    "group": "default（默认分组，一般就选这个）"
-   },
-   {
-    "mode": "call",
-    "perCall": 0.6,
-    "creditRates": {
-     "perCall": 0.6
-    },
-    "rawModel": "[VER次]claude-opus-4-6",
+    "rawModel": "[高价稳定次kiro]claude-opus-4-7",
     "rawGroup": "default",
     "group": "default（默认分组，一般就选这个）"
    },
@@ -2149,7 +2385,121 @@
     "creditRates": {
      "perCall": 0.8
     },
-    "rawModel": "[AWSB次]claude-opus-4-6",
+    "rawModel": "[AWSB次]claude-opus-4-7",
+    "rawGroup": "default",
+    "group": "default（默认分组，一般就选这个）"
+   }
+  ],
+  "gemini-3-8-flash-high": [
+   {
+    "mode": "token",
+    "input": 0.225,
+    "output": 1.125,
+    "cacheRead": 0.0225,
+    "creditRates": {
+     "input": 0.225,
+     "output": 1.125,
+     "cacheRead": 0.0225
+    },
+    "rawModel": "[反重力量]gemini-3.8-flash-high",
+    "rawGroup": "default",
+    "group": "default（默认分组，一般就选这个）"
+   }
+  ],
+  "kimi-k3": [
+   {
+    "mode": "token",
+    "input": 2.4,
+    "output": 12,
+    "cacheRead": 0.24,
+    "creditRates": {
+     "input": 2.4,
+     "output": 12,
+     "cacheRead": 0.24
+    },
+    "rawModel": "[0.12]kimi-k3",
+    "rawGroup": "default",
+    "group": "default（默认分组，一般就选这个）"
+   },
+   {
+    "mode": "token",
+    "input": 4,
+    "output": 20,
+    "cacheRead": 0.4,
+    "creditRates": {
+     "input": 4,
+     "output": 20,
+     "cacheRead": 0.4
+    },
+    "rawModel": "[0.2]kimi-k3",
+    "rawGroup": "default",
+    "group": "default（默认分组，一般就选这个）"
+   },
+   {
+    "mode": "token",
+    "input": 10,
+    "output": 50,
+    "cacheRead": 1,
+    "creditRates": {
+     "input": 10,
+     "output": 50,
+     "cacheRead": 1
+    },
+    "rawModel": "kimi-k3",
+    "rawGroup": "default",
+    "group": "default（默认分组，一般就选这个）"
+   }
+  ],
+  "claude-opus-4-8": [
+   {
+    "mode": "token",
+    "input": 4.5,
+    "output": 22.5,
+    "cacheRead": 0.45,
+    "creditRates": {
+     "input": 4.5,
+     "output": 22.5,
+     "cacheRead": 0.45
+    },
+    "rawModel": "[kiro量高缓]claude-opus-4-8",
+    "rawGroup": "default",
+    "group": "default（默认分组，一般就选这个）"
+   },
+   {
+    "mode": "token",
+    "input": 7.5,
+    "output": 37.5,
+    "cacheRead": 0.75,
+    "creditRates": {
+     "input": 7.5,
+     "output": 37.5,
+     "cacheRead": 0.75
+    },
+    "rawModel": "[MAX-CC]claude-opus-4-8",
+    "rawGroup": "default",
+    "group": "default（默认分组，一般就选这个）"
+   },
+   {
+    "mode": "token",
+    "input": 75,
+    "output": 375,
+    "cacheRead": null,
+    "creditRates": {
+     "input": 75,
+     "output": 375,
+     "cacheRead": null
+    },
+    "rawModel": "[vertex]claude-opus-4-8",
+    "rawGroup": "default",
+    "group": "default（默认分组，一般就选这个）"
+   },
+   {
+    "mode": "call",
+    "perCall": 0.2,
+    "creditRates": {
+     "perCall": 0.2
+    },
+    "rawModel": "[高价稳定次kiro]claude-opus-4-8",
     "rawGroup": "default",
     "group": "default（默认分组，一般就选这个）"
    },
@@ -2159,17 +2509,421 @@
     "creditRates": {
      "perCall": 0.8
     },
-    "rawModel": "[MAX次]claude-opus-4-6",
+    "rawModel": "[AWSB次]claude-opus-4-8",
+    "rawGroup": "default",
+    "group": "default（默认分组，一般就选这个）"
+   }
+  ],
+  "claude-sonnet-4-6": [
+   {
+    "mode": "token",
+    "input": 2.7,
+    "output": 13.5,
+    "cacheRead": 0.27,
+    "creditRates": {
+     "input": 2.7,
+     "output": 13.5,
+     "cacheRead": 0.27
+    },
+    "rawModel": "[kiro量高缓]claude-sonnet-4-6",
+    "rawGroup": "default",
+    "group": "default（默认分组，一般就选这个）"
+   },
+   {
+    "mode": "token",
+    "input": 4.5,
+    "output": 22.5,
+    "cacheRead": 0.45,
+    "creditRates": {
+     "input": 4.5,
+     "output": 22.5,
+     "cacheRead": 0.45
+    },
+    "rawModel": "[MAX-CC]claude-sonnet-4-6",
+    "rawGroup": "default",
+    "group": "default（默认分组，一般就选这个）"
+   },
+   {
+    "mode": "token",
+    "input": 75,
+    "output": 375,
+    "cacheRead": null,
+    "creditRates": {
+     "input": 75,
+     "output": 375,
+     "cacheRead": null
+    },
+    "rawModel": "[vertex]claude-sonnet-4-6",
     "rawGroup": "default",
     "group": "default（默认分组，一般就选这个）"
    },
    {
     "mode": "call",
-    "perCall": 0.8,
+    "perCall": 0.15,
     "creditRates": {
-     "perCall": 0.8
+     "perCall": 0.15
     },
-    "rawModel": "[稳定 AWSB次]claude-opus-4-6",
+    "rawModel": "[高价稳定次kiro]claude-sonnet-4-6",
+    "rawGroup": "default",
+    "group": "default（默认分组，一般就选这个）"
+   }
+  ],
+  "kimi-k3-1-pro": [
+   {
+    "mode": "token",
+    "input": 1.56,
+    "output": 8.16,
+    "cacheRead": 0.156,
+    "creditRates": {
+     "input": 1.56,
+     "output": 8.16,
+     "cacheRead": 0.156
+    },
+    "rawModel": "[0.12]kimi-k3.1-pro",
+    "rawGroup": "default",
+    "group": "default（默认分组，一般就选这个）"
+   },
+   {
+    "mode": "call",
+    "perCall": 0.03,
+    "creditRates": {
+     "perCall": 0.03
+    },
+    "rawModel": "[次]kimi-k3.1-pro",
+    "rawGroup": "default",
+    "group": "default（默认分组，一般就选这个）"
+   }
+  ],
+  "gemini-4-argon": [
+   {
+    "mode": "token",
+    "input": 4.8,
+    "output": 24,
+    "cacheRead": 0.24,
+    "creditRates": {
+     "input": 4.8,
+     "output": 24,
+     "cacheRead": 0.24
+    },
+    "rawModel": "[抗截断][特价纯血]gemini-4-argon",
+    "rawGroup": "default",
+    "group": "default（默认分组，一般就选这个）"
+   },
+   {
+    "mode": "token",
+    "input": 4.8,
+    "output": 24,
+    "cacheRead": 0.24,
+    "creditRates": {
+     "input": 4.8,
+     "output": 24,
+     "cacheRead": 0.24
+    },
+    "rawModel": "[特价纯血]gemini-4-argon",
+    "rawGroup": "default",
+    "group": "default（默认分组，一般就选这个）"
+   },
+   {
+    "mode": "call",
+    "perCall": 0.06,
+    "creditRates": {
+     "perCall": 0.06
+    },
+    "rawModel": "[混合次]gemini-4-argon",
+    "rawGroup": "default",
+    "group": "default（默认分组，一般就选这个）"
+   },
+   {
+    "mode": "call",
+    "perCall": 0.08,
+    "creditRates": {
+     "perCall": 0.08
+    },
+    "rawModel": "[ais]gemini-4-argon",
+    "rawGroup": "default",
+    "group": "default（默认分组，一般就选这个）"
+   },
+   {
+    "mode": "call",
+    "perCall": 0.08,
+    "creditRates": {
+     "perCall": 0.08
+    },
+    "rawModel": "[抗截断][ais]gemini-4-argon",
+    "rawGroup": "default",
+    "group": "default（默认分组，一般就选这个）"
+   },
+   {
+    "mode": "call",
+    "perCall": 0.1,
+    "creditRates": {
+     "perCall": 0.1
+    },
+    "rawModel": "[vertex逆次]gemini-4-argon",
+    "rawGroup": "default",
+    "group": "default（默认分组，一般就选这个）"
+   }
+  ],
+  "gemini-3-8-flash": [
+   {
+    "mode": "call",
+    "perCall": 0.015,
+    "creditRates": {
+     "perCall": 0.015
+    },
+    "rawModel": "[混合次]gemini-3.8-flash",
+    "rawGroup": "default",
+    "group": "default（默认分组，一般就选这个）"
+   },
+   {
+    "mode": "call",
+    "perCall": 0.02,
+    "creditRates": {
+     "perCall": 0.02
+    },
+    "rawModel": "[ais]gemini-3.8-flash",
+    "rawGroup": "default",
+    "group": "default（默认分组，一般就选这个）"
+   },
+   {
+    "mode": "call",
+    "perCall": 0.02,
+    "creditRates": {
+     "perCall": 0.02
+    },
+    "rawModel": "[官逆]gemini-3.8-flash",
+    "rawGroup": "default",
+    "group": "default（默认分组，一般就选这个）"
+   },
+   {
+    "mode": "call",
+    "perCall": 0.02,
+    "creditRates": {
+     "perCall": 0.02
+    },
+    "rawModel": "[抗截断][ais]gemini-3.8-flash",
+    "rawGroup": "default",
+    "group": "default（默认分组，一般就选这个）"
+   },
+   {
+    "mode": "call",
+    "perCall": 0.05,
+    "creditRates": {
+     "perCall": 0.05
+    },
+    "rawModel": "[vertex逆次]gemini-3.8-flash",
+    "rawGroup": "default",
+    "group": "default（默认分组，一般就选这个）"
+   }
+  ],
+  "claude-opus-4-6-thinking": [
+   {
+    "mode": "token",
+    "input": 4.5,
+    "output": 22.5,
+    "cacheRead": 0.45,
+    "creditRates": {
+     "input": 4.5,
+     "output": 22.5,
+     "cacheRead": 0.45
+    },
+    "rawModel": "[kiro量高缓]claude-opus-4-6-thinking",
+    "rawGroup": "default",
+    "group": "default（默认分组，一般就选这个）"
+   },
+   {
+    "mode": "call",
+    "perCall": 0.2,
+    "creditRates": {
+     "perCall": 0.2
+    },
+    "rawModel": "[高价稳定次kiro]claude-opus-4-6-thinking",
+    "rawGroup": "default",
+    "group": "default（默认分组，一般就选这个）"
+   },
+   {
+    "mode": "call",
+    "perCall": 0.2,
+    "creditRates": {
+     "perCall": 0.2
+    },
+    "rawModel": "claude-opus-4-6-thinking",
+    "rawGroup": "default",
+    "group": "default（默认分组，一般就选这个）"
+   }
+  ],
+  "claude-haiku-4-5": [
+   {
+    "mode": "call",
+    "perCall": 0.007,
+    "creditRates": {
+     "perCall": 0.007
+    },
+    "rawModel": "[kiro-free]claude-haiku-4.5",
+    "rawGroup": "default",
+    "group": "default（默认分组，一般就选这个）"
+   }
+  ],
+  "claude-opus-5-5-thinking": [
+   {
+    "mode": "token",
+    "input": 1.6,
+    "output": 8,
+    "cacheRead": 0.16,
+    "creditRates": {
+     "input": 1.6,
+     "output": 8,
+     "cacheRead": 0.16
+    },
+    "rawModel": "[AG量]claude-opus-5-5-thinking",
+    "rawGroup": "default",
+    "group": "default（默认分组，一般就选这个）"
+   },
+   {
+    "mode": "token",
+    "input": 3.6,
+    "output": 18,
+    "cacheRead": 0.18,
+    "creditRates": {
+     "input": 3.6,
+     "output": 18,
+     "cacheRead": 0.18
+    },
+    "rawModel": "[kiro量高缓]claude-opus-5-5-thinking",
+    "rawGroup": "default",
+    "group": "default（默认分组，一般就选这个）"
+   },
+   {
+    "mode": "call",
+    "perCall": 0.2,
+    "creditRates": {
+     "perCall": 0.2
+    },
+    "rawModel": "[高价稳定次kiro]claude-opus-5-5-thinking",
+    "rawGroup": "default",
+    "group": "default（默认分组，一般就选这个）"
+   }
+  ],
+  "glm-5-3-flashx": [
+   {
+    "mode": "token",
+    "input": 0.24,
+    "output": 0.84,
+    "cacheRead": 0.0684,
+    "creditRates": {
+     "input": 0.24,
+     "output": 0.84,
+     "cacheRead": 0.0684
+    },
+    "rawModel": "[0.12]glm-5.3-flashx",
+    "rawGroup": "default",
+    "group": "default（默认分组，一般就选这个）"
+   }
+  ],
+  "claude-sonnet-4-5": [
+   {
+    "mode": "call",
+    "perCall": 0.01,
+    "creditRates": {
+     "perCall": 0.01
+    },
+    "rawModel": "[kiro-free]claude-sonnet-4-5",
+    "rawGroup": "default",
+    "group": "default（默认分组，一般就选这个）"
+   }
+  ],
+  "deepseek-v4-flash": [
+   {
+    "mode": "token",
+    "input": 0.69375,
+    "output": 2.08125,
+    "cacheRead": 0.069375,
+    "creditRates": {
+     "input": 0.69375,
+     "output": 2.08125,
+     "cacheRead": 0.069375
+    },
+    "rawModel": "[外审]deepseek-v4-flash",
+    "rawGroup": "default",
+    "group": "default（默认分组，一般就选这个）"
+   },
+   {
+    "mode": "token",
+    "input": 0.90625,
+    "output": 2.71875,
+    "cacheRead": 0.0302083333333,
+    "creditRates": {
+     "input": 0.90625,
+     "output": 2.71875,
+     "cacheRead": 0.0302083333333
+    },
+    "rawModel": "[0.5]deepseek-v4-flash",
+    "rawGroup": "default",
+    "group": "default（默认分组，一般就选这个）"
+   }
+  ],
+  "grok-4-7-build-fast": [
+   {
+    "mode": "token",
+    "input": 75,
+    "output": 75,
+    "cacheRead": null,
+    "creditRates": {
+     "input": 75,
+     "output": 75,
+     "cacheRead": null
+    },
+    "rawModel": "grok-4.7-build-fast",
+    "rawGroup": "default",
+    "group": "default（默认分组，一般就选这个）"
+   }
+  ],
+  "claude-haiku-5-5": [
+   {
+    "mode": "token",
+    "input": 0.15,
+    "output": 0.75,
+    "cacheRead": 0.015,
+    "creditRates": {
+     "input": 0.15,
+     "output": 0.75,
+     "cacheRead": 0.015
+    },
+    "tiers": [
+     {
+      "maxTokens": 100000,
+      "input": 0.15,
+      "output": 0.75,
+      "cacheRead": 0.015,
+      "creditRates": {
+       "input": 0.15,
+       "output": 0.75,
+       "cacheRead": 0.015
+      }
+     },
+     {
+      "maxTokens": null,
+      "input": 0.75,
+      "output": 3.75,
+      "cacheRead": 0.075,
+      "creditRates": {
+       "input": 0.75,
+       "output": 3.75,
+       "cacheRead": 0.075
+      }
+     }
+    ],
+    "rawModel": "[MAX-CC]claude-haiku-5-5",
+    "rawGroup": "default",
+    "group": "default（默认分组，一般就选这个）"
+   },
+   {
+    "mode": "call",
+    "perCall": 0.65,
+    "creditRates": {
+     "perCall": 0.65
+    },
+    "rawModel": "[vertex]claude-haiku-5-5",
     "rawGroup": "default",
     "group": "default（默认分组，一般就选这个）"
    }
@@ -2290,138 +3044,58 @@
     "group": "default（默认分组，一般就选这个）"
    }
   ],
-  "claude-opus-4-6-thinking": [
-   {
-    "mode": "token",
-    "input": 4.5,
-    "output": 22.5,
-    "cacheRead": 0.45,
-    "creditRates": {
-     "input": 4.5,
-     "output": 22.5,
-     "cacheRead": 0.45
-    },
-    "rawModel": "[kiro量高缓]claude-opus-4-6-thinking",
-    "rawGroup": "default",
-    "group": "default（默认分组，一般就选这个）"
-   },
+  "claude-sonnet-4-6-thinking": [
    {
     "mode": "call",
-    "perCall": 0.2,
+    "perCall": 0.15,
     "creditRates": {
-     "perCall": 0.2
+     "perCall": 0.15
     },
-    "rawModel": "[高价稳定次kiro]claude-opus-4-6-thinking",
-    "rawGroup": "default",
-    "group": "default（默认分组，一般就选这个）"
-   },
-   {
-    "mode": "call",
-    "perCall": 0.2,
-    "creditRates": {
-     "perCall": 0.2
-    },
-    "rawModel": "claude-opus-4-6-thinking",
+    "rawModel": "[高价稳定次kiro]claude-sonnet-4-6-thinking",
     "rawGroup": "default",
     "group": "default（默认分组，一般就选这个）"
    }
   ],
-  "gemini-4-carbon": [
+  "gemini-3-1-pro-preview": [
    {
-    "mode": "token",
-    "input": 2.4,
-    "output": 12,
-    "cacheRead": 0.12,
+    "mode": "call",
+    "perCall": 0.05,
     "creditRates": {
-     "input": 2.4,
-     "output": 12,
-     "cacheRead": 0.12
+     "perCall": 0.05
     },
-    "rawModel": "[反重力量]gemini-4-carbon",
-    "rawGroup": "default",
-    "group": "default（默认分组，一般就选这个）"
-   },
-   {
-    "mode": "token",
-    "input": 4.8,
-    "output": 24,
-    "cacheRead": 0.24,
-    "creditRates": {
-     "input": 4.8,
-     "output": 24,
-     "cacheRead": 0.24
-    },
-    "rawModel": "[抗截断][特价纯血]gemini-4-carbon",
-    "rawGroup": "default",
-    "group": "default（默认分组，一般就选这个）"
-   },
-   {
-    "mode": "token",
-    "input": 4.8,
-    "output": 24,
-    "cacheRead": 0.24,
-    "creditRates": {
-     "input": 4.8,
-     "output": 24,
-     "cacheRead": 0.24
-    },
-    "rawModel": "[特价纯血]gemini-4-carbon",
-    "rawGroup": "default",
-    "group": "default（默认分组，一般就选这个）"
-   },
-   {
-    "mode": "token",
-    "input": 10,
-    "output": 50,
-    "cacheRead": 0.5,
-    "creditRates": {
-     "input": 10,
-     "output": 50,
-     "cacheRead": 0.5
-    },
-    "rawModel": "[vertex]gemini-4-carbon",
+    "rawModel": "[官逆]gemini-3.1-pro-preview",
     "rawGroup": "default",
     "group": "default（默认分组，一般就选这个）"
    },
    {
     "mode": "call",
-    "perCall": 0.08,
+    "perCall": 0.06,
     "creditRates": {
-     "perCall": 0.08
+     "perCall": 0.06
     },
-    "rawModel": "[ais]gemini-4-carbon",
+    "rawModel": "[ais]gemini-3.1-pro-preview",
     "rawGroup": "default",
     "group": "default（默认分组，一般就选这个）"
    },
    {
     "mode": "call",
-    "perCall": 0.08,
+    "perCall": 0.06,
     "creditRates": {
-     "perCall": 0.08
+     "perCall": 0.06
     },
-    "rawModel": "[抗截断][ais]gemini-4-carbon",
-    "rawGroup": "default",
-    "group": "default（默认分组，一般就选这个）"
-   },
-   {
-    "mode": "call",
-    "perCall": 0.1,
-    "creditRates": {
-     "perCall": 0.1
-    },
-    "rawModel": "[vertex逆次]gemini-4-carbon",
+    "rawModel": "[vertex逆次]gemini-3.1-pro-preview",
     "rawGroup": "default",
     "group": "default（默认分组，一般就选这个）"
    }
   ],
-  "claude-sonnet-4-5": [
+  "claude-fable-5-1-thinking": [
    {
     "mode": "call",
-    "perCall": 0.01,
+    "perCall": 0.65,
     "creditRates": {
-     "perCall": 0.01
+     "perCall": 0.65
     },
-    "rawModel": "[kiro-free]claude-sonnet-4-5",
+    "rawModel": "[测试kiro]claude-fable-5-1-thinking",
     "rawGroup": "default",
     "group": "default（默认分组，一般就选这个）"
    }
@@ -2480,182 +3154,76 @@
     "group": "default（默认分组，一般就选这个）"
    }
   ],
-  "claude-opus-4-7": [
-   {
-    "mode": "token",
-    "input": 4.5,
-    "output": 22.5,
-    "cacheRead": 0.45,
-    "creditRates": {
-     "input": 4.5,
-     "output": 22.5,
-     "cacheRead": 0.45
-    },
-    "rawModel": "[kiro量高缓]claude-opus-4-7",
-    "rawGroup": "default",
-    "group": "default（默认分组，一般就选这个）"
-   },
-   {
-    "mode": "token",
-    "input": 7.5,
-    "output": 37.5,
-    "cacheRead": 0.75,
-    "creditRates": {
-     "input": 7.5,
-     "output": 37.5,
-     "cacheRead": 0.75
-    },
-    "rawModel": "[MAX-CC]claude-opus-4-7",
-    "rawGroup": "default",
-    "group": "default（默认分组，一般就选这个）"
-   },
-   {
-    "mode": "token",
-    "input": 75,
-    "output": 375,
-    "cacheRead": null,
-    "creditRates": {
-     "input": 75,
-     "output": 375,
-     "cacheRead": null
-    },
-    "rawModel": "[vertex]claude-opus-4-7",
-    "rawGroup": "default",
-    "group": "default（默认分组，一般就选这个）"
-   },
+  "gemini-3-1-pro": [
    {
     "mode": "call",
-    "perCall": 0.2,
+    "perCall": 0.01,
     "creditRates": {
-     "perCall": 0.2
+     "perCall": 0.01
     },
-    "rawModel": "[高价稳定次kiro]claude-opus-4-7",
-    "rawGroup": "default",
-    "group": "default（默认分组，一般就选这个）"
-   },
-   {
-    "mode": "call",
-    "perCall": 0.8,
-    "creditRates": {
-     "perCall": 0.8
-    },
-    "rawModel": "[AWSB次]claude-opus-4-7",
+    "rawModel": "[逆向]gemini-3.1-pro",
     "rawGroup": "default",
     "group": "default（默认分组，一般就选这个）"
    }
   ],
-  "gpt-6-1-sol": [
+  "deepseek-v4-1-flash-expires-on-0910": [
    {
     "mode": "token",
-    "input": 0.4,
-    "output": 2,
-    "cacheRead": 0.04,
+    "input": 0.24,
+    "output": 0.98,
+    "cacheRead": 0.006,
     "creditRates": {
-     "input": 0.4,
-     "output": 2,
-     "cacheRead": 0.04
+     "input": 0.24,
+     "output": 0.98,
+     "cacheRead": 0.006
     },
-    "tiers": [
-     {
-      "maxTokens": 272000,
-      "input": 0.4,
-      "output": 2,
-      "cacheRead": 0.04,
-      "creditRates": {
-       "input": 0.4,
-       "output": 2,
-       "cacheRead": 0.04
-      }
-     },
-     {
-      "maxTokens": null,
-      "input": 0.8,
-      "output": 3,
-      "cacheRead": 0.08,
-      "creditRates": {
-       "input": 0.8,
-       "output": 3,
-       "cacheRead": 0.08
-      }
-     }
-    ],
-    "rawModel": "gpt-6.1-sol",
+    "rawModel": "[0.12]deepseek-v4.1-flash-expires-on-0910",
     "rawGroup": "default",
     "group": "default（默认分组，一般就选这个）"
    },
    {
     "mode": "token",
-    "input": 0.4,
-    "output": 2,
-    "cacheRead": 0.04,
-    "creditRates": {
-     "input": 0.4,
-     "output": 2,
-     "cacheRead": 0.04
-    },
-    "tiers": [
-     {
-      "maxTokens": 272000,
-      "input": 0.4,
-      "output": 2,
-      "cacheRead": 0.04,
-      "creditRates": {
-       "input": 0.4,
-       "output": 2,
-       "cacheRead": 0.04
-      }
-     },
-     {
-      "maxTokens": null,
-      "input": 0.8,
-      "output": 3,
-      "cacheRead": 0.08,
-      "creditRates": {
-       "input": 0.8,
-       "output": 3,
-       "cacheRead": 0.08
-      }
-     }
-    ],
-    "rawModel": "gpt-6.1-sol",
-    "rawGroup": "GPT-pro",
-    "group": "GPT-pro（只能用 GPT 模型）"
-   },
-   {
-    "mode": "token",
     "input": 0.6,
-    "output": 3,
-    "cacheRead": 0.03,
+    "output": 1.8,
+    "cacheRead": 0.002,
     "creditRates": {
      "input": 0.6,
-     "output": 3,
-     "cacheRead": 0.03
+     "output": 1.8,
+     "cacheRead": 0.002
     },
-    "tiers": [
-     {
-      "maxTokens": 272000,
-      "input": 0.6,
-      "output": 3,
-      "cacheRead": 0.03,
-      "creditRates": {
-       "input": 0.6,
-       "output": 3,
-       "cacheRead": 0.03
-      }
-     },
-     {
-      "maxTokens": null,
-      "input": 1.2,
-      "output": 4.5,
-      "cacheRead": 0.06,
-      "creditRates": {
-       "input": 1.2,
-       "output": 4.5,
-       "cacheRead": 0.06
-      }
-     }
-    ],
-    "rawModel": "[官key]gpt-6.1-sol",
+    "rawModel": "[0.2]deepseek-v4.1-flash-expires-on-0910",
+    "rawGroup": "default",
+    "group": "default（默认分组，一般就选这个）"
+   }
+  ],
+  "glm-5-1": [
+   {
+    "mode": "token",
+    "input": 4.8,
+    "output": 16.8,
+    "cacheRead": 1.2,
+    "creditRates": {
+     "input": 4.8,
+     "output": 16.8,
+     "cacheRead": 1.2
+    },
+    "rawModel": "[外审]glm-5.1",
+    "rawGroup": "default",
+    "group": "default（默认分组，一般就选这个）"
+   }
+  ],
+  "qwen3-8-max": [
+   {
+    "mode": "token",
+    "input": 7.2,
+    "output": 21.6,
+    "cacheRead": 0.9,
+    "creditRates": {
+     "input": 7.2,
+     "output": 21.6,
+     "cacheRead": 0.9
+    },
+    "rawModel": "qwen3.8-max",
     "rawGroup": "default",
     "group": "default（默认分组，一般就选这个）"
    }
@@ -2686,574 +3254,18 @@
     "group": "default（默认分组，一般就选这个）"
    }
   ],
-  "deepseek-3-2": [
-   {
-    "mode": "token",
-    "input": 0.6,
-    "output": 0.9,
-    "cacheRead": 0.05,
-    "creditRates": {
-     "input": 0.6,
-     "output": 0.9,
-     "cacheRead": 0.05
-    },
-    "rawModel": "[free量]deepseek-3.2",
-    "rawGroup": "default",
-    "group": "default（默认分组，一般就选这个）"
-   },
-   {
-    "mode": "call",
-    "perCall": 0.01,
-    "creditRates": {
-     "perCall": 0.01
-    },
-    "rawModel": "[kiro-free]deepseek-3.2",
-    "rawGroup": "default",
-    "group": "default（默认分组，一般就选这个）"
-   }
-  ],
-  "glm-5-3": [
-   {
-    "mode": "token",
-    "input": 0.96,
-    "output": 3.36,
-    "cacheRead": 0.24,
-    "creditRates": {
-     "input": 0.96,
-     "output": 3.36,
-     "cacheRead": 0.24
-    },
-    "rawModel": "[0.12]glm-5.3",
-    "rawGroup": "default",
-    "group": "default（默认分组，一般就选这个）"
-   },
-   {
-    "mode": "token",
-    "input": 1.6,
-    "output": 5.6,
-    "cacheRead": 0.4,
-    "creditRates": {
-     "input": 1.6,
-     "output": 5.6,
-     "cacheRead": 0.4
-    },
-    "rawModel": "[0.2]glm-5.3",
-    "rawGroup": "default",
-    "group": "default（默认分组，一般就选这个）"
-   },
-   {
-    "mode": "token",
-    "input": 4.8,
-    "output": 16.8,
-    "cacheRead": 1.2,
-    "creditRates": {
-     "input": 4.8,
-     "output": 16.8,
-     "cacheRead": 1.2
-    },
-    "rawModel": "[外审]glm-5.3",
-    "rawGroup": "default",
-    "group": "default（默认分组，一般就选这个）"
-   },
-   {
-    "mode": "call",
-    "perCall": 0.04,
-    "creditRates": {
-     "perCall": 0.04
-    },
-    "rawModel": "[次]glm-5.3",
-    "rawGroup": "default",
-    "group": "default（默认分组，一般就选这个）"
-   }
-  ],
-  "gemini-3-1-flash-lite": [
-   {
-    "mode": "call",
-    "perCall": 0.005,
-    "creditRates": {
-     "perCall": 0.005
-    },
-    "rawModel": "[反重力次]gemini-3.1-flash-lite",
-    "rawGroup": "default",
-    "group": "default（默认分组，一般就选这个）"
-   }
-  ],
-  "claude-sonnet-5-thinking": [
-   {
-    "mode": "call",
-    "perCall": 0.15,
-    "creditRates": {
-     "perCall": 0.15
-    },
-    "rawModel": "[高价稳定次kiro]claude-sonnet-5-thinking",
-    "rawGroup": "default",
-    "group": "default（默认分组，一般就选这个）"
-   }
-  ],
-  "gpt-6-1-terra": [
-   {
-    "mode": "token",
-    "input": 0.2,
-    "output": 1,
-    "cacheRead": 0.01,
-    "creditRates": {
-     "input": 0.2,
-     "output": 1,
-     "cacheRead": 0.01
-    },
-    "tiers": [
-     {
-      "maxTokens": 272000,
-      "input": 0.2,
-      "output": 1,
-      "cacheRead": 0.01,
-      "creditRates": {
-       "input": 0.2,
-       "output": 1,
-       "cacheRead": 0.01
-      }
-     },
-     {
-      "maxTokens": null,
-      "input": 0.4,
-      "output": 1.5,
-      "cacheRead": 0.02,
-      "creditRates": {
-       "input": 0.4,
-       "output": 1.5,
-       "cacheRead": 0.02
-      }
-     }
-    ],
-    "rawModel": "gpt-6.1-terra",
-    "rawGroup": "default",
-    "group": "default（默认分组，一般就选这个）"
-   },
-   {
-    "mode": "token",
-    "input": 0.2,
-    "output": 1,
-    "cacheRead": 0.01,
-    "creditRates": {
-     "input": 0.2,
-     "output": 1,
-     "cacheRead": 0.01
-    },
-    "tiers": [
-     {
-      "maxTokens": 272000,
-      "input": 0.2,
-      "output": 1,
-      "cacheRead": 0.01,
-      "creditRates": {
-       "input": 0.2,
-       "output": 1,
-       "cacheRead": 0.01
-      }
-     },
-     {
-      "maxTokens": null,
-      "input": 0.4,
-      "output": 1.5,
-      "cacheRead": 0.02,
-      "creditRates": {
-       "input": 0.4,
-       "output": 1.5,
-       "cacheRead": 0.02
-      }
-     }
-    ],
-    "rawModel": "gpt-6.1-terra",
-    "rawGroup": "GPT-pro",
-    "group": "GPT-pro（只能用 GPT 模型）"
-   },
-   {
-    "mode": "token",
-    "input": 75,
-    "output": 75,
-    "cacheRead": null,
-    "creditRates": {
-     "input": 75,
-     "output": 75,
-     "cacheRead": null
-    },
-    "rawModel": "[官key]gpt-6.1-terra",
-    "rawGroup": "default",
-    "group": "default（默认分组，一般就选这个）"
-   }
-  ],
-  "claude-opus-5-5-thinking": [
-   {
-    "mode": "token",
-    "input": 1.6,
-    "output": 8,
-    "cacheRead": 0.16,
-    "creditRates": {
-     "input": 1.6,
-     "output": 8,
-     "cacheRead": 0.16
-    },
-    "rawModel": "[AG量]claude-opus-5-5-thinking",
-    "rawGroup": "default",
-    "group": "default（默认分组，一般就选这个）"
-   },
-   {
-    "mode": "token",
-    "input": 3.6,
-    "output": 18,
-    "cacheRead": 0.18,
-    "creditRates": {
-     "input": 3.6,
-     "output": 18,
-     "cacheRead": 0.18
-    },
-    "rawModel": "[kiro量高缓]claude-opus-5-5-thinking",
-    "rawGroup": "default",
-    "group": "default（默认分组，一般就选这个）"
-   },
-   {
-    "mode": "call",
-    "perCall": 0.2,
-    "creditRates": {
-     "perCall": 0.2
-    },
-    "rawModel": "[高价稳定次kiro]claude-opus-5-5-thinking",
-    "rawGroup": "default",
-    "group": "default（默认分组，一般就选这个）"
-   }
-  ],
-  "gpt-4o-mini": [
-   {
-    "mode": "token",
-    "input": 75,
-    "output": 75,
-    "cacheRead": null,
-    "creditRates": {
-     "input": 75,
-     "output": 75,
-     "cacheRead": null
-    },
-    "rawModel": "[官key]gpt-4o-mini",
-    "rawGroup": "default",
-    "group": "default（默认分组，一般就选这个）"
-   }
-  ],
-  "gemini-3-8-flash": [
-   {
-    "mode": "token",
-    "input": 1.875,
-    "output": 9.375,
-    "cacheRead": 0.1875,
-    "creditRates": {
-     "input": 1.875,
-     "output": 9.375,
-     "cacheRead": 0.1875
-    },
-    "rawModel": "[vertex]gemini-3.8-flash",
-    "rawGroup": "default",
-    "group": "default（默认分组，一般就选这个）"
-   },
-   {
-    "mode": "call",
-    "perCall": 0.015,
-    "creditRates": {
-     "perCall": 0.015
-    },
-    "rawModel": "[混合次]gemini-3.8-flash",
-    "rawGroup": "default",
-    "group": "default（默认分组，一般就选这个）"
-   },
-   {
-    "mode": "call",
-    "perCall": 0.02,
-    "creditRates": {
-     "perCall": 0.02
-    },
-    "rawModel": "[ais]gemini-3.8-flash",
-    "rawGroup": "default",
-    "group": "default（默认分组，一般就选这个）"
-   },
-   {
-    "mode": "call",
-    "perCall": 0.02,
-    "creditRates": {
-     "perCall": 0.02
-    },
-    "rawModel": "[官逆]gemini-3.8-flash",
-    "rawGroup": "default",
-    "group": "default（默认分组，一般就选这个）"
-   },
-   {
-    "mode": "call",
-    "perCall": 0.02,
-    "creditRates": {
-     "perCall": 0.02
-    },
-    "rawModel": "[抗截断][ais]gemini-3.8-flash",
-    "rawGroup": "default",
-    "group": "default（默认分组，一般就选这个）"
-   },
-   {
-    "mode": "call",
-    "perCall": 0.05,
-    "creditRates": {
-     "perCall": 0.05
-    },
-    "rawModel": "[vertex逆次]gemini-3.8-flash",
-    "rawGroup": "default",
-    "group": "default（默认分组，一般就选这个）"
-   }
-  ],
-  "gemini-3-7-flash": [
-   {
-    "mode": "token",
-    "input": 1.35,
-    "output": 6.75,
-    "cacheRead": 0.135,
-    "creditRates": {
-     "input": 1.35,
-     "output": 6.75,
-     "cacheRead": 0.135
-    },
-    "rawModel": "[vertex]gemini-3.7-flash",
-    "rawGroup": "default",
-    "group": "default（默认分组，一般就选这个）"
-   }
-  ],
-  "gemini-4-neon": [
-   {
-    "mode": "token",
-    "input": 1.8,
-    "output": 9,
-    "cacheRead": 0.09,
-    "creditRates": {
-     "input": 1.8,
-     "output": 9,
-     "cacheRead": 0.09
-    },
-    "rawModel": "[反重力量]gemini-4-neon",
-    "rawGroup": "default",
-    "group": "default（默认分组，一般就选这个）"
-   },
-   {
-    "mode": "token",
-    "input": 3.6,
-    "output": 18,
-    "cacheRead": 0.18,
-    "creditRates": {
-     "input": 3.6,
-     "output": 18,
-     "cacheRead": 0.18
-    },
-    "rawModel": "[抗截断][特价纯血]gemini-4-neon",
-    "rawGroup": "default",
-    "group": "default（默认分组，一般就选这个）"
-   },
-   {
-    "mode": "token",
-    "input": 3.6,
-    "output": 18,
-    "cacheRead": 0.18,
-    "creditRates": {
-     "input": 3.6,
-     "output": 18,
-     "cacheRead": 0.18
-    },
-    "rawModel": "[特价纯血]gemini-4-neon",
-    "rawGroup": "default",
-    "group": "default（默认分组，一般就选这个）"
-   },
-   {
-    "mode": "token",
-    "input": 7.5,
-    "output": 37.5,
-    "cacheRead": 0.375,
-    "creditRates": {
-     "input": 7.5,
-     "output": 37.5,
-     "cacheRead": 0.375
-    },
-    "rawModel": "[vertex]gemini-4-neon",
-    "rawGroup": "default",
-    "group": "default（默认分组，一般就选这个）"
-   },
-   {
-    "mode": "call",
-    "perCall": 0.08,
-    "creditRates": {
-     "perCall": 0.08
-    },
-    "rawModel": "[ais]gemini-4-neon",
-    "rawGroup": "default",
-    "group": "default（默认分组，一般就选这个）"
-   },
-   {
-    "mode": "call",
-    "perCall": 0.08,
-    "creditRates": {
-     "perCall": 0.08
-    },
-    "rawModel": "[vertex逆次]gemini-4-neon",
-    "rawGroup": "default",
-    "group": "default（默认分组，一般就选这个）"
-   },
-   {
-    "mode": "call",
-    "perCall": 0.08,
-    "creditRates": {
-     "perCall": 0.08
-    },
-    "rawModel": "[抗截断][ais]gemini-4-neon",
-    "rawGroup": "default",
-    "group": "default（默认分组，一般就选这个）"
-   }
-  ],
-  "glm-5-2": [
-   {
-    "mode": "token",
-    "input": 4.8,
-    "output": 16.8,
-    "cacheRead": 1.2,
-    "creditRates": {
-     "input": 4.8,
-     "output": 16.8,
-     "cacheRead": 1.2
-    },
-    "rawModel": "[外审]glm-5.2",
-    "rawGroup": "default",
-    "group": "default（默认分组，一般就选这个）"
-   },
-   {
-    "mode": "call",
-    "perCall": 0.04,
-    "creditRates": {
-     "perCall": 0.04
-    },
-    "rawModel": "[次]glm-5.2",
-    "rawGroup": "default",
-    "group": "default（默认分组，一般就选这个）"
-   }
-  ],
-  "grok-4-5": [
+  "grok-4-7": [
    {
     "mode": "token",
     "input": 0.3,
     "output": 0.9,
-    "cacheRead": 0.075,
+    "cacheRead": 0.03,
     "creditRates": {
      "input": 0.3,
      "output": 0.9,
-     "cacheRead": 0.075
+     "cacheRead": 0.03
     },
-    "rawModel": "grok-4.5",
-    "rawGroup": "default",
-    "group": "default（默认分组，一般就选这个）"
-   }
-  ],
-  "claude-haiku-5-5": [
-   {
-    "mode": "token",
-    "input": 0.15,
-    "output": 0.75,
-    "cacheRead": 0.015,
-    "creditRates": {
-     "input": 0.15,
-     "output": 0.75,
-     "cacheRead": 0.015
-    },
-    "tiers": [
-     {
-      "maxTokens": 100000,
-      "input": 0.15,
-      "output": 0.75,
-      "cacheRead": 0.015,
-      "creditRates": {
-       "input": 0.15,
-       "output": 0.75,
-       "cacheRead": 0.015
-      }
-     },
-     {
-      "maxTokens": null,
-      "input": 0.75,
-      "output": 3.75,
-      "cacheRead": 0.075,
-      "creditRates": {
-       "input": 0.75,
-       "output": 3.75,
-       "cacheRead": 0.075
-      }
-     }
-    ],
-    "rawModel": "[MAX-CC]claude-haiku-5-5",
-    "rawGroup": "default",
-    "group": "default（默认分组，一般就选这个）"
-   },
-   {
-    "mode": "call",
-    "perCall": 0.65,
-    "creditRates": {
-     "perCall": 0.65
-    },
-    "rawModel": "[vertex]claude-haiku-5-5",
-    "rawGroup": "default",
-    "group": "default（默认分组，一般就选这个）"
-   }
-  ],
-  "glm-5-1": [
-   {
-    "mode": "token",
-    "input": 4.8,
-    "output": 16.8,
-    "cacheRead": 1.2,
-    "creditRates": {
-     "input": 4.8,
-     "output": 16.8,
-     "cacheRead": 1.2
-    },
-    "rawModel": "[外审]glm-5.1",
-    "rawGroup": "default",
-    "group": "default（默认分组，一般就选这个）"
-   }
-  ],
-  "kimi-k3-1-pro": [
-   {
-    "mode": "token",
-    "input": 1.56,
-    "output": 8.16,
-    "cacheRead": 0.156,
-    "creditRates": {
-     "input": 1.56,
-     "output": 8.16,
-     "cacheRead": 0.156
-    },
-    "rawModel": "[0.12]kimi-k3.1-pro",
-    "rawGroup": "default",
-    "group": "default（默认分组，一般就选这个）"
-   },
-   {
-    "mode": "call",
-    "perCall": 0.03,
-    "creditRates": {
-     "perCall": 0.03
-    },
-    "rawModel": "[次]kimi-k3.1-pro",
-    "rawGroup": "default",
-    "group": "default（默认分组，一般就选这个）"
-   }
-  ],
-  "gemini-3-8-flash-high": [
-   {
-    "mode": "token",
-    "input": 0.225,
-    "output": 1.125,
-    "cacheRead": 0.0225,
-    "creditRates": {
-     "input": 0.225,
-     "output": 1.125,
-     "cacheRead": 0.0225
-    },
-    "rawModel": "[反重力量]gemini-3.8-flash-high",
+    "rawModel": "grok-4.7",
     "rawGroup": "default",
     "group": "default（默认分组，一般就选这个）"
    }
@@ -3298,130 +3310,54 @@
     "group": "default（默认分组，一般就选这个）"
    }
   ],
-  "gpt-6-2-sol": [
+  "deepseek-3-2": [
    {
     "mode": "token",
-    "input": 0.4,
-    "output": 2,
-    "cacheRead": 0.02,
+    "input": 0.6,
+    "output": 0.9,
+    "cacheRead": 0.05,
     "creditRates": {
-     "input": 0.4,
-     "output": 2,
-     "cacheRead": 0.02
+     "input": 0.6,
+     "output": 0.9,
+     "cacheRead": 0.05
     },
-    "tiers": [
-     {
-      "maxTokens": 272000,
-      "input": 0.4,
-      "output": 2,
-      "cacheRead": 0.02,
-      "creditRates": {
-       "input": 0.4,
-       "output": 2,
-       "cacheRead": 0.02
-      }
-     },
-     {
-      "maxTokens": null,
-      "input": 0.8,
-      "output": 3,
-      "cacheRead": 0.04,
-      "creditRates": {
-       "input": 0.8,
-       "output": 3,
-       "cacheRead": 0.04
-      }
-     }
-    ],
-    "rawModel": "gpt-6.2-sol",
+    "rawModel": "[free量]deepseek-3.2",
     "rawGroup": "default",
     "group": "default（默认分组，一般就选这个）"
    },
    {
-    "mode": "token",
-    "input": 0.4,
-    "output": 2,
-    "cacheRead": 0.02,
+    "mode": "call",
+    "perCall": 0.01,
     "creditRates": {
-     "input": 0.4,
-     "output": 2,
-     "cacheRead": 0.02
+     "perCall": 0.01
     },
-    "tiers": [
-     {
-      "maxTokens": 272000,
-      "input": 0.4,
-      "output": 2,
-      "cacheRead": 0.02,
-      "creditRates": {
-       "input": 0.4,
-       "output": 2,
-       "cacheRead": 0.02
-      }
-     },
-     {
-      "maxTokens": null,
-      "input": 0.8,
-      "output": 3,
-      "cacheRead": 0.04,
-      "creditRates": {
-       "input": 0.8,
-       "output": 3,
-       "cacheRead": 0.04
-      }
-     }
-    ],
-    "rawModel": "gpt-6.2-sol",
-    "rawGroup": "GPT-pro",
-    "group": "GPT-pro（只能用 GPT 模型）"
-   },
-   {
-    "mode": "token",
-    "input": 0.6,
-    "output": 3,
-    "cacheRead": 0.03,
-    "creditRates": {
-     "input": 0.6,
-     "output": 3,
-     "cacheRead": 0.03
-    },
-    "tiers": [
-     {
-      "maxTokens": 272000,
-      "input": 0.6,
-      "output": 3,
-      "cacheRead": 0.03,
-      "creditRates": {
-       "input": 0.6,
-       "output": 3,
-       "cacheRead": 0.03
-      }
-     },
-     {
-      "maxTokens": null,
-      "input": 1.2,
-      "output": 4.5,
-      "cacheRead": 0.06,
-      "creditRates": {
-       "input": 1.2,
-       "output": 4.5,
-       "cacheRead": 0.06
-      }
-     }
-    ],
-    "rawModel": "[官key]gpt-6.2-sol",
+    "rawModel": "[kiro-free]deepseek-3.2",
     "rawGroup": "default",
     "group": "default（默认分组，一般就选这个）"
    }
   ],
-  "claude-fable-5-1-thinking": [
+  "glm-5-2": [
+   {
+    "mode": "token",
+    "input": 4.8,
+    "output": 16.8,
+    "cacheRead": 1.2,
+    "creditRates": {
+     "input": 4.8,
+     "output": 16.8,
+     "cacheRead": 1.2
+    },
+    "rawModel": "[外审]glm-5.2",
+    "rawGroup": "default",
+    "group": "default（默认分组，一般就选这个）"
+   },
    {
     "mode": "call",
-    "perCall": 0.65,
+    "perCall": 0.04,
     "creditRates": {
-     "perCall": 0.65
+     "perCall": 0.04
     },
-    "rawModel": "[测试kiro]claude-fable-5-1-thinking",
+    "rawModel": "[次]glm-5.2",
     "rawGroup": "default",
     "group": "default（默认分组，一般就选这个）"
    }
@@ -3542,23 +3478,7 @@
     "group": "default（默认分组，一般就选这个）"
    }
   ],
-  "qwen3-8-max": [
-   {
-    "mode": "token",
-    "input": 7.2,
-    "output": 21.6,
-    "cacheRead": 0.9,
-    "creditRates": {
-     "input": 7.2,
-     "output": 21.6,
-     "cacheRead": 0.9
-    },
-    "rawModel": "qwen3.8-max",
-    "rawGroup": "default",
-    "group": "default（默认分组，一般就选这个）"
-   }
-  ],
-  "claude-opus-4-8": [
+  "claude-opus-4-7-thinking": [
    {
     "mode": "token",
     "input": 4.5,
@@ -3569,21 +3489,7 @@
      "output": 22.5,
      "cacheRead": 0.45
     },
-    "rawModel": "[kiro量高缓]claude-opus-4-8",
-    "rawGroup": "default",
-    "group": "default（默认分组，一般就选这个）"
-   },
-   {
-    "mode": "token",
-    "input": 7.5,
-    "output": 37.5,
-    "cacheRead": 0.75,
-    "creditRates": {
-     "input": 7.5,
-     "output": 37.5,
-     "cacheRead": 0.75
-    },
-    "rawModel": "[MAX-CC]claude-opus-4-8",
+    "rawModel": "[kiro量高缓]claude-opus-4-7-thinking",
     "rawGroup": "default",
     "group": "default（默认分组，一般就选这个）"
    },
@@ -3597,7 +3503,7 @@
      "output": 375,
      "cacheRead": null
     },
-    "rawModel": "[vertex]claude-opus-4-8",
+    "rawModel": "claude-opus-4-7-thinking",
     "rawGroup": "default",
     "group": "default（默认分组，一般就选这个）"
    },
@@ -3607,473 +3513,315 @@
     "creditRates": {
      "perCall": 0.2
     },
-    "rawModel": "[高价稳定次kiro]claude-opus-4-8",
-    "rawGroup": "default",
-    "group": "default（默认分组，一般就选这个）"
-   },
-   {
-    "mode": "call",
-    "perCall": 0.8,
-    "creditRates": {
-     "perCall": 0.8
-    },
-    "rawModel": "[AWSB次]claude-opus-4-8",
+    "rawModel": "[高价稳定次kiro]claude-opus-4-7-thinking",
     "rawGroup": "default",
     "group": "default（默认分组，一般就选这个）"
    }
   ],
-  "claude-opus-5-5": [
+  "gpt-6-1-sol": [
    {
     "mode": "token",
-    "input": 1.6,
-    "output": 8,
-    "cacheRead": 0.16,
+    "input": 0.4,
+    "output": 2,
+    "cacheRead": 0.04,
     "creditRates": {
-     "input": 1.6,
-     "output": 8,
-     "cacheRead": 0.16
+     "input": 0.4,
+     "output": 2,
+     "cacheRead": 0.04
     },
-    "rawModel": "[AG量]claude-opus-5-5",
-    "rawGroup": "default",
-    "group": "default（默认分组，一般就选这个）"
-   },
-   {
-    "mode": "token",
-    "input": 2.4,
-    "output": 12,
-    "cacheRead": 0.24,
-    "creditRates": {
-     "input": 2.4,
-     "output": 12,
-     "cacheRead": 0.24
-    },
-    "rawModel": "[稳定AG量]claude-opus-5-5",
-    "rawGroup": "default",
-    "group": "default（默认分组，一般就选这个）"
-   },
-   {
-    "mode": "token",
-    "input": 3.6,
-    "output": 18,
-    "cacheRead": 0.18,
-    "creditRates": {
-     "input": 3.6,
-     "output": 18,
-     "cacheRead": 0.18
-    },
-    "rawModel": "[kiro量高缓]claude-opus-5-5",
+    "tiers": [
+     {
+      "maxTokens": 272000,
+      "input": 0.4,
+      "output": 2,
+      "cacheRead": 0.04,
+      "creditRates": {
+       "input": 0.4,
+       "output": 2,
+       "cacheRead": 0.04
+      }
+     },
+     {
+      "maxTokens": null,
+      "input": 0.8,
+      "output": 3,
+      "cacheRead": 0.08,
+      "creditRates": {
+       "input": 0.8,
+       "output": 3,
+       "cacheRead": 0.08
+      }
+     }
+    ],
+    "rawModel": "gpt-6.1-sol",
     "rawGroup": "default",
     "group": "default（默认分组，一般就选这个）"
    },
    {
     "mode": "token",
-    "input": 6,
-    "output": 30,
-    "cacheRead": 0.3,
+    "input": 0.4,
+    "output": 2,
+    "cacheRead": 0.04,
     "creditRates": {
-     "input": 6,
-     "output": 30,
-     "cacheRead": 0.3
+     "input": 0.4,
+     "output": 2,
+     "cacheRead": 0.04
     },
-    "rawModel": "[MAX-CC]claude-opus-5-5",
-    "rawGroup": "default",
-    "group": "default（默认分组，一般就选这个）"
-   },
-   {
-    "mode": "token",
-    "input": 7.2,
-    "output": 36,
-    "cacheRead": 0.72,
-    "creditRates": {
-     "input": 7.2,
-     "output": 36,
-     "cacheRead": 0.72
-    },
-    "rawModel": "[vertex]claude-opus-5-5",
-    "rawGroup": "default",
-    "group": "default（默认分组，一般就选这个）"
-   },
-   {
-    "mode": "call",
-    "perCall": 0.2,
-    "creditRates": {
-     "perCall": 0.2
-    },
-    "rawModel": "[高价稳定次kiro]claude-opus-5-5",
-    "rawGroup": "default",
-    "group": "default（默认分组，一般就选这个）"
-   },
-   {
-    "mode": "call",
-    "perCall": 0.8,
-    "creditRates": {
-     "perCall": 0.8
-    },
-    "rawModel": "[稳定 AWSB次]claude-opus-5-5",
-    "rawGroup": "default",
-    "group": "default（默认分组，一般就选这个）"
-   }
-  ],
-  "claude-opus-4-8-thinking": [
-   {
-    "mode": "token",
-    "input": 4.5,
-    "output": 22.5,
-    "cacheRead": 0.45,
-    "creditRates": {
-     "input": 4.5,
-     "output": 22.5,
-     "cacheRead": 0.45
-    },
-    "rawModel": "[kiro量高缓]claude-opus-4-8-thinking",
-    "rawGroup": "default",
-    "group": "default（默认分组，一般就选这个）"
-   },
-   {
-    "mode": "token",
-    "input": 75,
-    "output": 375,
-    "cacheRead": null,
-    "creditRates": {
-     "input": 75,
-     "output": 375,
-     "cacheRead": null
-    },
-    "rawModel": "claude-opus-4-8-thinking",
-    "rawGroup": "default",
-    "group": "default（默认分组，一般就选这个）"
-   },
-   {
-    "mode": "call",
-    "perCall": 0.2,
-    "creditRates": {
-     "perCall": 0.2
-    },
-    "rawModel": "[高价稳定次kiro]claude-opus-4-8-thinking",
-    "rawGroup": "default",
-    "group": "default（默认分组，一般就选这个）"
-   }
-  ],
-  "gpt-4o": [
-   {
-    "mode": "token",
-    "input": 0.75,
-    "output": 3,
-    "cacheRead": 0.375,
-    "creditRates": {
-     "input": 0.75,
-     "output": 3,
-     "cacheRead": 0.375
-    },
-    "rawModel": "[官key]gpt-4o",
-    "rawGroup": "default",
-    "group": "default（默认分组，一般就选这个）"
-   }
-  ],
-  "deepseek-v4-1-flash-1017": [
-   {
-    "mode": "token",
-    "input": 0.604166666667,
-    "output": 2.41666666667,
-    "cacheRead": 0.0120833333333,
-    "creditRates": {
-     "input": 0.604166666667,
-     "output": 2.41666666667,
-     "cacheRead": 0.0120833333333
-    },
-    "rawModel": "[0.5]deepseek-v4.1-flash-1017",
-    "rawGroup": "default",
-    "group": "default（默认分组，一般就选这个）"
-   },
-   {
-    "mode": "token",
-    "input": 1.5,
-    "output": 5,
-    "cacheRead": 0.0187,
-    "creditRates": {
-     "input": 1.5,
-     "output": 5,
-     "cacheRead": 0.0187
-    },
-    "rawModel": "[特殊供应]deepseek-v4.1-flash-1017",
-    "rawGroup": "default",
-    "group": "default（默认分组，一般就选这个）"
-   }
-  ],
-  "gemini-3-1-pro-preview": [
-   {
-    "mode": "token",
-    "input": 3.6,
-    "output": 21.6,
-    "cacheRead": 0.36,
-    "creditRates": {
-     "input": 3.6,
-     "output": 21.6,
-     "cacheRead": 0.36
-    },
-    "rawModel": "[vertex]gemini-3.1-pro-preview",
-    "rawGroup": "default",
-    "group": "default（默认分组，一般就选这个）"
-   },
-   {
-    "mode": "call",
-    "perCall": 0.05,
-    "creditRates": {
-     "perCall": 0.05
-    },
-    "rawModel": "[官逆]gemini-3.1-pro-preview",
-    "rawGroup": "default",
-    "group": "default（默认分组，一般就选这个）"
-   },
-   {
-    "mode": "call",
-    "perCall": 0.06,
-    "creditRates": {
-     "perCall": 0.06
-    },
-    "rawModel": "[ais]gemini-3.1-pro-preview",
-    "rawGroup": "default",
-    "group": "default（默认分组，一般就选这个）"
-   },
-   {
-    "mode": "call",
-    "perCall": 0.06,
-    "creditRates": {
-     "perCall": 0.06
-    },
-    "rawModel": "[vertex逆次]gemini-3.1-pro-preview",
-    "rawGroup": "default",
-    "group": "default（默认分组，一般就选这个）"
-   }
-  ],
-  "deepseek-v4-pro-0813": [
-   {
-    "mode": "token",
-    "input": 1.08,
-    "output": 3.24,
-    "cacheRead": 0.036,
-    "creditRates": {
-     "input": 1.08,
-     "output": 3.24,
-     "cacheRead": 0.036
-    },
-    "rawModel": "[0.12]deepseek-v4-pro-0813",
-    "rawGroup": "default",
-    "group": "default（默认分组，一般就选这个）"
-   },
-   {
-    "mode": "token",
-    "input": 2.905,
-    "output": 8.72,
-    "cacheRead": 0.0950000000014,
-    "creditRates": {
-     "input": 2.905,
-     "output": 8.72,
-     "cacheRead": 0.0950000000014
-    },
-    "rawModel": "[自部署]deepseek-v4-pro-0813",
-    "rawGroup": "default",
-    "group": "default（默认分组，一般就选这个）"
-   }
-  ],
-  "kimi-k2-7": [
-   {
-    "mode": "token",
-    "input": 3.9,
-    "output": 16.2,
-    "cacheRead": 0.78,
-    "creditRates": {
-     "input": 3.9,
-     "output": 16.2,
-     "cacheRead": 0.78
-    },
-    "rawModel": "kimi-k2.7",
-    "rawGroup": "default",
-    "group": "default（默认分组，一般就选这个）"
-   }
-  ],
-  "claude-fable-5-1": [
-   {
-    "mode": "token",
-    "input": 15,
-    "output": 75,
-    "cacheRead": 0.375,
-    "creditRates": {
-     "input": 15,
-     "output": 75,
-     "cacheRead": 0.375
-    },
-    "rawModel": "[MAX-CC]claude-fable-5-1",
-    "rawGroup": "default",
-    "group": "default（默认分组，一般就选这个）"
-   },
-   {
-    "mode": "call",
-    "perCall": 0.65,
-    "creditRates": {
-     "perCall": 0.65
-    },
-    "rawModel": "[测试kiro]claude-fable-5-1",
-    "rawGroup": "default",
-    "group": "default（默认分组，一般就选这个）"
-   }
-  ],
-  "claude-haiku-4-5": [
-   {
-    "mode": "call",
-    "perCall": 0.007,
-    "creditRates": {
-     "perCall": 0.007
-    },
-    "rawModel": "[kiro-free]claude-haiku-4.5",
-    "rawGroup": "default",
-    "group": "default（默认分组，一般就选这个）"
-   }
-  ],
-  "qwen3-7-max": [
-   {
-    "mode": "token",
-    "input": 7.2,
-    "output": 21.6,
-    "cacheRead": 1.44,
-    "creditRates": {
-     "input": 7.2,
-     "output": 21.6,
-     "cacheRead": 1.44
-    },
-    "rawModel": "qwen3.7-max",
-    "rawGroup": "default",
-    "group": "default（默认分组，一般就选这个）"
-   }
-  ],
-  "grok-4-7-build-fast": [
-   {
-    "mode": "token",
-    "input": 75,
-    "output": 75,
-    "cacheRead": null,
-    "creditRates": {
-     "input": 75,
-     "output": 75,
-     "cacheRead": null
-    },
-    "rawModel": "grok-4.7-build-fast",
-    "rawGroup": "default",
-    "group": "default（默认分组，一般就选这个）"
-   }
-  ],
-  "gemini-2-5-pro": [
-   {
-    "mode": "call",
-    "perCall": 0.06,
-    "creditRates": {
-     "perCall": 0.06
-    },
-    "rawModel": "[vertex逆次]gemini-2.5-pro",
-    "rawGroup": "default",
-    "group": "default（默认分组，一般就选这个）"
-   }
-  ],
-  "deepseek-v4-flash-0731": [
-   {
-    "mode": "token",
-    "input": 0.97,
-    "output": 2.905,
-    "cacheRead": 0.0324999999998,
-    "creditRates": {
-     "input": 0.97,
-     "output": 2.905,
-     "cacheRead": 0.0324999999998
-    },
-    "rawModel": "[自部署]deepseek-v4-flash-0731",
-    "rawGroup": "default",
-    "group": "default（默认分组，一般就选这个）"
-   }
-  ],
-  "deepseek-v4-flash": [
-   {
-    "mode": "token",
-    "input": 0.69375,
-    "output": 2.08125,
-    "cacheRead": 0.069375,
-    "creditRates": {
-     "input": 0.69375,
-     "output": 2.08125,
-     "cacheRead": 0.069375
-    },
-    "rawModel": "[外审]deepseek-v4-flash",
-    "rawGroup": "default",
-    "group": "default（默认分组，一般就选这个）"
-   },
-   {
-    "mode": "token",
-    "input": 0.90625,
-    "output": 2.71875,
-    "cacheRead": 0.0302083333333,
-    "creditRates": {
-     "input": 0.90625,
-     "output": 2.71875,
-     "cacheRead": 0.0302083333333
-    },
-    "rawModel": "[0.5]deepseek-v4-flash",
-    "rawGroup": "default",
-    "group": "default（默认分组，一般就选这个）"
-   }
-  ],
-  "deepseek-v4-flash-vision-exp": [
-   {
-    "mode": "token",
-    "input": 0.69375,
-    "output": 2.08125,
-    "cacheRead": 0.069375,
-    "creditRates": {
-     "input": 0.69375,
-     "output": 2.08125,
-     "cacheRead": 0.069375
-    },
-    "rawModel": "[外审]deepseek-v4-flash-vision-exp",
-    "rawGroup": "default",
-    "group": "default（默认分组，一般就选这个）"
-   }
-  ],
-  "deepseek-v4-1-flash-expires-on-0910": [
-   {
-    "mode": "token",
-    "input": 0.24,
-    "output": 0.98,
-    "cacheRead": 0.006,
-    "creditRates": {
-     "input": 0.24,
-     "output": 0.98,
-     "cacheRead": 0.006
-    },
-    "rawModel": "[0.12]deepseek-v4.1-flash-expires-on-0910",
-    "rawGroup": "default",
-    "group": "default（默认分组，一般就选这个）"
+    "tiers": [
+     {
+      "maxTokens": 272000,
+      "input": 0.4,
+      "output": 2,
+      "cacheRead": 0.04,
+      "creditRates": {
+       "input": 0.4,
+       "output": 2,
+       "cacheRead": 0.04
+      }
+     },
+     {
+      "maxTokens": null,
+      "input": 0.8,
+      "output": 3,
+      "cacheRead": 0.08,
+      "creditRates": {
+       "input": 0.8,
+       "output": 3,
+       "cacheRead": 0.08
+      }
+     }
+    ],
+    "rawModel": "gpt-6.1-sol",
+    "rawGroup": "GPT-pro",
+    "group": "GPT-pro（只能用 GPT 模型）"
    },
    {
     "mode": "token",
     "input": 0.6,
-    "output": 1.8,
-    "cacheRead": 0.002,
+    "output": 3,
+    "cacheRead": 0.03,
     "creditRates": {
      "input": 0.6,
-     "output": 1.8,
-     "cacheRead": 0.002
+     "output": 3,
+     "cacheRead": 0.03
     },
-    "rawModel": "[0.2]deepseek-v4.1-flash-expires-on-0910",
+    "tiers": [
+     {
+      "maxTokens": 272000,
+      "input": 0.6,
+      "output": 3,
+      "cacheRead": 0.03,
+      "creditRates": {
+       "input": 0.6,
+       "output": 3,
+       "cacheRead": 0.03
+      }
+     },
+     {
+      "maxTokens": null,
+      "input": 1.2,
+      "output": 4.5,
+      "cacheRead": 0.06,
+      "creditRates": {
+       "input": 1.2,
+       "output": 4.5,
+       "cacheRead": 0.06
+      }
+     }
+    ],
+    "rawModel": "[官key]gpt-6.1-sol",
     "rawGroup": "default",
     "group": "default（默认分组，一般就选这个）"
    }
   ],
-  "claude-sonnet-4-6-thinking": [
+  "gpt-6-1-terra": [
+   {
+    "mode": "token",
+    "input": 0.2,
+    "output": 1,
+    "cacheRead": 0.01,
+    "creditRates": {
+     "input": 0.2,
+     "output": 1,
+     "cacheRead": 0.01
+    },
+    "tiers": [
+     {
+      "maxTokens": 272000,
+      "input": 0.2,
+      "output": 1,
+      "cacheRead": 0.01,
+      "creditRates": {
+       "input": 0.2,
+       "output": 1,
+       "cacheRead": 0.01
+      }
+     },
+     {
+      "maxTokens": null,
+      "input": 0.4,
+      "output": 1.5,
+      "cacheRead": 0.02,
+      "creditRates": {
+       "input": 0.4,
+       "output": 1.5,
+       "cacheRead": 0.02
+      }
+     }
+    ],
+    "rawModel": "gpt-6.1-terra",
+    "rawGroup": "default",
+    "group": "default（默认分组，一般就选这个）"
+   },
+   {
+    "mode": "token",
+    "input": 0.2,
+    "output": 1,
+    "cacheRead": 0.01,
+    "creditRates": {
+     "input": 0.2,
+     "output": 1,
+     "cacheRead": 0.01
+    },
+    "tiers": [
+     {
+      "maxTokens": 272000,
+      "input": 0.2,
+      "output": 1,
+      "cacheRead": 0.01,
+      "creditRates": {
+       "input": 0.2,
+       "output": 1,
+       "cacheRead": 0.01
+      }
+     },
+     {
+      "maxTokens": null,
+      "input": 0.4,
+      "output": 1.5,
+      "cacheRead": 0.02,
+      "creditRates": {
+       "input": 0.4,
+       "output": 1.5,
+       "cacheRead": 0.02
+      }
+     }
+    ],
+    "rawModel": "gpt-6.1-terra",
+    "rawGroup": "GPT-pro",
+    "group": "GPT-pro（只能用 GPT 模型）"
+   },
+   {
+    "mode": "token",
+    "input": 75,
+    "output": 75,
+    "cacheRead": null,
+    "creditRates": {
+     "input": 75,
+     "output": 75,
+     "cacheRead": null
+    },
+    "rawModel": "[官key]gpt-6.1-terra",
+    "rawGroup": "default",
+    "group": "default（默认分组，一般就选这个）"
+   }
+  ],
+  "qwen4-35b-a3b": [
+   {
+    "mode": "token",
+    "input": 1,
+    "output": 3,
+    "cacheRead": 0.2,
+    "creditRates": {
+     "input": 1,
+     "output": 3,
+     "cacheRead": 0.2
+    },
+    "rawModel": "[特殊供应]Qwen4-35B-A3B",
+    "rawGroup": "default",
+    "group": "default（默认分组，一般就选这个）"
+   }
+  ],
+  "claude-sonnet-5-thinking": [
    {
     "mode": "call",
     "perCall": 0.15,
     "creditRates": {
      "perCall": 0.15
     },
-    "rawModel": "[高价稳定次kiro]claude-sonnet-4-6-thinking",
+    "rawModel": "[高价稳定次kiro]claude-sonnet-5-thinking",
+    "rawGroup": "default",
+    "group": "default（默认分组，一般就选这个）"
+   }
+  ],
+  "gpt-4o-mini": [
+   {
+    "mode": "token",
+    "input": 75,
+    "output": 75,
+    "cacheRead": null,
+    "creditRates": {
+     "input": 75,
+     "output": 75,
+     "cacheRead": null
+    },
+    "rawModel": "[官key]gpt-4o-mini",
+    "rawGroup": "default",
+    "group": "default（默认分组，一般就选这个）"
+   }
+  ],
+  "glm-5-4": [
+   {
+    "mode": "token",
+    "input": 0.96,
+    "output": 3.36,
+    "cacheRead": 0.24,
+    "creditRates": {
+     "input": 0.96,
+     "output": 3.36,
+     "cacheRead": 0.24
+    },
+    "rawModel": "[0.12]glm-5.4",
+    "rawGroup": "default",
+    "group": "default（默认分组，一般就选这个）"
+   }
+  ],
+  "claude-opus-4-5": [
+   {
+    "mode": "token",
+    "input": 9,
+    "output": 45,
+    "cacheRead": 0.9,
+    "creditRates": {
+     "input": 9,
+     "output": 45,
+     "cacheRead": 0.9
+    },
+    "rawModel": "[vertex]claude-opus-4-5",
+    "rawGroup": "default",
+    "group": "default（默认分组，一般就选这个）"
+   },
+   {
+    "mode": "token",
+    "input": 75,
+    "output": 375,
+    "cacheRead": null,
+    "creditRates": {
+     "input": 75,
+     "output": 375,
+     "cacheRead": null
+    },
+    "rawModel": "[vertex]claude-opus-4-5-20251101",
+    "rawGroup": "default",
+    "group": "default（默认分组，一般就选这个）"
+   },
+   {
+    "mode": "call",
+    "perCall": 0.8,
+    "creditRates": {
+     "perCall": 0.8
+    },
+    "rawModel": "[稳定 AWSB次]claude-opus-4-5",
     "rawGroup": "default",
     "group": "default（默认分组，一般就选这个）"
    }
@@ -4094,50 +3842,222 @@
     "group": "default（默认分组，一般就选这个）"
    }
   ],
-  "grok-4-7": [
+  "gpt-6-2-sol": [
+   {
+    "mode": "token",
+    "input": 0.4,
+    "output": 2,
+    "cacheRead": 0.02,
+    "creditRates": {
+     "input": 0.4,
+     "output": 2,
+     "cacheRead": 0.02
+    },
+    "tiers": [
+     {
+      "maxTokens": 272000,
+      "input": 0.4,
+      "output": 2,
+      "cacheRead": 0.02,
+      "creditRates": {
+       "input": 0.4,
+       "output": 2,
+       "cacheRead": 0.02
+      }
+     },
+     {
+      "maxTokens": null,
+      "input": 0.8,
+      "output": 3,
+      "cacheRead": 0.04,
+      "creditRates": {
+       "input": 0.8,
+       "output": 3,
+       "cacheRead": 0.04
+      }
+     }
+    ],
+    "rawModel": "gpt-6.2-sol",
+    "rawGroup": "default",
+    "group": "default（默认分组，一般就选这个）"
+   },
+   {
+    "mode": "token",
+    "input": 0.4,
+    "output": 2,
+    "cacheRead": 0.02,
+    "creditRates": {
+     "input": 0.4,
+     "output": 2,
+     "cacheRead": 0.02
+    },
+    "tiers": [
+     {
+      "maxTokens": 272000,
+      "input": 0.4,
+      "output": 2,
+      "cacheRead": 0.02,
+      "creditRates": {
+       "input": 0.4,
+       "output": 2,
+       "cacheRead": 0.02
+      }
+     },
+     {
+      "maxTokens": null,
+      "input": 0.8,
+      "output": 3,
+      "cacheRead": 0.04,
+      "creditRates": {
+       "input": 0.8,
+       "output": 3,
+       "cacheRead": 0.04
+      }
+     }
+    ],
+    "rawModel": "gpt-6.2-sol",
+    "rawGroup": "GPT-pro",
+    "group": "GPT-pro（只能用 GPT 模型）"
+   },
+   {
+    "mode": "token",
+    "input": 0.6,
+    "output": 3,
+    "cacheRead": 0.03,
+    "creditRates": {
+     "input": 0.6,
+     "output": 3,
+     "cacheRead": 0.03
+    },
+    "tiers": [
+     {
+      "maxTokens": 272000,
+      "input": 0.6,
+      "output": 3,
+      "cacheRead": 0.03,
+      "creditRates": {
+       "input": 0.6,
+       "output": 3,
+       "cacheRead": 0.03
+      }
+     },
+     {
+      "maxTokens": null,
+      "input": 1.2,
+      "output": 4.5,
+      "cacheRead": 0.06,
+      "creditRates": {
+       "input": 1.2,
+       "output": 4.5,
+       "cacheRead": 0.06
+      }
+     }
+    ],
+    "rawModel": "[官key]gpt-6.2-sol",
+    "rawGroup": "default",
+    "group": "default（默认分组，一般就选这个）"
+   }
+  ],
+  "qwen3-7-max": [
+   {
+    "mode": "token",
+    "input": 7.2,
+    "output": 21.6,
+    "cacheRead": 1.44,
+    "creditRates": {
+     "input": 7.2,
+     "output": 21.6,
+     "cacheRead": 1.44
+    },
+    "rawModel": "qwen3.7-max",
+    "rawGroup": "default",
+    "group": "default（默认分组，一般就选这个）"
+   }
+  ],
+  "claude-sonnet-5-5": [
+   {
+    "mode": "token",
+    "input": 1.8,
+    "output": 9,
+    "cacheRead": 0.09,
+    "creditRates": {
+     "input": 1.8,
+     "output": 9,
+     "cacheRead": 0.09
+    },
+    "rawModel": "[kiro量高缓]claude-sonnet-5-5",
+    "rawGroup": "default",
+    "group": "default（默认分组，一般就选这个）"
+   },
+   {
+    "mode": "token",
+    "input": 3,
+    "output": 15,
+    "cacheRead": 0.15,
+    "creditRates": {
+     "input": 3,
+     "output": 15,
+     "cacheRead": 0.15
+    },
+    "rawModel": "[MAX-CC]claude-sonnet-5-5",
+    "rawGroup": "default",
+    "group": "default（默认分组，一般就选这个）"
+   },
+   {
+    "mode": "token",
+    "input": 3.6,
+    "output": 18,
+    "cacheRead": 0.36,
+    "creditRates": {
+     "input": 3.6,
+     "output": 18,
+     "cacheRead": 0.36
+    },
+    "rawModel": "[vertex]claude-sonnet-5-5",
+    "rawGroup": "default",
+    "group": "default（默认分组，一般就选这个）"
+   }
+  ],
+  "deepseek-v4-flash-vision-exp": [
+   {
+    "mode": "token",
+    "input": 0.69375,
+    "output": 2.08125,
+    "cacheRead": 0.069375,
+    "creditRates": {
+     "input": 0.69375,
+     "output": 2.08125,
+     "cacheRead": 0.069375
+    },
+    "rawModel": "[外审]deepseek-v4-flash-vision-exp",
+    "rawGroup": "default",
+    "group": "default（默认分组，一般就选这个）"
+   }
+  ],
+  "grok-4-5": [
    {
     "mode": "token",
     "input": 0.3,
     "output": 0.9,
-    "cacheRead": 0.03,
+    "cacheRead": 0.075,
     "creditRates": {
      "input": 0.3,
      "output": 0.9,
-     "cacheRead": 0.03
+     "cacheRead": 0.075
     },
-    "rawModel": "grok-4.7",
+    "rawModel": "grok-4.5",
     "rawGroup": "default",
     "group": "default（默认分组，一般就选这个）"
    }
   ],
-  "claude-fable-5-2": [
+  "gemini-3-1-flash-lite": [
    {
-    "mode": "token",
-    "input": 12,
-    "output": 60,
-    "cacheRead": 0.3,
+    "mode": "call",
+    "perCall": 0.005,
     "creditRates": {
-     "input": 12,
-     "output": 60,
-     "cacheRead": 0.3
+     "perCall": 0.005
     },
-    "rawModel": "[MAX-CC]claude-fable-5-2",
-    "rawGroup": "default",
-    "group": "default（默认分组，一般就选这个）"
-   }
-  ],
-  "glm-5-3-flashx": [
-   {
-    "mode": "token",
-    "input": 0.24,
-    "output": 0.84,
-    "cacheRead": 0.0684,
-    "creditRates": {
-     "input": 0.24,
-     "output": 0.84,
-     "cacheRead": 0.0684
-    },
-    "rawModel": "[0.12]glm-5.3-flashx",
+    "rawModel": "[反重力次]gemini-3.1-flash-lite",
     "rawGroup": "default",
     "group": "default（默认分组，一般就选这个）"
    }
@@ -4158,14 +4078,46 @@
     "group": "default（默认分组，一般就选这个）"
    }
   ],
-  "gemini-3-1-pro": [
+  "gemini-2-5-pro": [
    {
     "mode": "call",
-    "perCall": 0.01,
+    "perCall": 0.06,
     "creditRates": {
-     "perCall": 0.01
+     "perCall": 0.06
     },
-    "rawModel": "[逆向]gemini-3.1-pro",
+    "rawModel": "[vertex逆次]gemini-2.5-pro",
+    "rawGroup": "default",
+    "group": "default（默认分组，一般就选这个）"
+   }
+  ],
+  "gpt-4o": [
+   {
+    "mode": "token",
+    "input": 0.75,
+    "output": 3,
+    "cacheRead": 0.375,
+    "creditRates": {
+     "input": 0.75,
+     "output": 3,
+     "cacheRead": 0.375
+    },
+    "rawModel": "[官key]gpt-4o",
+    "rawGroup": "default",
+    "group": "default（默认分组，一般就选这个）"
+   }
+  ],
+  "claude-fable-5-2": [
+   {
+    "mode": "token",
+    "input": 12,
+    "output": 60,
+    "cacheRead": 0.3,
+    "creditRates": {
+     "input": 12,
+     "output": 60,
+     "cacheRead": 0.3
+    },
+    "rawModel": "[MAX-CC]claude-fable-5-2",
     "rawGroup": "default",
     "group": "default（默认分组，一般就选这个）"
    }
