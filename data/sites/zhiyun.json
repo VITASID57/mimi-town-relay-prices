@@ -1,152 +1,70 @@
 {
  "pricingVersion": 2,
- "checkedAt": "2026-12-07",
+ "checkedAt": "2026-12-08",
  "recharge": {
   "rate": 0.01,
   "known": true
  },
  "offers": {
-  "claude-opus-4-6": {
-   "mode": "token",
-   "input": 1.75,
-   "output": 8.75,
-   "cacheRead": 0.175,
-   "creditRates": {
-    "input": 175,
-    "output": 875,
-    "cacheRead": 17.5
-   },
-   "rawModel": "[按量A]claude-opus-4-6",
-   "rawGroup": "default",
-   "group": "default（默认分组）"
-  },
-  "claude-opus-5-5-high": {
-   "mode": "token",
-   "input": 2,
-   "output": 10,
-   "cacheRead": 0.1,
-   "creditRates": {
-    "input": 200,
-    "output": 1000,
-    "cacheRead": 10
-   },
-   "rawModel": "[按量anti]claude-opus-5-5-high",
-   "rawGroup": "default",
-   "group": "default（默认分组）"
-  },
-  "gemini-4-hydrogen": {
-   "mode": "call",
-   "perCall": 0.05,
-   "creditRates": {
-    "perCall": 5
-   },
-   "rawModel": "[Agy]gemini-4-hydrogen",
-   "rawGroup": "default",
-   "group": "default（默认分组）"
-  },
-  "gemini-4-carbon": {
-   "mode": "call",
-   "perCall": 0.08,
-   "creditRates": {
-    "perCall": 8
-   },
-   "rawModel": "[Agy]gemini-4-carbon",
-   "rawGroup": "default",
-   "group": "default（默认分组）"
-  },
-  "claude-opus-4-5-20251101-thinking": {
-   "mode": "call",
-   "perCall": 0.2,
-   "creditRates": {
-    "perCall": 20
-   },
-   "rawModel": "[kiro]claude-opus-4-5-20251101-thinking",
-   "rawGroup": "default",
-   "group": "default（默认分组）"
-  },
-  "claude-opus-5-5-thinking": {
-   "mode": "call",
-   "perCall": 0.2,
-   "creditRates": {
-    "perCall": 20
-   },
-   "rawModel": "[kiro]claude-opus-5-5-thinking",
-   "rawGroup": "default",
-   "group": "default（默认分组）"
-  },
-  "claude-sonnet-4-6": {
-   "mode": "token",
-   "input": 1.05,
-   "output": 5.25,
-   "cacheRead": 0.105,
-   "creditRates": {
-    "input": 105,
-    "output": 525,
-    "cacheRead": 10.5
-   },
-   "rawModel": "[按量A]claude-sonnet-4-6",
-   "rawGroup": "default",
-   "group": "default（默认分组）"
-  },
-  "claude-opus-5": {
-   "mode": "token",
-   "input": 2,
-   "output": 10,
-   "cacheRead": 0.2,
-   "creditRates": {
-    "input": 200,
-    "output": 1000,
-    "cacheRead": 20
-   },
-   "rawModel": "[按量-kiro]claude-opus-5",
-   "rawGroup": "default",
-   "group": "default（默认分组）"
-  },
-  "claude-opus-4-8": {
-   "mode": "token",
-   "input": 2,
-   "output": 10,
-   "cacheRead": 0.2,
-   "creditRates": {
-    "input": 200,
-    "output": 1000,
-    "cacheRead": 20
-   },
-   "rawModel": "[按量-kiro]claude-opus-4-8",
-   "rawGroup": "default",
-   "group": "default（默认分组）"
-  },
-  "claude-sonnet-5": {
-   "mode": "token",
-   "input": 4.5,
-   "output": 22.5,
-   "cacheRead": 0.45,
-   "creditRates": {
-    "input": 450,
-    "output": 2250,
-    "cacheRead": 45
-   },
-   "rawModel": "[按量-max]claude-sonnet-5",
-   "rawGroup": "default",
-   "group": "default（默认分组）"
-  },
-  "gemini-3-1-flash-lite": {
-   "mode": "call",
-   "perCall": 0.01,
-   "creditRates": {
-    "perCall": 1
-   },
-   "rawModel": "[Agy]gemini-3.1-flash-lite",
-   "rawGroup": "default",
-   "group": "default（默认分组）"
-  },
-  "gemini-3-6-flash": {
+  "grok-4-6": {
    "mode": "call",
    "perCall": 0.03,
    "creditRates": {
     "perCall": 3
    },
-   "rawModel": "[ais]gemini-3.6-flash",
+   "rawModel": "grok-4.6",
+   "rawGroup": "default",
+   "group": "default（默认分组）"
+  },
+  "gemini-3-1-pro-preview": {
+   "mode": "call",
+   "perCall": 0.05,
+   "creditRates": {
+    "perCall": 5
+   },
+   "rawModel": "[ais]gemini-3.1-pro-preview",
+   "rawGroup": "default",
+   "group": "default（默认分组）"
+  },
+  "claude-opus-4-7": {
+   "mode": "token",
+   "input": 2,
+   "output": 10,
+   "cacheRead": 0.2,
+   "creditRates": {
+    "input": 200,
+    "output": 1000,
+    "cacheRead": 20
+   },
+   "rawModel": "[按量-kiro]claude-opus-4-7",
+   "rawGroup": "default",
+   "group": "default（默认分组）"
+  },
+  "claude-fable-5-1": {
+   "mode": "token",
+   "input": 15,
+   "output": 75,
+   "cacheRead": 1.5,
+   "creditRates": {
+    "input": 1500,
+    "output": 7500,
+    "cacheRead": 150
+   },
+   "rawModel": "[按量-max]claude-fable-5-1",
+   "rawGroup": "default",
+   "group": "default（默认分组）"
+  },
+  "gpt-5-6-luna": {
+   "mode": "token",
+   "input": 0.1,
+   "output": 0.6,
+   "cacheRead": 0.01,
+   "creditRates": {
+    "input": 10,
+    "output": 60,
+    "cacheRead": 1
+   },
+   "rawModel": "[按量]gpt-5.6-luna",
    "rawGroup": "default",
    "group": "default（默认分组）"
   },
@@ -188,99 +106,7 @@
    "rawGroup": "default",
    "group": "default（默认分组）"
   },
-  "deepseek-v4-1-flash": {
-   "mode": "call",
-   "perCall": 0.02,
-   "creditRates": {
-    "perCall": 2
-   },
-   "rawModel": "deepseek-v4.1-flash",
-   "rawGroup": "default",
-   "group": "default（默认分组）"
-  },
-  "gpt-6-astra": {
-   "mode": "token",
-   "input": 0.9,
-   "output": 4.5,
-   "cacheRead": 0.09,
-   "creditRates": {
-    "input": 90,
-    "output": 450,
-    "cacheRead": 9
-   },
-   "tiers": [
-    {
-     "maxTokens": 271999,
-     "input": 0.9,
-     "output": 4.5,
-     "cacheRead": 0.09,
-     "creditRates": {
-      "input": 90,
-      "output": 450,
-      "cacheRead": 9
-     }
-    },
-    {
-     "maxTokens": null,
-     "input": 1.8,
-     "output": 6.75,
-     "cacheRead": 0.18,
-     "creditRates": {
-      "input": 180,
-      "output": 675,
-      "cacheRead": 18
-     }
-    }
-   ],
-   "rawModel": "[按量]gpt-6-astra",
-   "rawGroup": "default",
-   "group": "default（默认分组）"
-  },
-  "grok-4-5": {
-   "mode": "call",
-   "perCall": 0.03,
-   "creditRates": {
-    "perCall": 3
-   },
-   "rawModel": "grok-4.5",
-   "rawGroup": "default",
-   "group": "default（默认分组）"
-  },
-  "gemini-3-flash": {
-   "mode": "call",
-   "perCall": 0.01,
-   "creditRates": {
-    "perCall": 1
-   },
-   "rawModel": "[Agy]gemini-3-flash",
-   "rawGroup": "default",
-   "group": "default（默认分组）"
-  },
-  "glm-5-3": {
-   "mode": "call",
-   "perCall": 0.04,
-   "creditRates": {
-    "perCall": 4
-   },
-   "rawModel": "glm-5.3",
-   "rawGroup": "default",
-   "group": "default（默认分组）"
-  },
-  "qwen3": {
-   "mode": "token",
-   "input": 1.5,
-   "output": 4.25,
-   "cacheRead": null,
-   "creditRates": {
-    "input": 150,
-    "output": 425,
-    "cacheRead": null
-   },
-   "rawModel": "qwen/qwen3",
-   "rawGroup": "default",
-   "group": "default（默认分组）"
-  },
-  "claude-opus-4-6-thinking": {
+  "claude-opus-4-6": {
    "mode": "token",
    "input": 1.75,
    "output": 8.75,
@@ -290,179 +116,17 @@
     "output": 875,
     "cacheRead": 17.5
    },
-   "rawModel": "[按量A]claude-opus-4-6-thinking",
+   "rawModel": "[按量A]claude-opus-4-6",
    "rawGroup": "default",
    "group": "default（默认分组）"
   },
-  "claude-opus-5-thinking": {
-   "mode": "call",
-   "perCall": 0.2,
-   "creditRates": {
-    "perCall": 20
-   },
-   "rawModel": "[kiro]claude-opus-5-thinking",
-   "rawGroup": "default",
-   "group": "default（默认分组）"
-  },
-  "claude-opus-5-5": {
-   "mode": "token",
-   "input": 1.6,
-   "output": 8,
-   "cacheRead": 0.08,
-   "creditRates": {
-    "input": 160,
-    "output": 800,
-    "cacheRead": 8
-   },
-   "rawModel": "[按量-kiro]claude-opus-5-5",
-   "rawGroup": "default",
-   "group": "default（默认分组）"
-  },
-  "claude-fable-5-2": {
-   "mode": "token",
-   "input": 12,
-   "output": 60,
-   "cacheRead": 0.3,
-   "creditRates": {
-    "input": 1200,
-    "output": 6000,
-    "cacheRead": 30
-   },
-   "rawModel": "[按量-max]claude-fable-5-2",
-   "rawGroup": "default",
-   "group": "default（默认分组）"
-  },
-  "claude-opus-4-7": {
-   "mode": "token",
-   "input": 2,
-   "output": 10,
-   "cacheRead": 0.2,
-   "creditRates": {
-    "input": 200,
-    "output": 1000,
-    "cacheRead": 20
-   },
-   "rawModel": "[按量-kiro]claude-opus-4-7",
-   "rawGroup": "default",
-   "group": "default（默认分组）"
-  },
-  "gemini-3-1-pro-preview": {
+  "gemini-2-5-pro": {
    "mode": "call",
    "perCall": 0.05,
    "creditRates": {
     "perCall": 5
    },
-   "rawModel": "[ais]gemini-3.1-pro-preview",
-   "rawGroup": "default",
-   "group": "default（默认分组）"
-  },
-  "gemini-4-argon": {
-   "mode": "token",
-   "input": 3.8,
-   "output": 19,
-   "cacheRead": 0.19,
-   "creditRates": {
-    "input": 380,
-    "output": 1900,
-    "cacheRead": 19
-   },
-   "rawModel": "[vertex量]gemini-4-argon",
-   "rawGroup": "default",
-   "group": "default（默认分组）"
-  },
-  "claude-fable-5": {
-   "mode": "token",
-   "input": 15,
-   "output": 75,
-   "cacheRead": 1.5,
-   "creditRates": {
-    "input": 1500,
-    "output": 7500,
-    "cacheRead": 150
-   },
-   "rawModel": "[按量-max]claude-fable-5",
-   "rawGroup": "default",
-   "group": "default（默认分组）"
-  },
-  "gemini-3-8-flash": {
-   "mode": "call",
-   "perCall": 0.03,
-   "creditRates": {
-    "perCall": 3
-   },
-   "rawModel": "[ais]gemini-3.8-flash",
-   "rawGroup": "default",
-   "group": "default（默认分组）"
-  },
-  "gemini-4-neon": {
-   "mode": "call",
-   "perCall": 0.08,
-   "creditRates": {
-    "perCall": 8
-   },
-   "rawModel": "[ais]gemini-4-neon",
-   "rawGroup": "default",
-   "group": "default（默认分组）"
-  },
-  "claude-opus-4-5": {
-   "mode": "token",
-   "input": 2,
-   "output": 10,
-   "cacheRead": 0.2,
-   "creditRates": {
-    "input": 200,
-    "output": 1000,
-    "cacheRead": 20
-   },
-   "rawModel": "[按量-kiro]claude-opus-4-5-20251101",
-   "rawGroup": "default",
-   "group": "default（默认分组）"
-  },
-  "claude-fable-5-1": {
-   "mode": "token",
-   "input": 15,
-   "output": 75,
-   "cacheRead": 1.5,
-   "creditRates": {
-    "input": 1500,
-    "output": 7500,
-    "cacheRead": 150
-   },
-   "rawModel": "[按量-max]claude-fable-5-1",
-   "rawGroup": "default",
-   "group": "default（默认分组）"
-  },
-  "claude-opus-4-7-thinking": {
-   "mode": "call",
-   "perCall": 0.2,
-   "creditRates": {
-    "perCall": 20
-   },
-   "rawModel": "[kiro]claude-opus-4-7-thinking",
-   "rawGroup": "default",
-   "group": "default（默认分组）"
-  },
-  "gpt-5-6-luna": {
-   "mode": "token",
-   "input": 0.1,
-   "output": 0.6,
-   "cacheRead": 0.01,
-   "creditRates": {
-    "input": 10,
-    "output": 60,
-    "cacheRead": 1
-   },
-   "rawModel": "[按量]gpt-5.6-luna",
-   "rawGroup": "default",
-   "group": "default（默认分组）"
-  },
-  "gemini-3-flash-preview": {
-   "mode": "call",
-   "perCall": 0.03,
-   "creditRates": {
-    "perCall": 3
-   },
-   "rawModel": "[ais]gemini-3-flash-preview",
+   "rawModel": "[vertex]gemini-2.5-pro",
    "rawGroup": "default",
    "group": "default（默认分组）"
   },
@@ -504,47 +168,285 @@
    "rawGroup": "default",
    "group": "default（默认分组）"
   },
-  "gemini-2-5-pro": {
-   "mode": "call",
-   "perCall": 0.05,
+  "claude-sonnet-4-6": {
+   "mode": "token",
+   "input": 1.05,
+   "output": 5.25,
+   "cacheRead": 0.105,
    "creditRates": {
-    "perCall": 5
+    "input": 105,
+    "output": 525,
+    "cacheRead": 10.5
    },
-   "rawModel": "[vertex]gemini-2.5-pro",
+   "rawModel": "[按量A]claude-sonnet-4-6",
    "rawGroup": "default",
    "group": "default（默认分组）"
   },
-  "deepseek-v4-pro": {
+  "gemini-3-8-flash": {
    "mode": "call",
    "perCall": 0.03,
    "creditRates": {
     "perCall": 3
    },
-   "rawModel": "deepseek-v4-pro",
+   "rawModel": "[ais]gemini-3.8-flash",
    "rawGroup": "default",
    "group": "default（默认分组）"
   },
-  "glm-5-1": {
+  "gemini-4-carbon": {
+   "mode": "call",
+   "perCall": 0.08,
+   "creditRates": {
+    "perCall": 8
+   },
+   "rawModel": "[Agy]gemini-4-carbon",
+   "rawGroup": "default",
+   "group": "default（默认分组）"
+  },
+  "gemini-4-neon": {
+   "mode": "call",
+   "perCall": 0.08,
+   "creditRates": {
+    "perCall": 8
+   },
+   "rawModel": "[ais]gemini-4-neon",
+   "rawGroup": "default",
+   "group": "default（默认分组）"
+  },
+  "claude-opus-5-5": {
+   "mode": "token",
+   "input": 1.6,
+   "output": 8,
+   "cacheRead": 0.08,
+   "creditRates": {
+    "input": 160,
+    "output": 800,
+    "cacheRead": 8
+   },
+   "rawModel": "[按量-kiro]claude-opus-5-5",
+   "rawGroup": "default",
+   "group": "default（默认分组）"
+  },
+  "claude-opus-4-8": {
+   "mode": "token",
+   "input": 2,
+   "output": 10,
+   "cacheRead": 0.2,
+   "creditRates": {
+    "input": 200,
+    "output": 1000,
+    "cacheRead": 20
+   },
+   "rawModel": "[按量-kiro]claude-opus-4-8",
+   "rawGroup": "default",
+   "group": "default（默认分组）"
+  },
+  "gemini-4-argon": {
+   "mode": "token",
+   "input": 3.8,
+   "output": 19,
+   "cacheRead": 0.19,
+   "creditRates": {
+    "input": 380,
+    "output": 1900,
+    "cacheRead": 19
+   },
+   "rawModel": "[vertex量]gemini-4-argon",
+   "rawGroup": "default",
+   "group": "default（默认分组）"
+  },
+  "claude-opus-4-6-thinking": {
+   "mode": "token",
+   "input": 1.75,
+   "output": 8.75,
+   "cacheRead": 0.175,
+   "creditRates": {
+    "input": 175,
+    "output": 875,
+    "cacheRead": 17.5
+   },
+   "rawModel": "[按量A]claude-opus-4-6-thinking",
+   "rawGroup": "default",
+   "group": "default（默认分组）"
+  },
+  "claude-fable-5": {
+   "mode": "token",
+   "input": 15,
+   "output": 75,
+   "cacheRead": 1.5,
+   "creditRates": {
+    "input": 1500,
+    "output": 7500,
+    "cacheRead": 150
+   },
+   "rawModel": "[按量-max]claude-fable-5",
+   "rawGroup": "default",
+   "group": "default（默认分组）"
+  },
+  "deepseek-v4-flash": {
+   "mode": "call",
+   "perCall": 0.01,
+   "creditRates": {
+    "perCall": 1
+   },
+   "rawModel": "deepseek-v4-flash",
+   "rawGroup": "default",
+   "group": "default（默认分组）"
+  },
+  "claude-opus-4-7-thinking": {
+   "mode": "call",
+   "perCall": 0.2,
+   "creditRates": {
+    "perCall": 20
+   },
+   "rawModel": "[kiro]claude-opus-4-7-thinking",
+   "rawGroup": "default",
+   "group": "default（默认分组）"
+  },
+  "claude-opus-4-8-thinking": {
+   "mode": "call",
+   "perCall": 0.2,
+   "creditRates": {
+    "perCall": 20
+   },
+   "rawModel": "[kiro]claude-opus-4-8-thinking",
+   "rawGroup": "default",
+   "group": "default（默认分组）"
+  },
+  "grok-4-5": {
+   "mode": "call",
+   "perCall": 0.03,
+   "creditRates": {
+    "perCall": 3
+   },
+   "rawModel": "grok-4.5",
+   "rawGroup": "default",
+   "group": "default（默认分组）"
+  },
+  "kimi-k2-5": {
+   "mode": "token",
+   "input": 1,
+   "output": 5,
+   "cacheRead": null,
+   "creditRates": {
+    "input": 100,
+    "output": 500,
+    "cacheRead": null
+   },
+   "rawModel": "kimi-k2.5",
+   "rawGroup": "default",
+   "group": "default（默认分组）"
+  },
+  "claude-opus-4-5": {
+   "mode": "token",
+   "input": 2,
+   "output": 10,
+   "cacheRead": 0.2,
+   "creditRates": {
+    "input": 200,
+    "output": 1000,
+    "cacheRead": 20
+   },
+   "rawModel": "[按量-kiro]claude-opus-4-5-20251101",
+   "rawGroup": "default",
+   "group": "default（默认分组）"
+  },
+  "claude-fable-5-2": {
+   "mode": "token",
+   "input": 12,
+   "output": 60,
+   "cacheRead": 0.3,
+   "creditRates": {
+    "input": 1200,
+    "output": 6000,
+    "cacheRead": 30
+   },
+   "rawModel": "[按量-max]claude-fable-5-2",
+   "rawGroup": "default",
+   "group": "default（默认分组）"
+  },
+  "gpt-6-astra": {
+   "mode": "token",
+   "input": 0.9,
+   "output": 4.5,
+   "cacheRead": 0.09,
+   "creditRates": {
+    "input": 90,
+    "output": 450,
+    "cacheRead": 9
+   },
+   "tiers": [
+    {
+     "maxTokens": 271999,
+     "input": 0.9,
+     "output": 4.5,
+     "cacheRead": 0.09,
+     "creditRates": {
+      "input": 90,
+      "output": 450,
+      "cacheRead": 9
+     }
+    },
+    {
+     "maxTokens": null,
+     "input": 1.8,
+     "output": 6.75,
+     "cacheRead": 0.18,
+     "creditRates": {
+      "input": 180,
+      "output": 675,
+      "cacheRead": 18
+     }
+    }
+   ],
+   "rawModel": "[按量]gpt-6-astra",
+   "rawGroup": "default",
+   "group": "default（默认分组）"
+  },
+  "gpt-oss": {
+   "mode": "token",
+   "input": 0.5,
+   "output": 1,
+   "cacheRead": null,
+   "creditRates": {
+    "input": 50,
+    "output": 100,
+    "cacheRead": null
+   },
+   "rawModel": "gpt-oss",
+   "rawGroup": "default",
+   "group": "default（默认分组）"
+  },
+  "qwen3": {
+   "mode": "token",
+   "input": 1.5,
+   "output": 4.25,
+   "cacheRead": null,
+   "creditRates": {
+    "input": 150,
+    "output": 425,
+    "cacheRead": null
+   },
+   "rawModel": "qwen/qwen3",
+   "rawGroup": "default",
+   "group": "default（默认分组）"
+  },
+  "deepseek-v4-1-flash": {
    "mode": "call",
    "perCall": 0.02,
    "creditRates": {
     "perCall": 2
    },
-   "rawModel": "glm-5.1",
+   "rawModel": "deepseek-v4.1-flash",
    "rawGroup": "default",
    "group": "default（默认分组）"
   },
-  "claude-opus-5-5-low": {
-   "mode": "token",
-   "input": 2,
-   "output": 10,
-   "cacheRead": 0.1,
+  "glm-5-3-flash": {
+   "mode": "call",
+   "perCall": 0.02,
    "creditRates": {
-    "input": 200,
-    "output": 1000,
-    "cacheRead": 10
+    "perCall": 2
    },
-   "rawModel": "[按量anti]claude-opus-5-5-low",
+   "rawModel": "glm-5.3-flash",
    "rawGroup": "default",
    "group": "default（默认分组）"
   },
@@ -586,6 +488,166 @@
    "rawGroup": "default",
    "group": "default（默认分组）"
   },
+  "gemini-4-hydrogen": {
+   "mode": "call",
+   "perCall": 0.05,
+   "creditRates": {
+    "perCall": 5
+   },
+   "rawModel": "[Agy]gemini-4-hydrogen",
+   "rawGroup": "default",
+   "group": "default（默认分组）"
+  },
+  "claude-opus-4-5-20251101-thinking": {
+   "mode": "call",
+   "perCall": 0.2,
+   "creditRates": {
+    "perCall": 20
+   },
+   "rawModel": "[kiro]claude-opus-4-5-20251101-thinking",
+   "rawGroup": "default",
+   "group": "default（默认分组）"
+  },
+  "claude-opus-5": {
+   "mode": "token",
+   "input": 2,
+   "output": 10,
+   "cacheRead": 0.2,
+   "creditRates": {
+    "input": 200,
+    "output": 1000,
+    "cacheRead": 20
+   },
+   "rawModel": "[按量-kiro]claude-opus-5",
+   "rawGroup": "default",
+   "group": "default（默认分组）"
+  },
+  "gemini-3-flash": {
+   "mode": "call",
+   "perCall": 0.01,
+   "creditRates": {
+    "perCall": 1
+   },
+   "rawModel": "[Agy]gemini-3-flash",
+   "rawGroup": "default",
+   "group": "default（默认分组）"
+  },
+  "gemini-3-flash-preview": {
+   "mode": "call",
+   "perCall": 0.03,
+   "creditRates": {
+    "perCall": 3
+   },
+   "rawModel": "[ais]gemini-3-flash-preview",
+   "rawGroup": "default",
+   "group": "default（默认分组）"
+  },
+  "gemini-3-6-flash": {
+   "mode": "call",
+   "perCall": 0.03,
+   "creditRates": {
+    "perCall": 3
+   },
+   "rawModel": "[ais]gemini-3.6-flash",
+   "rawGroup": "default",
+   "group": "default（默认分组）"
+  },
+  "claude-opus-5-5-thinking": {
+   "mode": "call",
+   "perCall": 0.2,
+   "creditRates": {
+    "perCall": 20
+   },
+   "rawModel": "[kiro]claude-opus-5-5-thinking",
+   "rawGroup": "default",
+   "group": "default（默认分组）"
+  },
+  "claude-opus-5-5-high": {
+   "mode": "token",
+   "input": 2,
+   "output": 10,
+   "cacheRead": 0.1,
+   "creditRates": {
+    "input": 200,
+    "output": 1000,
+    "cacheRead": 10
+   },
+   "rawModel": "[按量anti]claude-opus-5-5-high",
+   "rawGroup": "default",
+   "group": "default（默认分组）"
+  },
+  "deepseek-v4-pro": {
+   "mode": "call",
+   "perCall": 0.03,
+   "creditRates": {
+    "perCall": 3
+   },
+   "rawModel": "deepseek-v4-pro",
+   "rawGroup": "default",
+   "group": "default（默认分组）"
+  },
+  "glm4-7": {
+   "mode": "token",
+   "input": 0.75,
+   "output": 2.75,
+   "cacheRead": null,
+   "creditRates": {
+    "input": 75,
+    "output": 275,
+    "cacheRead": null
+   },
+   "rawModel": "glm4.7",
+   "rawGroup": "default",
+   "group": "default（默认分组）"
+  },
+  "claude-opus-5-thinking": {
+   "mode": "call",
+   "perCall": 0.2,
+   "creditRates": {
+    "perCall": 20
+   },
+   "rawModel": "[kiro]claude-opus-5-thinking",
+   "rawGroup": "default",
+   "group": "default（默认分组）"
+  },
+  "claude-sonnet-5": {
+   "mode": "token",
+   "input": 4.5,
+   "output": 22.5,
+   "cacheRead": 0.45,
+   "creditRates": {
+    "input": 450,
+    "output": 2250,
+    "cacheRead": 45
+   },
+   "rawModel": "[按量-max]claude-sonnet-5",
+   "rawGroup": "default",
+   "group": "default（默认分组）"
+  },
+  "claude-opus-5-5-low": {
+   "mode": "token",
+   "input": 2,
+   "output": 10,
+   "cacheRead": 0.1,
+   "creditRates": {
+    "input": 200,
+    "output": 1000,
+    "cacheRead": 10
+   },
+   "rawModel": "[按量anti]claude-opus-5-5-low",
+   "rawGroup": "default",
+   "group": "default（默认分组）"
+  },
+  "glm-5-2": {
+   "mode": "call",
+   "perCall": 0.035,
+   "creditRates": {
+    "perCall": 3.5
+   },
+   "rawModel": "glm-5.2",
+   "rawGroup": "default",
+   "group": "default（默认分组）"
+  },
   "gpt-6-1-sol": {
    "mode": "token",
    "input": 0.18,
@@ -624,100 +686,228 @@
    "rawGroup": "default",
    "group": "default（默认分组）"
   },
-  "kimi-k2-5": {
-   "mode": "token",
-   "input": 1,
-   "output": 5,
-   "cacheRead": null,
-   "creditRates": {
-    "input": 100,
-    "output": 500,
-    "cacheRead": null
-   },
-   "rawModel": "kimi-k2.5",
-   "rawGroup": "default",
-   "group": "default（默认分组）"
-  },
-  "claude-opus-4-8-thinking": {
-   "mode": "call",
-   "perCall": 0.2,
-   "creditRates": {
-    "perCall": 20
-   },
-   "rawModel": "[kiro]claude-opus-4-8-thinking",
-   "rawGroup": "default",
-   "group": "default（默认分组）"
-  },
-  "glm-5-3-flash": {
+  "glm-5-1": {
    "mode": "call",
    "perCall": 0.02,
    "creditRates": {
     "perCall": 2
    },
-   "rawModel": "glm-5.3-flash",
+   "rawModel": "glm-5.1",
    "rawGroup": "default",
    "group": "default（默认分组）"
   },
-  "glm4-7": {
-   "mode": "token",
-   "input": 0.75,
-   "output": 2.75,
-   "cacheRead": null,
-   "creditRates": {
-    "input": 75,
-    "output": 275,
-    "cacheRead": null
-   },
-   "rawModel": "glm4.7",
-   "rawGroup": "default",
-   "group": "default（默认分组）"
-  },
-  "deepseek-v4-flash": {
+  "gemini-3-1-flash-lite": {
    "mode": "call",
    "perCall": 0.01,
    "creditRates": {
     "perCall": 1
    },
-   "rawModel": "deepseek-v4-flash",
+   "rawModel": "[Agy]gemini-3.1-flash-lite",
    "rawGroup": "default",
    "group": "default（默认分组）"
   },
-  "glm-5-2": {
+  "glm-5-3": {
    "mode": "call",
-   "perCall": 0.035,
+   "perCall": 0.04,
    "creditRates": {
-    "perCall": 3.5
+    "perCall": 4
    },
-   "rawModel": "glm-5.2",
-   "rawGroup": "default",
-   "group": "default（默认分组）"
-  },
-  "gpt-oss": {
-   "mode": "token",
-   "input": 0.5,
-   "output": 1,
-   "cacheRead": null,
-   "creditRates": {
-    "input": 50,
-    "output": 100,
-    "cacheRead": null
-   },
-   "rawModel": "gpt-oss",
-   "rawGroup": "default",
-   "group": "default（默认分组）"
-  },
-  "grok-4-6": {
-   "mode": "call",
-   "perCall": 0.03,
-   "creditRates": {
-    "perCall": 3
-   },
-   "rawModel": "grok-4.6",
+   "rawModel": "glm-5.3",
    "rawGroup": "default",
    "group": "default（默认分组）"
   }
  },
  "offerTiers": {
+  "grok-4-6": [
+   {
+    "mode": "call",
+    "perCall": 0.03,
+    "creditRates": {
+     "perCall": 3
+    },
+    "rawModel": "grok-4.6",
+    "rawGroup": "default",
+    "group": "default（默认分组）"
+   }
+  ],
+  "gemini-3-1-pro-preview": [
+   {
+    "mode": "call",
+    "perCall": 0.05,
+    "creditRates": {
+     "perCall": 5
+    },
+    "rawModel": "[ais]gemini-3.1-pro-preview",
+    "rawGroup": "default",
+    "group": "default（默认分组）"
+   },
+   {
+    "mode": "call",
+    "perCall": 0.05,
+    "creditRates": {
+     "perCall": 5
+    },
+    "rawModel": "[vertex]gemini-3.1-pro-preview",
+    "rawGroup": "default",
+    "group": "default（默认分组）"
+   },
+   {
+    "mode": "call",
+    "perCall": 0.06,
+    "creditRates": {
+     "perCall": 6
+    },
+    "rawModel": "[E]gemini-3.1-pro-preview",
+    "rawGroup": "default",
+    "group": "default（默认分组）"
+   }
+  ],
+  "claude-opus-4-7": [
+   {
+    "mode": "token",
+    "input": 2,
+    "output": 10,
+    "cacheRead": 0.2,
+    "creditRates": {
+     "input": 200,
+     "output": 1000,
+     "cacheRead": 20
+    },
+    "rawModel": "[按量-kiro]claude-opus-4-7",
+    "rawGroup": "default",
+    "group": "default（默认分组）"
+   },
+   {
+    "mode": "token",
+    "input": 4.5,
+    "output": 22.5,
+    "cacheRead": 0.45,
+    "creditRates": {
+     "input": 450,
+     "output": 2250,
+     "cacheRead": 45
+    },
+    "rawModel": "[vertex]claude-opus-4-7",
+    "rawGroup": "default",
+    "group": "default（默认分组）"
+   },
+   {
+    "mode": "token",
+    "input": 7.5,
+    "output": 37.5,
+    "cacheRead": 0.75,
+    "creditRates": {
+     "input": 750,
+     "output": 3750,
+     "cacheRead": 75
+    },
+    "rawModel": "[按量-max]claude-opus-4-7",
+    "rawGroup": "default",
+    "group": "default（默认分组）"
+   },
+   {
+    "mode": "call",
+    "perCall": 0.2,
+    "creditRates": {
+     "perCall": 20
+    },
+    "rawModel": "[kiro]claude-opus-4-7",
+    "rawGroup": "default",
+    "group": "default（默认分组）"
+   },
+   {
+    "mode": "call",
+    "perCall": 0.65,
+    "creditRates": {
+     "perCall": 65
+    },
+    "rawModel": "[按次max]claude-opus-4-7",
+    "rawGroup": "default",
+    "group": "default（默认分组）"
+   }
+  ],
+  "claude-fable-5-1": [
+   {
+    "mode": "token",
+    "input": 15,
+    "output": 75,
+    "cacheRead": 1.5,
+    "creditRates": {
+     "input": 1500,
+     "output": 7500,
+     "cacheRead": 150
+    },
+    "rawModel": "[按量-max]claude-fable-5-1",
+    "rawGroup": "default",
+    "group": "default（默认分组）"
+   }
+  ],
+  "gpt-5-6-luna": [
+   {
+    "mode": "token",
+    "input": 0.1,
+    "output": 0.6,
+    "cacheRead": 0.01,
+    "creditRates": {
+     "input": 10,
+     "output": 60,
+     "cacheRead": 1
+    },
+    "rawModel": "[按量]gpt-5.6-luna",
+    "rawGroup": "default",
+    "group": "default（默认分组）"
+   }
+  ],
+  "gpt-5-6-sol": [
+   {
+    "mode": "token",
+    "input": 0.45,
+    "output": 2.7,
+    "cacheRead": 0.045,
+    "creditRates": {
+     "input": 45,
+     "output": 270,
+     "cacheRead": 4.5
+    },
+    "tiers": [
+     {
+      "maxTokens": 272000,
+      "input": 0.45,
+      "output": 2.7,
+      "cacheRead": 0.045,
+      "creditRates": {
+       "input": 45,
+       "output": 270,
+       "cacheRead": 4.5
+      }
+     },
+     {
+      "maxTokens": null,
+      "input": 0.9,
+      "output": 4.05,
+      "cacheRead": 0.09,
+      "creditRates": {
+       "input": 90,
+       "output": 405,
+       "cacheRead": 9
+      }
+     }
+    ],
+    "rawModel": "[按量]gpt-5.6-sol",
+    "rawGroup": "default",
+    "group": "default（默认分组）"
+   },
+   {
+    "mode": "call",
+    "perCall": 0.06,
+    "creditRates": {
+     "perCall": 6
+    },
+    "rawModel": "gpt-5.6-sol",
+    "rawGroup": "default",
+    "group": "default（默认分组）"
+   }
+  ],
   "claude-opus-4-6": [
    {
     "mode": "token",
@@ -830,126 +1020,74 @@
     "group": "default（默认分组）"
    }
   ],
-  "claude-opus-5-5-high": [
+  "gemini-2-5-pro": [
+   {
+    "mode": "call",
+    "perCall": 0.05,
+    "creditRates": {
+     "perCall": 5
+    },
+    "rawModel": "[vertex]gemini-2.5-pro",
+    "rawGroup": "default",
+    "group": "default（默认分组）"
+   },
+   {
+    "mode": "call",
+    "perCall": 0.06,
+    "creditRates": {
+     "perCall": 6
+    },
+    "rawModel": "[E]gemini-2.5-pro",
+    "rawGroup": "default",
+    "group": "default（默认分组）"
+   }
+  ],
+  "gpt-5-6-terra": [
    {
     "mode": "token",
-    "input": 2,
-    "output": 10,
-    "cacheRead": 0.1,
+    "input": 0.225,
+    "output": 1.35,
+    "cacheRead": 0.0225,
     "creditRates": {
-     "input": 200,
-     "output": 1000,
-     "cacheRead": 10
+     "input": 22.5,
+     "output": 135,
+     "cacheRead": 2.25
     },
-    "rawModel": "[按量anti]claude-opus-5-5-high",
-    "rawGroup": "default",
-    "group": "default（默认分组）"
-   }
-  ],
-  "gemini-4-hydrogen": [
-   {
-    "mode": "call",
-    "perCall": 0.05,
-    "creditRates": {
-     "perCall": 5
-    },
-    "rawModel": "[Agy]gemini-4-hydrogen",
-    "rawGroup": "default",
-    "group": "default（默认分组）"
-   },
-   {
-    "mode": "call",
-    "perCall": 0.05,
-    "creditRates": {
-     "perCall": 5
-    },
-    "rawModel": "[ais]gemini-4-hydrogen",
-    "rawGroup": "default",
-    "group": "default（默认分组）"
-   },
-   {
-    "mode": "call",
-    "perCall": 0.1,
-    "creditRates": {
-     "perCall": 10
-    },
-    "rawModel": "[E]gemini-4-hydrogen",
+    "tiers": [
+     {
+      "maxTokens": 271999,
+      "input": 0.225,
+      "output": 1.35,
+      "cacheRead": 0.0225,
+      "creditRates": {
+       "input": 22.5,
+       "output": 135,
+       "cacheRead": 2.25
+      }
+     },
+     {
+      "maxTokens": null,
+      "input": 0.45,
+      "output": 2.025,
+      "cacheRead": 0.045,
+      "creditRates": {
+       "input": 45,
+       "output": 202.5,
+       "cacheRead": 4.5
+      }
+     }
+    ],
+    "rawModel": "[按量]gpt-5.6-terra",
     "rawGroup": "default",
     "group": "default（默认分组）"
    },
    {
     "mode": "call",
-    "perCall": 0.1,
+    "perCall": 0.04,
     "creditRates": {
-     "perCall": 10
+     "perCall": 4
     },
-    "rawModel": "[enp]gemini-4-hydrogen",
-    "rawGroup": "default",
-    "group": "default（默认分组）"
-   }
-  ],
-  "gemini-4-carbon": [
-   {
-    "mode": "call",
-    "perCall": 0.08,
-    "creditRates": {
-     "perCall": 8
-    },
-    "rawModel": "[Agy]gemini-4-carbon",
-    "rawGroup": "default",
-    "group": "default（默认分组）"
-   },
-   {
-    "mode": "call",
-    "perCall": 0.08,
-    "creditRates": {
-     "perCall": 8
-    },
-    "rawModel": "[ais]gemini-4-carbon",
-    "rawGroup": "default",
-    "group": "default（默认分组）"
-   },
-   {
-    "mode": "call",
-    "perCall": 0.12,
-    "creditRates": {
-     "perCall": 12
-    },
-    "rawModel": "[E]gemini-4-carbon",
-    "rawGroup": "default",
-    "group": "default（默认分组）"
-   },
-   {
-    "mode": "call",
-    "perCall": 0.12,
-    "creditRates": {
-     "perCall": 12
-    },
-    "rawModel": "[enp]gemini-4-carbon",
-    "rawGroup": "default",
-    "group": "default（默认分组）"
-   }
-  ],
-  "claude-opus-4-5-20251101-thinking": [
-   {
-    "mode": "call",
-    "perCall": 0.2,
-    "creditRates": {
-     "perCall": 20
-    },
-    "rawModel": "[kiro]claude-opus-4-5-20251101-thinking",
-    "rawGroup": "default",
-    "group": "default（默认分组）"
-   }
-  ],
-  "claude-opus-5-5-thinking": [
-   {
-    "mode": "call",
-    "perCall": 0.2,
-    "creditRates": {
-     "perCall": 20
-    },
-    "rawModel": "[kiro]claude-opus-5-5-thinking",
+    "rawModel": "gpt-5.6-terra",
     "rawGroup": "default",
     "group": "default（默认分组）"
    }
@@ -1018,32 +1156,118 @@
     "group": "default（默认分组）"
    }
   ],
-  "claude-opus-5": [
+  "gemini-3-8-flash": [
+   {
+    "mode": "call",
+    "perCall": 0.03,
+    "creditRates": {
+     "perCall": 3
+    },
+    "rawModel": "[ais]gemini-3.8-flash",
+    "rawGroup": "default",
+    "group": "default（默认分组）"
+   }
+  ],
+  "gemini-4-carbon": [
+   {
+    "mode": "call",
+    "perCall": 0.08,
+    "creditRates": {
+     "perCall": 8
+    },
+    "rawModel": "[Agy]gemini-4-carbon",
+    "rawGroup": "default",
+    "group": "default（默认分组）"
+   },
+   {
+    "mode": "call",
+    "perCall": 0.08,
+    "creditRates": {
+     "perCall": 8
+    },
+    "rawModel": "[ais]gemini-4-carbon",
+    "rawGroup": "default",
+    "group": "default（默认分组）"
+   },
+   {
+    "mode": "call",
+    "perCall": 0.12,
+    "creditRates": {
+     "perCall": 12
+    },
+    "rawModel": "[E]gemini-4-carbon",
+    "rawGroup": "default",
+    "group": "default（默认分组）"
+   },
+   {
+    "mode": "call",
+    "perCall": 0.12,
+    "creditRates": {
+     "perCall": 12
+    },
+    "rawModel": "[enp]gemini-4-carbon",
+    "rawGroup": "default",
+    "group": "default（默认分组）"
+   }
+  ],
+  "gemini-4-neon": [
+   {
+    "mode": "call",
+    "perCall": 0.08,
+    "creditRates": {
+     "perCall": 8
+    },
+    "rawModel": "[ais]gemini-4-neon",
+    "rawGroup": "default",
+    "group": "default（默认分组）"
+   },
+   {
+    "mode": "call",
+    "perCall": 0.1,
+    "creditRates": {
+     "perCall": 10
+    },
+    "rawModel": "[E]gemini-4-neon",
+    "rawGroup": "default",
+    "group": "default（默认分组）"
+   },
+   {
+    "mode": "call",
+    "perCall": 0.1,
+    "creditRates": {
+     "perCall": 10
+    },
+    "rawModel": "[enp]gemini-4-neon",
+    "rawGroup": "default",
+    "group": "default（默认分组）"
+   }
+  ],
+  "claude-opus-5-5": [
    {
     "mode": "token",
-    "input": 2,
-    "output": 10,
-    "cacheRead": 0.2,
+    "input": 1.6,
+    "output": 8,
+    "cacheRead": 0.08,
     "creditRates": {
-     "input": 200,
-     "output": 1000,
-     "cacheRead": 20
+     "input": 160,
+     "output": 800,
+     "cacheRead": 8
     },
-    "rawModel": "[按量-kiro]claude-opus-5",
+    "rawModel": "[按量-kiro]claude-opus-5-5",
     "rawGroup": "default",
     "group": "default（默认分组）"
    },
    {
     "mode": "token",
-    "input": 7.5,
-    "output": 37.5,
-    "cacheRead": 0.75,
+    "input": 6,
+    "output": 30,
+    "cacheRead": 0.3,
     "creditRates": {
-     "input": 750,
-     "output": 3750,
-     "cacheRead": 75
+     "input": 600,
+     "output": 3000,
+     "cacheRead": 30
     },
-    "rawModel": "[按量-max]claude-opus-5",
+    "rawModel": "[按量-max]claude-opus-5-5",
     "rawGroup": "default",
     "group": "default（默认分组）"
    },
@@ -1053,17 +1277,17 @@
     "creditRates": {
      "perCall": 20
     },
-    "rawModel": "[kiro]claude-opus-5",
+    "rawModel": "[kiro]claude-opus-5-5",
     "rawGroup": "default",
     "group": "default（默认分组）"
    },
    {
     "mode": "call",
-    "perCall": 0.65,
+    "perCall": 0.28,
     "creditRates": {
-     "perCall": 65
+     "perCall": 28
     },
-    "rawModel": "[按次max]claude-opus-5",
+    "rawModel": "[按次A]claude-opus-5-5",
     "rawGroup": "default",
     "group": "default（默认分组）"
    }
@@ -1132,18 +1356,28 @@
     "group": "default（默认分组）"
    }
   ],
-  "claude-sonnet-5": [
+  "gemini-4-argon": [
    {
     "mode": "token",
-    "input": 4.5,
-    "output": 22.5,
-    "cacheRead": 0.45,
+    "input": 3.8,
+    "output": 19,
+    "cacheRead": 0.19,
     "creditRates": {
-     "input": 450,
-     "output": 2250,
-     "cacheRead": 45
+     "input": 380,
+     "output": 1900,
+     "cacheRead": 19
     },
-    "rawModel": "[按量-max]claude-sonnet-5",
+    "rawModel": "[vertex量]gemini-4-argon",
+    "rawGroup": "default",
+    "group": "default（默认分组）"
+   },
+   {
+    "mode": "call",
+    "perCall": 0.08,
+    "creditRates": {
+     "perCall": 8
+    },
+    "rawModel": "[ais]gemini-4-argon",
     "rawGroup": "default",
     "group": "default（默认分组）"
    },
@@ -1153,195 +1387,17 @@
     "creditRates": {
      "perCall": 12
     },
-    "rawModel": "[kiro]claude-sonnet-5",
-    "rawGroup": "default",
-    "group": "default（默认分组）"
-   }
-  ],
-  "gemini-3-1-flash-lite": [
-   {
-    "mode": "call",
-    "perCall": 0.01,
-    "creditRates": {
-     "perCall": 1
-    },
-    "rawModel": "[Agy]gemini-3.1-flash-lite",
-    "rawGroup": "default",
-    "group": "default（默认分组）"
-   }
-  ],
-  "gemini-3-6-flash": [
-   {
-    "mode": "call",
-    "perCall": 0.03,
-    "creditRates": {
-     "perCall": 3
-    },
-    "rawModel": "[ais]gemini-3.6-flash",
-    "rawGroup": "default",
-    "group": "default（默认分组）"
-   }
-  ],
-  "gpt-5-6-sol": [
-   {
-    "mode": "token",
-    "input": 0.45,
-    "output": 2.7,
-    "cacheRead": 0.045,
-    "creditRates": {
-     "input": 45,
-     "output": 270,
-     "cacheRead": 4.5
-    },
-    "tiers": [
-     {
-      "maxTokens": 272000,
-      "input": 0.45,
-      "output": 2.7,
-      "cacheRead": 0.045,
-      "creditRates": {
-       "input": 45,
-       "output": 270,
-       "cacheRead": 4.5
-      }
-     },
-     {
-      "maxTokens": null,
-      "input": 0.9,
-      "output": 4.05,
-      "cacheRead": 0.09,
-      "creditRates": {
-       "input": 90,
-       "output": 405,
-       "cacheRead": 9
-      }
-     }
-    ],
-    "rawModel": "[按量]gpt-5.6-sol",
+    "rawModel": "[E]gemini-4-argon",
     "rawGroup": "default",
     "group": "default（默认分组）"
    },
    {
     "mode": "call",
-    "perCall": 0.06,
+    "perCall": 0.12,
     "creditRates": {
-     "perCall": 6
+     "perCall": 12
     },
-    "rawModel": "gpt-5.6-sol",
-    "rawGroup": "default",
-    "group": "default（默认分组）"
-   }
-  ],
-  "deepseek-v4-1-flash": [
-   {
-    "mode": "call",
-    "perCall": 0.02,
-    "creditRates": {
-     "perCall": 2
-    },
-    "rawModel": "deepseek-v4.1-flash",
-    "rawGroup": "default",
-    "group": "default（默认分组）"
-   }
-  ],
-  "gpt-6-astra": [
-   {
-    "mode": "token",
-    "input": 0.9,
-    "output": 4.5,
-    "cacheRead": 0.09,
-    "creditRates": {
-     "input": 90,
-     "output": 450,
-     "cacheRead": 9
-    },
-    "tiers": [
-     {
-      "maxTokens": 271999,
-      "input": 0.9,
-      "output": 4.5,
-      "cacheRead": 0.09,
-      "creditRates": {
-       "input": 90,
-       "output": 450,
-       "cacheRead": 9
-      }
-     },
-     {
-      "maxTokens": null,
-      "input": 1.8,
-      "output": 6.75,
-      "cacheRead": 0.18,
-      "creditRates": {
-       "input": 180,
-       "output": 675,
-       "cacheRead": 18
-      }
-     }
-    ],
-    "rawModel": "[按量]gpt-6-astra",
-    "rawGroup": "default",
-    "group": "default（默认分组）"
-   },
-   {
-    "mode": "call",
-    "perCall": 0.15,
-    "creditRates": {
-     "perCall": 15
-    },
-    "rawModel": "gpt-6-astra",
-    "rawGroup": "default",
-    "group": "default（默认分组）"
-   }
-  ],
-  "grok-4-5": [
-   {
-    "mode": "call",
-    "perCall": 0.03,
-    "creditRates": {
-     "perCall": 3
-    },
-    "rawModel": "grok-4.5",
-    "rawGroup": "default",
-    "group": "default（默认分组）"
-   }
-  ],
-  "gemini-3-flash": [
-   {
-    "mode": "call",
-    "perCall": 0.01,
-    "creditRates": {
-     "perCall": 1
-    },
-    "rawModel": "[Agy]gemini-3-flash",
-    "rawGroup": "default",
-    "group": "default（默认分组）"
-   }
-  ],
-  "glm-5-3": [
-   {
-    "mode": "call",
-    "perCall": 0.04,
-    "creditRates": {
-     "perCall": 4
-    },
-    "rawModel": "glm-5.3",
-    "rawGroup": "default",
-    "group": "default（默认分组）"
-   }
-  ],
-  "qwen3": [
-   {
-    "mode": "token",
-    "input": 1.5,
-    "output": 4.25,
-    "cacheRead": null,
-    "creditRates": {
-     "input": 150,
-     "output": 425,
-     "cacheRead": null
-    },
-    "rawModel": "qwen/qwen3",
+    "rawModel": "[enp]gemini-4-argon",
     "rawGroup": "default",
     "group": "default（默认分组）"
    }
@@ -1420,226 +1476,6 @@
     "group": "default（默认分组）"
    }
   ],
-  "claude-opus-5-thinking": [
-   {
-    "mode": "call",
-    "perCall": 0.2,
-    "creditRates": {
-     "perCall": 20
-    },
-    "rawModel": "[kiro]claude-opus-5-thinking",
-    "rawGroup": "default",
-    "group": "default（默认分组）"
-   }
-  ],
-  "claude-opus-5-5": [
-   {
-    "mode": "token",
-    "input": 1.6,
-    "output": 8,
-    "cacheRead": 0.08,
-    "creditRates": {
-     "input": 160,
-     "output": 800,
-     "cacheRead": 8
-    },
-    "rawModel": "[按量-kiro]claude-opus-5-5",
-    "rawGroup": "default",
-    "group": "default（默认分组）"
-   },
-   {
-    "mode": "token",
-    "input": 6,
-    "output": 30,
-    "cacheRead": 0.3,
-    "creditRates": {
-     "input": 600,
-     "output": 3000,
-     "cacheRead": 30
-    },
-    "rawModel": "[按量-max]claude-opus-5-5",
-    "rawGroup": "default",
-    "group": "default（默认分组）"
-   },
-   {
-    "mode": "call",
-    "perCall": 0.2,
-    "creditRates": {
-     "perCall": 20
-    },
-    "rawModel": "[kiro]claude-opus-5-5",
-    "rawGroup": "default",
-    "group": "default（默认分组）"
-   },
-   {
-    "mode": "call",
-    "perCall": 0.28,
-    "creditRates": {
-     "perCall": 28
-    },
-    "rawModel": "[按次A]claude-opus-5-5",
-    "rawGroup": "default",
-    "group": "default（默认分组）"
-   }
-  ],
-  "claude-fable-5-2": [
-   {
-    "mode": "token",
-    "input": 12,
-    "output": 60,
-    "cacheRead": 0.3,
-    "creditRates": {
-     "input": 1200,
-     "output": 6000,
-     "cacheRead": 30
-    },
-    "rawModel": "[按量-max]claude-fable-5-2",
-    "rawGroup": "default",
-    "group": "default（默认分组）"
-   }
-  ],
-  "claude-opus-4-7": [
-   {
-    "mode": "token",
-    "input": 2,
-    "output": 10,
-    "cacheRead": 0.2,
-    "creditRates": {
-     "input": 200,
-     "output": 1000,
-     "cacheRead": 20
-    },
-    "rawModel": "[按量-kiro]claude-opus-4-7",
-    "rawGroup": "default",
-    "group": "default（默认分组）"
-   },
-   {
-    "mode": "token",
-    "input": 4.5,
-    "output": 22.5,
-    "cacheRead": 0.45,
-    "creditRates": {
-     "input": 450,
-     "output": 2250,
-     "cacheRead": 45
-    },
-    "rawModel": "[vertex]claude-opus-4-7",
-    "rawGroup": "default",
-    "group": "default（默认分组）"
-   },
-   {
-    "mode": "token",
-    "input": 7.5,
-    "output": 37.5,
-    "cacheRead": 0.75,
-    "creditRates": {
-     "input": 750,
-     "output": 3750,
-     "cacheRead": 75
-    },
-    "rawModel": "[按量-max]claude-opus-4-7",
-    "rawGroup": "default",
-    "group": "default（默认分组）"
-   },
-   {
-    "mode": "call",
-    "perCall": 0.2,
-    "creditRates": {
-     "perCall": 20
-    },
-    "rawModel": "[kiro]claude-opus-4-7",
-    "rawGroup": "default",
-    "group": "default（默认分组）"
-   },
-   {
-    "mode": "call",
-    "perCall": 0.65,
-    "creditRates": {
-     "perCall": 65
-    },
-    "rawModel": "[按次max]claude-opus-4-7",
-    "rawGroup": "default",
-    "group": "default（默认分组）"
-   }
-  ],
-  "gemini-3-1-pro-preview": [
-   {
-    "mode": "call",
-    "perCall": 0.05,
-    "creditRates": {
-     "perCall": 5
-    },
-    "rawModel": "[ais]gemini-3.1-pro-preview",
-    "rawGroup": "default",
-    "group": "default（默认分组）"
-   },
-   {
-    "mode": "call",
-    "perCall": 0.05,
-    "creditRates": {
-     "perCall": 5
-    },
-    "rawModel": "[vertex]gemini-3.1-pro-preview",
-    "rawGroup": "default",
-    "group": "default（默认分组）"
-   },
-   {
-    "mode": "call",
-    "perCall": 0.06,
-    "creditRates": {
-     "perCall": 6
-    },
-    "rawModel": "[E]gemini-3.1-pro-preview",
-    "rawGroup": "default",
-    "group": "default（默认分组）"
-   }
-  ],
-  "gemini-4-argon": [
-   {
-    "mode": "token",
-    "input": 3.8,
-    "output": 19,
-    "cacheRead": 0.19,
-    "creditRates": {
-     "input": 380,
-     "output": 1900,
-     "cacheRead": 19
-    },
-    "rawModel": "[vertex量]gemini-4-argon",
-    "rawGroup": "default",
-    "group": "default（默认分组）"
-   },
-   {
-    "mode": "call",
-    "perCall": 0.08,
-    "creditRates": {
-     "perCall": 8
-    },
-    "rawModel": "[ais]gemini-4-argon",
-    "rawGroup": "default",
-    "group": "default（默认分组）"
-   },
-   {
-    "mode": "call",
-    "perCall": 0.12,
-    "creditRates": {
-     "perCall": 12
-    },
-    "rawModel": "[E]gemini-4-argon",
-    "rawGroup": "default",
-    "group": "default（默认分组）"
-   },
-   {
-    "mode": "call",
-    "perCall": 0.12,
-    "creditRates": {
-     "perCall": 12
-    },
-    "rawModel": "[enp]gemini-4-argon",
-    "rawGroup": "default",
-    "group": "default（默认分组）"
-   }
-  ],
   "claude-fable-5": [
    {
     "mode": "token",
@@ -1656,46 +1492,66 @@
     "group": "default（默认分组）"
    }
   ],
-  "gemini-3-8-flash": [
+  "deepseek-v4-flash": [
+   {
+    "mode": "call",
+    "perCall": 0.01,
+    "creditRates": {
+     "perCall": 1
+    },
+    "rawModel": "deepseek-v4-flash",
+    "rawGroup": "default",
+    "group": "default（默认分组）"
+   }
+  ],
+  "claude-opus-4-7-thinking": [
+   {
+    "mode": "call",
+    "perCall": 0.2,
+    "creditRates": {
+     "perCall": 20
+    },
+    "rawModel": "[kiro]claude-opus-4-7-thinking",
+    "rawGroup": "default",
+    "group": "default（默认分组）"
+   }
+  ],
+  "claude-opus-4-8-thinking": [
+   {
+    "mode": "call",
+    "perCall": 0.2,
+    "creditRates": {
+     "perCall": 20
+    },
+    "rawModel": "[kiro]claude-opus-4-8-thinking",
+    "rawGroup": "default",
+    "group": "default（默认分组）"
+   }
+  ],
+  "grok-4-5": [
    {
     "mode": "call",
     "perCall": 0.03,
     "creditRates": {
      "perCall": 3
     },
-    "rawModel": "[ais]gemini-3.8-flash",
+    "rawModel": "grok-4.5",
     "rawGroup": "default",
     "group": "default（默认分组）"
    }
   ],
-  "gemini-4-neon": [
+  "kimi-k2-5": [
    {
-    "mode": "call",
-    "perCall": 0.08,
+    "mode": "token",
+    "input": 1,
+    "output": 5,
+    "cacheRead": null,
     "creditRates": {
-     "perCall": 8
+     "input": 100,
+     "output": 500,
+     "cacheRead": null
     },
-    "rawModel": "[ais]gemini-4-neon",
-    "rawGroup": "default",
-    "group": "default（默认分组）"
-   },
-   {
-    "mode": "call",
-    "perCall": 0.1,
-    "creditRates": {
-     "perCall": 10
-    },
-    "rawModel": "[E]gemini-4-neon",
-    "rawGroup": "default",
-    "group": "default（默认分组）"
-   },
-   {
-    "mode": "call",
-    "perCall": 0.1,
-    "creditRates": {
-     "perCall": 10
-    },
-    "rawModel": "[enp]gemini-4-neon",
+    "rawModel": "kimi-k2.5",
     "rawGroup": "default",
     "group": "default（默认分组）"
    }
@@ -1750,170 +1606,124 @@
     "group": "default（默认分组）"
    }
   ],
-  "claude-fable-5-1": [
+  "claude-fable-5-2": [
    {
     "mode": "token",
-    "input": 15,
-    "output": 75,
-    "cacheRead": 1.5,
+    "input": 12,
+    "output": 60,
+    "cacheRead": 0.3,
     "creditRates": {
-     "input": 1500,
-     "output": 7500,
-     "cacheRead": 150
+     "input": 1200,
+     "output": 6000,
+     "cacheRead": 30
     },
-    "rawModel": "[按量-max]claude-fable-5-1",
+    "rawModel": "[按量-max]claude-fable-5-2",
     "rawGroup": "default",
     "group": "default（默认分组）"
    }
   ],
-  "claude-opus-4-7-thinking": [
-   {
-    "mode": "call",
-    "perCall": 0.2,
-    "creditRates": {
-     "perCall": 20
-    },
-    "rawModel": "[kiro]claude-opus-4-7-thinking",
-    "rawGroup": "default",
-    "group": "default（默认分组）"
-   }
-  ],
-  "gpt-5-6-luna": [
+  "gpt-6-astra": [
    {
     "mode": "token",
-    "input": 0.1,
-    "output": 0.6,
-    "cacheRead": 0.01,
+    "input": 0.9,
+    "output": 4.5,
+    "cacheRead": 0.09,
     "creditRates": {
-     "input": 10,
-     "output": 60,
-     "cacheRead": 1
-    },
-    "rawModel": "[按量]gpt-5.6-luna",
-    "rawGroup": "default",
-    "group": "default（默认分组）"
-   }
-  ],
-  "gemini-3-flash-preview": [
-   {
-    "mode": "call",
-    "perCall": 0.03,
-    "creditRates": {
-     "perCall": 3
-    },
-    "rawModel": "[ais]gemini-3-flash-preview",
-    "rawGroup": "default",
-    "group": "default（默认分组）"
-   }
-  ],
-  "gpt-5-6-terra": [
-   {
-    "mode": "token",
-    "input": 0.225,
-    "output": 1.35,
-    "cacheRead": 0.0225,
-    "creditRates": {
-     "input": 22.5,
-     "output": 135,
-     "cacheRead": 2.25
+     "input": 90,
+     "output": 450,
+     "cacheRead": 9
     },
     "tiers": [
      {
       "maxTokens": 271999,
-      "input": 0.225,
-      "output": 1.35,
-      "cacheRead": 0.0225,
+      "input": 0.9,
+      "output": 4.5,
+      "cacheRead": 0.09,
       "creditRates": {
-       "input": 22.5,
-       "output": 135,
-       "cacheRead": 2.25
+       "input": 90,
+       "output": 450,
+       "cacheRead": 9
       }
      },
      {
       "maxTokens": null,
-      "input": 0.45,
-      "output": 2.025,
-      "cacheRead": 0.045,
+      "input": 1.8,
+      "output": 6.75,
+      "cacheRead": 0.18,
       "creditRates": {
-       "input": 45,
-       "output": 202.5,
-       "cacheRead": 4.5
+       "input": 180,
+       "output": 675,
+       "cacheRead": 18
       }
      }
     ],
-    "rawModel": "[按量]gpt-5.6-terra",
+    "rawModel": "[按量]gpt-6-astra",
     "rawGroup": "default",
     "group": "default（默认分组）"
    },
    {
     "mode": "call",
-    "perCall": 0.04,
+    "perCall": 0.15,
     "creditRates": {
-     "perCall": 4
+     "perCall": 15
     },
-    "rawModel": "gpt-5.6-terra",
+    "rawModel": "gpt-6-astra",
     "rawGroup": "default",
     "group": "default（默认分组）"
    }
   ],
-  "gemini-2-5-pro": [
+  "gpt-oss": [
    {
-    "mode": "call",
-    "perCall": 0.05,
+    "mode": "token",
+    "input": 0.5,
+    "output": 1,
+    "cacheRead": null,
     "creditRates": {
-     "perCall": 5
+     "input": 50,
+     "output": 100,
+     "cacheRead": null
     },
-    "rawModel": "[vertex]gemini-2.5-pro",
-    "rawGroup": "default",
-    "group": "default（默认分组）"
-   },
-   {
-    "mode": "call",
-    "perCall": 0.06,
-    "creditRates": {
-     "perCall": 6
-    },
-    "rawModel": "[E]gemini-2.5-pro",
+    "rawModel": "gpt-oss",
     "rawGroup": "default",
     "group": "default（默认分组）"
    }
   ],
-  "deepseek-v4-pro": [
+  "qwen3": [
    {
-    "mode": "call",
-    "perCall": 0.03,
+    "mode": "token",
+    "input": 1.5,
+    "output": 4.25,
+    "cacheRead": null,
     "creditRates": {
-     "perCall": 3
+     "input": 150,
+     "output": 425,
+     "cacheRead": null
     },
-    "rawModel": "deepseek-v4-pro",
+    "rawModel": "qwen/qwen3",
     "rawGroup": "default",
     "group": "default（默认分组）"
    }
   ],
-  "glm-5-1": [
+  "deepseek-v4-1-flash": [
    {
     "mode": "call",
     "perCall": 0.02,
     "creditRates": {
      "perCall": 2
     },
-    "rawModel": "glm-5.1",
+    "rawModel": "deepseek-v4.1-flash",
     "rawGroup": "default",
     "group": "default（默认分组）"
    }
   ],
-  "claude-opus-5-5-low": [
+  "glm-5-3-flash": [
    {
-    "mode": "token",
-    "input": 2,
-    "output": 10,
-    "cacheRead": 0.1,
+    "mode": "call",
+    "perCall": 0.02,
     "creditRates": {
-     "input": 200,
-     "output": 1000,
-     "cacheRead": 10
+     "perCall": 2
     },
-    "rawModel": "[按量anti]claude-opus-5-5-low",
+    "rawModel": "glm-5.3-flash",
     "rawGroup": "default",
     "group": "default（默认分组）"
    }
@@ -1968,6 +1778,268 @@
     "group": "default（默认分组）"
    }
   ],
+  "gemini-4-hydrogen": [
+   {
+    "mode": "call",
+    "perCall": 0.05,
+    "creditRates": {
+     "perCall": 5
+    },
+    "rawModel": "[Agy]gemini-4-hydrogen",
+    "rawGroup": "default",
+    "group": "default（默认分组）"
+   },
+   {
+    "mode": "call",
+    "perCall": 0.05,
+    "creditRates": {
+     "perCall": 5
+    },
+    "rawModel": "[ais]gemini-4-hydrogen",
+    "rawGroup": "default",
+    "group": "default（默认分组）"
+   },
+   {
+    "mode": "call",
+    "perCall": 0.1,
+    "creditRates": {
+     "perCall": 10
+    },
+    "rawModel": "[E]gemini-4-hydrogen",
+    "rawGroup": "default",
+    "group": "default（默认分组）"
+   },
+   {
+    "mode": "call",
+    "perCall": 0.1,
+    "creditRates": {
+     "perCall": 10
+    },
+    "rawModel": "[enp]gemini-4-hydrogen",
+    "rawGroup": "default",
+    "group": "default（默认分组）"
+   }
+  ],
+  "claude-opus-4-5-20251101-thinking": [
+   {
+    "mode": "call",
+    "perCall": 0.2,
+    "creditRates": {
+     "perCall": 20
+    },
+    "rawModel": "[kiro]claude-opus-4-5-20251101-thinking",
+    "rawGroup": "default",
+    "group": "default（默认分组）"
+   }
+  ],
+  "claude-opus-5": [
+   {
+    "mode": "token",
+    "input": 2,
+    "output": 10,
+    "cacheRead": 0.2,
+    "creditRates": {
+     "input": 200,
+     "output": 1000,
+     "cacheRead": 20
+    },
+    "rawModel": "[按量-kiro]claude-opus-5",
+    "rawGroup": "default",
+    "group": "default（默认分组）"
+   },
+   {
+    "mode": "token",
+    "input": 7.5,
+    "output": 37.5,
+    "cacheRead": 0.75,
+    "creditRates": {
+     "input": 750,
+     "output": 3750,
+     "cacheRead": 75
+    },
+    "rawModel": "[按量-max]claude-opus-5",
+    "rawGroup": "default",
+    "group": "default（默认分组）"
+   },
+   {
+    "mode": "call",
+    "perCall": 0.2,
+    "creditRates": {
+     "perCall": 20
+    },
+    "rawModel": "[kiro]claude-opus-5",
+    "rawGroup": "default",
+    "group": "default（默认分组）"
+   },
+   {
+    "mode": "call",
+    "perCall": 0.65,
+    "creditRates": {
+     "perCall": 65
+    },
+    "rawModel": "[按次max]claude-opus-5",
+    "rawGroup": "default",
+    "group": "default（默认分组）"
+   }
+  ],
+  "gemini-3-flash": [
+   {
+    "mode": "call",
+    "perCall": 0.01,
+    "creditRates": {
+     "perCall": 1
+    },
+    "rawModel": "[Agy]gemini-3-flash",
+    "rawGroup": "default",
+    "group": "default（默认分组）"
+   }
+  ],
+  "gemini-3-flash-preview": [
+   {
+    "mode": "call",
+    "perCall": 0.03,
+    "creditRates": {
+     "perCall": 3
+    },
+    "rawModel": "[ais]gemini-3-flash-preview",
+    "rawGroup": "default",
+    "group": "default（默认分组）"
+   }
+  ],
+  "gemini-3-6-flash": [
+   {
+    "mode": "call",
+    "perCall": 0.03,
+    "creditRates": {
+     "perCall": 3
+    },
+    "rawModel": "[ais]gemini-3.6-flash",
+    "rawGroup": "default",
+    "group": "default（默认分组）"
+   }
+  ],
+  "claude-opus-5-5-thinking": [
+   {
+    "mode": "call",
+    "perCall": 0.2,
+    "creditRates": {
+     "perCall": 20
+    },
+    "rawModel": "[kiro]claude-opus-5-5-thinking",
+    "rawGroup": "default",
+    "group": "default（默认分组）"
+   }
+  ],
+  "claude-opus-5-5-high": [
+   {
+    "mode": "token",
+    "input": 2,
+    "output": 10,
+    "cacheRead": 0.1,
+    "creditRates": {
+     "input": 200,
+     "output": 1000,
+     "cacheRead": 10
+    },
+    "rawModel": "[按量anti]claude-opus-5-5-high",
+    "rawGroup": "default",
+    "group": "default（默认分组）"
+   }
+  ],
+  "deepseek-v4-pro": [
+   {
+    "mode": "call",
+    "perCall": 0.03,
+    "creditRates": {
+     "perCall": 3
+    },
+    "rawModel": "deepseek-v4-pro",
+    "rawGroup": "default",
+    "group": "default（默认分组）"
+   }
+  ],
+  "glm4-7": [
+   {
+    "mode": "token",
+    "input": 0.75,
+    "output": 2.75,
+    "cacheRead": null,
+    "creditRates": {
+     "input": 75,
+     "output": 275,
+     "cacheRead": null
+    },
+    "rawModel": "glm4.7",
+    "rawGroup": "default",
+    "group": "default（默认分组）"
+   }
+  ],
+  "claude-opus-5-thinking": [
+   {
+    "mode": "call",
+    "perCall": 0.2,
+    "creditRates": {
+     "perCall": 20
+    },
+    "rawModel": "[kiro]claude-opus-5-thinking",
+    "rawGroup": "default",
+    "group": "default（默认分组）"
+   }
+  ],
+  "claude-sonnet-5": [
+   {
+    "mode": "token",
+    "input": 4.5,
+    "output": 22.5,
+    "cacheRead": 0.45,
+    "creditRates": {
+     "input": 450,
+     "output": 2250,
+     "cacheRead": 45
+    },
+    "rawModel": "[按量-max]claude-sonnet-5",
+    "rawGroup": "default",
+    "group": "default（默认分组）"
+   },
+   {
+    "mode": "call",
+    "perCall": 0.12,
+    "creditRates": {
+     "perCall": 12
+    },
+    "rawModel": "[kiro]claude-sonnet-5",
+    "rawGroup": "default",
+    "group": "default（默认分组）"
+   }
+  ],
+  "claude-opus-5-5-low": [
+   {
+    "mode": "token",
+    "input": 2,
+    "output": 10,
+    "cacheRead": 0.1,
+    "creditRates": {
+     "input": 200,
+     "output": 1000,
+     "cacheRead": 10
+    },
+    "rawModel": "[按量anti]claude-opus-5-5-low",
+    "rawGroup": "default",
+    "group": "default（默认分组）"
+   }
+  ],
+  "glm-5-2": [
+   {
+    "mode": "call",
+    "perCall": 0.035,
+    "creditRates": {
+     "perCall": 3.5
+    },
+    "rawModel": "glm-5.2",
+    "rawGroup": "default",
+    "group": "default（默认分组）"
+   }
+  ],
   "gpt-6-1-sol": [
    {
     "mode": "token",
@@ -2018,110 +2090,38 @@
     "group": "default（默认分组）"
    }
   ],
-  "kimi-k2-5": [
-   {
-    "mode": "token",
-    "input": 1,
-    "output": 5,
-    "cacheRead": null,
-    "creditRates": {
-     "input": 100,
-     "output": 500,
-     "cacheRead": null
-    },
-    "rawModel": "kimi-k2.5",
-    "rawGroup": "default",
-    "group": "default（默认分组）"
-   }
-  ],
-  "claude-opus-4-8-thinking": [
-   {
-    "mode": "call",
-    "perCall": 0.2,
-    "creditRates": {
-     "perCall": 20
-    },
-    "rawModel": "[kiro]claude-opus-4-8-thinking",
-    "rawGroup": "default",
-    "group": "default（默认分组）"
-   }
-  ],
-  "glm-5-3-flash": [
+  "glm-5-1": [
    {
     "mode": "call",
     "perCall": 0.02,
     "creditRates": {
      "perCall": 2
     },
-    "rawModel": "glm-5.3-flash",
+    "rawModel": "glm-5.1",
     "rawGroup": "default",
     "group": "default（默认分组）"
    }
   ],
-  "glm4-7": [
-   {
-    "mode": "token",
-    "input": 0.75,
-    "output": 2.75,
-    "cacheRead": null,
-    "creditRates": {
-     "input": 75,
-     "output": 275,
-     "cacheRead": null
-    },
-    "rawModel": "glm4.7",
-    "rawGroup": "default",
-    "group": "default（默认分组）"
-   }
-  ],
-  "deepseek-v4-flash": [
+  "gemini-3-1-flash-lite": [
    {
     "mode": "call",
     "perCall": 0.01,
     "creditRates": {
      "perCall": 1
     },
-    "rawModel": "deepseek-v4-flash",
+    "rawModel": "[Agy]gemini-3.1-flash-lite",
     "rawGroup": "default",
     "group": "default（默认分组）"
    }
   ],
-  "glm-5-2": [
+  "glm-5-3": [
    {
     "mode": "call",
-    "perCall": 0.035,
+    "perCall": 0.04,
     "creditRates": {
-     "perCall": 3.5
+     "perCall": 4
     },
-    "rawModel": "glm-5.2",
-    "rawGroup": "default",
-    "group": "default（默认分组）"
-   }
-  ],
-  "gpt-oss": [
-   {
-    "mode": "token",
-    "input": 0.5,
-    "output": 1,
-    "cacheRead": null,
-    "creditRates": {
-     "input": 50,
-     "output": 100,
-     "cacheRead": null
-    },
-    "rawModel": "gpt-oss",
-    "rawGroup": "default",
-    "group": "default（默认分组）"
-   }
-  ],
-  "grok-4-6": [
-   {
-    "mode": "call",
-    "perCall": 0.03,
-    "creditRates": {
-     "perCall": 3
-    },
-    "rawModel": "grok-4.6",
+    "rawModel": "glm-5.3",
     "rawGroup": "default",
     "group": "default（默认分组）"
    }
