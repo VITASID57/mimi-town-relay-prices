@@ -1,50 +1,22 @@
 {
  "pricingVersion": 2,
- "checkedAt": "2026-12-09",
+ "checkedAt": "2026-12-10",
  "recharge": {
   "rate": 1,
   "known": true
  },
  "offers": {
-  "claude-sonnet-4-6": {
+  "claude-haiku-4-5": {
    "mode": "token",
-   "input": 0.18,
-   "output": 0.9,
-   "cacheRead": 0.018,
+   "input": 0.06,
+   "output": 0.3,
+   "cacheRead": 0.006,
    "creditRates": {
-    "input": 0.18,
-    "output": 0.9,
-    "cacheRead": 0.018
+    "input": 0.06,
+    "output": 0.3,
+    "cacheRead": 0.006
    },
-   "rawModel": "claude-sonnet-4-6",
-   "rawGroup": "低价小克",
-   "group": "低价小克（低价小克看这里，渠道来源：各种逆向，反代。都这个价了，也要求不了太多。只保证连通性。）"
-  },
-  "claude-opus-5": {
-   "mode": "token",
-   "input": 0.3,
-   "output": 1.5,
-   "cacheRead": 0.03,
-   "creditRates": {
-    "input": 0.3,
-    "output": 1.5,
-    "cacheRead": 0.03
-   },
-   "rawModel": "claude-opus-5",
-   "rawGroup": "低价小克",
-   "group": "低价小克（低价小克看这里，渠道来源：各种逆向，反代。都这个价了，也要求不了太多。只保证连通性。）"
-  },
-  "claude-opus-4-7": {
-   "mode": "token",
-   "input": 0.3,
-   "output": 1.5,
-   "cacheRead": 0.03,
-   "creditRates": {
-    "input": 0.3,
-    "output": 1.5,
-    "cacheRead": 0.03
-   },
-   "rawModel": "claude-opus-4-7",
+   "rawModel": "claude-haiku-4-5",
    "rawGroup": "低价小克",
    "group": "低价小克（低价小克看这里，渠道来源：各种逆向，反代。都这个价了，也要求不了太多。只保证连通性。）"
   },
@@ -76,62 +48,6 @@
    "rawGroup": "Gemini-按量",
    "group": "Gemini-按量（24小时稳定）"
   },
-  "grok-4-7": {
-   "mode": "token",
-   "input": 0.12,
-   "output": 0.36,
-   "cacheRead": 0.03,
-   "creditRates": {
-    "input": 0.12,
-    "output": 0.36,
-    "cacheRead": 0.03
-   },
-   "rawModel": "grok-4.7",
-   "rawGroup": "限时活动",
-   "group": "限时活动（一直撞甲就来这里练练吧，新手村分组，此分组会经常刷新活动，所以请拉取模型列表）"
-  },
-  "gemini-4-argon": {
-   "mode": "token",
-   "input": 2,
-   "output": 10,
-   "cacheRead": 0.1,
-   "creditRates": {
-    "input": 2,
-    "output": 10,
-    "cacheRead": 0.1
-   },
-   "rawModel": "gemini-4-argon",
-   "rawGroup": "Gemini-4-专用分组",
-   "group": "Gemini-4-专用分组（全Ultra，gemini4系列，比普通分组的稳定）"
-  },
-  "claude-sonnet-4-5": {
-   "mode": "token",
-   "input": 0.18,
-   "output": 0.9,
-   "cacheRead": 0.018,
-   "creditRates": {
-    "input": 0.18,
-    "output": 0.9,
-    "cacheRead": 0.018
-   },
-   "rawModel": "claude-sonnet-4-5",
-   "rawGroup": "低价小克",
-   "group": "低价小克（低价小克看这里，渠道来源：各种逆向，反代。都这个价了，也要求不了太多。只保证连通性。）"
-  },
-  "kimi-k2-7-code": {
-   "mode": "token",
-   "input": 3.25,
-   "output": 13.5,
-   "cacheRead": 0.65,
-   "creditRates": {
-    "input": 3.25,
-    "output": 13.5,
-    "cacheRead": 0.65
-   },
-   "rawModel": "[按量]kimi-k2.7-code",
-   "rawGroup": "国模",
-   "group": "国模（自部署已更新，Deepseek速度可达190t/s，缓存99%）"
-  },
   "gemini-2-5-pro-enterprise": {
    "mode": "call",
    "perCall": 0.06,
@@ -141,138 +57,6 @@
    "rawModel": "[按次]gemini-2.5-pro-enterprise",
    "rawGroup": "按次大分组-注意embedding模型不是按次",
    "group": "按次大分组-注意embedding模型不是按次（次卡更优惠哦，生图为防止取图纠纷，请用魔法。次克映射的是低价小克分组，名字有所变化请重新拉取模型列表。）"
-  },
-  "gpt-6-2-sol": {
-   "mode": "token",
-   "input": 0.18,
-   "output": 0.9,
-   "cacheRead": 0.009,
-   "creditRates": {
-    "input": 0.18,
-    "output": 0.9,
-    "cacheRead": 0.009
-   },
-   "tiers": [
-    {
-     "maxTokens": 272000,
-     "input": 0.18,
-     "output": 0.9,
-     "cacheRead": 0.009,
-     "creditRates": {
-      "input": 0.18,
-      "output": 0.9,
-      "cacheRead": 0.009
-     }
-    },
-    {
-     "maxTokens": null,
-     "input": 0.36,
-     "output": 1.35,
-     "cacheRead": 0.018,
-     "creditRates": {
-      "input": 0.36,
-      "output": 1.35,
-      "cacheRead": 0.018
-     }
-    }
-   ],
-   "rawModel": "gpt-6.2-sol",
-   "rawGroup": "GPT",
-   "group": "GPT（没有luna）"
-  },
-  "glm-5-1": {
-   "mode": "token",
-   "input": 4,
-   "output": 14,
-   "cacheRead": 1,
-   "creditRates": {
-    "input": 4,
-    "output": 14,
-    "cacheRead": 1
-   },
-   "rawModel": "[按量]glm-5.1",
-   "rawGroup": "国模",
-   "group": "国模（自部署已更新，Deepseek速度可达190t/s，缓存99%）"
-  },
-  "claude-haiku-5-5": {
-   "mode": "token",
-   "input": 0.05,
-   "output": 0.25,
-   "cacheRead": 0.005,
-   "creditRates": {
-    "input": 0.05,
-    "output": 0.25,
-    "cacheRead": 0.005
-   },
-   "tiers": [
-    {
-     "maxTokens": 100000,
-     "input": 0.05,
-     "output": 0.25,
-     "cacheRead": 0.005,
-     "creditRates": {
-      "input": 0.05,
-      "output": 0.25,
-      "cacheRead": 0.005
-     }
-    },
-    {
-     "maxTokens": null,
-     "input": 0.25,
-     "output": 1.25,
-     "cacheRead": 0.025,
-     "creditRates": {
-      "input": 0.25,
-      "output": 1.25,
-      "cacheRead": 0.025
-     }
-    }
-   ],
-   "rawModel": "claude-haiku-5-5",
-   "rawGroup": "AWS",
-   "group": "AWS（AWS渠道claude）"
-  },
-  "claude-sonnet-5": {
-   "mode": "token",
-   "input": 0.12,
-   "output": 0.6,
-   "cacheRead": 0.012,
-   "creditRates": {
-    "input": 0.12,
-    "output": 0.6,
-    "cacheRead": 0.012
-   },
-   "rawModel": "claude-sonnet-5",
-   "rawGroup": "低价小克",
-   "group": "低价小克（低价小克看这里，渠道来源：各种逆向，反代。都这个价了，也要求不了太多。只保证连通性。）"
-  },
-  "gemini-3-1-pro": {
-   "mode": "token",
-   "input": 1.6,
-   "output": 9.6,
-   "cacheRead": 0.16,
-   "creditRates": {
-    "input": 1.6,
-    "output": 9.6,
-    "cacheRead": 0.16
-   },
-   "rawModel": "gemini-3.1-pro",
-   "rawGroup": "Vertex-Gemini",
-   "group": "Vertex-Gemini（只有外审算是甲最薄的Gemini了）"
-  },
-  "claude-opus-5-5": {
-   "mode": "token",
-   "input": 0.24,
-   "output": 1.2,
-   "cacheRead": 0.012,
-   "creditRates": {
-    "input": 0.24,
-    "output": 1.2,
-    "cacheRead": 0.012
-   },
-   "rawModel": "claude-opus-5-5",
-   "rawGroup": "低价小克",
-   "group": "低价小克（低价小克看这里，渠道来源：各种逆向，反代。都这个价了，也要求不了太多。只保证连通性。）"
   },
   "claude-sonnet-5-5": {
    "mode": "token",
@@ -287,748 +71,6 @@
    "rawModel": "claude-sonnet-5-5",
    "rawGroup": "低价小克",
    "group": "低价小克（低价小克看这里，渠道来源：各种逆向，反代。都这个价了，也要求不了太多。只保证连通性。）"
-  },
-  "kimi-k2-6": {
-   "mode": "call",
-   "perCall": 0.04,
-   "creditRates": {
-    "perCall": 0.04
-   },
-   "rawModel": "[按次]Kimi-K2.6",
-   "rawGroup": "按次大分组-注意embedding模型不是按次",
-   "group": "按次大分组-注意embedding模型不是按次（次卡更优惠哦，生图为防止取图纠纷，请用魔法。次克映射的是低价小克分组，名字有所变化请重新拉取模型列表。）"
-  },
-  "kimi-k3": {
-   "mode": "token",
-   "input": 1.2,
-   "output": 6,
-   "cacheRead": 0.12,
-   "creditRates": {
-    "input": 1.2,
-    "output": 6,
-    "cacheRead": 0.12
-   },
-   "rawModel": "[按量]kimi-k3",
-   "rawGroup": "限时活动",
-   "group": "限时活动（一直撞甲就来这里练练吧，新手村分组，此分组会经常刷新活动，所以请拉取模型列表）"
-  },
-  "gemini-4-argon-search-enterprise": {
-   "mode": "call",
-   "perCall": 0.06,
-   "creditRates": {
-    "perCall": 0.06
-   },
-   "rawModel": "[按次]gemini-4-argon-search-enterprise",
-   "rawGroup": "按次大分组-注意embedding模型不是按次",
-   "group": "按次大分组-注意embedding模型不是按次（次卡更优惠哦，生图为防止取图纠纷，请用魔法。次克映射的是低价小克分组，名字有所变化请重新拉取模型列表。）"
-  },
-  "gemini-2-5-pro": {
-   "mode": "token",
-   "input": 0.625,
-   "output": 5,
-   "cacheRead": 0.0625,
-   "creditRates": {
-    "input": 0.625,
-    "output": 5,
-    "cacheRead": 0.0625
-   },
-   "rawModel": "gemini-2.5-pro",
-   "rawGroup": "Gemini-4-专用分组",
-   "group": "Gemini-4-专用分组（全Ultra，gemini4系列，比普通分组的稳定）"
-  },
-  "deepseek-v4-1-flash": {
-   "mode": "token",
-   "input": 0.8,
-   "output": 3.2,
-   "cacheRead": 0.016,
-   "creditRates": {
-    "input": 0.8,
-    "output": 3.2,
-    "cacheRead": 0.016
-   },
-   "rawModel": "[薄甲]deepseek-v4.1-flash",
-   "rawGroup": "薄甲系列",
-   "group": "薄甲系列（内置破甲实则0甲，理论空预设就能出，因要素过多此分组无任何补偿，别做违法的事情，别做违法的事情，别做违法的事情。）"
-  },
-  "deepseek-v4-1-flash-1017": {
-   "mode": "token",
-   "input": 1,
-   "output": 4,
-   "cacheRead": 0.02,
-   "creditRates": {
-    "input": 1,
-    "output": 4,
-    "cacheRead": 0.02
-   },
-   "rawModel": "[按量]deepseek-v4.1-flash-1017",
-   "rawGroup": "国模",
-   "group": "国模（自部署已更新，Deepseek速度可达190t/s，缓存99%）"
-  },
-  "gemini-3-5-flash-lite": {
-   "mode": "token",
-   "input": 0.09,
-   "output": 0.75,
-   "cacheRead": 0.009,
-   "creditRates": {
-    "input": 0.09,
-    "output": 0.75,
-    "cacheRead": 0.009
-   },
-   "rawModel": "gemini-3.5-flash-lite",
-   "rawGroup": "Gemini-按量",
-   "group": "Gemini-按量（24小时稳定）"
-  },
-  "claude-haiku-4-5": {
-   "mode": "token",
-   "input": 0.06,
-   "output": 0.3,
-   "cacheRead": 0.006,
-   "creditRates": {
-    "input": 0.06,
-    "output": 0.3,
-    "cacheRead": 0.006
-   },
-   "rawModel": "claude-haiku-4-5",
-   "rawGroup": "低价小克",
-   "group": "低价小克（低价小克看这里，渠道来源：各种逆向，反代。都这个价了，也要求不了太多。只保证连通性。）"
-  },
-  "claude-opus-4-6": {
-   "mode": "token",
-   "input": 0.3,
-   "output": 1.5,
-   "cacheRead": 0.03,
-   "creditRates": {
-    "input": 0.3,
-    "output": 1.5,
-    "cacheRead": 0.03
-   },
-   "rawModel": "claude-opus-4-6",
-   "rawGroup": "低价小克",
-   "group": "低价小克（低价小克看这里，渠道来源：各种逆向，反代。都这个价了，也要求不了太多。只保证连通性。）"
-  },
-  "qwen3-7-plus": {
-   "mode": "call",
-   "perCall": 0.02,
-   "creditRates": {
-    "perCall": 0.02
-   },
-   "rawModel": "[按次]Qwen3.7-Plus",
-   "rawGroup": "按次大分组-注意embedding模型不是按次",
-   "group": "按次大分组-注意embedding模型不是按次（次卡更优惠哦，生图为防止取图纠纷，请用魔法。次克映射的是低价小克分组，名字有所变化请重新拉取模型列表。）"
-  },
-  "claude-opus-4-8": {
-   "mode": "token",
-   "input": 0.3,
-   "output": 1.5,
-   "cacheRead": 0.03,
-   "creditRates": {
-    "input": 0.3,
-    "output": 1.5,
-    "cacheRead": 0.03
-   },
-   "rawModel": "claude-opus-4-8",
-   "rawGroup": "低价小克",
-   "group": "低价小克（低价小克看这里，渠道来源：各种逆向，反代。都这个价了，也要求不了太多。只保证连通性。）"
-  },
-  "deepseek-v4-flash": {
-   "mode": "call",
-   "perCall": 0.015,
-   "creditRates": {
-    "perCall": 0.015
-   },
-   "rawModel": "[薄甲]deepseek-v4-flash",
-   "rawGroup": "薄甲系列",
-   "group": "薄甲系列（内置破甲实则0甲，理论空预设就能出，因要素过多此分组无任何补偿，别做违法的事情，别做违法的事情，别做违法的事情。）"
-  },
-  "gemini-4-carbon-search-enterprise": {
-   "mode": "call",
-   "perCall": 0.06,
-   "creditRates": {
-    "perCall": 0.06
-   },
-   "rawModel": "[按次]gemini-4-carbon-search-enterprise",
-   "rawGroup": "按次大分组-注意embedding模型不是按次",
-   "group": "按次大分组-注意embedding模型不是按次（次卡更优惠哦，生图为防止取图纠纷，请用魔法。次克映射的是低价小克分组，名字有所变化请重新拉取模型列表。）"
-  },
-  "deepseek-v3-1": {
-   "mode": "token",
-   "input": 2,
-   "output": 6,
-   "cacheRead": 0.25,
-   "creditRates": {
-    "input": 2,
-    "output": 6,
-    "cacheRead": 0.25
-   },
-   "rawModel": "[按量]deepseek-v3.1",
-   "rawGroup": "国模",
-   "group": "国模（自部署已更新，Deepseek速度可达190t/s，缓存99%）"
-  },
-  "gemini-3-7-flash": {
-   "mode": "token",
-   "input": 0.225,
-   "output": 1.125,
-   "cacheRead": 0.0225,
-   "creditRates": {
-    "input": 0.225,
-    "output": 1.125,
-    "cacheRead": 0.0225
-   },
-   "rawModel": "gemini-3.7-flash",
-   "rawGroup": "Gemini-按量",
-   "group": "Gemini-按量（24小时稳定）"
-  },
-  "glm-5-2": {
-   "mode": "token",
-   "input": 4,
-   "output": 14,
-   "cacheRead": 1,
-   "creditRates": {
-    "input": 4,
-    "output": 14,
-    "cacheRead": 1
-   },
-   "rawModel": "[按量]glm-5.2",
-   "rawGroup": "国模",
-   "group": "国模（自部署已更新，Deepseek速度可达190t/s，缓存99%）"
-  },
-  "claude-opus-4-5": {
-   "mode": "token",
-   "input": 0.3,
-   "output": 1.5,
-   "cacheRead": 0.03,
-   "creditRates": {
-    "input": 0.3,
-    "output": 1.5,
-    "cacheRead": 0.03
-   },
-   "rawModel": "claude-opus-4-5",
-   "rawGroup": "低价小克",
-   "group": "低价小克（低价小克看这里，渠道来源：各种逆向，反代。都这个价了，也要求不了太多。只保证连通性。）"
-  },
-  "claude-fable-5-1": {
-   "mode": "token",
-   "input": 0.6,
-   "output": 3,
-   "cacheRead": 0.015,
-   "creditRates": {
-    "input": 0.6,
-    "output": 3,
-    "cacheRead": 0.015
-   },
-   "rawModel": "claude-fable-5-1",
-   "rawGroup": "低价小克",
-   "group": "低价小克（低价小克看这里，渠道来源：各种逆向，反代。都这个价了，也要求不了太多。只保证连通性。）"
-  },
-  "gemini-4-neon": {
-   "mode": "token",
-   "input": 1.5,
-   "output": 7.5,
-   "cacheRead": 0.075,
-   "creditRates": {
-    "input": 1.5,
-    "output": 7.5,
-    "cacheRead": 0.075
-   },
-   "rawModel": "gemini-4-neon",
-   "rawGroup": "Gemini-4-专用分组",
-   "group": "Gemini-4-专用分组（全Ultra，gemini4系列，比普通分组的稳定）"
-  },
-  "claude-fable-5-2": {
-   "mode": "token",
-   "input": 4,
-   "output": 20,
-   "cacheRead": 0.1,
-   "creditRates": {
-    "input": 4,
-    "output": 20,
-    "cacheRead": 0.1
-   },
-   "rawModel": "claude-fable-5-2",
-   "rawGroup": "AWS",
-   "group": "AWS（AWS渠道claude）"
-  },
-  "grok-4-6": {
-   "mode": "token",
-   "input": 0.12,
-   "output": 0.36,
-   "cacheRead": 0.03,
-   "creditRates": {
-    "input": 0.12,
-    "output": 0.36,
-    "cacheRead": 0.03
-   },
-   "rawModel": "grok-4.6",
-   "rawGroup": "限时活动",
-   "group": "限时活动（一直撞甲就来这里练练吧，新手村分组，此分组会经常刷新活动，所以请拉取模型列表）"
-  },
-  "glm-5-3": {
-   "mode": "token",
-   "input": 4,
-   "output": 14,
-   "cacheRead": 1,
-   "creditRates": {
-    "input": 4,
-    "output": 14,
-    "cacheRead": 1
-   },
-   "rawModel": "[按量]glm-5.3",
-   "rawGroup": "国模",
-   "group": "国模（自部署已更新，Deepseek速度可达190t/s，缓存99%）"
-  },
-  "gpt-6-1-sol": {
-   "mode": "token",
-   "input": 0.18,
-   "output": 0.9,
-   "cacheRead": 0.009,
-   "creditRates": {
-    "input": 0.18,
-    "output": 0.9,
-    "cacheRead": 0.009
-   },
-   "tiers": [
-    {
-     "maxTokens": 272000,
-     "input": 0.18,
-     "output": 0.9,
-     "cacheRead": 0.009,
-     "creditRates": {
-      "input": 0.18,
-      "output": 0.9,
-      "cacheRead": 0.009
-     }
-    },
-    {
-     "maxTokens": null,
-     "input": 0.36,
-     "output": 1.35,
-     "cacheRead": 0.018,
-     "creditRates": {
-      "input": 0.36,
-      "output": 1.35,
-      "cacheRead": 0.018
-     }
-    }
-   ],
-   "rawModel": "gpt-6.1-sol",
-   "rawGroup": "GPT",
-   "group": "GPT（没有luna）"
-  },
-  "gemini-3-flash": {
-   "mode": "token",
-   "input": 0.15,
-   "output": 0.9,
-   "cacheRead": 0.015,
-   "creditRates": {
-    "input": 0.15,
-    "output": 0.9,
-    "cacheRead": 0.015
-   },
-   "rawModel": "gemini-3-flash",
-   "rawGroup": "Gemini-按量",
-   "group": "Gemini-按量（24小时稳定）"
-  },
-  "gemini-3-6-flash": {
-   "mode": "token",
-   "input": 0.225,
-   "output": 1.125,
-   "cacheRead": 0.0225,
-   "creditRates": {
-    "input": 0.225,
-    "output": 1.125,
-    "cacheRead": 0.0225
-   },
-   "rawModel": "gemini-3.6-flash",
-   "rawGroup": "Gemini-按量",
-   "group": "Gemini-按量（24小时稳定）"
-  },
-  "gemini-3-flash-preview": {
-   "mode": "token",
-   "input": 0.15,
-   "output": 0.9,
-   "cacheRead": 0.015,
-   "creditRates": {
-    "input": 0.15,
-    "output": 0.9,
-    "cacheRead": 0.015
-   },
-   "rawModel": "gemini-3-flash-preview",
-   "rawGroup": "Gemini-按量",
-   "group": "Gemini-按量（24小时稳定）"
-  },
-  "grok-4-5": {
-   "mode": "token",
-   "input": 0.12,
-   "output": 0.36,
-   "cacheRead": 0.018,
-   "creditRates": {
-    "input": 0.12,
-    "output": 0.36,
-    "cacheRead": 0.018
-   },
-   "rawModel": "grok-4.5",
-   "rawGroup": "限时活动",
-   "group": "限时活动（一直撞甲就来这里练练吧，新手村分组，此分组会经常刷新活动，所以请拉取模型列表）"
-  },
-  "gemini-2-5-flash": {
-   "mode": "token",
-   "input": 0.3,
-   "output": 0.75,
-   "cacheRead": 0.009,
-   "creditRates": {
-    "input": 0.3,
-    "output": 0.75,
-    "cacheRead": 0.009
-   },
-   "rawModel": "gemini-2.5-flash",
-   "rawGroup": "Gemini-按量",
-   "group": "Gemini-按量（24小时稳定）"
-  },
-  "gemini-3-1-pro-preview-enterprise": {
-   "mode": "call",
-   "perCall": 0.06,
-   "creditRates": {
-    "perCall": 0.06
-   },
-   "rawModel": "[按次]gemini-3.1-pro-preview-enterprise",
-   "rawGroup": "按次大分组-注意embedding模型不是按次",
-   "group": "按次大分组-注意embedding模型不是按次（次卡更优惠哦，生图为防止取图纠纷，请用魔法。次克映射的是低价小克分组，名字有所变化请重新拉取模型列表。）"
-  },
-  "gemini-3-1-flash-lite-preview": {
-   "mode": "token",
-   "input": 0.625,
-   "output": 3.75,
-   "cacheRead": 0.0625,
-   "creditRates": {
-    "input": 0.625,
-    "output": 3.75,
-    "cacheRead": 0.0625
-   },
-   "rawModel": "gemini-3.1-flash-lite-preview",
-   "rawGroup": "Vertex-Gemini-正价",
-   "group": "Vertex-Gemini-正价（老实交钱的vertex正价）"
-  },
-  "deepseek-v4-1-flash-1017-uncensored": {
-   "mode": "token",
-   "input": 3,
-   "output": 12,
-   "cacheRead": 0.06,
-   "creditRates": {
-    "input": 3,
-    "output": 12,
-    "cacheRead": 0.06
-   },
-   "rawModel": "deepseek-v4-1-flash-1017-uncensored",
-   "rawGroup": "薄甲系列",
-   "group": "薄甲系列（内置破甲实则0甲，理论空预设就能出，因要素过多此分组无任何补偿，别做违法的事情，别做违法的事情，别做违法的事情。）"
-  },
-  "gemini-3-1-pro-preview": {
-   "mode": "token",
-   "input": 1,
-   "output": 6,
-   "cacheRead": 0.1,
-   "creditRates": {
-    "input": 1,
-    "output": 6,
-    "cacheRead": 0.1
-   },
-   "rawModel": "gemini-3.1-pro-preview",
-   "rawGroup": "Gemini-4-专用分组",
-   "group": "Gemini-4-专用分组（全Ultra，gemini4系列，比普通分组的稳定）"
-  },
-  "deepseek-search": {
-   "mode": "call",
-   "perCall": 0.001,
-   "creditRates": {
-    "perCall": 0.001
-   },
-   "rawModel": "deepseek-search",
-   "rawGroup": "Search | ASR | TTS | OCR 专用分组",
-   "group": "Search | ASR | TTS | OCR 专用分组（DeepSeek Search / Fetch / OCR / ASR / TTS 专用。仅官方的1折）"
-  },
-  "deepseek-v4-pro": {
-   "mode": "token",
-   "input": 4.5,
-   "output": 13.5,
-   "cacheRead": 0.149999999998,
-   "creditRates": {
-    "input": 4.5,
-    "output": 13.5,
-    "cacheRead": 0.149999999998
-   },
-   "rawModel": "[按量]deepseek-v4-pro",
-   "rawGroup": "国模",
-   "group": "国模（自部署已更新，Deepseek速度可达190t/s，缓存99%）"
-  },
-  "gpt-5-6-terra": {
-   "mode": "token",
-   "input": 0.18,
-   "output": 1.08,
-   "cacheRead": 0.018,
-   "creditRates": {
-    "input": 0.18,
-    "output": 1.08,
-    "cacheRead": 0.018
-   },
-   "tiers": [
-    {
-     "maxTokens": 272000,
-     "input": 0.18,
-     "output": 1.08,
-     "cacheRead": 0.018,
-     "creditRates": {
-      "input": 0.18,
-      "output": 1.08,
-      "cacheRead": 0.018
-     }
-    },
-    {
-     "maxTokens": null,
-     "input": 0.36,
-     "output": 1.62,
-     "cacheRead": 0.036,
-     "creditRates": {
-      "input": 0.36,
-      "output": 1.62,
-      "cacheRead": 0.036
-     }
-    }
-   ],
-   "rawModel": "gpt-5.6-terra",
-   "rawGroup": "GPT",
-   "group": "GPT（没有luna）"
-  },
-  "gpt-5-6-sol": {
-   "mode": "token",
-   "input": 0.36,
-   "output": 1.8,
-   "cacheRead": 0.036,
-   "creditRates": {
-    "input": 0.36,
-    "output": 1.8,
-    "cacheRead": 0.036
-   },
-   "tiers": [
-    {
-     "maxTokens": 272000,
-     "input": 0.36,
-     "output": 1.8,
-     "cacheRead": 0.036,
-     "creditRates": {
-      "input": 0.36,
-      "output": 1.8,
-      "cacheRead": 0.036
-     }
-    },
-    {
-     "maxTokens": null,
-     "input": 0.72,
-     "output": 2.7,
-     "cacheRead": 0.072,
-     "creditRates": {
-      "input": 0.72,
-      "output": 2.7,
-      "cacheRead": 0.072
-     }
-    }
-   ],
-   "rawModel": "gpt-5.6-sol",
-   "rawGroup": "GPT",
-   "group": "GPT（没有luna）"
-  },
-  "gemini-4-hydrogen-search-enterprise": {
-   "mode": "call",
-   "perCall": 0.06,
-   "creditRates": {
-    "perCall": 0.06
-   },
-   "rawModel": "[按次]gemini-4-hydrogen-search-enterprise",
-   "rawGroup": "按次大分组-注意embedding模型不是按次",
-   "group": "按次大分组-注意embedding模型不是按次（次卡更优惠哦，生图为防止取图纠纷，请用魔法。次克映射的是低价小克分组，名字有所变化请重新拉取模型列表。）"
-  },
-  "qwen3-8-max": {
-   "mode": "call",
-   "perCall": 0.02,
-   "creditRates": {
-    "perCall": 0.02
-   },
-   "rawModel": "[按次]Qwen3.8-Max",
-   "rawGroup": "按次大分组-注意embedding模型不是按次",
-   "group": "按次大分组-注意embedding模型不是按次（次卡更优惠哦，生图为防止取图纠纷，请用魔法。次克映射的是低价小克分组，名字有所变化请重新拉取模型列表。）"
-  },
-  "glm-5-3-flash": {
-   "mode": "token",
-   "input": 0.4,
-   "output": 1.4,
-   "cacheRead": 0.115,
-   "creditRates": {
-    "input": 0.4,
-    "output": 1.4,
-    "cacheRead": 0.115
-   },
-   "rawModel": "[按量]glm-5.3-flash",
-   "rawGroup": "国模",
-   "group": "国模（自部署已更新，Deepseek速度可达190t/s，缓存99%）"
-  },
-  "deepseek-v3-2": {
-   "mode": "token",
-   "input": 1,
-   "output": 1.5,
-   "cacheRead": 0.1,
-   "creditRates": {
-    "input": 1,
-    "output": 1.5,
-    "cacheRead": 0.1
-   },
-   "rawModel": "[按量]deepseek-v3.2",
-   "rawGroup": "国模",
-   "group": "国模（自部署已更新，Deepseek速度可达190t/s，缓存99%）"
-  },
-  "gemini-3-8-flash": {
-   "mode": "token",
-   "input": 0.225,
-   "output": 1.125,
-   "cacheRead": 0.0225,
-   "creditRates": {
-    "input": 0.225,
-    "output": 1.125,
-    "cacheRead": 0.0225
-   },
-   "rawModel": "gemini-3.8-flash",
-   "rawGroup": "Gemini-按量",
-   "group": "Gemini-按量（24小时稳定）"
-  },
-  "deepseek-v4-1-flash-uncensored": {
-   "mode": "token",
-   "input": 3,
-   "output": 12,
-   "cacheRead": 0.06,
-   "creditRates": {
-    "input": 3,
-    "output": 12,
-    "cacheRead": 0.06
-   },
-   "rawModel": "deepseek-v4.1-flash-uncensored",
-   "rawGroup": "薄甲系列",
-   "group": "薄甲系列（内置破甲实则0甲，理论空预设就能出，因要素过多此分组无任何补偿，别做违法的事情，别做违法的事情，别做违法的事情。）"
-  },
-  "gpt-6-astra": {
-   "mode": "token",
-   "input": 0.9,
-   "output": 4.5,
-   "cacheRead": 0.09,
-   "creditRates": {
-    "input": 0.9,
-    "output": 4.5,
-    "cacheRead": 0.09
-   },
-   "tiers": [
-    {
-     "maxTokens": 272000,
-     "input": 0.9,
-     "output": 4.5,
-     "cacheRead": 0.09,
-     "creditRates": {
-      "input": 0.9,
-      "output": 4.5,
-      "cacheRead": 0.09
-     }
-    },
-    {
-     "maxTokens": null,
-     "input": 1.8,
-     "output": 6.75,
-     "cacheRead": 0.18,
-     "creditRates": {
-      "input": 1.8,
-      "output": 6.75,
-      "cacheRead": 0.18
-     }
-    }
-   ],
-   "rawModel": "gpt-6-astra",
-   "rawGroup": "GPT",
-   "group": "GPT（没有luna）"
-  },
-  "qwen3-8-flash": {
-   "mode": "call",
-   "perCall": 0.02,
-   "creditRates": {
-    "perCall": 0.02
-   },
-   "rawModel": "[按次]Qwen3.8-Flash",
-   "rawGroup": "按次大分组-注意embedding模型不是按次",
-   "group": "按次大分组-注意embedding模型不是按次（次卡更优惠哦，生图为防止取图纠纷，请用魔法。次克映射的是低价小克分组，名字有所变化请重新拉取模型列表。）"
-  },
-  "deepseek-v4-pro-0813": {
-   "mode": "token",
-   "input": 4.5,
-   "output": 13.5,
-   "cacheRead": 0.149999999998,
-   "creditRates": {
-    "input": 4.5,
-    "output": 13.5,
-    "cacheRead": 0.149999999998
-   },
-   "rawModel": "[按量]deepseek-v4-pro-0813",
-   "rawGroup": "国模",
-   "group": "国模（自部署已更新，Deepseek速度可达190t/s，缓存99%）"
-  },
-  "claude-fable-5": {
-   "mode": "token",
-   "input": 0.6,
-   "output": 3,
-   "cacheRead": 0.06,
-   "creditRates": {
-    "input": 0.6,
-    "output": 3,
-    "cacheRead": 0.06
-   },
-   "rawModel": "claude-fable-5",
-   "rawGroup": "低价小克",
-   "group": "低价小克（低价小克看这里，渠道来源：各种逆向，反代。都这个价了，也要求不了太多。只保证连通性。）"
-  },
-  "deepseek-v4-flash-0731": {
-   "mode": "token",
-   "input": 1.5,
-   "output": 4.5,
-   "cacheRead": 0.0499999999995,
-   "creditRates": {
-    "input": 1.5,
-    "output": 4.5,
-    "cacheRead": 0.0499999999995
-   },
-   "rawModel": "[按量]deepseek-v4-flash-0731",
-   "rawGroup": "国模",
-   "group": "国模（自部署已更新，Deepseek速度可达190t/s，缓存99%）"
-  },
-  "gemini-3-1-flash-lite": {
-   "mode": "token",
-   "input": 0.075,
-   "output": 0.45,
-   "cacheRead": 0.0135,
-   "creditRates": {
-    "input": 0.075,
-    "output": 0.45,
-    "cacheRead": 0.0135
-   },
-   "rawModel": "gemini-3.1-flash-lite",
-   "rawGroup": "Gemini-按量",
-   "group": "Gemini-按量（24小时稳定）"
-  },
-  "gemini-4-carbon": {
-   "mode": "token",
-   "input": 2,
-   "output": 10,
-   "cacheRead": 0.1,
-   "creditRates": {
-    "input": 2,
-    "output": 10,
-    "cacheRead": 0.1
-   },
-   "rawModel": "gemini-4-carbon",
-   "rawGroup": "Gemini-4-专用分组",
-   "group": "Gemini-4-专用分组（全Ultra，gemini4系列，比普通分组的稳定）"
   },
   "gpt-6-2-astra": {
    "mode": "token",
@@ -1068,39 +110,325 @@
    "rawGroup": "GPT",
    "group": "GPT（没有luna）"
   },
-  "gemini-4-hydrogen": {
+  "gemini-2-5-flash": {
    "mode": "token",
-   "input": 0.75,
-   "output": 3.75,
-   "cacheRead": 0.0375,
+   "input": 0.3,
+   "output": 0.75,
+   "cacheRead": 0.009,
    "creditRates": {
-    "input": 0.75,
-    "output": 3.75,
-    "cacheRead": 0.0375
+    "input": 0.3,
+    "output": 0.75,
+    "cacheRead": 0.009
    },
-   "rawModel": "gemini-4-hydrogen",
+   "rawModel": "gemini-2.5-flash",
+   "rawGroup": "Gemini-按量",
+   "group": "Gemini-按量（24小时稳定）"
+  },
+  "kimi-k2-7-code": {
+   "mode": "token",
+   "input": 3.25,
+   "output": 13.5,
+   "cacheRead": 0.65,
+   "creditRates": {
+    "input": 3.25,
+    "output": 13.5,
+    "cacheRead": 0.65
+   },
+   "rawModel": "[按量]kimi-k2.7-code",
+   "rawGroup": "国模",
+   "group": "国模（自部署已更新，Deepseek速度可达190t/s，缓存99%）"
+  },
+  "gemini-4-neon": {
+   "mode": "token",
+   "input": 1.5,
+   "output": 7.5,
+   "cacheRead": 0.075,
+   "creditRates": {
+    "input": 1.5,
+    "output": 7.5,
+    "cacheRead": 0.075
+   },
+   "rawModel": "gemini-4-neon",
    "rawGroup": "Gemini-4-专用分组",
    "group": "Gemini-4-专用分组（全Ultra，gemini4系列，比普通分组的稳定）"
   },
-  "deepseek-fetch": {
-   "mode": "call",
-   "perCall": 0.001,
+  "deepseek-v4-1-flash-uncensored": {
+   "mode": "token",
+   "input": 3,
+   "output": 12,
+   "cacheRead": 0.06,
    "creditRates": {
-    "perCall": 0.001
+    "input": 3,
+    "output": 12,
+    "cacheRead": 0.06
    },
-   "rawModel": "deepseek-fetch",
-   "rawGroup": "Search | ASR | TTS | OCR 专用分组",
-   "group": "Search | ASR | TTS | OCR 专用分组（DeepSeek Search / Fetch / OCR / ASR / TTS 专用。仅官方的1折）"
+   "rawModel": "deepseek-v4.1-flash-uncensored",
+   "rawGroup": "薄甲系列",
+   "group": "薄甲系列（内置破甲实则0甲，理论空预设就能出，因要素过多此分组无任何补偿，别做违法的事情，别做违法的事情，别做违法的事情。）"
   },
-  "qwen3-7-max": {
+  "claude-haiku-5-5": {
+   "mode": "token",
+   "input": 0.05,
+   "output": 0.25,
+   "cacheRead": 0.005,
+   "creditRates": {
+    "input": 0.05,
+    "output": 0.25,
+    "cacheRead": 0.005
+   },
+   "tiers": [
+    {
+     "maxTokens": 100000,
+     "input": 0.05,
+     "output": 0.25,
+     "cacheRead": 0.005,
+     "creditRates": {
+      "input": 0.05,
+      "output": 0.25,
+      "cacheRead": 0.005
+     }
+    },
+    {
+     "maxTokens": null,
+     "input": 0.25,
+     "output": 1.25,
+     "cacheRead": 0.025,
+     "creditRates": {
+      "input": 0.25,
+      "output": 1.25,
+      "cacheRead": 0.025
+     }
+    }
+   ],
+   "rawModel": "claude-haiku-5-5",
+   "rawGroup": "AWS",
+   "group": "AWS（AWS渠道claude）"
+  },
+  "claude-opus-5-5": {
+   "mode": "token",
+   "input": 0.24,
+   "output": 1.2,
+   "cacheRead": 0.012,
+   "creditRates": {
+    "input": 0.24,
+    "output": 1.2,
+    "cacheRead": 0.012
+   },
+   "rawModel": "claude-opus-5-5",
+   "rawGroup": "低价小克",
+   "group": "低价小克（低价小克看这里，渠道来源：各种逆向，反代。都这个价了，也要求不了太多。只保证连通性。）"
+  },
+  "kimi-k3": {
+   "mode": "token",
+   "input": 1.2,
+   "output": 6,
+   "cacheRead": 0.12,
+   "creditRates": {
+    "input": 1.2,
+    "output": 6,
+    "cacheRead": 0.12
+   },
+   "rawModel": "[按量]kimi-k3",
+   "rawGroup": "限时活动",
+   "group": "限时活动（一直撞甲就来这里练练吧，新手村分组，此分组会经常刷新活动，所以请拉取模型列表）"
+  },
+  "glm-5-3": {
+   "mode": "token",
+   "input": 4,
+   "output": 14,
+   "cacheRead": 1,
+   "creditRates": {
+    "input": 4,
+    "output": 14,
+    "cacheRead": 1
+   },
+   "rawModel": "[按量]glm-5.3",
+   "rawGroup": "国模",
+   "group": "国模（自部署已更新，Deepseek速度可达190t/s，缓存99%）"
+  },
+  "deepseek-v4-1-flash-1017": {
+   "mode": "token",
+   "input": 1,
+   "output": 4,
+   "cacheRead": 0.02,
+   "creditRates": {
+    "input": 1,
+    "output": 4,
+    "cacheRead": 0.02
+   },
+   "rawModel": "[按量]deepseek-v4.1-flash-1017",
+   "rawGroup": "国模",
+   "group": "国模（自部署已更新，Deepseek速度可达190t/s，缓存99%）"
+  },
+  "gemini-3-5-flash-lite": {
+   "mode": "token",
+   "input": 0.09,
+   "output": 0.75,
+   "cacheRead": 0.009,
+   "creditRates": {
+    "input": 0.09,
+    "output": 0.75,
+    "cacheRead": 0.009
+   },
+   "rawModel": "gemini-3.5-flash-lite",
+   "rawGroup": "Gemini-按量",
+   "group": "Gemini-按量（24小时稳定）"
+  },
+  "claude-opus-4-8": {
+   "mode": "token",
+   "input": 0.3,
+   "output": 1.5,
+   "cacheRead": 0.03,
+   "creditRates": {
+    "input": 0.3,
+    "output": 1.5,
+    "cacheRead": 0.03
+   },
+   "rawModel": "claude-opus-4-8",
+   "rawGroup": "低价小克",
+   "group": "低价小克（低价小克看这里，渠道来源：各种逆向，反代。都这个价了，也要求不了太多。只保证连通性。）"
+  },
+  "claude-opus-5": {
+   "mode": "token",
+   "input": 0.3,
+   "output": 1.5,
+   "cacheRead": 0.03,
+   "creditRates": {
+    "input": 0.3,
+    "output": 1.5,
+    "cacheRead": 0.03
+   },
+   "rawModel": "claude-opus-5",
+   "rawGroup": "低价小克",
+   "group": "低价小克（低价小克看这里，渠道来源：各种逆向，反代。都这个价了，也要求不了太多。只保证连通性。）"
+  },
+  "gemini-3-6-flash": {
+   "mode": "token",
+   "input": 0.225,
+   "output": 1.125,
+   "cacheRead": 0.0225,
+   "creditRates": {
+    "input": 0.225,
+    "output": 1.125,
+    "cacheRead": 0.0225
+   },
+   "rawModel": "gemini-3.6-flash",
+   "rawGroup": "Gemini-按量",
+   "group": "Gemini-按量（24小时稳定）"
+  },
+  "gemini-3-1-pro-preview": {
+   "mode": "token",
+   "input": 1,
+   "output": 6,
+   "cacheRead": 0.1,
+   "creditRates": {
+    "input": 1,
+    "output": 6,
+    "cacheRead": 0.1
+   },
+   "rawModel": "gemini-3.1-pro-preview",
+   "rawGroup": "Gemini-4-专用分组",
+   "group": "Gemini-4-专用分组（全Ultra，gemini4系列，比普通分组的稳定）"
+  },
+  "gemini-4-carbon-enterprise": {
+   "mode": "call",
+   "perCall": 0.06,
+   "creditRates": {
+    "perCall": 0.06
+   },
+   "rawModel": "[按次]gemini-4-carbon-enterprise",
+   "rawGroup": "按次大分组-注意embedding模型不是按次",
+   "group": "按次大分组-注意embedding模型不是按次（次卡更优惠哦，生图为防止取图纠纷，请用魔法。次克映射的是低价小克分组，名字有所变化请重新拉取模型列表。）"
+  },
+  "grok-4-6": {
+   "mode": "token",
+   "input": 0.12,
+   "output": 0.36,
+   "cacheRead": 0.03,
+   "creditRates": {
+    "input": 0.12,
+    "output": 0.36,
+    "cacheRead": 0.03
+   },
+   "rawModel": "grok-4.6",
+   "rawGroup": "限时活动",
+   "group": "限时活动（一直撞甲就来这里练练吧，新手村分组，此分组会经常刷新活动，所以请拉取模型列表）"
+  },
+  "qwen3-8-max": {
    "mode": "call",
    "perCall": 0.02,
    "creditRates": {
     "perCall": 0.02
    },
-   "rawModel": "[按次]Qwen3.7-Max",
+   "rawModel": "[按次]Qwen3.8-Max",
    "rawGroup": "按次大分组-注意embedding模型不是按次",
    "group": "按次大分组-注意embedding模型不是按次（次卡更优惠哦，生图为防止取图纠纷，请用魔法。次克映射的是低价小克分组，名字有所变化请重新拉取模型列表。）"
+  },
+  "claude-opus-4-6": {
+   "mode": "token",
+   "input": 0.3,
+   "output": 1.5,
+   "cacheRead": 0.03,
+   "creditRates": {
+    "input": 0.3,
+    "output": 1.5,
+    "cacheRead": 0.03
+   },
+   "rawModel": "claude-opus-4-6",
+   "rawGroup": "低价小克",
+   "group": "低价小克（低价小克看这里，渠道来源：各种逆向，反代。都这个价了，也要求不了太多。只保证连通性。）"
+  },
+  "grok-4-7": {
+   "mode": "token",
+   "input": 0.12,
+   "output": 0.36,
+   "cacheRead": 0.03,
+   "creditRates": {
+    "input": 0.12,
+    "output": 0.36,
+    "cacheRead": 0.03
+   },
+   "rawModel": "grok-4.7",
+   "rawGroup": "限时活动",
+   "group": "限时活动（一直撞甲就来这里练练吧，新手村分组，此分组会经常刷新活动，所以请拉取模型列表）"
+  },
+  "gpt-6-1-sol": {
+   "mode": "token",
+   "input": 0.18,
+   "output": 0.9,
+   "cacheRead": 0.009,
+   "creditRates": {
+    "input": 0.18,
+    "output": 0.9,
+    "cacheRead": 0.009
+   },
+   "tiers": [
+    {
+     "maxTokens": 272000,
+     "input": 0.18,
+     "output": 0.9,
+     "cacheRead": 0.009,
+     "creditRates": {
+      "input": 0.18,
+      "output": 0.9,
+      "cacheRead": 0.009
+     }
+    },
+    {
+     "maxTokens": null,
+     "input": 0.36,
+     "output": 1.35,
+     "cacheRead": 0.018,
+     "creditRates": {
+      "input": 0.36,
+      "output": 1.35,
+      "cacheRead": 0.018
+     }
+    }
+   ],
+   "rawModel": "gpt-6.1-sol",
+   "rawGroup": "GPT",
+   "group": "GPT（没有luna）"
   },
   "gpt-6-sol": {
    "mode": "token",
@@ -1140,6 +468,224 @@
    "rawGroup": "GPT",
    "group": "GPT（没有luna）"
   },
+  "deepseek-v4-flash": {
+   "mode": "call",
+   "perCall": 0.015,
+   "creditRates": {
+    "perCall": 0.015
+   },
+   "rawModel": "[薄甲]deepseek-v4-flash",
+   "rawGroup": "薄甲系列",
+   "group": "薄甲系列（内置破甲实则0甲，理论空预设就能出，因要素过多此分组无任何补偿，别做违法的事情，别做违法的事情，别做违法的事情。）"
+  },
+  "deepseek-v3-2": {
+   "mode": "token",
+   "input": 1,
+   "output": 1.5,
+   "cacheRead": 0.1,
+   "creditRates": {
+    "input": 1,
+    "output": 1.5,
+    "cacheRead": 0.1
+   },
+   "rawModel": "[按量]deepseek-v3.2",
+   "rawGroup": "国模",
+   "group": "国模（自部署已更新，Deepseek速度可达190t/s，缓存99%）"
+  },
+  "claude-sonnet-4-6": {
+   "mode": "token",
+   "input": 0.18,
+   "output": 0.9,
+   "cacheRead": 0.018,
+   "creditRates": {
+    "input": 0.18,
+    "output": 0.9,
+    "cacheRead": 0.018
+   },
+   "rawModel": "claude-sonnet-4-6",
+   "rawGroup": "低价小克",
+   "group": "低价小克（低价小克看这里，渠道来源：各种逆向，反代。都这个价了，也要求不了太多。只保证连通性。）"
+  },
+  "glm-5-1": {
+   "mode": "token",
+   "input": 4,
+   "output": 14,
+   "cacheRead": 1,
+   "creditRates": {
+    "input": 4,
+    "output": 14,
+    "cacheRead": 1
+   },
+   "rawModel": "[按量]glm-5.1",
+   "rawGroup": "国模",
+   "group": "国模（自部署已更新，Deepseek速度可达190t/s，缓存99%）"
+  },
+  "deepseek-v4-1-flash": {
+   "mode": "token",
+   "input": 0.8,
+   "output": 3.2,
+   "cacheRead": 0.016,
+   "creditRates": {
+    "input": 0.8,
+    "output": 3.2,
+    "cacheRead": 0.016
+   },
+   "rawModel": "[薄甲]deepseek-v4.1-flash",
+   "rawGroup": "薄甲系列",
+   "group": "薄甲系列（内置破甲实则0甲，理论空预设就能出，因要素过多此分组无任何补偿，别做违法的事情，别做违法的事情，别做违法的事情。）"
+  },
+  "qwen3-7-max": {
+   "mode": "call",
+   "perCall": 0.02,
+   "creditRates": {
+    "perCall": 0.02
+   },
+   "rawModel": "[按次]Qwen3.7-Max",
+   "rawGroup": "按次大分组-注意embedding模型不是按次",
+   "group": "按次大分组-注意embedding模型不是按次（次卡更优惠哦，生图为防止取图纠纷，请用魔法。次克映射的是低价小克分组，名字有所变化请重新拉取模型列表。）"
+  },
+  "gemini-4-carbon-search-enterprise": {
+   "mode": "call",
+   "perCall": 0.06,
+   "creditRates": {
+    "perCall": 0.06
+   },
+   "rawModel": "[按次]gemini-4-carbon-search-enterprise",
+   "rawGroup": "按次大分组-注意embedding模型不是按次",
+   "group": "按次大分组-注意embedding模型不是按次（次卡更优惠哦，生图为防止取图纠纷，请用魔法。次克映射的是低价小克分组，名字有所变化请重新拉取模型列表。）"
+  },
+  "gemini-3-1-pro-preview-enterprise": {
+   "mode": "call",
+   "perCall": 0.06,
+   "creditRates": {
+    "perCall": 0.06
+   },
+   "rawModel": "[按次]gemini-3.1-pro-preview-enterprise",
+   "rawGroup": "按次大分组-注意embedding模型不是按次",
+   "group": "按次大分组-注意embedding模型不是按次（次卡更优惠哦，生图为防止取图纠纷，请用魔法。次克映射的是低价小克分组，名字有所变化请重新拉取模型列表。）"
+  },
+  "deepseek-v4-1-flash-1017-uncensored": {
+   "mode": "token",
+   "input": 3,
+   "output": 12,
+   "cacheRead": 0.06,
+   "creditRates": {
+    "input": 3,
+    "output": 12,
+    "cacheRead": 0.06
+   },
+   "rawModel": "deepseek-v4-1-flash-1017-uncensored",
+   "rawGroup": "薄甲系列",
+   "group": "薄甲系列（内置破甲实则0甲，理论空预设就能出，因要素过多此分组无任何补偿，别做违法的事情，别做违法的事情，别做违法的事情。）"
+  },
+  "claude-opus-4-7": {
+   "mode": "token",
+   "input": 0.3,
+   "output": 1.5,
+   "cacheRead": 0.03,
+   "creditRates": {
+    "input": 0.3,
+    "output": 1.5,
+    "cacheRead": 0.03
+   },
+   "rawModel": "claude-opus-4-7",
+   "rawGroup": "低价小克",
+   "group": "低价小克（低价小克看这里，渠道来源：各种逆向，反代。都这个价了，也要求不了太多。只保证连通性。）"
+  },
+  "claude-sonnet-5": {
+   "mode": "token",
+   "input": 0.12,
+   "output": 0.6,
+   "cacheRead": 0.012,
+   "creditRates": {
+    "input": 0.12,
+    "output": 0.6,
+    "cacheRead": 0.012
+   },
+   "rawModel": "claude-sonnet-5",
+   "rawGroup": "低价小克",
+   "group": "低价小克（低价小克看这里，渠道来源：各种逆向，反代。都这个价了，也要求不了太多。只保证连通性。）"
+  },
+  "glm-5-2": {
+   "mode": "token",
+   "input": 4,
+   "output": 14,
+   "cacheRead": 1,
+   "creditRates": {
+    "input": 4,
+    "output": 14,
+    "cacheRead": 1
+   },
+   "rawModel": "[按量]glm-5.2",
+   "rawGroup": "国模",
+   "group": "国模（自部署已更新，Deepseek速度可达190t/s，缓存99%）"
+  },
+  "glm-5-3-flash": {
+   "mode": "token",
+   "input": 0.4,
+   "output": 1.4,
+   "cacheRead": 0.115,
+   "creditRates": {
+    "input": 0.4,
+    "output": 1.4,
+    "cacheRead": 0.115
+   },
+   "rawModel": "[按量]glm-5.3-flash",
+   "rawGroup": "国模",
+   "group": "国模（自部署已更新，Deepseek速度可达190t/s，缓存99%）"
+  },
+  "gemini-4-argon-search-enterprise": {
+   "mode": "call",
+   "perCall": 0.06,
+   "creditRates": {
+    "perCall": 0.06
+   },
+   "rawModel": "[按次]gemini-4-argon-search-enterprise",
+   "rawGroup": "按次大分组-注意embedding模型不是按次",
+   "group": "按次大分组-注意embedding模型不是按次（次卡更优惠哦，生图为防止取图纠纷，请用魔法。次克映射的是低价小克分组，名字有所变化请重新拉取模型列表。）"
+  },
+  "deepseek-v3-1": {
+   "mode": "token",
+   "input": 2,
+   "output": 6,
+   "cacheRead": 0.25,
+   "creditRates": {
+    "input": 2,
+    "output": 6,
+    "cacheRead": 0.25
+   },
+   "rawModel": "[按量]deepseek-v3.1",
+   "rawGroup": "国模",
+   "group": "国模（自部署已更新，Deepseek速度可达190t/s，缓存99%）"
+  },
+  "gemini-3-1-pro": {
+   "mode": "token",
+   "input": 1.6,
+   "output": 9.6,
+   "cacheRead": 0.16,
+   "creditRates": {
+    "input": 1.6,
+    "output": 9.6,
+    "cacheRead": 0.16
+   },
+   "rawModel": "gemini-3.1-pro",
+   "rawGroup": "Vertex-Gemini",
+   "group": "Vertex-Gemini（只有外审算是甲最薄的Gemini了）"
+  },
+  "grok-4-5": {
+   "mode": "token",
+   "input": 0.12,
+   "output": 0.36,
+   "cacheRead": 0.018,
+   "creditRates": {
+    "input": 0.12,
+    "output": 0.36,
+    "cacheRead": 0.018
+   },
+   "rawModel": "grok-4.5",
+   "rawGroup": "限时活动",
+   "group": "限时活动（一直撞甲就来这里练练吧，新手村分组，此分组会经常刷新活动，所以请拉取模型列表）"
+  },
   "gemini-4-argon-enterprise": {
    "mode": "call",
    "perCall": 0.06,
@@ -1150,13 +696,315 @@
    "rawGroup": "按次大分组-注意embedding模型不是按次",
    "group": "按次大分组-注意embedding模型不是按次（次卡更优惠哦，生图为防止取图纠纷，请用魔法。次克映射的是低价小克分组，名字有所变化请重新拉取模型列表。）"
   },
-  "gemini-4-carbon-enterprise": {
+  "gemini-4-argon": {
+   "mode": "token",
+   "input": 2,
+   "output": 10,
+   "cacheRead": 0.1,
+   "creditRates": {
+    "input": 2,
+    "output": 10,
+    "cacheRead": 0.1
+   },
+   "rawModel": "gemini-4-argon",
+   "rawGroup": "Gemini-4-专用分组",
+   "group": "Gemini-4-专用分组（全Ultra，gemini4系列，比普通分组的稳定）"
+  },
+  "claude-fable-5-2": {
+   "mode": "token",
+   "input": 4,
+   "output": 20,
+   "cacheRead": 0.1,
+   "creditRates": {
+    "input": 4,
+    "output": 20,
+    "cacheRead": 0.1
+   },
+   "rawModel": "claude-fable-5-2",
+   "rawGroup": "AWS",
+   "group": "AWS（AWS渠道claude）"
+  },
+  "gemini-3-1-flash-lite-preview": {
+   "mode": "token",
+   "input": 0.625,
+   "output": 3.75,
+   "cacheRead": 0.0625,
+   "creditRates": {
+    "input": 0.625,
+    "output": 3.75,
+    "cacheRead": 0.0625
+   },
+   "rawModel": "gemini-3.1-flash-lite-preview",
+   "rawGroup": "Vertex-Gemini-正价",
+   "group": "Vertex-Gemini-正价（老实交钱的vertex正价）"
+  },
+  "deepseek-v4-flash-0731": {
+   "mode": "token",
+   "input": 1.5,
+   "output": 4.5,
+   "cacheRead": 0.0499999999995,
+   "creditRates": {
+    "input": 1.5,
+    "output": 4.5,
+    "cacheRead": 0.0499999999995
+   },
+   "rawModel": "[按量]deepseek-v4-flash-0731",
+   "rawGroup": "国模",
+   "group": "国模（自部署已更新，Deepseek速度可达190t/s，缓存99%）"
+  },
+  "claude-fable-5-1": {
+   "mode": "token",
+   "input": 0.6,
+   "output": 3,
+   "cacheRead": 0.015,
+   "creditRates": {
+    "input": 0.6,
+    "output": 3,
+    "cacheRead": 0.015
+   },
+   "rawModel": "claude-fable-5-1",
+   "rawGroup": "低价小克",
+   "group": "低价小克（低价小克看这里，渠道来源：各种逆向，反代。都这个价了，也要求不了太多。只保证连通性。）"
+  },
+  "qwen3-7-plus": {
+   "mode": "call",
+   "perCall": 0.02,
+   "creditRates": {
+    "perCall": 0.02
+   },
+   "rawModel": "[按次]Qwen3.7-Plus",
+   "rawGroup": "按次大分组-注意embedding模型不是按次",
+   "group": "按次大分组-注意embedding模型不是按次（次卡更优惠哦，生图为防止取图纠纷，请用魔法。次克映射的是低价小克分组，名字有所变化请重新拉取模型列表。）"
+  },
+  "deepseek-v4-pro": {
+   "mode": "token",
+   "input": 4.5,
+   "output": 13.5,
+   "cacheRead": 0.149999999998,
+   "creditRates": {
+    "input": 4.5,
+    "output": 13.5,
+    "cacheRead": 0.149999999998
+   },
+   "rawModel": "[按量]deepseek-v4-pro",
+   "rawGroup": "国模",
+   "group": "国模（自部署已更新，Deepseek速度可达190t/s，缓存99%）"
+  },
+  "gemini-3-7-flash": {
+   "mode": "token",
+   "input": 0.225,
+   "output": 1.125,
+   "cacheRead": 0.0225,
+   "creditRates": {
+    "input": 0.225,
+    "output": 1.125,
+    "cacheRead": 0.0225
+   },
+   "rawModel": "gemini-3.7-flash",
+   "rawGroup": "Gemini-按量",
+   "group": "Gemini-按量（24小时稳定）"
+  },
+  "gemini-3-8-flash": {
+   "mode": "token",
+   "input": 0.225,
+   "output": 1.125,
+   "cacheRead": 0.0225,
+   "creditRates": {
+    "input": 0.225,
+    "output": 1.125,
+    "cacheRead": 0.0225
+   },
+   "rawModel": "gemini-3.8-flash",
+   "rawGroup": "Gemini-按量",
+   "group": "Gemini-按量（24小时稳定）"
+  },
+  "gemini-3-1-flash-lite": {
+   "mode": "token",
+   "input": 0.075,
+   "output": 0.45,
+   "cacheRead": 0.0135,
+   "creditRates": {
+    "input": 0.075,
+    "output": 0.45,
+    "cacheRead": 0.0135
+   },
+   "rawModel": "gemini-3.1-flash-lite",
+   "rawGroup": "Gemini-按量",
+   "group": "Gemini-按量（24小时稳定）"
+  },
+  "gemini-4-hydrogen-search-enterprise": {
    "mode": "call",
    "perCall": 0.06,
    "creditRates": {
     "perCall": 0.06
    },
-   "rawModel": "[按次]gemini-4-carbon-enterprise",
+   "rawModel": "[按次]gemini-4-hydrogen-search-enterprise",
+   "rawGroup": "按次大分组-注意embedding模型不是按次",
+   "group": "按次大分组-注意embedding模型不是按次（次卡更优惠哦，生图为防止取图纠纷，请用魔法。次克映射的是低价小克分组，名字有所变化请重新拉取模型列表。）"
+  },
+  "claude-fable-5": {
+   "mode": "token",
+   "input": 0.6,
+   "output": 3,
+   "cacheRead": 0.06,
+   "creditRates": {
+    "input": 0.6,
+    "output": 3,
+    "cacheRead": 0.06
+   },
+   "rawModel": "claude-fable-5",
+   "rawGroup": "低价小克",
+   "group": "低价小克（低价小克看这里，渠道来源：各种逆向，反代。都这个价了，也要求不了太多。只保证连通性。）"
+  },
+  "claude-opus-4-5": {
+   "mode": "token",
+   "input": 0.3,
+   "output": 1.5,
+   "cacheRead": 0.03,
+   "creditRates": {
+    "input": 0.3,
+    "output": 1.5,
+    "cacheRead": 0.03
+   },
+   "rawModel": "claude-opus-4-5",
+   "rawGroup": "低价小克",
+   "group": "低价小克（低价小克看这里，渠道来源：各种逆向，反代。都这个价了，也要求不了太多。只保证连通性。）"
+  },
+  "gemini-4-carbon": {
+   "mode": "token",
+   "input": 2,
+   "output": 10,
+   "cacheRead": 0.1,
+   "creditRates": {
+    "input": 2,
+    "output": 10,
+    "cacheRead": 0.1
+   },
+   "rawModel": "gemini-4-carbon",
+   "rawGroup": "Gemini-4-专用分组",
+   "group": "Gemini-4-专用分组（全Ultra，gemini4系列，比普通分组的稳定）"
+  },
+  "gemini-4-hydrogen": {
+   "mode": "token",
+   "input": 0.75,
+   "output": 3.75,
+   "cacheRead": 0.0375,
+   "creditRates": {
+    "input": 0.75,
+    "output": 3.75,
+    "cacheRead": 0.0375
+   },
+   "rawModel": "gemini-4-hydrogen",
+   "rawGroup": "Gemini-4-专用分组",
+   "group": "Gemini-4-专用分组（全Ultra，gemini4系列，比普通分组的稳定）"
+  },
+  "gpt-5-6-terra": {
+   "mode": "token",
+   "input": 0.18,
+   "output": 1.08,
+   "cacheRead": 0.018,
+   "creditRates": {
+    "input": 0.18,
+    "output": 1.08,
+    "cacheRead": 0.018
+   },
+   "tiers": [
+    {
+     "maxTokens": 272000,
+     "input": 0.18,
+     "output": 1.08,
+     "cacheRead": 0.018,
+     "creditRates": {
+      "input": 0.18,
+      "output": 1.08,
+      "cacheRead": 0.018
+     }
+    },
+    {
+     "maxTokens": null,
+     "input": 0.36,
+     "output": 1.62,
+     "cacheRead": 0.036,
+     "creditRates": {
+      "input": 0.36,
+      "output": 1.62,
+      "cacheRead": 0.036
+     }
+    }
+   ],
+   "rawModel": "gpt-5.6-terra",
+   "rawGroup": "GPT",
+   "group": "GPT（没有luna）"
+  },
+  "qwen3-8-flash": {
+   "mode": "call",
+   "perCall": 0.02,
+   "creditRates": {
+    "perCall": 0.02
+   },
+   "rawModel": "[按次]Qwen3.8-Flash",
+   "rawGroup": "按次大分组-注意embedding模型不是按次",
+   "group": "按次大分组-注意embedding模型不是按次（次卡更优惠哦，生图为防止取图纠纷，请用魔法。次克映射的是低价小克分组，名字有所变化请重新拉取模型列表。）"
+  },
+  "gemini-3-flash-preview": {
+   "mode": "token",
+   "input": 0.15,
+   "output": 0.9,
+   "cacheRead": 0.015,
+   "creditRates": {
+    "input": 0.15,
+    "output": 0.9,
+    "cacheRead": 0.015
+   },
+   "rawModel": "gemini-3-flash-preview",
+   "rawGroup": "Gemini-按量",
+   "group": "Gemini-按量（24小时稳定）"
+  },
+  "gpt-6-2-sol": {
+   "mode": "token",
+   "input": 0.18,
+   "output": 0.9,
+   "cacheRead": 0.009,
+   "creditRates": {
+    "input": 0.18,
+    "output": 0.9,
+    "cacheRead": 0.009
+   },
+   "tiers": [
+    {
+     "maxTokens": 272000,
+     "input": 0.18,
+     "output": 0.9,
+     "cacheRead": 0.009,
+     "creditRates": {
+      "input": 0.18,
+      "output": 0.9,
+      "cacheRead": 0.009
+     }
+    },
+    {
+     "maxTokens": null,
+     "input": 0.36,
+     "output": 1.35,
+     "cacheRead": 0.018,
+     "creditRates": {
+      "input": 0.36,
+      "output": 1.35,
+      "cacheRead": 0.018
+     }
+    }
+   ],
+   "rawModel": "gpt-6.2-sol",
+   "rawGroup": "GPT",
+   "group": "GPT（没有luna）"
+  },
+  "kimi-k2-6": {
+   "mode": "call",
+   "perCall": 0.04,
+   "creditRates": {
+    "perCall": 0.04
+   },
+   "rawModel": "[按次]Kimi-K2.6",
    "rawGroup": "按次大分组-注意embedding模型不是按次",
    "group": "按次大分组-注意embedding模型不是按次（次卡更优惠哦，生图为防止取图纠纷，请用魔法。次克映射的是低价小克分组，名字有所变化请重新拉取模型列表。）"
   },
@@ -1169,79 +1017,203 @@
    "rawModel": "[按次]gemini-4-hydrogen-enterprise",
    "rawGroup": "按次大分组-注意embedding模型不是按次",
    "group": "按次大分组-注意embedding模型不是按次（次卡更优惠哦，生图为防止取图纠纷，请用魔法。次克映射的是低价小克分组，名字有所变化请重新拉取模型列表。）"
+  },
+  "gemini-3-flash": {
+   "mode": "token",
+   "input": 0.15,
+   "output": 0.9,
+   "cacheRead": 0.015,
+   "creditRates": {
+    "input": 0.15,
+    "output": 0.9,
+    "cacheRead": 0.015
+   },
+   "rawModel": "gemini-3-flash",
+   "rawGroup": "Gemini-按量",
+   "group": "Gemini-按量（24小时稳定）"
+  },
+  "claude-sonnet-4-5": {
+   "mode": "token",
+   "input": 0.18,
+   "output": 0.9,
+   "cacheRead": 0.018,
+   "creditRates": {
+    "input": 0.18,
+    "output": 0.9,
+    "cacheRead": 0.018
+   },
+   "rawModel": "claude-sonnet-4-5",
+   "rawGroup": "低价小克",
+   "group": "低价小克（低价小克看这里，渠道来源：各种逆向，反代。都这个价了，也要求不了太多。只保证连通性。）"
+  },
+  "deepseek-fetch": {
+   "mode": "call",
+   "perCall": 0.001,
+   "creditRates": {
+    "perCall": 0.001
+   },
+   "rawModel": "deepseek-fetch",
+   "rawGroup": "Search | ASR | TTS | OCR 专用分组",
+   "group": "Search | ASR | TTS | OCR 专用分组（DeepSeek Search / Fetch / OCR / ASR / TTS 专用。仅官方的1折）"
+  },
+  "deepseek-v4-pro-0813": {
+   "mode": "token",
+   "input": 4.5,
+   "output": 13.5,
+   "cacheRead": 0.149999999998,
+   "creditRates": {
+    "input": 4.5,
+    "output": 13.5,
+    "cacheRead": 0.149999999998
+   },
+   "rawModel": "[按量]deepseek-v4-pro-0813",
+   "rawGroup": "国模",
+   "group": "国模（自部署已更新，Deepseek速度可达190t/s，缓存99%）"
+  },
+  "gpt-5-6-sol": {
+   "mode": "token",
+   "input": 0.36,
+   "output": 1.8,
+   "cacheRead": 0.036,
+   "creditRates": {
+    "input": 0.36,
+    "output": 1.8,
+    "cacheRead": 0.036
+   },
+   "tiers": [
+    {
+     "maxTokens": 272000,
+     "input": 0.36,
+     "output": 1.8,
+     "cacheRead": 0.036,
+     "creditRates": {
+      "input": 0.36,
+      "output": 1.8,
+      "cacheRead": 0.036
+     }
+    },
+    {
+     "maxTokens": null,
+     "input": 0.72,
+     "output": 2.7,
+     "cacheRead": 0.072,
+     "creditRates": {
+      "input": 0.72,
+      "output": 2.7,
+      "cacheRead": 0.072
+     }
+    }
+   ],
+   "rawModel": "gpt-5.6-sol",
+   "rawGroup": "GPT",
+   "group": "GPT（没有luna）"
+  },
+  "deepseek-search": {
+   "mode": "call",
+   "perCall": 0.001,
+   "creditRates": {
+    "perCall": 0.001
+   },
+   "rawModel": "deepseek-search",
+   "rawGroup": "Search | ASR | TTS | OCR 专用分组",
+   "group": "Search | ASR | TTS | OCR 专用分组（DeepSeek Search / Fetch / OCR / ASR / TTS 专用。仅官方的1折）"
+  },
+  "gpt-6-astra": {
+   "mode": "token",
+   "input": 0.9,
+   "output": 4.5,
+   "cacheRead": 0.09,
+   "creditRates": {
+    "input": 0.9,
+    "output": 4.5,
+    "cacheRead": 0.09
+   },
+   "tiers": [
+    {
+     "maxTokens": 272000,
+     "input": 0.9,
+     "output": 4.5,
+     "cacheRead": 0.09,
+     "creditRates": {
+      "input": 0.9,
+      "output": 4.5,
+      "cacheRead": 0.09
+     }
+    },
+    {
+     "maxTokens": null,
+     "input": 1.8,
+     "output": 6.75,
+     "cacheRead": 0.18,
+     "creditRates": {
+      "input": 1.8,
+      "output": 6.75,
+      "cacheRead": 0.18
+     }
+    }
+   ],
+   "rawModel": "gpt-6-astra",
+   "rawGroup": "GPT",
+   "group": "GPT（没有luna）"
+  },
+  "gemini-2-5-pro": {
+   "mode": "token",
+   "input": 0.625,
+   "output": 5,
+   "cacheRead": 0.0625,
+   "creditRates": {
+    "input": 0.625,
+    "output": 5,
+    "cacheRead": 0.0625
+   },
+   "rawModel": "gemini-2.5-pro",
+   "rawGroup": "Gemini-4-专用分组",
+   "group": "Gemini-4-专用分组（全Ultra，gemini4系列，比普通分组的稳定）"
   }
  },
  "offerTiers": {
-  "claude-sonnet-4-6": [
+  "claude-haiku-4-5": [
    {
     "mode": "token",
-    "input": 0.18,
-    "output": 0.9,
-    "cacheRead": 0.018,
+    "input": 0.06,
+    "output": 0.3,
+    "cacheRead": 0.006,
     "creditRates": {
-     "input": 0.18,
-     "output": 0.9,
-     "cacheRead": 0.018
+     "input": 0.06,
+     "output": 0.3,
+     "cacheRead": 0.006
     },
-    "rawModel": "claude-sonnet-4-6",
+    "rawModel": "claude-haiku-4-5",
     "rawGroup": "低价小克",
     "group": "低价小克（低价小克看这里，渠道来源：各种逆向，反代。都这个价了，也要求不了太多。只保证连通性。）"
    },
    {
     "mode": "token",
-    "input": 1.5,
-    "output": 7.5,
-    "cacheRead": 0.15,
+    "input": 1,
+    "output": 5,
+    "cacheRead": 0.1,
     "creditRates": {
-     "input": 1.5,
-     "output": 7.5,
-     "cacheRead": 0.15
+     "input": 1,
+     "output": 5,
+     "cacheRead": 0.1
     },
-    "rawModel": "[薄甲]claude-sonnet-4-6",
-    "rawGroup": "薄甲系列",
-    "group": "薄甲系列（内置破甲实则0甲，理论空预设就能出，因要素过多此分组无任何补偿，别做违法的事情，别做违法的事情，别做违法的事情。）"
-   },
-   {
-    "mode": "token",
-    "input": 1.5,
-    "output": 7.5,
-    "cacheRead": 0.15,
-    "creditRates": {
-     "input": 1.5,
-     "output": 7.5,
-     "cacheRead": 0.15
-    },
-    "rawModel": "claude-sonnet-4-6",
-    "rawGroup": "AWS",
-    "group": "AWS（AWS渠道claude）"
-   },
-   {
-    "mode": "token",
-    "input": 3,
-    "output": 15,
-    "cacheRead": 0.3,
-    "creditRates": {
-     "input": 3,
-     "output": 15,
-     "cacheRead": 0.3
-    },
-    "rawModel": "claude-sonnet-4-6",
+    "rawModel": "claude-haiku-4-5",
     "rawGroup": "Vertex-Claude",
     "group": "Vertex-Claude（Vertex渠道claude和满血没区别）"
    },
    {
     "mode": "token",
-    "input": 4.5,
-    "output": 22.5,
-    "cacheRead": 0.45,
+    "input": 1,
+    "output": 5,
+    "cacheRead": 0.1,
     "creditRates": {
-     "input": 4.5,
-     "output": 22.5,
-     "cacheRead": 0.45
+     "input": 1,
+     "output": 5,
+     "cacheRead": 0.1
     },
-    "rawModel": "claude-sonnet-4-6",
-    "rawGroup": "满血小克",
-    "group": "满血小克（绝对满血不掺，随便测）"
+    "rawModel": "claude-haiku-4-5-20251001",
+    "rawGroup": "Vertex-Claude",
+    "group": "Vertex-Claude（Vertex渠道claude和满血没区别）"
    },
    {
     "mode": "call",
@@ -1249,173 +1221,7 @@
     "creditRates": {
      "perCall": 0.02
     },
-    "rawModel": "[按次-低]claude-sonnet-4-6",
-    "rawGroup": "按次大分组-注意embedding模型不是按次",
-    "group": "按次大分组-注意embedding模型不是按次（次卡更优惠哦，生图为防止取图纠纷，请用魔法。次克映射的是低价小克分组，名字有所变化请重新拉取模型列表。）"
-   },
-   {
-    "mode": "call",
-    "perCall": 0.06,
-    "creditRates": {
-     "perCall": 0.06
-    },
-    "rawModel": "[按次]claude-sonnet-4-6",
-    "rawGroup": "按次大分组-注意embedding模型不是按次",
-    "group": "按次大分组-注意embedding模型不是按次（次卡更优惠哦，生图为防止取图纠纷，请用魔法。次克映射的是低价小克分组，名字有所变化请重新拉取模型列表。）"
-   }
-  ],
-  "claude-opus-5": [
-   {
-    "mode": "token",
-    "input": 0.3,
-    "output": 1.5,
-    "cacheRead": 0.03,
-    "creditRates": {
-     "input": 0.3,
-     "output": 1.5,
-     "cacheRead": 0.03
-    },
-    "rawModel": "claude-opus-5",
-    "rawGroup": "低价小克",
-    "group": "低价小克（低价小克看这里，渠道来源：各种逆向，反代。都这个价了，也要求不了太多。只保证连通性。）"
-   },
-   {
-    "mode": "token",
-    "input": 2.5,
-    "output": 12.5,
-    "cacheRead": 0.25,
-    "creditRates": {
-     "input": 2.5,
-     "output": 12.5,
-     "cacheRead": 0.25
-    },
-    "rawModel": "[薄甲]claude-opus-5",
-    "rawGroup": "薄甲系列",
-    "group": "薄甲系列（内置破甲实则0甲，理论空预设就能出，因要素过多此分组无任何补偿，别做违法的事情，别做违法的事情，别做违法的事情。）"
-   },
-   {
-    "mode": "token",
-    "input": 5,
-    "output": 25,
-    "cacheRead": 0.5,
-    "creditRates": {
-     "input": 5,
-     "output": 25,
-     "cacheRead": 0.5
-    },
-    "rawModel": "claude-opus-5",
-    "rawGroup": "Vertex-Claude",
-    "group": "Vertex-Claude（Vertex渠道claude和满血没区别）"
-   },
-   {
-    "mode": "token",
-    "input": 7.5,
-    "output": 37.5,
-    "cacheRead": 0.75,
-    "creditRates": {
-     "input": 7.5,
-     "output": 37.5,
-     "cacheRead": 0.75
-    },
-    "rawModel": "claude-opus-5",
-    "rawGroup": "满血小克",
-    "group": "满血小克（绝对满血不掺，随便测）"
-   },
-   {
-    "mode": "call",
-    "perCall": 0.02,
-    "creditRates": {
-     "perCall": 0.02
-    },
-    "rawModel": "[按次-低]claude-opus-5",
-    "rawGroup": "按次大分组-注意embedding模型不是按次",
-    "group": "按次大分组-注意embedding模型不是按次（次卡更优惠哦，生图为防止取图纠纷，请用魔法。次克映射的是低价小克分组，名字有所变化请重新拉取模型列表。）"
-   },
-   {
-    "mode": "call",
-    "perCall": 0.06,
-    "creditRates": {
-     "perCall": 0.06
-    },
-    "rawModel": "[按次]claude-opus-5",
-    "rawGroup": "按次大分组-注意embedding模型不是按次",
-    "group": "按次大分组-注意embedding模型不是按次（次卡更优惠哦，生图为防止取图纠纷，请用魔法。次克映射的是低价小克分组，名字有所变化请重新拉取模型列表。）"
-   }
-  ],
-  "claude-opus-4-7": [
-   {
-    "mode": "token",
-    "input": 0.3,
-    "output": 1.5,
-    "cacheRead": 0.03,
-    "creditRates": {
-     "input": 0.3,
-     "output": 1.5,
-     "cacheRead": 0.03
-    },
-    "rawModel": "claude-opus-4-7",
-    "rawGroup": "低价小克",
-    "group": "低价小克（低价小克看这里，渠道来源：各种逆向，反代。都这个价了，也要求不了太多。只保证连通性。）"
-   },
-   {
-    "mode": "token",
-    "input": 2.5,
-    "output": 12.5,
-    "cacheRead": 0.25,
-    "creditRates": {
-     "input": 2.5,
-     "output": 12.5,
-     "cacheRead": 0.25
-    },
-    "rawModel": "[薄甲]claude-opus-4-7",
-    "rawGroup": "薄甲系列",
-    "group": "薄甲系列（内置破甲实则0甲，理论空预设就能出，因要素过多此分组无任何补偿，别做违法的事情，别做违法的事情，别做违法的事情。）"
-   },
-   {
-    "mode": "token",
-    "input": 5,
-    "output": 25,
-    "cacheRead": 0.5,
-    "creditRates": {
-     "input": 5,
-     "output": 25,
-     "cacheRead": 0.5
-    },
-    "rawModel": "claude-opus-4-7",
-    "rawGroup": "Vertex-Claude",
-    "group": "Vertex-Claude（Vertex渠道claude和满血没区别）"
-   },
-   {
-    "mode": "token",
-    "input": 7.5,
-    "output": 37.5,
-    "cacheRead": 0.75,
-    "creditRates": {
-     "input": 7.5,
-     "output": 37.5,
-     "cacheRead": 0.75
-    },
-    "rawModel": "claude-opus-4-7",
-    "rawGroup": "满血小克",
-    "group": "满血小克（绝对满血不掺，随便测）"
-   },
-   {
-    "mode": "call",
-    "perCall": 0.02,
-    "creditRates": {
-     "perCall": 0.02
-    },
-    "rawModel": "[按次-低]claude-opus-4-7",
-    "rawGroup": "按次大分组-注意embedding模型不是按次",
-    "group": "按次大分组-注意embedding模型不是按次（次卡更优惠哦，生图为防止取图纠纷，请用魔法。次克映射的是低价小克分组，名字有所变化请重新拉取模型列表。）"
-   },
-   {
-    "mode": "call",
-    "perCall": 0.06,
-    "creditRates": {
-     "perCall": 0.06
-    },
-    "rawModel": "[按次]claude-opus-4-7",
+    "rawModel": "[按次-低]claude-haiku-4-5-20251001",
     "rawGroup": "按次大分组-注意embedding模型不是按次",
     "group": "按次大分组-注意embedding模型不是按次（次卡更优惠哦，生图为防止取图纠纷，请用魔法。次克映射的是低价小克分组，名字有所变化请重新拉取模型列表。）"
    }
@@ -1566,47 +1372,47 @@
     "group": "按次大分组-注意embedding模型不是按次（次卡更优惠哦，生图为防止取图纠纷，请用魔法。次克映射的是低价小克分组，名字有所变化请重新拉取模型列表。）"
    }
   ],
-  "grok-4-7": [
-   {
-    "mode": "token",
-    "input": 0.12,
-    "output": 0.36,
-    "cacheRead": 0.03,
-    "creditRates": {
-     "input": 0.12,
-     "output": 0.36,
-     "cacheRead": 0.03
-    },
-    "rawModel": "grok-4.7",
-    "rawGroup": "限时活动",
-    "group": "限时活动（一直撞甲就来这里练练吧，新手村分组，此分组会经常刷新活动，所以请拉取模型列表）"
-   },
-   {
-    "mode": "token",
-    "input": 0.4,
-    "output": 1.2,
-    "cacheRead": 0.1,
-    "creditRates": {
-     "input": 0.4,
-     "output": 1.2,
-     "cacheRead": 0.1
-    },
-    "rawModel": "grok-4.7",
-    "rawGroup": "Grok-按量",
-    "group": "Grok-按量（Grok Ultra满血版）"
-   },
+  "gemini-2-5-pro-enterprise": [
    {
     "mode": "call",
-    "perCall": 0.04,
+    "perCall": 0.06,
     "creditRates": {
-     "perCall": 0.04
+     "perCall": 0.06
     },
-    "rawModel": "[按次]grok-4.7",
+    "rawModel": "[按次]gemini-2.5-pro-enterprise",
     "rawGroup": "按次大分组-注意embedding模型不是按次",
     "group": "按次大分组-注意embedding模型不是按次（次卡更优惠哦，生图为防止取图纠纷，请用魔法。次克映射的是低价小克分组，名字有所变化请重新拉取模型列表。）"
    }
   ],
-  "gemini-4-argon": [
+  "claude-sonnet-5-5": [
+   {
+    "mode": "token",
+    "input": 0.12,
+    "output": 0.6,
+    "cacheRead": 0.006,
+    "creditRates": {
+     "input": 0.12,
+     "output": 0.6,
+     "cacheRead": 0.006
+    },
+    "rawModel": "claude-sonnet-5-5",
+    "rawGroup": "低价小克",
+    "group": "低价小克（低价小克看这里，渠道来源：各种逆向，反代。都这个价了，也要求不了太多。只保证连通性。）"
+   },
+   {
+    "mode": "token",
+    "input": 1,
+    "output": 5,
+    "cacheRead": 0.05,
+    "creditRates": {
+     "input": 1,
+     "output": 5,
+     "cacheRead": 0.05
+    },
+    "rawModel": "[薄甲]claude-sonnet-5-5",
+    "rawGroup": "薄甲系列",
+    "group": "薄甲系列（内置破甲实则0甲，理论空预设就能出，因要素过多此分组无任何补偿，别做违法的事情，别做违法的事情，别做违法的事情。）"
+   },
    {
     "mode": "token",
     "input": 2,
@@ -1617,37 +1423,33 @@
      "output": 10,
      "cacheRead": 0.1
     },
-    "rawModel": "gemini-4-argon",
-    "rawGroup": "Gemini-4-专用分组",
-    "group": "Gemini-4-专用分组（全Ultra，gemini4系列，比普通分组的稳定）"
+    "rawModel": "claude-sonnet-5-5",
+    "rawGroup": "Vertex-Claude",
+    "group": "Vertex-Claude（Vertex渠道claude和满血没区别）"
    },
    {
     "mode": "token",
-    "input": 3.2,
-    "output": 16,
-    "cacheRead": 0.16,
+    "input": 3,
+    "output": 15,
+    "cacheRead": 0.15,
     "creditRates": {
-     "input": 3.2,
-     "output": 16,
-     "cacheRead": 0.16
+     "input": 3,
+     "output": 15,
+     "cacheRead": 0.15
     },
-    "rawModel": "gemini-4-argon",
-    "rawGroup": "Vertex-Gemini",
-    "group": "Vertex-Gemini（只有外审算是甲最薄的Gemini了）"
+    "rawModel": "claude-sonnet-5-5",
+    "rawGroup": "满血小克",
+    "group": "满血小克（绝对满血不掺，随便测）"
    },
    {
-    "mode": "token",
-    "input": 10,
-    "output": 50,
-    "cacheRead": 0.5,
+    "mode": "call",
+    "perCall": 0.02,
     "creditRates": {
-     "input": 10,
-     "output": 50,
-     "cacheRead": 0.5
+     "perCall": 0.02
     },
-    "rawModel": "gemini-4-argon",
-    "rawGroup": "Vertex-Gemini-正价",
-    "group": "Vertex-Gemini-正价（老实交钱的vertex正价）"
+    "rawModel": "[按次-低]claude-sonnet-5-5",
+    "rawGroup": "按次大分组-注意embedding模型不是按次",
+    "group": "按次大分组-注意embedding模型不是按次（次卡更优惠哦，生图为防止取图纠纷，请用魔法。次克映射的是低价小克分组，名字有所变化请重新拉取模型列表。）"
    },
    {
     "mode": "call",
@@ -1655,25 +1457,155 @@
     "creditRates": {
      "perCall": 0.06
     },
-    "rawModel": "[按次]gemini-4-argon",
+    "rawModel": "[按次]claude-sonnet-5-5",
     "rawGroup": "按次大分组-注意embedding模型不是按次",
     "group": "按次大分组-注意embedding模型不是按次（次卡更优惠哦，生图为防止取图纠纷，请用魔法。次克映射的是低价小克分组，名字有所变化请重新拉取模型列表。）"
    }
   ],
-  "claude-sonnet-4-5": [
+  "gpt-6-2-astra": [
    {
     "mode": "token",
-    "input": 0.18,
-    "output": 0.9,
-    "cacheRead": 0.018,
+    "input": 0.72,
+    "output": 3.6,
+    "cacheRead": 0.036,
     "creditRates": {
-     "input": 0.18,
-     "output": 0.9,
-     "cacheRead": 0.018
+     "input": 0.72,
+     "output": 3.6,
+     "cacheRead": 0.036
     },
-    "rawModel": "claude-sonnet-4-5",
-    "rawGroup": "低价小克",
-    "group": "低价小克（低价小克看这里，渠道来源：各种逆向，反代。都这个价了，也要求不了太多。只保证连通性。）"
+    "tiers": [
+     {
+      "maxTokens": 272000,
+      "input": 0.72,
+      "output": 3.6,
+      "cacheRead": 0.036,
+      "creditRates": {
+       "input": 0.72,
+       "output": 3.6,
+       "cacheRead": 0.036
+      }
+     },
+     {
+      "maxTokens": null,
+      "input": 1.44,
+      "output": 5.4,
+      "cacheRead": 0.072,
+      "creditRates": {
+       "input": 1.44,
+       "output": 5.4,
+       "cacheRead": 0.072
+      }
+     }
+    ],
+    "rawModel": "gpt-6.2-astra",
+    "rawGroup": "GPT",
+    "group": "GPT（没有luna）"
+   },
+   {
+    "mode": "token",
+    "input": 4.8,
+    "output": 24,
+    "cacheRead": 0.24,
+    "creditRates": {
+     "input": 4.8,
+     "output": 24,
+     "cacheRead": 0.24
+    },
+    "tiers": [
+     {
+      "maxTokens": 272000,
+      "input": 4.8,
+      "output": 24,
+      "cacheRead": 0.24,
+      "creditRates": {
+       "input": 4.8,
+       "output": 24,
+       "cacheRead": 0.24
+      }
+     },
+     {
+      "maxTokens": null,
+      "input": 9.6,
+      "output": 36,
+      "cacheRead": 0.48,
+      "creditRates": {
+       "input": 9.6,
+       "output": 36,
+       "cacheRead": 0.48
+      }
+     }
+    ],
+    "rawModel": "gpt-6.2-astra",
+    "rawGroup": "GPT-官key",
+    "group": "GPT-官key（超高缓-不卡不降智-(卡了是官方问题，已经是尊贵的官key了允许向openai官方哈气)-不许破限-检测到破限封号不退款！！）"
+   }
+  ],
+  "gemini-2-5-flash": [
+   {
+    "mode": "token",
+    "input": 0.3,
+    "output": 0.75,
+    "cacheRead": 0.009,
+    "creditRates": {
+     "input": 0.3,
+     "output": 0.75,
+     "cacheRead": 0.009
+    },
+    "rawModel": "gemini-2.5-flash",
+    "rawGroup": "Gemini-按量",
+    "group": "Gemini-按量（24小时稳定）"
+   },
+   {
+    "mode": "token",
+    "input": 0.5,
+    "output": 1.25,
+    "cacheRead": 0.015,
+    "creditRates": {
+     "input": 0.5,
+     "output": 1.25,
+     "cacheRead": 0.015
+    },
+    "rawModel": "gemini-2.5-flash",
+    "rawGroup": "Gemini-4-专用分组",
+    "group": "Gemini-4-专用分组（全Ultra，gemini4系列，比普通分组的稳定）"
+   },
+   {
+    "mode": "token",
+    "input": 0.8,
+    "output": 2,
+    "cacheRead": 0.024,
+    "creditRates": {
+     "input": 0.8,
+     "output": 2,
+     "cacheRead": 0.024
+    },
+    "rawModel": "gemini-2.5-flash",
+    "rawGroup": "Vertex-Gemini",
+    "group": "Vertex-Gemini（只有外审算是甲最薄的Gemini了）"
+   },
+   {
+    "mode": "token",
+    "input": 2.5,
+    "output": 6.25,
+    "cacheRead": 0.075,
+    "creditRates": {
+     "input": 2.5,
+     "output": 6.25,
+     "cacheRead": 0.075
+    },
+    "rawModel": "gemini-2.5-flash",
+    "rawGroup": "Vertex-Gemini-正价",
+    "group": "Vertex-Gemini-正价（老实交钱的vertex正价）"
+   },
+   {
+    "mode": "call",
+    "perCall": 0.02,
+    "creditRates": {
+     "perCall": 0.02
+    },
+    "rawModel": "[按次]gemini-2.5-flash",
+    "rawGroup": "按次大分组-注意embedding模型不是按次",
+    "group": "按次大分组-注意embedding模型不是按次（次卡更优惠哦，生图为防止取图纠纷，请用魔法。次克映射的是低价小克分组，名字有所变化请重新拉取模型列表。）"
    }
   ],
   "kimi-k2-7-code": [
@@ -1712,120 +1644,74 @@
     "group": "按次大分组-注意embedding模型不是按次（次卡更优惠哦，生图为防止取图纠纷，请用魔法。次克映射的是低价小克分组，名字有所变化请重新拉取模型列表。）"
    }
   ],
-  "gemini-2-5-pro-enterprise": [
+  "gemini-4-neon": [
+   {
+    "mode": "token",
+    "input": 1.5,
+    "output": 7.5,
+    "cacheRead": 0.075,
+    "creditRates": {
+     "input": 1.5,
+     "output": 7.5,
+     "cacheRead": 0.075
+    },
+    "rawModel": "gemini-4-neon",
+    "rawGroup": "Gemini-4-专用分组",
+    "group": "Gemini-4-专用分组（全Ultra，gemini4系列，比普通分组的稳定）"
+   },
+   {
+    "mode": "token",
+    "input": 2.4,
+    "output": 12,
+    "cacheRead": 0.12,
+    "creditRates": {
+     "input": 2.4,
+     "output": 12,
+     "cacheRead": 0.12
+    },
+    "rawModel": "gemini-4-neon",
+    "rawGroup": "Vertex-Gemini",
+    "group": "Vertex-Gemini（只有外审算是甲最薄的Gemini了）"
+   },
+   {
+    "mode": "token",
+    "input": 7.5,
+    "output": 37.5,
+    "cacheRead": 0.375,
+    "creditRates": {
+     "input": 7.5,
+     "output": 37.5,
+     "cacheRead": 0.375
+    },
+    "rawModel": "gemini-4-neon",
+    "rawGroup": "Vertex-Gemini-正价",
+    "group": "Vertex-Gemini-正价（老实交钱的vertex正价）"
+   },
    {
     "mode": "call",
-    "perCall": 0.06,
+    "perCall": 0.08,
     "creditRates": {
-     "perCall": 0.06
+     "perCall": 0.08
     },
-    "rawModel": "[按次]gemini-2.5-pro-enterprise",
+    "rawModel": "[按次]gemini-4-neon",
     "rawGroup": "按次大分组-注意embedding模型不是按次",
     "group": "按次大分组-注意embedding模型不是按次（次卡更优惠哦，生图为防止取图纠纷，请用魔法。次克映射的是低价小克分组，名字有所变化请重新拉取模型列表。）"
    }
   ],
-  "gpt-6-2-sol": [
+  "deepseek-v4-1-flash-uncensored": [
    {
     "mode": "token",
-    "input": 0.18,
-    "output": 0.9,
-    "cacheRead": 0.009,
-    "creditRates": {
-     "input": 0.18,
-     "output": 0.9,
-     "cacheRead": 0.009
-    },
-    "tiers": [
-     {
-      "maxTokens": 272000,
-      "input": 0.18,
-      "output": 0.9,
-      "cacheRead": 0.009,
-      "creditRates": {
-       "input": 0.18,
-       "output": 0.9,
-       "cacheRead": 0.009
-      }
-     },
-     {
-      "maxTokens": null,
-      "input": 0.36,
-      "output": 1.35,
-      "cacheRead": 0.018,
-      "creditRates": {
-       "input": 0.36,
-       "output": 1.35,
-       "cacheRead": 0.018
-      }
-     }
-    ],
-    "rawModel": "gpt-6.2-sol",
-    "rawGroup": "GPT",
-    "group": "GPT（没有luna）"
-   },
-   {
-    "mode": "token",
-    "input": 1.2,
-    "output": 6,
+    "input": 3,
+    "output": 12,
     "cacheRead": 0.06,
     "creditRates": {
-     "input": 1.2,
-     "output": 6,
+     "input": 3,
+     "output": 12,
      "cacheRead": 0.06
     },
-    "tiers": [
-     {
-      "maxTokens": 272000,
-      "input": 1.2,
-      "output": 6,
-      "cacheRead": 0.06,
-      "creditRates": {
-       "input": 1.2,
-       "output": 6,
-       "cacheRead": 0.06
-      }
-     },
-     {
-      "maxTokens": null,
-      "input": 2.4,
-      "output": 9,
-      "cacheRead": 0.12,
-      "creditRates": {
-       "input": 2.4,
-       "output": 9,
-       "cacheRead": 0.12
-      }
-     }
-    ],
-    "rawModel": "gpt-6.2-sol",
-    "rawGroup": "GPT-官key",
-    "group": "GPT-官key（超高缓-不卡不降智-(卡了是官方问题，已经是尊贵的官key了允许向openai官方哈气)-不许破限-检测到破限封号不退款！！）"
-   }
-  ],
-  "glm-5-1": [
-   {
-    "mode": "token",
-    "input": 4,
-    "output": 14,
-    "cacheRead": 1,
-    "creditRates": {
-     "input": 4,
-     "output": 14,
-     "cacheRead": 1
-    },
-    "rawModel": "[按量]glm-5.1",
-    "rawGroup": "国模",
-    "group": "国模（自部署已更新，Deepseek速度可达190t/s，缓存99%）"
-   },
-   {
-    "mode": "call",
-    "perCall": 0.06,
-    "creditRates": {
-     "perCall": 0.06
-    },
-    "rawModel": "[按次]GLM-5.1",
-    "rawGroup": "按次大分组-注意embedding模型不是按次",
-    "group": "按次大分组-注意embedding模型不是按次（次卡更优惠哦，生图为防止取图纠纷，请用魔法。次克映射的是低价小克分组，名字有所变化请重新拉取模型列表。）"
+    "rawModel": "deepseek-v4.1-flash-uncensored",
+    "rawGroup": "薄甲系列",
+    "group": "薄甲系列（内置破甲实则0甲，理论空预设就能出，因要素过多此分组无任何补偿，别做违法的事情，别做违法的事情，别做违法的事情。）"
    }
   ],
   "claude-haiku-5-5": [
@@ -1954,124 +1840,6 @@
     "group": "按次大分组-注意embedding模型不是按次（次卡更优惠哦，生图为防止取图纠纷，请用魔法。次克映射的是低价小克分组，名字有所变化请重新拉取模型列表。）"
    }
   ],
-  "claude-sonnet-5": [
-   {
-    "mode": "token",
-    "input": 0.12,
-    "output": 0.6,
-    "cacheRead": 0.012,
-    "creditRates": {
-     "input": 0.12,
-     "output": 0.6,
-     "cacheRead": 0.012
-    },
-    "rawModel": "claude-sonnet-5",
-    "rawGroup": "低价小克",
-    "group": "低价小克（低价小克看这里，渠道来源：各种逆向，反代。都这个价了，也要求不了太多。只保证连通性。）"
-   },
-   {
-    "mode": "token",
-    "input": 1,
-    "output": 5,
-    "cacheRead": 0.1,
-    "creditRates": {
-     "input": 1,
-     "output": 5,
-     "cacheRead": 0.1
-    },
-    "rawModel": "[薄甲]claude-sonnet-5",
-    "rawGroup": "薄甲系列",
-    "group": "薄甲系列（内置破甲实则0甲，理论空预设就能出，因要素过多此分组无任何补偿，别做违法的事情，别做违法的事情，别做违法的事情。）"
-   },
-   {
-    "mode": "token",
-    "input": 2,
-    "output": 10,
-    "cacheRead": 0.2,
-    "creditRates": {
-     "input": 2,
-     "output": 10,
-     "cacheRead": 0.2
-    },
-    "rawModel": "claude-sonnet-5",
-    "rawGroup": "Vertex-Claude",
-    "group": "Vertex-Claude（Vertex渠道claude和满血没区别）"
-   },
-   {
-    "mode": "token",
-    "input": 3,
-    "output": 15,
-    "cacheRead": 0.3,
-    "creditRates": {
-     "input": 3,
-     "output": 15,
-     "cacheRead": 0.3
-    },
-    "rawModel": "claude-sonnet-5",
-    "rawGroup": "满血小克",
-    "group": "满血小克（绝对满血不掺，随便测）"
-   },
-   {
-    "mode": "call",
-    "perCall": 0.02,
-    "creditRates": {
-     "perCall": 0.02
-    },
-    "rawModel": "[按次-低]claude-sonnet-5",
-    "rawGroup": "按次大分组-注意embedding模型不是按次",
-    "group": "按次大分组-注意embedding模型不是按次（次卡更优惠哦，生图为防止取图纠纷，请用魔法。次克映射的是低价小克分组，名字有所变化请重新拉取模型列表。）"
-   },
-   {
-    "mode": "call",
-    "perCall": 0.06,
-    "creditRates": {
-     "perCall": 0.06
-    },
-    "rawModel": "[按次]claude-sonnet-5",
-    "rawGroup": "按次大分组-注意embedding模型不是按次",
-    "group": "按次大分组-注意embedding模型不是按次（次卡更优惠哦，生图为防止取图纠纷，请用魔法。次克映射的是低价小克分组，名字有所变化请重新拉取模型列表。）"
-   }
-  ],
-  "gemini-3-1-pro": [
-   {
-    "mode": "token",
-    "input": 1.6,
-    "output": 9.6,
-    "cacheRead": 0.16,
-    "creditRates": {
-     "input": 1.6,
-     "output": 9.6,
-     "cacheRead": 0.16
-    },
-    "rawModel": "gemini-3.1-pro",
-    "rawGroup": "Vertex-Gemini",
-    "group": "Vertex-Gemini（只有外审算是甲最薄的Gemini了）"
-   },
-   {
-    "mode": "token",
-    "input": 5,
-    "output": 30,
-    "cacheRead": 0.5,
-    "creditRates": {
-     "input": 5,
-     "output": 30,
-     "cacheRead": 0.5
-    },
-    "rawModel": "gemini-3.1-pro",
-    "rawGroup": "Vertex-Gemini-正价",
-    "group": "Vertex-Gemini-正价（老实交钱的vertex正价）"
-   },
-   {
-    "mode": "call",
-    "perCall": 0.06,
-    "creditRates": {
-     "perCall": 0.06
-    },
-    "rawModel": "[按次]gemini-3.1-pro",
-    "rawGroup": "按次大分组-注意embedding模型不是按次",
-    "group": "按次大分组-注意embedding模型不是按次（次卡更优惠哦，生图为防止取图纠纷，请用魔法。次克映射的是低价小克分组，名字有所变化请重新拉取模型列表。）"
-   }
-  ],
   "claude-opus-5-5": [
    {
     "mode": "token",
@@ -2164,96 +1932,6 @@
     "group": "按次大分组-注意embedding模型不是按次（次卡更优惠哦，生图为防止取图纠纷，请用魔法。次克映射的是低价小克分组，名字有所变化请重新拉取模型列表。）"
    }
   ],
-  "claude-sonnet-5-5": [
-   {
-    "mode": "token",
-    "input": 0.12,
-    "output": 0.6,
-    "cacheRead": 0.006,
-    "creditRates": {
-     "input": 0.12,
-     "output": 0.6,
-     "cacheRead": 0.006
-    },
-    "rawModel": "claude-sonnet-5-5",
-    "rawGroup": "低价小克",
-    "group": "低价小克（低价小克看这里，渠道来源：各种逆向，反代。都这个价了，也要求不了太多。只保证连通性。）"
-   },
-   {
-    "mode": "token",
-    "input": 1,
-    "output": 5,
-    "cacheRead": 0.05,
-    "creditRates": {
-     "input": 1,
-     "output": 5,
-     "cacheRead": 0.05
-    },
-    "rawModel": "[薄甲]claude-sonnet-5-5",
-    "rawGroup": "薄甲系列",
-    "group": "薄甲系列（内置破甲实则0甲，理论空预设就能出，因要素过多此分组无任何补偿，别做违法的事情，别做违法的事情，别做违法的事情。）"
-   },
-   {
-    "mode": "token",
-    "input": 2,
-    "output": 10,
-    "cacheRead": 0.1,
-    "creditRates": {
-     "input": 2,
-     "output": 10,
-     "cacheRead": 0.1
-    },
-    "rawModel": "claude-sonnet-5-5",
-    "rawGroup": "Vertex-Claude",
-    "group": "Vertex-Claude（Vertex渠道claude和满血没区别）"
-   },
-   {
-    "mode": "token",
-    "input": 3,
-    "output": 15,
-    "cacheRead": 0.15,
-    "creditRates": {
-     "input": 3,
-     "output": 15,
-     "cacheRead": 0.15
-    },
-    "rawModel": "claude-sonnet-5-5",
-    "rawGroup": "满血小克",
-    "group": "满血小克（绝对满血不掺，随便测）"
-   },
-   {
-    "mode": "call",
-    "perCall": 0.02,
-    "creditRates": {
-     "perCall": 0.02
-    },
-    "rawModel": "[按次-低]claude-sonnet-5-5",
-    "rawGroup": "按次大分组-注意embedding模型不是按次",
-    "group": "按次大分组-注意embedding模型不是按次（次卡更优惠哦，生图为防止取图纠纷，请用魔法。次克映射的是低价小克分组，名字有所变化请重新拉取模型列表。）"
-   },
-   {
-    "mode": "call",
-    "perCall": 0.06,
-    "creditRates": {
-     "perCall": 0.06
-    },
-    "rawModel": "[按次]claude-sonnet-5-5",
-    "rawGroup": "按次大分组-注意embedding模型不是按次",
-    "group": "按次大分组-注意embedding模型不是按次（次卡更优惠哦，生图为防止取图纠纷，请用魔法。次克映射的是低价小克分组，名字有所变化请重新拉取模型列表。）"
-   }
-  ],
-  "kimi-k2-6": [
-   {
-    "mode": "call",
-    "perCall": 0.04,
-    "creditRates": {
-     "perCall": 0.04
-    },
-    "rawModel": "[按次]Kimi-K2.6",
-    "rawGroup": "按次大分组-注意embedding模型不是按次",
-    "group": "按次大分组-注意embedding模型不是按次（次卡更优惠哦，生图为防止取图纠纷，请用魔法。次克映射的是低价小克分组，名字有所变化请重新拉取模型列表。）"
-   }
-  ],
   "kimi-k3": [
    {
     "mode": "token",
@@ -2294,98 +1972,28 @@
     "group": "按次大分组-注意embedding模型不是按次（次卡更优惠哦，生图为防止取图纠纷，请用魔法。次克映射的是低价小克分组，名字有所变化请重新拉取模型列表。）"
    }
   ],
-  "gemini-4-argon-search-enterprise": [
+  "glm-5-3": [
+   {
+    "mode": "token",
+    "input": 4,
+    "output": 14,
+    "cacheRead": 1,
+    "creditRates": {
+     "input": 4,
+     "output": 14,
+     "cacheRead": 1
+    },
+    "rawModel": "[按量]glm-5.3",
+    "rawGroup": "国模",
+    "group": "国模（自部署已更新，Deepseek速度可达190t/s，缓存99%）"
+   },
    {
     "mode": "call",
     "perCall": 0.06,
     "creditRates": {
      "perCall": 0.06
     },
-    "rawModel": "[按次]gemini-4-argon-search-enterprise",
-    "rawGroup": "按次大分组-注意embedding模型不是按次",
-    "group": "按次大分组-注意embedding模型不是按次（次卡更优惠哦，生图为防止取图纠纷，请用魔法。次克映射的是低价小克分组，名字有所变化请重新拉取模型列表。）"
-   }
-  ],
-  "gemini-2-5-pro": [
-   {
-    "mode": "token",
-    "input": 0.625,
-    "output": 5,
-    "cacheRead": 0.0625,
-    "creditRates": {
-     "input": 0.625,
-     "output": 5,
-     "cacheRead": 0.0625
-    },
-    "rawModel": "gemini-2.5-pro",
-    "rawGroup": "Gemini-4-专用分组",
-    "group": "Gemini-4-专用分组（全Ultra，gemini4系列，比普通分组的稳定）"
-   },
-   {
-    "mode": "token",
-    "input": 1,
-    "output": 8,
-    "cacheRead": 0.1,
-    "creditRates": {
-     "input": 1,
-     "output": 8,
-     "cacheRead": 0.1
-    },
-    "rawModel": "gemini-2.5-pro",
-    "rawGroup": "Vertex-Gemini",
-    "group": "Vertex-Gemini（只有外审算是甲最薄的Gemini了）"
-   },
-   {
-    "mode": "token",
-    "input": 3.125,
-    "output": 25,
-    "cacheRead": 0.3125,
-    "creditRates": {
-     "input": 3.125,
-     "output": 25,
-     "cacheRead": 0.3125
-    },
-    "rawModel": "gemini-2.5-pro",
-    "rawGroup": "Vertex-Gemini-正价",
-    "group": "Vertex-Gemini-正价（老实交钱的vertex正价）"
-   }
-  ],
-  "deepseek-v4-1-flash": [
-   {
-    "mode": "token",
-    "input": 0.8,
-    "output": 3.2,
-    "cacheRead": 0.016,
-    "creditRates": {
-     "input": 0.8,
-     "output": 3.2,
-     "cacheRead": 0.016
-    },
-    "rawModel": "[薄甲]deepseek-v4.1-flash",
-    "rawGroup": "薄甲系列",
-    "group": "薄甲系列（内置破甲实则0甲，理论空预设就能出，因要素过多此分组无任何补偿，别做违法的事情，别做违法的事情，别做违法的事情。）"
-   },
-   {
-    "mode": "token",
-    "input": 1,
-    "output": 4,
-    "cacheRead": 0.02,
-    "creditRates": {
-     "input": 1,
-     "output": 4,
-     "cacheRead": 0.02
-    },
-    "rawModel": "[按量]deepseek-v4.1-flash",
-    "rawGroup": "国模",
-    "group": "国模（自部署已更新，Deepseek速度可达190t/s，缓存99%）"
-   },
-   {
-    "mode": "call",
-    "perCall": 0.02,
-    "creditRates": {
-     "perCall": 0.02
-    },
-    "rawModel": "[按次]deepseek-v4.1-flash",
+    "rawModel": "[按次]GLM-5.3",
     "rawGroup": "按次大分组-注意embedding模型不是按次",
     "group": "按次大分组-注意embedding模型不是按次（次卡更优惠哦，生图为防止取图纠纷，请用魔法。次克映射的是低价小克分组，名字有所变化请重新拉取模型列表。）"
    }
@@ -2488,48 +2096,62 @@
     "group": "按次大分组-注意embedding模型不是按次（次卡更优惠哦，生图为防止取图纠纷，请用魔法。次克映射的是低价小克分组，名字有所变化请重新拉取模型列表。）"
    }
   ],
-  "claude-haiku-4-5": [
+  "claude-opus-4-8": [
    {
     "mode": "token",
-    "input": 0.06,
-    "output": 0.3,
-    "cacheRead": 0.006,
+    "input": 0.3,
+    "output": 1.5,
+    "cacheRead": 0.03,
     "creditRates": {
-     "input": 0.06,
-     "output": 0.3,
-     "cacheRead": 0.006
+     "input": 0.3,
+     "output": 1.5,
+     "cacheRead": 0.03
     },
-    "rawModel": "claude-haiku-4-5",
+    "rawModel": "claude-opus-4-8",
     "rawGroup": "低价小克",
     "group": "低价小克（低价小克看这里，渠道来源：各种逆向，反代。都这个价了，也要求不了太多。只保证连通性。）"
    },
    {
     "mode": "token",
-    "input": 1,
-    "output": 5,
-    "cacheRead": 0.1,
+    "input": 2.5,
+    "output": 12.5,
+    "cacheRead": 0.25,
     "creditRates": {
-     "input": 1,
-     "output": 5,
-     "cacheRead": 0.1
+     "input": 2.5,
+     "output": 12.5,
+     "cacheRead": 0.25
     },
-    "rawModel": "claude-haiku-4-5",
+    "rawModel": "[薄甲]claude-opus-4-8",
+    "rawGroup": "薄甲系列",
+    "group": "薄甲系列（内置破甲实则0甲，理论空预设就能出，因要素过多此分组无任何补偿，别做违法的事情，别做违法的事情，别做违法的事情。）"
+   },
+   {
+    "mode": "token",
+    "input": 5,
+    "output": 25,
+    "cacheRead": 0.5,
+    "creditRates": {
+     "input": 5,
+     "output": 25,
+     "cacheRead": 0.5
+    },
+    "rawModel": "claude-opus-4-8",
     "rawGroup": "Vertex-Claude",
     "group": "Vertex-Claude（Vertex渠道claude和满血没区别）"
    },
    {
     "mode": "token",
-    "input": 1,
-    "output": 5,
-    "cacheRead": 0.1,
+    "input": 7.5,
+    "output": 37.5,
+    "cacheRead": 0.75,
     "creditRates": {
-     "input": 1,
-     "output": 5,
-     "cacheRead": 0.1
+     "input": 7.5,
+     "output": 37.5,
+     "cacheRead": 0.75
     },
-    "rawModel": "claude-haiku-4-5-20251001",
-    "rawGroup": "Vertex-Claude",
-    "group": "Vertex-Claude（Vertex渠道claude和满血没区别）"
+    "rawModel": "claude-opus-4-8",
+    "rawGroup": "满血小克",
+    "group": "满血小克（绝对满血不掺，随便测）"
    },
    {
     "mode": "call",
@@ -2537,7 +2159,267 @@
     "creditRates": {
      "perCall": 0.02
     },
-    "rawModel": "[按次-低]claude-haiku-4-5-20251001",
+    "rawModel": "[按次-低]claude-opus-4-8",
+    "rawGroup": "按次大分组-注意embedding模型不是按次",
+    "group": "按次大分组-注意embedding模型不是按次（次卡更优惠哦，生图为防止取图纠纷，请用魔法。次克映射的是低价小克分组，名字有所变化请重新拉取模型列表。）"
+   },
+   {
+    "mode": "call",
+    "perCall": 0.06,
+    "creditRates": {
+     "perCall": 0.06
+    },
+    "rawModel": "[按次]claude-opus-4-8",
+    "rawGroup": "按次大分组-注意embedding模型不是按次",
+    "group": "按次大分组-注意embedding模型不是按次（次卡更优惠哦，生图为防止取图纠纷，请用魔法。次克映射的是低价小克分组，名字有所变化请重新拉取模型列表。）"
+   }
+  ],
+  "claude-opus-5": [
+   {
+    "mode": "token",
+    "input": 0.3,
+    "output": 1.5,
+    "cacheRead": 0.03,
+    "creditRates": {
+     "input": 0.3,
+     "output": 1.5,
+     "cacheRead": 0.03
+    },
+    "rawModel": "claude-opus-5",
+    "rawGroup": "低价小克",
+    "group": "低价小克（低价小克看这里，渠道来源：各种逆向，反代。都这个价了，也要求不了太多。只保证连通性。）"
+   },
+   {
+    "mode": "token",
+    "input": 2.5,
+    "output": 12.5,
+    "cacheRead": 0.25,
+    "creditRates": {
+     "input": 2.5,
+     "output": 12.5,
+     "cacheRead": 0.25
+    },
+    "rawModel": "[薄甲]claude-opus-5",
+    "rawGroup": "薄甲系列",
+    "group": "薄甲系列（内置破甲实则0甲，理论空预设就能出，因要素过多此分组无任何补偿，别做违法的事情，别做违法的事情，别做违法的事情。）"
+   },
+   {
+    "mode": "token",
+    "input": 5,
+    "output": 25,
+    "cacheRead": 0.5,
+    "creditRates": {
+     "input": 5,
+     "output": 25,
+     "cacheRead": 0.5
+    },
+    "rawModel": "claude-opus-5",
+    "rawGroup": "Vertex-Claude",
+    "group": "Vertex-Claude（Vertex渠道claude和满血没区别）"
+   },
+   {
+    "mode": "token",
+    "input": 7.5,
+    "output": 37.5,
+    "cacheRead": 0.75,
+    "creditRates": {
+     "input": 7.5,
+     "output": 37.5,
+     "cacheRead": 0.75
+    },
+    "rawModel": "claude-opus-5",
+    "rawGroup": "满血小克",
+    "group": "满血小克（绝对满血不掺，随便测）"
+   },
+   {
+    "mode": "call",
+    "perCall": 0.02,
+    "creditRates": {
+     "perCall": 0.02
+    },
+    "rawModel": "[按次-低]claude-opus-5",
+    "rawGroup": "按次大分组-注意embedding模型不是按次",
+    "group": "按次大分组-注意embedding模型不是按次（次卡更优惠哦，生图为防止取图纠纷，请用魔法。次克映射的是低价小克分组，名字有所变化请重新拉取模型列表。）"
+   },
+   {
+    "mode": "call",
+    "perCall": 0.06,
+    "creditRates": {
+     "perCall": 0.06
+    },
+    "rawModel": "[按次]claude-opus-5",
+    "rawGroup": "按次大分组-注意embedding模型不是按次",
+    "group": "按次大分组-注意embedding模型不是按次（次卡更优惠哦，生图为防止取图纠纷，请用魔法。次克映射的是低价小克分组，名字有所变化请重新拉取模型列表。）"
+   }
+  ],
+  "gemini-3-6-flash": [
+   {
+    "mode": "token",
+    "input": 0.225,
+    "output": 1.125,
+    "cacheRead": 0.0225,
+    "creditRates": {
+     "input": 0.225,
+     "output": 1.125,
+     "cacheRead": 0.0225
+    },
+    "rawModel": "gemini-3.6-flash",
+    "rawGroup": "Gemini-按量",
+    "group": "Gemini-按量（24小时稳定）"
+   },
+   {
+    "mode": "token",
+    "input": 0.375,
+    "output": 1.875,
+    "cacheRead": 0.0375,
+    "creditRates": {
+     "input": 0.375,
+     "output": 1.875,
+     "cacheRead": 0.0375
+    },
+    "rawModel": "gemini-3.6-flash",
+    "rawGroup": "Gemini-4-专用分组",
+    "group": "Gemini-4-专用分组（全Ultra，gemini4系列，比普通分组的稳定）"
+   },
+   {
+    "mode": "token",
+    "input": 0.6,
+    "output": 3,
+    "cacheRead": 0.06,
+    "creditRates": {
+     "input": 0.6,
+     "output": 3,
+     "cacheRead": 0.06
+    },
+    "rawModel": "gemini-3.6-flash",
+    "rawGroup": "Vertex-Gemini",
+    "group": "Vertex-Gemini（只有外审算是甲最薄的Gemini了）"
+   },
+   {
+    "mode": "token",
+    "input": 1.875,
+    "output": 9.375,
+    "cacheRead": 0.1875,
+    "creditRates": {
+     "input": 1.875,
+     "output": 9.375,
+     "cacheRead": 0.1875
+    },
+    "rawModel": "gemini-3.6-flash",
+    "rawGroup": "Vertex-Gemini-正价",
+    "group": "Vertex-Gemini-正价（老实交钱的vertex正价）"
+   },
+   {
+    "mode": "call",
+    "perCall": 0.06,
+    "creditRates": {
+     "perCall": 0.06
+    },
+    "rawModel": "[按次]gemini-3.6-flash",
+    "rawGroup": "按次大分组-注意embedding模型不是按次",
+    "group": "按次大分组-注意embedding模型不是按次（次卡更优惠哦，生图为防止取图纠纷，请用魔法。次克映射的是低价小克分组，名字有所变化请重新拉取模型列表。）"
+   }
+  ],
+  "gemini-3-1-pro-preview": [
+   {
+    "mode": "token",
+    "input": 1,
+    "output": 6,
+    "cacheRead": 0.1,
+    "creditRates": {
+     "input": 1,
+     "output": 6,
+     "cacheRead": 0.1
+    },
+    "rawModel": "gemini-3.1-pro-preview",
+    "rawGroup": "Gemini-4-专用分组",
+    "group": "Gemini-4-专用分组（全Ultra，gemini4系列，比普通分组的稳定）"
+   },
+   {
+    "mode": "token",
+    "input": 5,
+    "output": 30,
+    "cacheRead": 0.5,
+    "creditRates": {
+     "input": 5,
+     "output": 30,
+     "cacheRead": 0.5
+    },
+    "rawModel": "gemini-3.1-pro-preview",
+    "rawGroup": "Vertex-Gemini-正价",
+    "group": "Vertex-Gemini-正价（老实交钱的vertex正价）"
+   },
+   {
+    "mode": "call",
+    "perCall": 0.07,
+    "creditRates": {
+     "perCall": 0.07
+    },
+    "rawModel": "[按次]gemini-3.1-pro-preview",
+    "rawGroup": "按次大分组-注意embedding模型不是按次",
+    "group": "按次大分组-注意embedding模型不是按次（次卡更优惠哦，生图为防止取图纠纷，请用魔法。次克映射的是低价小克分组，名字有所变化请重新拉取模型列表。）"
+   }
+  ],
+  "gemini-4-carbon-enterprise": [
+   {
+    "mode": "call",
+    "perCall": 0.06,
+    "creditRates": {
+     "perCall": 0.06
+    },
+    "rawModel": "[按次]gemini-4-carbon-enterprise",
+    "rawGroup": "按次大分组-注意embedding模型不是按次",
+    "group": "按次大分组-注意embedding模型不是按次（次卡更优惠哦，生图为防止取图纠纷，请用魔法。次克映射的是低价小克分组，名字有所变化请重新拉取模型列表。）"
+   }
+  ],
+  "grok-4-6": [
+   {
+    "mode": "token",
+    "input": 0.12,
+    "output": 0.36,
+    "cacheRead": 0.03,
+    "creditRates": {
+     "input": 0.12,
+     "output": 0.36,
+     "cacheRead": 0.03
+    },
+    "rawModel": "grok-4.6",
+    "rawGroup": "限时活动",
+    "group": "限时活动（一直撞甲就来这里练练吧，新手村分组，此分组会经常刷新活动，所以请拉取模型列表）"
+   },
+   {
+    "mode": "token",
+    "input": 0.4,
+    "output": 1.2,
+    "cacheRead": 0.1,
+    "creditRates": {
+     "input": 0.4,
+     "output": 1.2,
+     "cacheRead": 0.1
+    },
+    "rawModel": "grok-4.6",
+    "rawGroup": "Grok-按量",
+    "group": "Grok-按量（Grok Ultra满血版）"
+   },
+   {
+    "mode": "call",
+    "perCall": 0.04,
+    "creditRates": {
+     "perCall": 0.04
+    },
+    "rawModel": "[按次]grok-4.6",
+    "rawGroup": "按次大分组-注意embedding模型不是按次",
+    "group": "按次大分组-注意embedding模型不是按次（次卡更优惠哦，生图为防止取图纠纷，请用魔法。次克映射的是低价小克分组，名字有所变化请重新拉取模型列表。）"
+   }
+  ],
+  "qwen3-8-max": [
+   {
+    "mode": "call",
+    "perCall": 0.02,
+    "creditRates": {
+     "perCall": 0.02
+    },
+    "rawModel": "[按次]Qwen3.8-Max",
     "rawGroup": "按次大分组-注意embedding模型不是按次",
     "group": "按次大分组-注意embedding模型不是按次（次卡更优惠哦，生图为防止取图纠纷，请用魔法。次克映射的是低价小克分组，名字有所变化请重新拉取模型列表。）"
    }
@@ -2634,94 +2516,200 @@
     "group": "按次大分组-注意embedding模型不是按次（次卡更优惠哦，生图为防止取图纠纷，请用魔法。次克映射的是低价小克分组，名字有所变化请重新拉取模型列表。）"
    }
   ],
-  "qwen3-7-plus": [
+  "grok-4-7": [
+   {
+    "mode": "token",
+    "input": 0.12,
+    "output": 0.36,
+    "cacheRead": 0.03,
+    "creditRates": {
+     "input": 0.12,
+     "output": 0.36,
+     "cacheRead": 0.03
+    },
+    "rawModel": "grok-4.7",
+    "rawGroup": "限时活动",
+    "group": "限时活动（一直撞甲就来这里练练吧，新手村分组，此分组会经常刷新活动，所以请拉取模型列表）"
+   },
+   {
+    "mode": "token",
+    "input": 0.4,
+    "output": 1.2,
+    "cacheRead": 0.1,
+    "creditRates": {
+     "input": 0.4,
+     "output": 1.2,
+     "cacheRead": 0.1
+    },
+    "rawModel": "grok-4.7",
+    "rawGroup": "Grok-按量",
+    "group": "Grok-按量（Grok Ultra满血版）"
+   },
    {
     "mode": "call",
-    "perCall": 0.02,
+    "perCall": 0.04,
     "creditRates": {
-     "perCall": 0.02
+     "perCall": 0.04
     },
-    "rawModel": "[按次]Qwen3.7-Plus",
+    "rawModel": "[按次]grok-4.7",
     "rawGroup": "按次大分组-注意embedding模型不是按次",
     "group": "按次大分组-注意embedding模型不是按次（次卡更优惠哦，生图为防止取图纠纷，请用魔法。次克映射的是低价小克分组，名字有所变化请重新拉取模型列表。）"
    }
   ],
-  "claude-opus-4-8": [
+  "gpt-6-1-sol": [
    {
     "mode": "token",
-    "input": 0.3,
-    "output": 1.5,
-    "cacheRead": 0.03,
+    "input": 0.18,
+    "output": 0.9,
+    "cacheRead": 0.009,
     "creditRates": {
-     "input": 0.3,
-     "output": 1.5,
-     "cacheRead": 0.03
+     "input": 0.18,
+     "output": 0.9,
+     "cacheRead": 0.009
     },
-    "rawModel": "claude-opus-4-8",
-    "rawGroup": "低价小克",
-    "group": "低价小克（低价小克看这里，渠道来源：各种逆向，反代。都这个价了，也要求不了太多。只保证连通性。）"
-   },
-   {
-    "mode": "token",
-    "input": 2.5,
-    "output": 12.5,
-    "cacheRead": 0.25,
-    "creditRates": {
-     "input": 2.5,
-     "output": 12.5,
-     "cacheRead": 0.25
-    },
-    "rawModel": "[薄甲]claude-opus-4-8",
-    "rawGroup": "薄甲系列",
-    "group": "薄甲系列（内置破甲实则0甲，理论空预设就能出，因要素过多此分组无任何补偿，别做违法的事情，别做违法的事情，别做违法的事情。）"
-   },
-   {
-    "mode": "token",
-    "input": 5,
-    "output": 25,
-    "cacheRead": 0.5,
-    "creditRates": {
-     "input": 5,
-     "output": 25,
-     "cacheRead": 0.5
-    },
-    "rawModel": "claude-opus-4-8",
-    "rawGroup": "Vertex-Claude",
-    "group": "Vertex-Claude（Vertex渠道claude和满血没区别）"
+    "tiers": [
+     {
+      "maxTokens": 272000,
+      "input": 0.18,
+      "output": 0.9,
+      "cacheRead": 0.009,
+      "creditRates": {
+       "input": 0.18,
+       "output": 0.9,
+       "cacheRead": 0.009
+      }
+     },
+     {
+      "maxTokens": null,
+      "input": 0.36,
+      "output": 1.35,
+      "cacheRead": 0.018,
+      "creditRates": {
+       "input": 0.36,
+       "output": 1.35,
+       "cacheRead": 0.018
+      }
+     }
+    ],
+    "rawModel": "gpt-6.1-sol",
+    "rawGroup": "GPT",
+    "group": "GPT（没有luna）"
    },
    {
     "mode": "token",
-    "input": 7.5,
-    "output": 37.5,
-    "cacheRead": 0.75,
+    "input": 1.2,
+    "output": 6,
+    "cacheRead": 0.06,
     "creditRates": {
-     "input": 7.5,
-     "output": 37.5,
-     "cacheRead": 0.75
+     "input": 1.2,
+     "output": 6,
+     "cacheRead": 0.06
     },
-    "rawModel": "claude-opus-4-8",
-    "rawGroup": "满血小克",
-    "group": "满血小克（绝对满血不掺，随便测）"
+    "tiers": [
+     {
+      "maxTokens": 272000,
+      "input": 1.2,
+      "output": 6,
+      "cacheRead": 0.06,
+      "creditRates": {
+       "input": 1.2,
+       "output": 6,
+       "cacheRead": 0.06
+      }
+     },
+     {
+      "maxTokens": null,
+      "input": 2.4,
+      "output": 9,
+      "cacheRead": 0.12,
+      "creditRates": {
+       "input": 2.4,
+       "output": 9,
+       "cacheRead": 0.12
+      }
+     }
+    ],
+    "rawModel": "gpt-6.1-sol",
+    "rawGroup": "GPT-官key",
+    "group": "GPT-官key（超高缓-不卡不降智-(卡了是官方问题，已经是尊贵的官key了允许向openai官方哈气)-不许破限-检测到破限封号不退款！！）"
+   }
+  ],
+  "gpt-6-sol": [
+   {
+    "mode": "token",
+    "input": 0.18,
+    "output": 0.9,
+    "cacheRead": 0.018,
+    "creditRates": {
+     "input": 0.18,
+     "output": 0.9,
+     "cacheRead": 0.018
+    },
+    "tiers": [
+     {
+      "maxTokens": 272000,
+      "input": 0.18,
+      "output": 0.9,
+      "cacheRead": 0.018,
+      "creditRates": {
+       "input": 0.18,
+       "output": 0.9,
+       "cacheRead": 0.018
+      }
+     },
+     {
+      "maxTokens": null,
+      "input": 0.36,
+      "output": 1.35,
+      "cacheRead": 0.036,
+      "creditRates": {
+       "input": 0.36,
+       "output": 1.35,
+       "cacheRead": 0.036
+      }
+     }
+    ],
+    "rawModel": "gpt-6-sol",
+    "rawGroup": "GPT",
+    "group": "GPT（没有luna）"
    },
    {
-    "mode": "call",
-    "perCall": 0.02,
+    "mode": "token",
+    "input": 1.2,
+    "output": 6,
+    "cacheRead": 0.12,
     "creditRates": {
-     "perCall": 0.02
+     "input": 1.2,
+     "output": 6,
+     "cacheRead": 0.12
     },
-    "rawModel": "[按次-低]claude-opus-4-8",
-    "rawGroup": "按次大分组-注意embedding模型不是按次",
-    "group": "按次大分组-注意embedding模型不是按次（次卡更优惠哦，生图为防止取图纠纷，请用魔法。次克映射的是低价小克分组，名字有所变化请重新拉取模型列表。）"
-   },
-   {
-    "mode": "call",
-    "perCall": 0.06,
-    "creditRates": {
-     "perCall": 0.06
-    },
-    "rawModel": "[按次]claude-opus-4-8",
-    "rawGroup": "按次大分组-注意embedding模型不是按次",
-    "group": "按次大分组-注意embedding模型不是按次（次卡更优惠哦，生图为防止取图纠纷，请用魔法。次克映射的是低价小克分组，名字有所变化请重新拉取模型列表。）"
+    "tiers": [
+     {
+      "maxTokens": 272000,
+      "input": 1.2,
+      "output": 6,
+      "cacheRead": 0.12,
+      "creditRates": {
+       "input": 1.2,
+       "output": 6,
+       "cacheRead": 0.12
+      }
+     },
+     {
+      "maxTokens": null,
+      "input": 2.4,
+      "output": 9,
+      "cacheRead": 0.24,
+      "creditRates": {
+       "input": 2.4,
+       "output": 9,
+       "cacheRead": 0.24
+      }
+     }
+    ],
+    "rawModel": "gpt-6-sol",
+    "rawGroup": "GPT-官key",
+    "group": "GPT-官key（超高缓-不卡不降智-(卡了是官方问题，已经是尊贵的官key了允许向openai官方哈气)-不许破限-检测到破限封号不退款！！）"
    }
   ],
   "deepseek-v4-flash": [
@@ -2746,6 +2734,192 @@
     "group": "按次大分组-注意embedding模型不是按次（次卡更优惠哦，生图为防止取图纠纷，请用魔法。次克映射的是低价小克分组，名字有所变化请重新拉取模型列表。）"
    }
   ],
+  "deepseek-v3-2": [
+   {
+    "mode": "token",
+    "input": 1,
+    "output": 1.5,
+    "cacheRead": 0.1,
+    "creditRates": {
+     "input": 1,
+     "output": 1.5,
+     "cacheRead": 0.1
+    },
+    "rawModel": "[按量]deepseek-v3.2",
+    "rawGroup": "国模",
+    "group": "国模（自部署已更新，Deepseek速度可达190t/s，缓存99%）"
+   }
+  ],
+  "claude-sonnet-4-6": [
+   {
+    "mode": "token",
+    "input": 0.18,
+    "output": 0.9,
+    "cacheRead": 0.018,
+    "creditRates": {
+     "input": 0.18,
+     "output": 0.9,
+     "cacheRead": 0.018
+    },
+    "rawModel": "claude-sonnet-4-6",
+    "rawGroup": "低价小克",
+    "group": "低价小克（低价小克看这里，渠道来源：各种逆向，反代。都这个价了，也要求不了太多。只保证连通性。）"
+   },
+   {
+    "mode": "token",
+    "input": 1.5,
+    "output": 7.5,
+    "cacheRead": 0.15,
+    "creditRates": {
+     "input": 1.5,
+     "output": 7.5,
+     "cacheRead": 0.15
+    },
+    "rawModel": "[薄甲]claude-sonnet-4-6",
+    "rawGroup": "薄甲系列",
+    "group": "薄甲系列（内置破甲实则0甲，理论空预设就能出，因要素过多此分组无任何补偿，别做违法的事情，别做违法的事情，别做违法的事情。）"
+   },
+   {
+    "mode": "token",
+    "input": 1.5,
+    "output": 7.5,
+    "cacheRead": 0.15,
+    "creditRates": {
+     "input": 1.5,
+     "output": 7.5,
+     "cacheRead": 0.15
+    },
+    "rawModel": "claude-sonnet-4-6",
+    "rawGroup": "AWS",
+    "group": "AWS（AWS渠道claude）"
+   },
+   {
+    "mode": "token",
+    "input": 3,
+    "output": 15,
+    "cacheRead": 0.3,
+    "creditRates": {
+     "input": 3,
+     "output": 15,
+     "cacheRead": 0.3
+    },
+    "rawModel": "claude-sonnet-4-6",
+    "rawGroup": "Vertex-Claude",
+    "group": "Vertex-Claude（Vertex渠道claude和满血没区别）"
+   },
+   {
+    "mode": "token",
+    "input": 4.5,
+    "output": 22.5,
+    "cacheRead": 0.45,
+    "creditRates": {
+     "input": 4.5,
+     "output": 22.5,
+     "cacheRead": 0.45
+    },
+    "rawModel": "claude-sonnet-4-6",
+    "rawGroup": "满血小克",
+    "group": "满血小克（绝对满血不掺，随便测）"
+   },
+   {
+    "mode": "call",
+    "perCall": 0.02,
+    "creditRates": {
+     "perCall": 0.02
+    },
+    "rawModel": "[按次-低]claude-sonnet-4-6",
+    "rawGroup": "按次大分组-注意embedding模型不是按次",
+    "group": "按次大分组-注意embedding模型不是按次（次卡更优惠哦，生图为防止取图纠纷，请用魔法。次克映射的是低价小克分组，名字有所变化请重新拉取模型列表。）"
+   },
+   {
+    "mode": "call",
+    "perCall": 0.06,
+    "creditRates": {
+     "perCall": 0.06
+    },
+    "rawModel": "[按次]claude-sonnet-4-6",
+    "rawGroup": "按次大分组-注意embedding模型不是按次",
+    "group": "按次大分组-注意embedding模型不是按次（次卡更优惠哦，生图为防止取图纠纷，请用魔法。次克映射的是低价小克分组，名字有所变化请重新拉取模型列表。）"
+   }
+  ],
+  "glm-5-1": [
+   {
+    "mode": "token",
+    "input": 4,
+    "output": 14,
+    "cacheRead": 1,
+    "creditRates": {
+     "input": 4,
+     "output": 14,
+     "cacheRead": 1
+    },
+    "rawModel": "[按量]glm-5.1",
+    "rawGroup": "国模",
+    "group": "国模（自部署已更新，Deepseek速度可达190t/s，缓存99%）"
+   },
+   {
+    "mode": "call",
+    "perCall": 0.06,
+    "creditRates": {
+     "perCall": 0.06
+    },
+    "rawModel": "[按次]GLM-5.1",
+    "rawGroup": "按次大分组-注意embedding模型不是按次",
+    "group": "按次大分组-注意embedding模型不是按次（次卡更优惠哦，生图为防止取图纠纷，请用魔法。次克映射的是低价小克分组，名字有所变化请重新拉取模型列表。）"
+   }
+  ],
+  "deepseek-v4-1-flash": [
+   {
+    "mode": "token",
+    "input": 0.8,
+    "output": 3.2,
+    "cacheRead": 0.016,
+    "creditRates": {
+     "input": 0.8,
+     "output": 3.2,
+     "cacheRead": 0.016
+    },
+    "rawModel": "[薄甲]deepseek-v4.1-flash",
+    "rawGroup": "薄甲系列",
+    "group": "薄甲系列（内置破甲实则0甲，理论空预设就能出，因要素过多此分组无任何补偿，别做违法的事情，别做违法的事情，别做违法的事情。）"
+   },
+   {
+    "mode": "token",
+    "input": 1,
+    "output": 4,
+    "cacheRead": 0.02,
+    "creditRates": {
+     "input": 1,
+     "output": 4,
+     "cacheRead": 0.02
+    },
+    "rawModel": "[按量]deepseek-v4.1-flash",
+    "rawGroup": "国模",
+    "group": "国模（自部署已更新，Deepseek速度可达190t/s，缓存99%）"
+   },
+   {
+    "mode": "call",
+    "perCall": 0.02,
+    "creditRates": {
+     "perCall": 0.02
+    },
+    "rawModel": "[按次]deepseek-v4.1-flash",
+    "rawGroup": "按次大分组-注意embedding模型不是按次",
+    "group": "按次大分组-注意embedding模型不是按次（次卡更优惠哦，生图为防止取图纠纷，请用魔法。次克映射的是低价小克分组，名字有所变化请重新拉取模型列表。）"
+   }
+  ],
+  "qwen3-7-max": [
+   {
+    "mode": "call",
+    "perCall": 0.02,
+    "creditRates": {
+     "perCall": 0.02
+    },
+    "rawModel": "[按次]Qwen3.7-Max",
+    "rawGroup": "按次大分组-注意embedding模型不是按次",
+    "group": "按次大分组-注意embedding模型不是按次（次卡更优惠哦，生图为防止取图纠纷，请用魔法。次克映射的是低价小克分组，名字有所变化请重新拉取模型列表。）"
+   }
+  ],
   "gemini-4-carbon-search-enterprise": [
    {
     "mode": "call",
@@ -2758,64 +2932,100 @@
     "group": "按次大分组-注意embedding模型不是按次（次卡更优惠哦，生图为防止取图纠纷，请用魔法。次克映射的是低价小克分组，名字有所变化请重新拉取模型列表。）"
    }
   ],
-  "deepseek-v3-1": [
+  "gemini-3-1-pro-preview-enterprise": [
    {
-    "mode": "token",
-    "input": 2,
-    "output": 6,
-    "cacheRead": 0.25,
+    "mode": "call",
+    "perCall": 0.06,
     "creditRates": {
-     "input": 2,
-     "output": 6,
-     "cacheRead": 0.25
+     "perCall": 0.06
     },
-    "rawModel": "[按量]deepseek-v3.1",
-    "rawGroup": "国模",
-    "group": "国模（自部署已更新，Deepseek速度可达190t/s，缓存99%）"
+    "rawModel": "[按次]gemini-3.1-pro-preview-enterprise",
+    "rawGroup": "按次大分组-注意embedding模型不是按次",
+    "group": "按次大分组-注意embedding模型不是按次（次卡更优惠哦，生图为防止取图纠纷，请用魔法。次克映射的是低价小克分组，名字有所变化请重新拉取模型列表。）"
    }
   ],
-  "gemini-3-7-flash": [
+  "deepseek-v4-1-flash-1017-uncensored": [
    {
     "mode": "token",
-    "input": 0.225,
-    "output": 1.125,
-    "cacheRead": 0.0225,
-    "creditRates": {
-     "input": 0.225,
-     "output": 1.125,
-     "cacheRead": 0.0225
-    },
-    "rawModel": "gemini-3.7-flash",
-    "rawGroup": "Gemini-按量",
-    "group": "Gemini-按量（24小时稳定）"
-   },
-   {
-    "mode": "token",
-    "input": 0.6,
-    "output": 3,
+    "input": 3,
+    "output": 12,
     "cacheRead": 0.06,
     "creditRates": {
-     "input": 0.6,
-     "output": 3,
+     "input": 3,
+     "output": 12,
      "cacheRead": 0.06
     },
-    "rawModel": "gemini-3.7-flash",
-    "rawGroup": "Vertex-Gemini",
-    "group": "Vertex-Gemini（只有外审算是甲最薄的Gemini了）"
+    "rawModel": "deepseek-v4-1-flash-1017-uncensored",
+    "rawGroup": "薄甲系列",
+    "group": "薄甲系列（内置破甲实则0甲，理论空预设就能出，因要素过多此分组无任何补偿，别做违法的事情，别做违法的事情，别做违法的事情。）"
+   }
+  ],
+  "claude-opus-4-7": [
+   {
+    "mode": "token",
+    "input": 0.3,
+    "output": 1.5,
+    "cacheRead": 0.03,
+    "creditRates": {
+     "input": 0.3,
+     "output": 1.5,
+     "cacheRead": 0.03
+    },
+    "rawModel": "claude-opus-4-7",
+    "rawGroup": "低价小克",
+    "group": "低价小克（低价小克看这里，渠道来源：各种逆向，反代。都这个价了，也要求不了太多。只保证连通性。）"
    },
    {
     "mode": "token",
-    "input": 1.875,
-    "output": 9.375,
-    "cacheRead": 0.1875,
+    "input": 2.5,
+    "output": 12.5,
+    "cacheRead": 0.25,
     "creditRates": {
-     "input": 1.875,
-     "output": 9.375,
-     "cacheRead": 0.1875
+     "input": 2.5,
+     "output": 12.5,
+     "cacheRead": 0.25
     },
-    "rawModel": "gemini-3.7-flash",
-    "rawGroup": "Vertex-Gemini-正价",
-    "group": "Vertex-Gemini-正价（老实交钱的vertex正价）"
+    "rawModel": "[薄甲]claude-opus-4-7",
+    "rawGroup": "薄甲系列",
+    "group": "薄甲系列（内置破甲实则0甲，理论空预设就能出，因要素过多此分组无任何补偿，别做违法的事情，别做违法的事情，别做违法的事情。）"
+   },
+   {
+    "mode": "token",
+    "input": 5,
+    "output": 25,
+    "cacheRead": 0.5,
+    "creditRates": {
+     "input": 5,
+     "output": 25,
+     "cacheRead": 0.5
+    },
+    "rawModel": "claude-opus-4-7",
+    "rawGroup": "Vertex-Claude",
+    "group": "Vertex-Claude（Vertex渠道claude和满血没区别）"
+   },
+   {
+    "mode": "token",
+    "input": 7.5,
+    "output": 37.5,
+    "cacheRead": 0.75,
+    "creditRates": {
+     "input": 7.5,
+     "output": 37.5,
+     "cacheRead": 0.75
+    },
+    "rawModel": "claude-opus-4-7",
+    "rawGroup": "满血小克",
+    "group": "满血小克（绝对满血不掺，随便测）"
+   },
+   {
+    "mode": "call",
+    "perCall": 0.02,
+    "creditRates": {
+     "perCall": 0.02
+    },
+    "rawModel": "[按次-低]claude-opus-4-7",
+    "rawGroup": "按次大分组-注意embedding模型不是按次",
+    "group": "按次大分组-注意embedding模型不是按次（次卡更优惠哦，生图为防止取图纠纷，请用魔法。次克映射的是低价小克分组，名字有所变化请重新拉取模型列表。）"
    },
    {
     "mode": "call",
@@ -2823,7 +3033,85 @@
     "creditRates": {
      "perCall": 0.06
     },
-    "rawModel": "[按次]gemini-3.7-flash",
+    "rawModel": "[按次]claude-opus-4-7",
+    "rawGroup": "按次大分组-注意embedding模型不是按次",
+    "group": "按次大分组-注意embedding模型不是按次（次卡更优惠哦，生图为防止取图纠纷，请用魔法。次克映射的是低价小克分组，名字有所变化请重新拉取模型列表。）"
+   }
+  ],
+  "claude-sonnet-5": [
+   {
+    "mode": "token",
+    "input": 0.12,
+    "output": 0.6,
+    "cacheRead": 0.012,
+    "creditRates": {
+     "input": 0.12,
+     "output": 0.6,
+     "cacheRead": 0.012
+    },
+    "rawModel": "claude-sonnet-5",
+    "rawGroup": "低价小克",
+    "group": "低价小克（低价小克看这里，渠道来源：各种逆向，反代。都这个价了，也要求不了太多。只保证连通性。）"
+   },
+   {
+    "mode": "token",
+    "input": 1,
+    "output": 5,
+    "cacheRead": 0.1,
+    "creditRates": {
+     "input": 1,
+     "output": 5,
+     "cacheRead": 0.1
+    },
+    "rawModel": "[薄甲]claude-sonnet-5",
+    "rawGroup": "薄甲系列",
+    "group": "薄甲系列（内置破甲实则0甲，理论空预设就能出，因要素过多此分组无任何补偿，别做违法的事情，别做违法的事情，别做违法的事情。）"
+   },
+   {
+    "mode": "token",
+    "input": 2,
+    "output": 10,
+    "cacheRead": 0.2,
+    "creditRates": {
+     "input": 2,
+     "output": 10,
+     "cacheRead": 0.2
+    },
+    "rawModel": "claude-sonnet-5",
+    "rawGroup": "Vertex-Claude",
+    "group": "Vertex-Claude（Vertex渠道claude和满血没区别）"
+   },
+   {
+    "mode": "token",
+    "input": 3,
+    "output": 15,
+    "cacheRead": 0.3,
+    "creditRates": {
+     "input": 3,
+     "output": 15,
+     "cacheRead": 0.3
+    },
+    "rawModel": "claude-sonnet-5",
+    "rawGroup": "满血小克",
+    "group": "满血小克（绝对满血不掺，随便测）"
+   },
+   {
+    "mode": "call",
+    "perCall": 0.02,
+    "creditRates": {
+     "perCall": 0.02
+    },
+    "rawModel": "[按次-低]claude-sonnet-5",
+    "rawGroup": "按次大分组-注意embedding模型不是按次",
+    "group": "按次大分组-注意embedding模型不是按次（次卡更优惠哦，生图为防止取图纠纷，请用魔法。次克映射的是低价小克分组，名字有所变化请重新拉取模型列表。）"
+   },
+   {
+    "mode": "call",
+    "perCall": 0.06,
+    "creditRates": {
+     "perCall": 0.06
+    },
+    "rawModel": "[按次]claude-sonnet-5",
     "rawGroup": "按次大分组-注意embedding模型不是按次",
     "group": "按次大分组-注意embedding模型不是按次（次卡更优惠哦，生图为防止取图纠纷，请用魔法。次克映射的是低价小克分组，名字有所变化请重新拉取模型列表。）"
    }
@@ -2854,20 +3142,290 @@
     "group": "按次大分组-注意embedding模型不是按次（次卡更优惠哦，生图为防止取图纠纷，请用魔法。次克映射的是低价小克分组，名字有所变化请重新拉取模型列表。）"
    }
   ],
-  "claude-opus-4-5": [
+  "glm-5-3-flash": [
    {
     "mode": "token",
-    "input": 0.3,
-    "output": 1.5,
-    "cacheRead": 0.03,
+    "input": 0.4,
+    "output": 1.4,
+    "cacheRead": 0.115,
     "creditRates": {
-     "input": 0.3,
-     "output": 1.5,
-     "cacheRead": 0.03
+     "input": 0.4,
+     "output": 1.4,
+     "cacheRead": 0.115
     },
-    "rawModel": "claude-opus-4-5",
-    "rawGroup": "低价小克",
-    "group": "低价小克（低价小克看这里，渠道来源：各种逆向，反代。都这个价了，也要求不了太多。只保证连通性。）"
+    "rawModel": "[按量]glm-5.3-flash",
+    "rawGroup": "国模",
+    "group": "国模（自部署已更新，Deepseek速度可达190t/s，缓存99%）"
+   },
+   {
+    "mode": "call",
+    "perCall": 0.06,
+    "creditRates": {
+     "perCall": 0.06
+    },
+    "rawModel": "[按次]GLM-5.3-flash",
+    "rawGroup": "按次大分组-注意embedding模型不是按次",
+    "group": "按次大分组-注意embedding模型不是按次（次卡更优惠哦，生图为防止取图纠纷，请用魔法。次克映射的是低价小克分组，名字有所变化请重新拉取模型列表。）"
+   }
+  ],
+  "gemini-4-argon-search-enterprise": [
+   {
+    "mode": "call",
+    "perCall": 0.06,
+    "creditRates": {
+     "perCall": 0.06
+    },
+    "rawModel": "[按次]gemini-4-argon-search-enterprise",
+    "rawGroup": "按次大分组-注意embedding模型不是按次",
+    "group": "按次大分组-注意embedding模型不是按次（次卡更优惠哦，生图为防止取图纠纷，请用魔法。次克映射的是低价小克分组，名字有所变化请重新拉取模型列表。）"
+   }
+  ],
+  "deepseek-v3-1": [
+   {
+    "mode": "token",
+    "input": 2,
+    "output": 6,
+    "cacheRead": 0.25,
+    "creditRates": {
+     "input": 2,
+     "output": 6,
+     "cacheRead": 0.25
+    },
+    "rawModel": "[按量]deepseek-v3.1",
+    "rawGroup": "国模",
+    "group": "国模（自部署已更新，Deepseek速度可达190t/s，缓存99%）"
+   }
+  ],
+  "gemini-3-1-pro": [
+   {
+    "mode": "token",
+    "input": 1.6,
+    "output": 9.6,
+    "cacheRead": 0.16,
+    "creditRates": {
+     "input": 1.6,
+     "output": 9.6,
+     "cacheRead": 0.16
+    },
+    "rawModel": "gemini-3.1-pro",
+    "rawGroup": "Vertex-Gemini",
+    "group": "Vertex-Gemini（只有外审算是甲最薄的Gemini了）"
+   },
+   {
+    "mode": "token",
+    "input": 5,
+    "output": 30,
+    "cacheRead": 0.5,
+    "creditRates": {
+     "input": 5,
+     "output": 30,
+     "cacheRead": 0.5
+    },
+    "rawModel": "gemini-3.1-pro",
+    "rawGroup": "Vertex-Gemini-正价",
+    "group": "Vertex-Gemini-正价（老实交钱的vertex正价）"
+   },
+   {
+    "mode": "call",
+    "perCall": 0.06,
+    "creditRates": {
+     "perCall": 0.06
+    },
+    "rawModel": "[按次]gemini-3.1-pro",
+    "rawGroup": "按次大分组-注意embedding模型不是按次",
+    "group": "按次大分组-注意embedding模型不是按次（次卡更优惠哦，生图为防止取图纠纷，请用魔法。次克映射的是低价小克分组，名字有所变化请重新拉取模型列表。）"
+   }
+  ],
+  "grok-4-5": [
+   {
+    "mode": "token",
+    "input": 0.12,
+    "output": 0.36,
+    "cacheRead": 0.018,
+    "creditRates": {
+     "input": 0.12,
+     "output": 0.36,
+     "cacheRead": 0.018
+    },
+    "rawModel": "grok-4.5",
+    "rawGroup": "限时活动",
+    "group": "限时活动（一直撞甲就来这里练练吧，新手村分组，此分组会经常刷新活动，所以请拉取模型列表）"
+   },
+   {
+    "mode": "token",
+    "input": 0.4,
+    "output": 1.2,
+    "cacheRead": 0.06,
+    "creditRates": {
+     "input": 0.4,
+     "output": 1.2,
+     "cacheRead": 0.06
+    },
+    "rawModel": "grok-4.5",
+    "rawGroup": "Grok-按量",
+    "group": "Grok-按量（Grok Ultra满血版）"
+   },
+   {
+    "mode": "call",
+    "perCall": 0.04,
+    "creditRates": {
+     "perCall": 0.04
+    },
+    "rawModel": "[按次]grok-4.5",
+    "rawGroup": "按次大分组-注意embedding模型不是按次",
+    "group": "按次大分组-注意embedding模型不是按次（次卡更优惠哦，生图为防止取图纠纷，请用魔法。次克映射的是低价小克分组，名字有所变化请重新拉取模型列表。）"
+   }
+  ],
+  "gemini-4-argon-enterprise": [
+   {
+    "mode": "call",
+    "perCall": 0.06,
+    "creditRates": {
+     "perCall": 0.06
+    },
+    "rawModel": "[按次]gemini-4-argon-enterprise",
+    "rawGroup": "按次大分组-注意embedding模型不是按次",
+    "group": "按次大分组-注意embedding模型不是按次（次卡更优惠哦，生图为防止取图纠纷，请用魔法。次克映射的是低价小克分组，名字有所变化请重新拉取模型列表。）"
+   }
+  ],
+  "gemini-4-argon": [
+   {
+    "mode": "token",
+    "input": 2,
+    "output": 10,
+    "cacheRead": 0.1,
+    "creditRates": {
+     "input": 2,
+     "output": 10,
+     "cacheRead": 0.1
+    },
+    "rawModel": "gemini-4-argon",
+    "rawGroup": "Gemini-4-专用分组",
+    "group": "Gemini-4-专用分组（全Ultra，gemini4系列，比普通分组的稳定）"
+   },
+   {
+    "mode": "token",
+    "input": 3.2,
+    "output": 16,
+    "cacheRead": 0.16,
+    "creditRates": {
+     "input": 3.2,
+     "output": 16,
+     "cacheRead": 0.16
+    },
+    "rawModel": "gemini-4-argon",
+    "rawGroup": "Vertex-Gemini",
+    "group": "Vertex-Gemini（只有外审算是甲最薄的Gemini了）"
+   },
+   {
+    "mode": "token",
+    "input": 10,
+    "output": 50,
+    "cacheRead": 0.5,
+    "creditRates": {
+     "input": 10,
+     "output": 50,
+     "cacheRead": 0.5
+    },
+    "rawModel": "gemini-4-argon",
+    "rawGroup": "Vertex-Gemini-正价",
+    "group": "Vertex-Gemini-正价（老实交钱的vertex正价）"
+   },
+   {
+    "mode": "call",
+    "perCall": 0.06,
+    "creditRates": {
+     "perCall": 0.06
+    },
+    "rawModel": "[按次]gemini-4-argon",
+    "rawGroup": "按次大分组-注意embedding模型不是按次",
+    "group": "按次大分组-注意embedding模型不是按次（次卡更优惠哦，生图为防止取图纠纷，请用魔法。次克映射的是低价小克分组，名字有所变化请重新拉取模型列表。）"
+   }
+  ],
+  "claude-fable-5-2": [
+   {
+    "mode": "token",
+    "input": 4,
+    "output": 20,
+    "cacheRead": 0.1,
+    "creditRates": {
+     "input": 4,
+     "output": 20,
+     "cacheRead": 0.1
+    },
+    "rawModel": "claude-fable-5-2",
+    "rawGroup": "AWS",
+    "group": "AWS（AWS渠道claude）"
+   },
+   {
+    "mode": "token",
+    "input": 8,
+    "output": 40,
+    "cacheRead": 0.2,
+    "creditRates": {
+     "input": 8,
+     "output": 40,
+     "cacheRead": 0.2
+    },
+    "rawModel": "claude-fable-5-2",
+    "rawGroup": "Vertex-Claude",
+    "group": "Vertex-Claude（Vertex渠道claude和满血没区别）"
+   },
+   {
+    "mode": "token",
+    "input": 12,
+    "output": 60,
+    "cacheRead": 0.3,
+    "creditRates": {
+     "input": 12,
+     "output": 60,
+     "cacheRead": 0.3
+    },
+    "rawModel": "claude-fable-5-2",
+    "rawGroup": "满血小克",
+    "group": "满血小克（绝对满血不掺，随便测）"
+   }
+  ],
+  "gemini-3-1-flash-lite-preview": [
+   {
+    "mode": "token",
+    "input": 0.625,
+    "output": 3.75,
+    "cacheRead": 0.0625,
+    "creditRates": {
+     "input": 0.625,
+     "output": 3.75,
+     "cacheRead": 0.0625
+    },
+    "rawModel": "gemini-3.1-flash-lite-preview",
+    "rawGroup": "Vertex-Gemini-正价",
+    "group": "Vertex-Gemini-正价（老实交钱的vertex正价）"
+   },
+   {
+    "mode": "call",
+    "perCall": 0.03,
+    "creditRates": {
+     "perCall": 0.03
+    },
+    "rawModel": "[按次]gemini-3.1-flash-lite-preview",
+    "rawGroup": "按次大分组-注意embedding模型不是按次",
+    "group": "按次大分组-注意embedding模型不是按次（次卡更优惠哦，生图为防止取图纠纷，请用魔法。次克映射的是低价小克分组，名字有所变化请重新拉取模型列表。）"
+   }
+  ],
+  "deepseek-v4-flash-0731": [
+   {
+    "mode": "token",
+    "input": 1.5,
+    "output": 4.5,
+    "cacheRead": 0.0499999999995,
+    "creditRates": {
+     "input": 1.5,
+     "output": 4.5,
+     "cacheRead": 0.0499999999995
+    },
+    "rawModel": "[按量]deepseek-v4-flash-0731",
+    "rawGroup": "国模",
+    "group": "国模（自部署已更新，Deepseek速度可达190t/s，缓存99%）"
    }
   ],
   "claude-fable-5-1": [
@@ -2952,594 +3510,16 @@
     "group": "按次大分组-注意embedding模型不是按次（次卡更优惠哦，生图为防止取图纠纷，请用魔法。次克映射的是低价小克分组，名字有所变化请重新拉取模型列表。）"
    }
   ],
-  "gemini-4-neon": [
-   {
-    "mode": "token",
-    "input": 1.5,
-    "output": 7.5,
-    "cacheRead": 0.075,
-    "creditRates": {
-     "input": 1.5,
-     "output": 7.5,
-     "cacheRead": 0.075
-    },
-    "rawModel": "gemini-4-neon",
-    "rawGroup": "Gemini-4-专用分组",
-    "group": "Gemini-4-专用分组（全Ultra，gemini4系列，比普通分组的稳定）"
-   },
-   {
-    "mode": "token",
-    "input": 2.4,
-    "output": 12,
-    "cacheRead": 0.12,
-    "creditRates": {
-     "input": 2.4,
-     "output": 12,
-     "cacheRead": 0.12
-    },
-    "rawModel": "gemini-4-neon",
-    "rawGroup": "Vertex-Gemini",
-    "group": "Vertex-Gemini（只有外审算是甲最薄的Gemini了）"
-   },
-   {
-    "mode": "token",
-    "input": 7.5,
-    "output": 37.5,
-    "cacheRead": 0.375,
-    "creditRates": {
-     "input": 7.5,
-     "output": 37.5,
-     "cacheRead": 0.375
-    },
-    "rawModel": "gemini-4-neon",
-    "rawGroup": "Vertex-Gemini-正价",
-    "group": "Vertex-Gemini-正价（老实交钱的vertex正价）"
-   },
-   {
-    "mode": "call",
-    "perCall": 0.08,
-    "creditRates": {
-     "perCall": 0.08
-    },
-    "rawModel": "[按次]gemini-4-neon",
-    "rawGroup": "按次大分组-注意embedding模型不是按次",
-    "group": "按次大分组-注意embedding模型不是按次（次卡更优惠哦，生图为防止取图纠纷，请用魔法。次克映射的是低价小克分组，名字有所变化请重新拉取模型列表。）"
-   }
-  ],
-  "claude-fable-5-2": [
-   {
-    "mode": "token",
-    "input": 4,
-    "output": 20,
-    "cacheRead": 0.1,
-    "creditRates": {
-     "input": 4,
-     "output": 20,
-     "cacheRead": 0.1
-    },
-    "rawModel": "claude-fable-5-2",
-    "rawGroup": "AWS",
-    "group": "AWS（AWS渠道claude）"
-   },
-   {
-    "mode": "token",
-    "input": 8,
-    "output": 40,
-    "cacheRead": 0.2,
-    "creditRates": {
-     "input": 8,
-     "output": 40,
-     "cacheRead": 0.2
-    },
-    "rawModel": "claude-fable-5-2",
-    "rawGroup": "Vertex-Claude",
-    "group": "Vertex-Claude（Vertex渠道claude和满血没区别）"
-   },
-   {
-    "mode": "token",
-    "input": 12,
-    "output": 60,
-    "cacheRead": 0.3,
-    "creditRates": {
-     "input": 12,
-     "output": 60,
-     "cacheRead": 0.3
-    },
-    "rawModel": "claude-fable-5-2",
-    "rawGroup": "满血小克",
-    "group": "满血小克（绝对满血不掺，随便测）"
-   }
-  ],
-  "grok-4-6": [
-   {
-    "mode": "token",
-    "input": 0.12,
-    "output": 0.36,
-    "cacheRead": 0.03,
-    "creditRates": {
-     "input": 0.12,
-     "output": 0.36,
-     "cacheRead": 0.03
-    },
-    "rawModel": "grok-4.6",
-    "rawGroup": "限时活动",
-    "group": "限时活动（一直撞甲就来这里练练吧，新手村分组，此分组会经常刷新活动，所以请拉取模型列表）"
-   },
-   {
-    "mode": "token",
-    "input": 0.4,
-    "output": 1.2,
-    "cacheRead": 0.1,
-    "creditRates": {
-     "input": 0.4,
-     "output": 1.2,
-     "cacheRead": 0.1
-    },
-    "rawModel": "grok-4.6",
-    "rawGroup": "Grok-按量",
-    "group": "Grok-按量（Grok Ultra满血版）"
-   },
-   {
-    "mode": "call",
-    "perCall": 0.04,
-    "creditRates": {
-     "perCall": 0.04
-    },
-    "rawModel": "[按次]grok-4.6",
-    "rawGroup": "按次大分组-注意embedding模型不是按次",
-    "group": "按次大分组-注意embedding模型不是按次（次卡更优惠哦，生图为防止取图纠纷，请用魔法。次克映射的是低价小克分组，名字有所变化请重新拉取模型列表。）"
-   }
-  ],
-  "glm-5-3": [
-   {
-    "mode": "token",
-    "input": 4,
-    "output": 14,
-    "cacheRead": 1,
-    "creditRates": {
-     "input": 4,
-     "output": 14,
-     "cacheRead": 1
-    },
-    "rawModel": "[按量]glm-5.3",
-    "rawGroup": "国模",
-    "group": "国模（自部署已更新，Deepseek速度可达190t/s，缓存99%）"
-   },
-   {
-    "mode": "call",
-    "perCall": 0.06,
-    "creditRates": {
-     "perCall": 0.06
-    },
-    "rawModel": "[按次]GLM-5.3",
-    "rawGroup": "按次大分组-注意embedding模型不是按次",
-    "group": "按次大分组-注意embedding模型不是按次（次卡更优惠哦，生图为防止取图纠纷，请用魔法。次克映射的是低价小克分组，名字有所变化请重新拉取模型列表。）"
-   }
-  ],
-  "gpt-6-1-sol": [
-   {
-    "mode": "token",
-    "input": 0.18,
-    "output": 0.9,
-    "cacheRead": 0.009,
-    "creditRates": {
-     "input": 0.18,
-     "output": 0.9,
-     "cacheRead": 0.009
-    },
-    "tiers": [
-     {
-      "maxTokens": 272000,
-      "input": 0.18,
-      "output": 0.9,
-      "cacheRead": 0.009,
-      "creditRates": {
-       "input": 0.18,
-       "output": 0.9,
-       "cacheRead": 0.009
-      }
-     },
-     {
-      "maxTokens": null,
-      "input": 0.36,
-      "output": 1.35,
-      "cacheRead": 0.018,
-      "creditRates": {
-       "input": 0.36,
-       "output": 1.35,
-       "cacheRead": 0.018
-      }
-     }
-    ],
-    "rawModel": "gpt-6.1-sol",
-    "rawGroup": "GPT",
-    "group": "GPT（没有luna）"
-   },
-   {
-    "mode": "token",
-    "input": 1.2,
-    "output": 6,
-    "cacheRead": 0.06,
-    "creditRates": {
-     "input": 1.2,
-     "output": 6,
-     "cacheRead": 0.06
-    },
-    "tiers": [
-     {
-      "maxTokens": 272000,
-      "input": 1.2,
-      "output": 6,
-      "cacheRead": 0.06,
-      "creditRates": {
-       "input": 1.2,
-       "output": 6,
-       "cacheRead": 0.06
-      }
-     },
-     {
-      "maxTokens": null,
-      "input": 2.4,
-      "output": 9,
-      "cacheRead": 0.12,
-      "creditRates": {
-       "input": 2.4,
-       "output": 9,
-       "cacheRead": 0.12
-      }
-     }
-    ],
-    "rawModel": "gpt-6.1-sol",
-    "rawGroup": "GPT-官key",
-    "group": "GPT-官key（超高缓-不卡不降智-(卡了是官方问题，已经是尊贵的官key了允许向openai官方哈气)-不许破限-检测到破限封号不退款！！）"
-   }
-  ],
-  "gemini-3-flash": [
-   {
-    "mode": "token",
-    "input": 0.15,
-    "output": 0.9,
-    "cacheRead": 0.015,
-    "creditRates": {
-     "input": 0.15,
-     "output": 0.9,
-     "cacheRead": 0.015
-    },
-    "rawModel": "gemini-3-flash",
-    "rawGroup": "Gemini-按量",
-    "group": "Gemini-按量（24小时稳定）"
-   },
-   {
-    "mode": "call",
-    "perCall": 0.03,
-    "creditRates": {
-     "perCall": 0.03
-    },
-    "rawModel": "[按次]gemini-3-flash",
-    "rawGroup": "按次大分组-注意embedding模型不是按次",
-    "group": "按次大分组-注意embedding模型不是按次（次卡更优惠哦，生图为防止取图纠纷，请用魔法。次克映射的是低价小克分组，名字有所变化请重新拉取模型列表。）"
-   }
-  ],
-  "gemini-3-6-flash": [
-   {
-    "mode": "token",
-    "input": 0.225,
-    "output": 1.125,
-    "cacheRead": 0.0225,
-    "creditRates": {
-     "input": 0.225,
-     "output": 1.125,
-     "cacheRead": 0.0225
-    },
-    "rawModel": "gemini-3.6-flash",
-    "rawGroup": "Gemini-按量",
-    "group": "Gemini-按量（24小时稳定）"
-   },
-   {
-    "mode": "token",
-    "input": 0.375,
-    "output": 1.875,
-    "cacheRead": 0.0375,
-    "creditRates": {
-     "input": 0.375,
-     "output": 1.875,
-     "cacheRead": 0.0375
-    },
-    "rawModel": "gemini-3.6-flash",
-    "rawGroup": "Gemini-4-专用分组",
-    "group": "Gemini-4-专用分组（全Ultra，gemini4系列，比普通分组的稳定）"
-   },
-   {
-    "mode": "token",
-    "input": 0.6,
-    "output": 3,
-    "cacheRead": 0.06,
-    "creditRates": {
-     "input": 0.6,
-     "output": 3,
-     "cacheRead": 0.06
-    },
-    "rawModel": "gemini-3.6-flash",
-    "rawGroup": "Vertex-Gemini",
-    "group": "Vertex-Gemini（只有外审算是甲最薄的Gemini了）"
-   },
-   {
-    "mode": "token",
-    "input": 1.875,
-    "output": 9.375,
-    "cacheRead": 0.1875,
-    "creditRates": {
-     "input": 1.875,
-     "output": 9.375,
-     "cacheRead": 0.1875
-    },
-    "rawModel": "gemini-3.6-flash",
-    "rawGroup": "Vertex-Gemini-正价",
-    "group": "Vertex-Gemini-正价（老实交钱的vertex正价）"
-   },
-   {
-    "mode": "call",
-    "perCall": 0.06,
-    "creditRates": {
-     "perCall": 0.06
-    },
-    "rawModel": "[按次]gemini-3.6-flash",
-    "rawGroup": "按次大分组-注意embedding模型不是按次",
-    "group": "按次大分组-注意embedding模型不是按次（次卡更优惠哦，生图为防止取图纠纷，请用魔法。次克映射的是低价小克分组，名字有所变化请重新拉取模型列表。）"
-   }
-  ],
-  "gemini-3-flash-preview": [
-   {
-    "mode": "token",
-    "input": 0.15,
-    "output": 0.9,
-    "cacheRead": 0.015,
-    "creditRates": {
-     "input": 0.15,
-     "output": 0.9,
-     "cacheRead": 0.015
-    },
-    "rawModel": "gemini-3-flash-preview",
-    "rawGroup": "Gemini-按量",
-    "group": "Gemini-按量（24小时稳定）"
-   },
-   {
-    "mode": "token",
-    "input": 1.25,
-    "output": 7.5,
-    "cacheRead": 0.125,
-    "creditRates": {
-     "input": 1.25,
-     "output": 7.5,
-     "cacheRead": 0.125
-    },
-    "rawModel": "gemini-3-flash-preview",
-    "rawGroup": "Vertex-Gemini-正价",
-    "group": "Vertex-Gemini-正价（老实交钱的vertex正价）"
-   },
-   {
-    "mode": "call",
-    "perCall": 0.03,
-    "creditRates": {
-     "perCall": 0.03
-    },
-    "rawModel": "[按次]gemini-3-flash-preview",
-    "rawGroup": "按次大分组-注意embedding模型不是按次",
-    "group": "按次大分组-注意embedding模型不是按次（次卡更优惠哦，生图为防止取图纠纷，请用魔法。次克映射的是低价小克分组，名字有所变化请重新拉取模型列表。）"
-   }
-  ],
-  "grok-4-5": [
-   {
-    "mode": "token",
-    "input": 0.12,
-    "output": 0.36,
-    "cacheRead": 0.018,
-    "creditRates": {
-     "input": 0.12,
-     "output": 0.36,
-     "cacheRead": 0.018
-    },
-    "rawModel": "grok-4.5",
-    "rawGroup": "限时活动",
-    "group": "限时活动（一直撞甲就来这里练练吧，新手村分组，此分组会经常刷新活动，所以请拉取模型列表）"
-   },
-   {
-    "mode": "token",
-    "input": 0.4,
-    "output": 1.2,
-    "cacheRead": 0.06,
-    "creditRates": {
-     "input": 0.4,
-     "output": 1.2,
-     "cacheRead": 0.06
-    },
-    "rawModel": "grok-4.5",
-    "rawGroup": "Grok-按量",
-    "group": "Grok-按量（Grok Ultra满血版）"
-   },
-   {
-    "mode": "call",
-    "perCall": 0.04,
-    "creditRates": {
-     "perCall": 0.04
-    },
-    "rawModel": "[按次]grok-4.5",
-    "rawGroup": "按次大分组-注意embedding模型不是按次",
-    "group": "按次大分组-注意embedding模型不是按次（次卡更优惠哦，生图为防止取图纠纷，请用魔法。次克映射的是低价小克分组，名字有所变化请重新拉取模型列表。）"
-   }
-  ],
-  "gemini-2-5-flash": [
-   {
-    "mode": "token",
-    "input": 0.3,
-    "output": 0.75,
-    "cacheRead": 0.009,
-    "creditRates": {
-     "input": 0.3,
-     "output": 0.75,
-     "cacheRead": 0.009
-    },
-    "rawModel": "gemini-2.5-flash",
-    "rawGroup": "Gemini-按量",
-    "group": "Gemini-按量（24小时稳定）"
-   },
-   {
-    "mode": "token",
-    "input": 0.5,
-    "output": 1.25,
-    "cacheRead": 0.015,
-    "creditRates": {
-     "input": 0.5,
-     "output": 1.25,
-     "cacheRead": 0.015
-    },
-    "rawModel": "gemini-2.5-flash",
-    "rawGroup": "Gemini-4-专用分组",
-    "group": "Gemini-4-专用分组（全Ultra，gemini4系列，比普通分组的稳定）"
-   },
-   {
-    "mode": "token",
-    "input": 0.8,
-    "output": 2,
-    "cacheRead": 0.024,
-    "creditRates": {
-     "input": 0.8,
-     "output": 2,
-     "cacheRead": 0.024
-    },
-    "rawModel": "gemini-2.5-flash",
-    "rawGroup": "Vertex-Gemini",
-    "group": "Vertex-Gemini（只有外审算是甲最薄的Gemini了）"
-   },
-   {
-    "mode": "token",
-    "input": 2.5,
-    "output": 6.25,
-    "cacheRead": 0.075,
-    "creditRates": {
-     "input": 2.5,
-     "output": 6.25,
-     "cacheRead": 0.075
-    },
-    "rawModel": "gemini-2.5-flash",
-    "rawGroup": "Vertex-Gemini-正价",
-    "group": "Vertex-Gemini-正价（老实交钱的vertex正价）"
-   },
+  "qwen3-7-plus": [
    {
     "mode": "call",
     "perCall": 0.02,
     "creditRates": {
      "perCall": 0.02
     },
-    "rawModel": "[按次]gemini-2.5-flash",
+    "rawModel": "[按次]Qwen3.7-Plus",
     "rawGroup": "按次大分组-注意embedding模型不是按次",
     "group": "按次大分组-注意embedding模型不是按次（次卡更优惠哦，生图为防止取图纠纷，请用魔法。次克映射的是低价小克分组，名字有所变化请重新拉取模型列表。）"
-   }
-  ],
-  "gemini-3-1-pro-preview-enterprise": [
-   {
-    "mode": "call",
-    "perCall": 0.06,
-    "creditRates": {
-     "perCall": 0.06
-    },
-    "rawModel": "[按次]gemini-3.1-pro-preview-enterprise",
-    "rawGroup": "按次大分组-注意embedding模型不是按次",
-    "group": "按次大分组-注意embedding模型不是按次（次卡更优惠哦，生图为防止取图纠纷，请用魔法。次克映射的是低价小克分组，名字有所变化请重新拉取模型列表。）"
-   }
-  ],
-  "gemini-3-1-flash-lite-preview": [
-   {
-    "mode": "token",
-    "input": 0.625,
-    "output": 3.75,
-    "cacheRead": 0.0625,
-    "creditRates": {
-     "input": 0.625,
-     "output": 3.75,
-     "cacheRead": 0.0625
-    },
-    "rawModel": "gemini-3.1-flash-lite-preview",
-    "rawGroup": "Vertex-Gemini-正价",
-    "group": "Vertex-Gemini-正价（老实交钱的vertex正价）"
-   },
-   {
-    "mode": "call",
-    "perCall": 0.03,
-    "creditRates": {
-     "perCall": 0.03
-    },
-    "rawModel": "[按次]gemini-3.1-flash-lite-preview",
-    "rawGroup": "按次大分组-注意embedding模型不是按次",
-    "group": "按次大分组-注意embedding模型不是按次（次卡更优惠哦，生图为防止取图纠纷，请用魔法。次克映射的是低价小克分组，名字有所变化请重新拉取模型列表。）"
-   }
-  ],
-  "deepseek-v4-1-flash-1017-uncensored": [
-   {
-    "mode": "token",
-    "input": 3,
-    "output": 12,
-    "cacheRead": 0.06,
-    "creditRates": {
-     "input": 3,
-     "output": 12,
-     "cacheRead": 0.06
-    },
-    "rawModel": "deepseek-v4-1-flash-1017-uncensored",
-    "rawGroup": "薄甲系列",
-    "group": "薄甲系列（内置破甲实则0甲，理论空预设就能出，因要素过多此分组无任何补偿，别做违法的事情，别做违法的事情，别做违法的事情。）"
-   }
-  ],
-  "gemini-3-1-pro-preview": [
-   {
-    "mode": "token",
-    "input": 1,
-    "output": 6,
-    "cacheRead": 0.1,
-    "creditRates": {
-     "input": 1,
-     "output": 6,
-     "cacheRead": 0.1
-    },
-    "rawModel": "gemini-3.1-pro-preview",
-    "rawGroup": "Gemini-4-专用分组",
-    "group": "Gemini-4-专用分组（全Ultra，gemini4系列，比普通分组的稳定）"
-   },
-   {
-    "mode": "token",
-    "input": 5,
-    "output": 30,
-    "cacheRead": 0.5,
-    "creditRates": {
-     "input": 5,
-     "output": 30,
-     "cacheRead": 0.5
-    },
-    "rawModel": "gemini-3.1-pro-preview",
-    "rawGroup": "Vertex-Gemini-正价",
-    "group": "Vertex-Gemini-正价（老实交钱的vertex正价）"
-   },
-   {
-    "mode": "call",
-    "perCall": 0.07,
-    "creditRates": {
-     "perCall": 0.07
-    },
-    "rawModel": "[按次]gemini-3.1-pro-preview",
-    "rawGroup": "按次大分组-注意embedding模型不是按次",
-    "group": "按次大分组-注意embedding模型不是按次（次卡更优惠哦，生图为防止取图纠纷，请用魔法。次克映射的是低价小克分组，名字有所变化请重新拉取模型列表。）"
-   }
-  ],
-  "deepseek-search": [
-   {
-    "mode": "call",
-    "perCall": 0.001,
-    "creditRates": {
-     "perCall": 0.001
-    },
-    "rawModel": "deepseek-search",
-    "rawGroup": "Search | ASR | TTS | OCR 专用分组",
-    "group": "Search | ASR | TTS | OCR 专用分组（DeepSeek Search / Fetch / OCR / ASR / TTS 专用。仅官方的1折）"
    }
   ],
   "deepseek-v4-pro": [
@@ -3568,162 +3548,48 @@
     "group": "按次大分组-注意embedding模型不是按次（次卡更优惠哦，生图为防止取图纠纷，请用魔法。次克映射的是低价小克分组，名字有所变化请重新拉取模型列表。）"
    }
   ],
-  "gpt-5-6-terra": [
+  "gemini-3-7-flash": [
    {
     "mode": "token",
-    "input": 0.18,
-    "output": 1.08,
-    "cacheRead": 0.018,
+    "input": 0.225,
+    "output": 1.125,
+    "cacheRead": 0.0225,
     "creditRates": {
-     "input": 0.18,
-     "output": 1.08,
-     "cacheRead": 0.018
+     "input": 0.225,
+     "output": 1.125,
+     "cacheRead": 0.0225
     },
-    "tiers": [
-     {
-      "maxTokens": 272000,
-      "input": 0.18,
-      "output": 1.08,
-      "cacheRead": 0.018,
-      "creditRates": {
-       "input": 0.18,
-       "output": 1.08,
-       "cacheRead": 0.018
-      }
-     },
-     {
-      "maxTokens": null,
-      "input": 0.36,
-      "output": 1.62,
-      "cacheRead": 0.036,
-      "creditRates": {
-       "input": 0.36,
-       "output": 1.62,
-       "cacheRead": 0.036
-      }
-     }
-    ],
-    "rawModel": "gpt-5.6-terra",
-    "rawGroup": "GPT",
-    "group": "GPT（没有luna）"
-   }
-  ],
-  "gpt-5-6-sol": [
-   {
-    "mode": "token",
-    "input": 0.36,
-    "output": 1.8,
-    "cacheRead": 0.036,
-    "creditRates": {
-     "input": 0.36,
-     "output": 1.8,
-     "cacheRead": 0.036
-    },
-    "tiers": [
-     {
-      "maxTokens": 272000,
-      "input": 0.36,
-      "output": 1.8,
-      "cacheRead": 0.036,
-      "creditRates": {
-       "input": 0.36,
-       "output": 1.8,
-       "cacheRead": 0.036
-      }
-     },
-     {
-      "maxTokens": null,
-      "input": 0.72,
-      "output": 2.7,
-      "cacheRead": 0.072,
-      "creditRates": {
-       "input": 0.72,
-       "output": 2.7,
-       "cacheRead": 0.072
-      }
-     }
-    ],
-    "rawModel": "gpt-5.6-sol",
-    "rawGroup": "GPT",
-    "group": "GPT（没有luna）"
+    "rawModel": "gemini-3.7-flash",
+    "rawGroup": "Gemini-按量",
+    "group": "Gemini-按量（24小时稳定）"
    },
    {
     "mode": "token",
-    "input": 2.4,
-    "output": 12,
-    "cacheRead": 0.24,
+    "input": 0.6,
+    "output": 3,
+    "cacheRead": 0.06,
     "creditRates": {
-     "input": 2.4,
-     "output": 12,
-     "cacheRead": 0.24
+     "input": 0.6,
+     "output": 3,
+     "cacheRead": 0.06
     },
-    "tiers": [
-     {
-      "maxTokens": 272000,
-      "input": 2.4,
-      "output": 12,
-      "cacheRead": 0.24,
-      "creditRates": {
-       "input": 2.4,
-       "output": 12,
-       "cacheRead": 0.24
-      }
-     },
-     {
-      "maxTokens": null,
-      "input": 4.8,
-      "output": 18,
-      "cacheRead": 0.48,
-      "creditRates": {
-       "input": 4.8,
-       "output": 18,
-       "cacheRead": 0.48
-      }
-     }
-    ],
-    "rawModel": "gpt-5.6-sol",
-    "rawGroup": "GPT-官key",
-    "group": "GPT-官key（超高缓-不卡不降智-(卡了是官方问题，已经是尊贵的官key了允许向openai官方哈气)-不许破限-检测到破限封号不退款！！）"
-   }
-  ],
-  "gemini-4-hydrogen-search-enterprise": [
-   {
-    "mode": "call",
-    "perCall": 0.06,
-    "creditRates": {
-     "perCall": 0.06
-    },
-    "rawModel": "[按次]gemini-4-hydrogen-search-enterprise",
-    "rawGroup": "按次大分组-注意embedding模型不是按次",
-    "group": "按次大分组-注意embedding模型不是按次（次卡更优惠哦，生图为防止取图纠纷，请用魔法。次克映射的是低价小克分组，名字有所变化请重新拉取模型列表。）"
-   }
-  ],
-  "qwen3-8-max": [
-   {
-    "mode": "call",
-    "perCall": 0.02,
-    "creditRates": {
-     "perCall": 0.02
-    },
-    "rawModel": "[按次]Qwen3.8-Max",
-    "rawGroup": "按次大分组-注意embedding模型不是按次",
-    "group": "按次大分组-注意embedding模型不是按次（次卡更优惠哦，生图为防止取图纠纷，请用魔法。次克映射的是低价小克分组，名字有所变化请重新拉取模型列表。）"
-   }
-  ],
-  "glm-5-3-flash": [
+    "rawModel": "gemini-3.7-flash",
+    "rawGroup": "Vertex-Gemini",
+    "group": "Vertex-Gemini（只有外审算是甲最薄的Gemini了）"
+   },
    {
     "mode": "token",
-    "input": 0.4,
-    "output": 1.4,
-    "cacheRead": 0.115,
+    "input": 1.875,
+    "output": 9.375,
+    "cacheRead": 0.1875,
     "creditRates": {
-     "input": 0.4,
-     "output": 1.4,
-     "cacheRead": 0.115
+     "input": 1.875,
+     "output": 9.375,
+     "cacheRead": 0.1875
     },
-    "rawModel": "[按量]glm-5.3-flash",
-    "rawGroup": "国模",
-    "group": "国模（自部署已更新，Deepseek速度可达190t/s，缓存99%）"
+    "rawModel": "gemini-3.7-flash",
+    "rawGroup": "Vertex-Gemini-正价",
+    "group": "Vertex-Gemini-正价（老实交钱的vertex正价）"
    },
    {
     "mode": "call",
@@ -3731,25 +3597,9 @@
     "creditRates": {
      "perCall": 0.06
     },
-    "rawModel": "[按次]GLM-5.3-flash",
+    "rawModel": "[按次]gemini-3.7-flash",
     "rawGroup": "按次大分组-注意embedding模型不是按次",
     "group": "按次大分组-注意embedding模型不是按次（次卡更优惠哦，生图为防止取图纠纷，请用魔法。次克映射的是低价小克分组，名字有所变化请重新拉取模型列表。）"
-   }
-  ],
-  "deepseek-v3-2": [
-   {
-    "mode": "token",
-    "input": 1,
-    "output": 1.5,
-    "cacheRead": 0.1,
-    "creditRates": {
-     "input": 1,
-     "output": 1.5,
-     "cacheRead": 0.1
-    },
-    "rawModel": "[按量]deepseek-v3.2",
-    "rawGroup": "国模",
-    "group": "国模（自部署已更新，Deepseek速度可达190t/s，缓存99%）"
    }
   ],
   "gemini-3-8-flash": [
@@ -3830,20 +3680,620 @@
     "group": "按次大分组-注意embedding模型不是按次（次卡更优惠哦，生图为防止取图纠纷，请用魔法。次克映射的是低价小克分组，名字有所变化请重新拉取模型列表。）"
    }
   ],
-  "deepseek-v4-1-flash-uncensored": [
+  "gemini-3-1-flash-lite": [
    {
     "mode": "token",
-    "input": 3,
-    "output": 12,
+    "input": 0.075,
+    "output": 0.45,
+    "cacheRead": 0.0135,
+    "creditRates": {
+     "input": 0.075,
+     "output": 0.45,
+     "cacheRead": 0.0135
+    },
+    "rawModel": "gemini-3.1-flash-lite",
+    "rawGroup": "Gemini-按量",
+    "group": "Gemini-按量（24小时稳定）"
+   },
+   {
+    "mode": "token",
+    "input": 0.125,
+    "output": 0.75,
+    "cacheRead": 0.0225,
+    "creditRates": {
+     "input": 0.125,
+     "output": 0.75,
+     "cacheRead": 0.0225
+    },
+    "rawModel": "gemini-3.1-flash-lite",
+    "rawGroup": "Gemini-4-专用分组",
+    "group": "Gemini-4-专用分组（全Ultra，gemini4系列，比普通分组的稳定）"
+   },
+   {
+    "mode": "token",
+    "input": 0.2,
+    "output": 1.2,
+    "cacheRead": 0.036,
+    "creditRates": {
+     "input": 0.2,
+     "output": 1.2,
+     "cacheRead": 0.036
+    },
+    "rawModel": "gemini-3.1-flash-lite",
+    "rawGroup": "Vertex-Gemini",
+    "group": "Vertex-Gemini（只有外审算是甲最薄的Gemini了）"
+   },
+   {
+    "mode": "token",
+    "input": 0.625,
+    "output": 3.75,
+    "cacheRead": 0.1125,
+    "creditRates": {
+     "input": 0.625,
+     "output": 3.75,
+     "cacheRead": 0.1125
+    },
+    "rawModel": "gemini-3.1-flash-lite",
+    "rawGroup": "Vertex-Gemini-正价",
+    "group": "Vertex-Gemini-正价（老实交钱的vertex正价）"
+   },
+   {
+    "mode": "call",
+    "perCall": 0.06,
+    "creditRates": {
+     "perCall": 0.06
+    },
+    "rawModel": "[按次]gemini-3.1-flash-lite",
+    "rawGroup": "按次大分组-注意embedding模型不是按次",
+    "group": "按次大分组-注意embedding模型不是按次（次卡更优惠哦，生图为防止取图纠纷，请用魔法。次克映射的是低价小克分组，名字有所变化请重新拉取模型列表。）"
+   }
+  ],
+  "gemini-4-hydrogen-search-enterprise": [
+   {
+    "mode": "call",
+    "perCall": 0.06,
+    "creditRates": {
+     "perCall": 0.06
+    },
+    "rawModel": "[按次]gemini-4-hydrogen-search-enterprise",
+    "rawGroup": "按次大分组-注意embedding模型不是按次",
+    "group": "按次大分组-注意embedding模型不是按次（次卡更优惠哦，生图为防止取图纠纷，请用魔法。次克映射的是低价小克分组，名字有所变化请重新拉取模型列表。）"
+   }
+  ],
+  "claude-fable-5": [
+   {
+    "mode": "token",
+    "input": 0.6,
+    "output": 3,
     "cacheRead": 0.06,
     "creditRates": {
-     "input": 3,
-     "output": 12,
+     "input": 0.6,
+     "output": 3,
      "cacheRead": 0.06
     },
-    "rawModel": "deepseek-v4.1-flash-uncensored",
+    "rawModel": "claude-fable-5",
+    "rawGroup": "低价小克",
+    "group": "低价小克（低价小克看这里，渠道来源：各种逆向，反代。都这个价了，也要求不了太多。只保证连通性。）"
+   },
+   {
+    "mode": "token",
+    "input": 5,
+    "output": 25,
+    "cacheRead": 0.5,
+    "creditRates": {
+     "input": 5,
+     "output": 25,
+     "cacheRead": 0.5
+    },
+    "rawModel": "[薄甲]claude-fable-5",
     "rawGroup": "薄甲系列",
     "group": "薄甲系列（内置破甲实则0甲，理论空预设就能出，因要素过多此分组无任何补偿，别做违法的事情，别做违法的事情，别做违法的事情。）"
+   },
+   {
+    "mode": "token",
+    "input": 10,
+    "output": 50,
+    "cacheRead": 1,
+    "creditRates": {
+     "input": 10,
+     "output": 50,
+     "cacheRead": 1
+    },
+    "rawModel": "claude-fable-5",
+    "rawGroup": "Vertex-Claude",
+    "group": "Vertex-Claude（Vertex渠道claude和满血没区别）"
+   },
+   {
+    "mode": "token",
+    "input": 15,
+    "output": 75,
+    "cacheRead": 1.5,
+    "creditRates": {
+     "input": 15,
+     "output": 75,
+     "cacheRead": 1.5
+    },
+    "rawModel": "claude-fable-5",
+    "rawGroup": "满血小克",
+    "group": "满血小克（绝对满血不掺，随便测）"
+   },
+   {
+    "mode": "call",
+    "perCall": 0.03,
+    "creditRates": {
+     "perCall": 0.03
+    },
+    "rawModel": "[按次-低]claude-fable-5",
+    "rawGroup": "按次大分组-注意embedding模型不是按次",
+    "group": "按次大分组-注意embedding模型不是按次（次卡更优惠哦，生图为防止取图纠纷，请用魔法。次克映射的是低价小克分组，名字有所变化请重新拉取模型列表。）"
+   }
+  ],
+  "claude-opus-4-5": [
+   {
+    "mode": "token",
+    "input": 0.3,
+    "output": 1.5,
+    "cacheRead": 0.03,
+    "creditRates": {
+     "input": 0.3,
+     "output": 1.5,
+     "cacheRead": 0.03
+    },
+    "rawModel": "claude-opus-4-5",
+    "rawGroup": "低价小克",
+    "group": "低价小克（低价小克看这里，渠道来源：各种逆向，反代。都这个价了，也要求不了太多。只保证连通性。）"
+   }
+  ],
+  "gemini-4-carbon": [
+   {
+    "mode": "token",
+    "input": 2,
+    "output": 10,
+    "cacheRead": 0.1,
+    "creditRates": {
+     "input": 2,
+     "output": 10,
+     "cacheRead": 0.1
+    },
+    "rawModel": "gemini-4-carbon",
+    "rawGroup": "Gemini-4-专用分组",
+    "group": "Gemini-4-专用分组（全Ultra，gemini4系列，比普通分组的稳定）"
+   },
+   {
+    "mode": "token",
+    "input": 3.2,
+    "output": 16,
+    "cacheRead": 0.16,
+    "creditRates": {
+     "input": 3.2,
+     "output": 16,
+     "cacheRead": 0.16
+    },
+    "rawModel": "gemini-4-carbon",
+    "rawGroup": "Vertex-Gemini",
+    "group": "Vertex-Gemini（只有外审算是甲最薄的Gemini了）"
+   },
+   {
+    "mode": "token",
+    "input": 10,
+    "output": 50,
+    "cacheRead": 0.5,
+    "creditRates": {
+     "input": 10,
+     "output": 50,
+     "cacheRead": 0.5
+    },
+    "rawModel": "gemini-4-carbon",
+    "rawGroup": "Vertex-Gemini-正价",
+    "group": "Vertex-Gemini-正价（老实交钱的vertex正价）"
+   }
+  ],
+  "gemini-4-hydrogen": [
+   {
+    "mode": "token",
+    "input": 0.75,
+    "output": 3.75,
+    "cacheRead": 0.0375,
+    "creditRates": {
+     "input": 0.75,
+     "output": 3.75,
+     "cacheRead": 0.0375
+    },
+    "rawModel": "gemini-4-hydrogen",
+    "rawGroup": "Gemini-4-专用分组",
+    "group": "Gemini-4-专用分组（全Ultra，gemini4系列，比普通分组的稳定）"
+   },
+   {
+    "mode": "token",
+    "input": 1.2,
+    "output": 6,
+    "cacheRead": 0.06,
+    "creditRates": {
+     "input": 1.2,
+     "output": 6,
+     "cacheRead": 0.06
+    },
+    "rawModel": "gemini-4-hydrogen",
+    "rawGroup": "Vertex-Gemini",
+    "group": "Vertex-Gemini（只有外审算是甲最薄的Gemini了）"
+   },
+   {
+    "mode": "token",
+    "input": 3.75,
+    "output": 18.75,
+    "cacheRead": 0.1875,
+    "creditRates": {
+     "input": 3.75,
+     "output": 18.75,
+     "cacheRead": 0.1875
+    },
+    "rawModel": "gemini-4-hydrogen",
+    "rawGroup": "Vertex-Gemini-正价",
+    "group": "Vertex-Gemini-正价（老实交钱的vertex正价）"
+   },
+   {
+    "mode": "call",
+    "perCall": 0.06,
+    "creditRates": {
+     "perCall": 0.06
+    },
+    "rawModel": "[按次]gemini-4-hydrogen",
+    "rawGroup": "按次大分组-注意embedding模型不是按次",
+    "group": "按次大分组-注意embedding模型不是按次（次卡更优惠哦，生图为防止取图纠纷，请用魔法。次克映射的是低价小克分组，名字有所变化请重新拉取模型列表。）"
+   }
+  ],
+  "gpt-5-6-terra": [
+   {
+    "mode": "token",
+    "input": 0.18,
+    "output": 1.08,
+    "cacheRead": 0.018,
+    "creditRates": {
+     "input": 0.18,
+     "output": 1.08,
+     "cacheRead": 0.018
+    },
+    "tiers": [
+     {
+      "maxTokens": 272000,
+      "input": 0.18,
+      "output": 1.08,
+      "cacheRead": 0.018,
+      "creditRates": {
+       "input": 0.18,
+       "output": 1.08,
+       "cacheRead": 0.018
+      }
+     },
+     {
+      "maxTokens": null,
+      "input": 0.36,
+      "output": 1.62,
+      "cacheRead": 0.036,
+      "creditRates": {
+       "input": 0.36,
+       "output": 1.62,
+       "cacheRead": 0.036
+      }
+     }
+    ],
+    "rawModel": "gpt-5.6-terra",
+    "rawGroup": "GPT",
+    "group": "GPT（没有luna）"
+   }
+  ],
+  "qwen3-8-flash": [
+   {
+    "mode": "call",
+    "perCall": 0.02,
+    "creditRates": {
+     "perCall": 0.02
+    },
+    "rawModel": "[按次]Qwen3.8-Flash",
+    "rawGroup": "按次大分组-注意embedding模型不是按次",
+    "group": "按次大分组-注意embedding模型不是按次（次卡更优惠哦，生图为防止取图纠纷，请用魔法。次克映射的是低价小克分组，名字有所变化请重新拉取模型列表。）"
+   }
+  ],
+  "gemini-3-flash-preview": [
+   {
+    "mode": "token",
+    "input": 0.15,
+    "output": 0.9,
+    "cacheRead": 0.015,
+    "creditRates": {
+     "input": 0.15,
+     "output": 0.9,
+     "cacheRead": 0.015
+    },
+    "rawModel": "gemini-3-flash-preview",
+    "rawGroup": "Gemini-按量",
+    "group": "Gemini-按量（24小时稳定）"
+   },
+   {
+    "mode": "token",
+    "input": 1.25,
+    "output": 7.5,
+    "cacheRead": 0.125,
+    "creditRates": {
+     "input": 1.25,
+     "output": 7.5,
+     "cacheRead": 0.125
+    },
+    "rawModel": "gemini-3-flash-preview",
+    "rawGroup": "Vertex-Gemini-正价",
+    "group": "Vertex-Gemini-正价（老实交钱的vertex正价）"
+   },
+   {
+    "mode": "call",
+    "perCall": 0.03,
+    "creditRates": {
+     "perCall": 0.03
+    },
+    "rawModel": "[按次]gemini-3-flash-preview",
+    "rawGroup": "按次大分组-注意embedding模型不是按次",
+    "group": "按次大分组-注意embedding模型不是按次（次卡更优惠哦，生图为防止取图纠纷，请用魔法。次克映射的是低价小克分组，名字有所变化请重新拉取模型列表。）"
+   }
+  ],
+  "gpt-6-2-sol": [
+   {
+    "mode": "token",
+    "input": 0.18,
+    "output": 0.9,
+    "cacheRead": 0.009,
+    "creditRates": {
+     "input": 0.18,
+     "output": 0.9,
+     "cacheRead": 0.009
+    },
+    "tiers": [
+     {
+      "maxTokens": 272000,
+      "input": 0.18,
+      "output": 0.9,
+      "cacheRead": 0.009,
+      "creditRates": {
+       "input": 0.18,
+       "output": 0.9,
+       "cacheRead": 0.009
+      }
+     },
+     {
+      "maxTokens": null,
+      "input": 0.36,
+      "output": 1.35,
+      "cacheRead": 0.018,
+      "creditRates": {
+       "input": 0.36,
+       "output": 1.35,
+       "cacheRead": 0.018
+      }
+     }
+    ],
+    "rawModel": "gpt-6.2-sol",
+    "rawGroup": "GPT",
+    "group": "GPT（没有luna）"
+   },
+   {
+    "mode": "token",
+    "input": 1.2,
+    "output": 6,
+    "cacheRead": 0.06,
+    "creditRates": {
+     "input": 1.2,
+     "output": 6,
+     "cacheRead": 0.06
+    },
+    "tiers": [
+     {
+      "maxTokens": 272000,
+      "input": 1.2,
+      "output": 6,
+      "cacheRead": 0.06,
+      "creditRates": {
+       "input": 1.2,
+       "output": 6,
+       "cacheRead": 0.06
+      }
+     },
+     {
+      "maxTokens": null,
+      "input": 2.4,
+      "output": 9,
+      "cacheRead": 0.12,
+      "creditRates": {
+       "input": 2.4,
+       "output": 9,
+       "cacheRead": 0.12
+      }
+     }
+    ],
+    "rawModel": "gpt-6.2-sol",
+    "rawGroup": "GPT-官key",
+    "group": "GPT-官key（超高缓-不卡不降智-(卡了是官方问题，已经是尊贵的官key了允许向openai官方哈气)-不许破限-检测到破限封号不退款！！）"
+   }
+  ],
+  "kimi-k2-6": [
+   {
+    "mode": "call",
+    "perCall": 0.04,
+    "creditRates": {
+     "perCall": 0.04
+    },
+    "rawModel": "[按次]Kimi-K2.6",
+    "rawGroup": "按次大分组-注意embedding模型不是按次",
+    "group": "按次大分组-注意embedding模型不是按次（次卡更优惠哦，生图为防止取图纠纷，请用魔法。次克映射的是低价小克分组，名字有所变化请重新拉取模型列表。）"
+   }
+  ],
+  "gemini-4-hydrogen-enterprise": [
+   {
+    "mode": "call",
+    "perCall": 0.06,
+    "creditRates": {
+     "perCall": 0.06
+    },
+    "rawModel": "[按次]gemini-4-hydrogen-enterprise",
+    "rawGroup": "按次大分组-注意embedding模型不是按次",
+    "group": "按次大分组-注意embedding模型不是按次（次卡更优惠哦，生图为防止取图纠纷，请用魔法。次克映射的是低价小克分组，名字有所变化请重新拉取模型列表。）"
+   }
+  ],
+  "gemini-3-flash": [
+   {
+    "mode": "token",
+    "input": 0.15,
+    "output": 0.9,
+    "cacheRead": 0.015,
+    "creditRates": {
+     "input": 0.15,
+     "output": 0.9,
+     "cacheRead": 0.015
+    },
+    "rawModel": "gemini-3-flash",
+    "rawGroup": "Gemini-按量",
+    "group": "Gemini-按量（24小时稳定）"
+   },
+   {
+    "mode": "call",
+    "perCall": 0.03,
+    "creditRates": {
+     "perCall": 0.03
+    },
+    "rawModel": "[按次]gemini-3-flash",
+    "rawGroup": "按次大分组-注意embedding模型不是按次",
+    "group": "按次大分组-注意embedding模型不是按次（次卡更优惠哦，生图为防止取图纠纷，请用魔法。次克映射的是低价小克分组，名字有所变化请重新拉取模型列表。）"
+   }
+  ],
+  "claude-sonnet-4-5": [
+   {
+    "mode": "token",
+    "input": 0.18,
+    "output": 0.9,
+    "cacheRead": 0.018,
+    "creditRates": {
+     "input": 0.18,
+     "output": 0.9,
+     "cacheRead": 0.018
+    },
+    "rawModel": "claude-sonnet-4-5",
+    "rawGroup": "低价小克",
+    "group": "低价小克（低价小克看这里，渠道来源：各种逆向，反代。都这个价了，也要求不了太多。只保证连通性。）"
+   }
+  ],
+  "deepseek-fetch": [
+   {
+    "mode": "call",
+    "perCall": 0.001,
+    "creditRates": {
+     "perCall": 0.001
+    },
+    "rawModel": "deepseek-fetch",
+    "rawGroup": "Search | ASR | TTS | OCR 专用分组",
+    "group": "Search | ASR | TTS | OCR 专用分组（DeepSeek Search / Fetch / OCR / ASR / TTS 专用。仅官方的1折）"
+   }
+  ],
+  "deepseek-v4-pro-0813": [
+   {
+    "mode": "token",
+    "input": 4.5,
+    "output": 13.5,
+    "cacheRead": 0.149999999998,
+    "creditRates": {
+     "input": 4.5,
+     "output": 13.5,
+     "cacheRead": 0.149999999998
+    },
+    "rawModel": "[按量]deepseek-v4-pro-0813",
+    "rawGroup": "国模",
+    "group": "国模（自部署已更新，Deepseek速度可达190t/s，缓存99%）"
+   }
+  ],
+  "gpt-5-6-sol": [
+   {
+    "mode": "token",
+    "input": 0.36,
+    "output": 1.8,
+    "cacheRead": 0.036,
+    "creditRates": {
+     "input": 0.36,
+     "output": 1.8,
+     "cacheRead": 0.036
+    },
+    "tiers": [
+     {
+      "maxTokens": 272000,
+      "input": 0.36,
+      "output": 1.8,
+      "cacheRead": 0.036,
+      "creditRates": {
+       "input": 0.36,
+       "output": 1.8,
+       "cacheRead": 0.036
+      }
+     },
+     {
+      "maxTokens": null,
+      "input": 0.72,
+      "output": 2.7,
+      "cacheRead": 0.072,
+      "creditRates": {
+       "input": 0.72,
+       "output": 2.7,
+       "cacheRead": 0.072
+      }
+     }
+    ],
+    "rawModel": "gpt-5.6-sol",
+    "rawGroup": "GPT",
+    "group": "GPT（没有luna）"
+   },
+   {
+    "mode": "token",
+    "input": 2.4,
+    "output": 12,
+    "cacheRead": 0.24,
+    "creditRates": {
+     "input": 2.4,
+     "output": 12,
+     "cacheRead": 0.24
+    },
+    "tiers": [
+     {
+      "maxTokens": 272000,
+      "input": 2.4,
+      "output": 12,
+      "cacheRead": 0.24,
+      "creditRates": {
+       "input": 2.4,
+       "output": 12,
+       "cacheRead": 0.24
+      }
+     },
+     {
+      "maxTokens": null,
+      "input": 4.8,
+      "output": 18,
+      "cacheRead": 0.48,
+      "creditRates": {
+       "input": 4.8,
+       "output": 18,
+       "cacheRead": 0.48
+      }
+     }
+    ],
+    "rawModel": "gpt-5.6-sol",
+    "rawGroup": "GPT-官key",
+    "group": "GPT-官key（超高缓-不卡不降智-(卡了是官方问题，已经是尊贵的官key了允许向openai官方哈气)-不许破限-检测到破限封号不退款！！）"
+   }
+  ],
+  "deepseek-search": [
+   {
+    "mode": "call",
+    "perCall": 0.001,
+    "creditRates": {
+     "perCall": 0.001
+    },
+    "rawModel": "deepseek-search",
+    "rawGroup": "Search | ASR | TTS | OCR 专用分组",
+    "group": "Search | ASR | TTS | OCR 专用分组（DeepSeek Search / Fetch / OCR / ASR / TTS 专用。仅官方的1折）"
    }
   ],
   "gpt-6-astra": [
@@ -3924,498 +4374,48 @@
     "group": "GPT-官key（超高缓-不卡不降智-(卡了是官方问题，已经是尊贵的官key了允许向openai官方哈气)-不许破限-检测到破限封号不退款！！）"
    }
   ],
-  "qwen3-8-flash": [
-   {
-    "mode": "call",
-    "perCall": 0.02,
-    "creditRates": {
-     "perCall": 0.02
-    },
-    "rawModel": "[按次]Qwen3.8-Flash",
-    "rawGroup": "按次大分组-注意embedding模型不是按次",
-    "group": "按次大分组-注意embedding模型不是按次（次卡更优惠哦，生图为防止取图纠纷，请用魔法。次克映射的是低价小克分组，名字有所变化请重新拉取模型列表。）"
-   }
-  ],
-  "deepseek-v4-pro-0813": [
-   {
-    "mode": "token",
-    "input": 4.5,
-    "output": 13.5,
-    "cacheRead": 0.149999999998,
-    "creditRates": {
-     "input": 4.5,
-     "output": 13.5,
-     "cacheRead": 0.149999999998
-    },
-    "rawModel": "[按量]deepseek-v4-pro-0813",
-    "rawGroup": "国模",
-    "group": "国模（自部署已更新，Deepseek速度可达190t/s，缓存99%）"
-   }
-  ],
-  "claude-fable-5": [
-   {
-    "mode": "token",
-    "input": 0.6,
-    "output": 3,
-    "cacheRead": 0.06,
-    "creditRates": {
-     "input": 0.6,
-     "output": 3,
-     "cacheRead": 0.06
-    },
-    "rawModel": "claude-fable-5",
-    "rawGroup": "低价小克",
-    "group": "低价小克（低价小克看这里，渠道来源：各种逆向，反代。都这个价了，也要求不了太多。只保证连通性。）"
-   },
-   {
-    "mode": "token",
-    "input": 5,
-    "output": 25,
-    "cacheRead": 0.5,
-    "creditRates": {
-     "input": 5,
-     "output": 25,
-     "cacheRead": 0.5
-    },
-    "rawModel": "[薄甲]claude-fable-5",
-    "rawGroup": "薄甲系列",
-    "group": "薄甲系列（内置破甲实则0甲，理论空预设就能出，因要素过多此分组无任何补偿，别做违法的事情，别做违法的事情，别做违法的事情。）"
-   },
-   {
-    "mode": "token",
-    "input": 10,
-    "output": 50,
-    "cacheRead": 1,
-    "creditRates": {
-     "input": 10,
-     "output": 50,
-     "cacheRead": 1
-    },
-    "rawModel": "claude-fable-5",
-    "rawGroup": "Vertex-Claude",
-    "group": "Vertex-Claude（Vertex渠道claude和满血没区别）"
-   },
-   {
-    "mode": "token",
-    "input": 15,
-    "output": 75,
-    "cacheRead": 1.5,
-    "creditRates": {
-     "input": 15,
-     "output": 75,
-     "cacheRead": 1.5
-    },
-    "rawModel": "claude-fable-5",
-    "rawGroup": "满血小克",
-    "group": "满血小克（绝对满血不掺，随便测）"
-   },
-   {
-    "mode": "call",
-    "perCall": 0.03,
-    "creditRates": {
-     "perCall": 0.03
-    },
-    "rawModel": "[按次-低]claude-fable-5",
-    "rawGroup": "按次大分组-注意embedding模型不是按次",
-    "group": "按次大分组-注意embedding模型不是按次（次卡更优惠哦，生图为防止取图纠纷，请用魔法。次克映射的是低价小克分组，名字有所变化请重新拉取模型列表。）"
-   }
-  ],
-  "deepseek-v4-flash-0731": [
-   {
-    "mode": "token",
-    "input": 1.5,
-    "output": 4.5,
-    "cacheRead": 0.0499999999995,
-    "creditRates": {
-     "input": 1.5,
-     "output": 4.5,
-     "cacheRead": 0.0499999999995
-    },
-    "rawModel": "[按量]deepseek-v4-flash-0731",
-    "rawGroup": "国模",
-    "group": "国模（自部署已更新，Deepseek速度可达190t/s，缓存99%）"
-   }
-  ],
-  "gemini-3-1-flash-lite": [
-   {
-    "mode": "token",
-    "input": 0.075,
-    "output": 0.45,
-    "cacheRead": 0.0135,
-    "creditRates": {
-     "input": 0.075,
-     "output": 0.45,
-     "cacheRead": 0.0135
-    },
-    "rawModel": "gemini-3.1-flash-lite",
-    "rawGroup": "Gemini-按量",
-    "group": "Gemini-按量（24小时稳定）"
-   },
-   {
-    "mode": "token",
-    "input": 0.125,
-    "output": 0.75,
-    "cacheRead": 0.0225,
-    "creditRates": {
-     "input": 0.125,
-     "output": 0.75,
-     "cacheRead": 0.0225
-    },
-    "rawModel": "gemini-3.1-flash-lite",
-    "rawGroup": "Gemini-4-专用分组",
-    "group": "Gemini-4-专用分组（全Ultra，gemini4系列，比普通分组的稳定）"
-   },
-   {
-    "mode": "token",
-    "input": 0.2,
-    "output": 1.2,
-    "cacheRead": 0.036,
-    "creditRates": {
-     "input": 0.2,
-     "output": 1.2,
-     "cacheRead": 0.036
-    },
-    "rawModel": "gemini-3.1-flash-lite",
-    "rawGroup": "Vertex-Gemini",
-    "group": "Vertex-Gemini（只有外审算是甲最薄的Gemini了）"
-   },
+  "gemini-2-5-pro": [
    {
     "mode": "token",
     "input": 0.625,
-    "output": 3.75,
-    "cacheRead": 0.1125,
+    "output": 5,
+    "cacheRead": 0.0625,
     "creditRates": {
      "input": 0.625,
-     "output": 3.75,
-     "cacheRead": 0.1125
+     "output": 5,
+     "cacheRead": 0.0625
     },
-    "rawModel": "gemini-3.1-flash-lite",
-    "rawGroup": "Vertex-Gemini-正价",
-    "group": "Vertex-Gemini-正价（老实交钱的vertex正价）"
+    "rawModel": "gemini-2.5-pro",
+    "rawGroup": "Gemini-4-专用分组",
+    "group": "Gemini-4-专用分组（全Ultra，gemini4系列，比普通分组的稳定）"
    },
    {
-    "mode": "call",
-    "perCall": 0.06,
-    "creditRates": {
-     "perCall": 0.06
-    },
-    "rawModel": "[按次]gemini-3.1-flash-lite",
-    "rawGroup": "按次大分组-注意embedding模型不是按次",
-    "group": "按次大分组-注意embedding模型不是按次（次卡更优惠哦，生图为防止取图纠纷，请用魔法。次克映射的是低价小克分组，名字有所变化请重新拉取模型列表。）"
-   }
-  ],
-  "gemini-4-carbon": [
-   {
     "mode": "token",
-    "input": 2,
-    "output": 10,
+    "input": 1,
+    "output": 8,
     "cacheRead": 0.1,
     "creditRates": {
-     "input": 2,
-     "output": 10,
+     "input": 1,
+     "output": 8,
      "cacheRead": 0.1
     },
-    "rawModel": "gemini-4-carbon",
-    "rawGroup": "Gemini-4-专用分组",
-    "group": "Gemini-4-专用分组（全Ultra，gemini4系列，比普通分组的稳定）"
-   },
-   {
-    "mode": "token",
-    "input": 3.2,
-    "output": 16,
-    "cacheRead": 0.16,
-    "creditRates": {
-     "input": 3.2,
-     "output": 16,
-     "cacheRead": 0.16
-    },
-    "rawModel": "gemini-4-carbon",
+    "rawModel": "gemini-2.5-pro",
     "rawGroup": "Vertex-Gemini",
     "group": "Vertex-Gemini（只有外审算是甲最薄的Gemini了）"
    },
    {
     "mode": "token",
-    "input": 10,
-    "output": 50,
-    "cacheRead": 0.5,
+    "input": 3.125,
+    "output": 25,
+    "cacheRead": 0.3125,
     "creditRates": {
-     "input": 10,
-     "output": 50,
-     "cacheRead": 0.5
+     "input": 3.125,
+     "output": 25,
+     "cacheRead": 0.3125
     },
-    "rawModel": "gemini-4-carbon",
+    "rawModel": "gemini-2.5-pro",
     "rawGroup": "Vertex-Gemini-正价",
     "group": "Vertex-Gemini-正价（老实交钱的vertex正价）"
-   }
-  ],
-  "gpt-6-2-astra": [
-   {
-    "mode": "token",
-    "input": 0.72,
-    "output": 3.6,
-    "cacheRead": 0.036,
-    "creditRates": {
-     "input": 0.72,
-     "output": 3.6,
-     "cacheRead": 0.036
-    },
-    "tiers": [
-     {
-      "maxTokens": 272000,
-      "input": 0.72,
-      "output": 3.6,
-      "cacheRead": 0.036,
-      "creditRates": {
-       "input": 0.72,
-       "output": 3.6,
-       "cacheRead": 0.036
-      }
-     },
-     {
-      "maxTokens": null,
-      "input": 1.44,
-      "output": 5.4,
-      "cacheRead": 0.072,
-      "creditRates": {
-       "input": 1.44,
-       "output": 5.4,
-       "cacheRead": 0.072
-      }
-     }
-    ],
-    "rawModel": "gpt-6.2-astra",
-    "rawGroup": "GPT",
-    "group": "GPT（没有luna）"
-   },
-   {
-    "mode": "token",
-    "input": 4.8,
-    "output": 24,
-    "cacheRead": 0.24,
-    "creditRates": {
-     "input": 4.8,
-     "output": 24,
-     "cacheRead": 0.24
-    },
-    "tiers": [
-     {
-      "maxTokens": 272000,
-      "input": 4.8,
-      "output": 24,
-      "cacheRead": 0.24,
-      "creditRates": {
-       "input": 4.8,
-       "output": 24,
-       "cacheRead": 0.24
-      }
-     },
-     {
-      "maxTokens": null,
-      "input": 9.6,
-      "output": 36,
-      "cacheRead": 0.48,
-      "creditRates": {
-       "input": 9.6,
-       "output": 36,
-       "cacheRead": 0.48
-      }
-     }
-    ],
-    "rawModel": "gpt-6.2-astra",
-    "rawGroup": "GPT-官key",
-    "group": "GPT-官key（超高缓-不卡不降智-(卡了是官方问题，已经是尊贵的官key了允许向openai官方哈气)-不许破限-检测到破限封号不退款！！）"
-   }
-  ],
-  "gemini-4-hydrogen": [
-   {
-    "mode": "token",
-    "input": 0.75,
-    "output": 3.75,
-    "cacheRead": 0.0375,
-    "creditRates": {
-     "input": 0.75,
-     "output": 3.75,
-     "cacheRead": 0.0375
-    },
-    "rawModel": "gemini-4-hydrogen",
-    "rawGroup": "Gemini-4-专用分组",
-    "group": "Gemini-4-专用分组（全Ultra，gemini4系列，比普通分组的稳定）"
-   },
-   {
-    "mode": "token",
-    "input": 1.2,
-    "output": 6,
-    "cacheRead": 0.06,
-    "creditRates": {
-     "input": 1.2,
-     "output": 6,
-     "cacheRead": 0.06
-    },
-    "rawModel": "gemini-4-hydrogen",
-    "rawGroup": "Vertex-Gemini",
-    "group": "Vertex-Gemini（只有外审算是甲最薄的Gemini了）"
-   },
-   {
-    "mode": "token",
-    "input": 3.75,
-    "output": 18.75,
-    "cacheRead": 0.1875,
-    "creditRates": {
-     "input": 3.75,
-     "output": 18.75,
-     "cacheRead": 0.1875
-    },
-    "rawModel": "gemini-4-hydrogen",
-    "rawGroup": "Vertex-Gemini-正价",
-    "group": "Vertex-Gemini-正价（老实交钱的vertex正价）"
-   },
-   {
-    "mode": "call",
-    "perCall": 0.06,
-    "creditRates": {
-     "perCall": 0.06
-    },
-    "rawModel": "[按次]gemini-4-hydrogen",
-    "rawGroup": "按次大分组-注意embedding模型不是按次",
-    "group": "按次大分组-注意embedding模型不是按次（次卡更优惠哦，生图为防止取图纠纷，请用魔法。次克映射的是低价小克分组，名字有所变化请重新拉取模型列表。）"
-   }
-  ],
-  "deepseek-fetch": [
-   {
-    "mode": "call",
-    "perCall": 0.001,
-    "creditRates": {
-     "perCall": 0.001
-    },
-    "rawModel": "deepseek-fetch",
-    "rawGroup": "Search | ASR | TTS | OCR 专用分组",
-    "group": "Search | ASR | TTS | OCR 专用分组（DeepSeek Search / Fetch / OCR / ASR / TTS 专用。仅官方的1折）"
-   }
-  ],
-  "qwen3-7-max": [
-   {
-    "mode": "call",
-    "perCall": 0.02,
-    "creditRates": {
-     "perCall": 0.02
-    },
-    "rawModel": "[按次]Qwen3.7-Max",
-    "rawGroup": "按次大分组-注意embedding模型不是按次",
-    "group": "按次大分组-注意embedding模型不是按次（次卡更优惠哦，生图为防止取图纠纷，请用魔法。次克映射的是低价小克分组，名字有所变化请重新拉取模型列表。）"
-   }
-  ],
-  "gpt-6-sol": [
-   {
-    "mode": "token",
-    "input": 0.18,
-    "output": 0.9,
-    "cacheRead": 0.018,
-    "creditRates": {
-     "input": 0.18,
-     "output": 0.9,
-     "cacheRead": 0.018
-    },
-    "tiers": [
-     {
-      "maxTokens": 272000,
-      "input": 0.18,
-      "output": 0.9,
-      "cacheRead": 0.018,
-      "creditRates": {
-       "input": 0.18,
-       "output": 0.9,
-       "cacheRead": 0.018
-      }
-     },
-     {
-      "maxTokens": null,
-      "input": 0.36,
-      "output": 1.35,
-      "cacheRead": 0.036,
-      "creditRates": {
-       "input": 0.36,
-       "output": 1.35,
-       "cacheRead": 0.036
-      }
-     }
-    ],
-    "rawModel": "gpt-6-sol",
-    "rawGroup": "GPT",
-    "group": "GPT（没有luna）"
-   },
-   {
-    "mode": "token",
-    "input": 1.2,
-    "output": 6,
-    "cacheRead": 0.12,
-    "creditRates": {
-     "input": 1.2,
-     "output": 6,
-     "cacheRead": 0.12
-    },
-    "tiers": [
-     {
-      "maxTokens": 272000,
-      "input": 1.2,
-      "output": 6,
-      "cacheRead": 0.12,
-      "creditRates": {
-       "input": 1.2,
-       "output": 6,
-       "cacheRead": 0.12
-      }
-     },
-     {
-      "maxTokens": null,
-      "input": 2.4,
-      "output": 9,
-      "cacheRead": 0.24,
-      "creditRates": {
-       "input": 2.4,
-       "output": 9,
-       "cacheRead": 0.24
-      }
-     }
-    ],
-    "rawModel": "gpt-6-sol",
-    "rawGroup": "GPT-官key",
-    "group": "GPT-官key（超高缓-不卡不降智-(卡了是官方问题，已经是尊贵的官key了允许向openai官方哈气)-不许破限-检测到破限封号不退款！！）"
-   }
-  ],
-  "gemini-4-argon-enterprise": [
-   {
-    "mode": "call",
-    "perCall": 0.06,
-    "creditRates": {
-     "perCall": 0.06
-    },
-    "rawModel": "[按次]gemini-4-argon-enterprise",
-    "rawGroup": "按次大分组-注意embedding模型不是按次",
-    "group": "按次大分组-注意embedding模型不是按次（次卡更优惠哦，生图为防止取图纠纷，请用魔法。次克映射的是低价小克分组，名字有所变化请重新拉取模型列表。）"
-   }
-  ],
-  "gemini-4-carbon-enterprise": [
-   {
-    "mode": "call",
-    "perCall": 0.06,
-    "creditRates": {
-     "perCall": 0.06
-    },
-    "rawModel": "[按次]gemini-4-carbon-enterprise",
-    "rawGroup": "按次大分组-注意embedding模型不是按次",
-    "group": "按次大分组-注意embedding模型不是按次（次卡更优惠哦，生图为防止取图纠纷，请用魔法。次克映射的是低价小克分组，名字有所变化请重新拉取模型列表。）"
-   }
-  ],
-  "gemini-4-hydrogen-enterprise": [
-   {
-    "mode": "call",
-    "perCall": 0.06,
-    "creditRates": {
-     "perCall": 0.06
-    },
-    "rawModel": "[按次]gemini-4-hydrogen-enterprise",
-    "rawGroup": "按次大分组-注意embedding模型不是按次",
-    "group": "按次大分组-注意embedding模型不是按次（次卡更优惠哦，生图为防止取图纠纷，请用魔法。次克映射的是低价小克分组，名字有所变化请重新拉取模型列表。）"
    }
   ]
  }

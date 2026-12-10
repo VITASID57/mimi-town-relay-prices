@@ -1,20 +1,62 @@
 {
  "pricingVersion": 2,
- "checkedAt": "2026-12-09",
+ "checkedAt": "2026-12-10",
  "recharge": {
   "rate": 1,
   "known": true
  },
  "offers": {
-  "grok-4-6-c": {
+  "kimi-k3-c": {
    "mode": "call",
-   "perCall": 0.02,
+   "perCall": 0.025,
    "creditRates": {
-    "perCall": 0.02
+    "perCall": 0.025
    },
-   "rawModel": "grok-4.6-c",
+   "rawModel": "kimi-k3-c",
    "rawGroup": "default",
    "group": "default（默认分组）"
+  },
+  "claude-opus-5": {
+   "mode": "token",
+   "input": 5,
+   "output": 25,
+   "cacheRead": 0.5,
+   "creditRates": {
+    "input": 5,
+    "output": 25,
+    "cacheRead": 0.5
+   },
+   "rawModel": "claude-opus-5",
+   "rawGroup": "vip3",
+   "group": "vip3"
+  },
+  "claude-sonnet-5-5": {
+   "mode": "token",
+   "input": 2,
+   "output": 10,
+   "cacheRead": 0.1,
+   "creditRates": {
+    "input": 2,
+    "output": 10,
+    "cacheRead": 0.1
+   },
+   "rawModel": "claude-sonnet-5-5",
+   "rawGroup": "vip3",
+   "group": "vip3"
+  },
+  "deepseek-v4-flash-0731": {
+   "mode": "token",
+   "input": 0.055,
+   "output": 0.055,
+   "cacheRead": null,
+   "creditRates": {
+    "input": 0.055,
+    "output": 0.055,
+    "cacheRead": null
+   },
+   "rawModel": "deepseek-ai/deepseek-v4-flash-0731",
+   "rawGroup": "限时公益",
+   "group": "限时公益（羊毛渠道，不定时限量供应）"
   },
   "deepseek-v4-pro-0813": {
    "mode": "token",
@@ -30,25 +72,73 @@
    "rawGroup": "限时公益",
    "group": "限时公益（羊毛渠道，不定时限量供应）"
   },
-  "claude-opus-4-6-c": {
-   "mode": "call",
-   "perCall": 0.11,
+  "gpt-oss-120b": {
+   "mode": "token",
+   "input": 0.005,
+   "output": 0.005,
+   "cacheRead": null,
    "creditRates": {
-    "perCall": 0.11
+    "input": 0.005,
+    "output": 0.005,
+    "cacheRead": null
    },
-   "rawModel": "claude-opus-4-6-c",
-   "rawGroup": "default",
-   "group": "default（默认分组）"
+   "rawModel": "openai/gpt-oss-120b",
+   "rawGroup": "限时公益",
+   "group": "限时公益（羊毛渠道，不定时限量供应）"
   },
-  "gpt-5-5-c": {
+  "deepseek-ai-v4-pro-c": {
    "mode": "call",
    "perCall": 0.03,
    "creditRates": {
     "perCall": 0.03
    },
-   "rawModel": "gpt-5.5-c",
+   "rawModel": "deepseek-ai-v4-pro-c",
    "rawGroup": "default",
    "group": "default（默认分组）"
+  },
+  "deepseek-v4-1-flash-c": {
+   "mode": "call",
+   "perCall": 0.005,
+   "creditRates": {
+    "perCall": 0.005
+   },
+   "rawModel": "deepseek-v4.1-flash-c",
+   "rawGroup": "default",
+   "group": "default（默认分组）"
+  },
+  "grok-4-6-c": {
+   "mode": "call",
+   "perCall": 0.02,
+   "creditRates": {
+    "perCall": 0.02
+   },
+   "rawModel": "grok-4.6-c",
+   "rawGroup": "default",
+   "group": "default（默认分组）"
+  },
+  "qwen3-8-max-c": {
+   "mode": "call",
+   "perCall": 0.03,
+   "creditRates": {
+    "perCall": 0.03
+   },
+   "rawModel": "qwen3.8-max-c",
+   "rawGroup": "default",
+   "group": "default（默认分组）"
+  },
+  "claude-opus-5-5": {
+   "mode": "token",
+   "input": 4,
+   "output": 20,
+   "cacheRead": 0.2,
+   "creditRates": {
+    "input": 4,
+    "output": 20,
+    "cacheRead": 0.2
+   },
+   "rawModel": "claude-opus-5-5",
+   "rawGroup": "vip3",
+   "group": "vip3"
   },
   "kimi-k3": {
    "mode": "token",
@@ -64,16 +154,6 @@
    "rawGroup": "限时公益",
    "group": "限时公益（羊毛渠道，不定时限量供应）"
   },
-  "claude-opus-5-5-c": {
-   "mode": "call",
-   "perCall": 0.1,
-   "creditRates": {
-    "perCall": 0.1
-   },
-   "rawModel": "claude-opus-5-5-c",
-   "rawGroup": "default",
-   "group": "default（默认分组）"
-  },
   "claude-sonnet-5-5-c": {
    "mode": "call",
    "perCall": 0.08,
@@ -84,141 +164,13 @@
    "rawGroup": "default",
    "group": "default（默认分组）"
   },
-  "gpt-5-6-sol-c": {
-   "mode": "call",
-   "perCall": 0.03,
-   "creditRates": {
-    "perCall": 0.03
-   },
-   "rawModel": "gpt-5.6-sol-c",
-   "rawGroup": "default",
-   "group": "default（默认分组）"
-  },
-  "kimi-k3-c": {
+  "gemini-4-hydrogen-c": {
    "mode": "call",
    "perCall": 0.025,
    "creditRates": {
     "perCall": 0.025
    },
-   "rawModel": "kimi-k3-c",
-   "rawGroup": "default",
-   "group": "default（默认分组）"
-  },
-  "gemini-3-1-pro-low": {
-   "mode": "call",
-   "perCall": 0.025,
-   "creditRates": {
-    "perCall": 0.025
-   },
-   "rawModel": "[anti-c]gemini-3.1-pro-low",
-   "rawGroup": "default",
-   "group": "default（默认分组）"
-  },
-  "gpt-6-sol": {
-   "mode": "token",
-   "input": 0.4,
-   "output": 2,
-   "cacheRead": 0.04,
-   "creditRates": {
-    "input": 0.4,
-    "output": 2,
-    "cacheRead": 0.04
-   },
-   "tiers": [
-    {
-     "maxTokens": 272000,
-     "input": 0.4,
-     "output": 2,
-     "cacheRead": 0.04,
-     "creditRates": {
-      "input": 0.4,
-      "output": 2,
-      "cacheRead": 0.04
-     }
-    },
-    {
-     "maxTokens": null,
-     "input": 0.8,
-     "output": 3,
-     "cacheRead": 0.08,
-     "creditRates": {
-      "input": 0.8,
-      "output": 3,
-      "cacheRead": 0.08
-     }
-    }
-   ],
-   "rawModel": "gpt-6-sol",
-   "rawGroup": "OpenAI",
-   "group": "OpenAI（GPT分组）"
-  },
-  "gemini-4-carbon-c": {
-   "mode": "call",
-   "perCall": 0.025,
-   "creditRates": {
-    "perCall": 0.025
-   },
-   "rawModel": "gemini-4-carbon-c",
-   "rawGroup": "default",
-   "group": "default（默认分组）"
-  },
-  "glm-5-2-c": {
-   "mode": "call",
-   "perCall": 0.02,
-   "creditRates": {
-    "perCall": 0.02
-   },
-   "rawModel": "glm-5.2-c",
-   "rawGroup": "default",
-   "group": "default（默认分组）"
-  },
-  "gpt-5-6-terra-c": {
-   "mode": "call",
-   "perCall": 0.015,
-   "creditRates": {
-    "perCall": 0.015
-   },
-   "rawModel": "gpt-5.6-terra-c",
-   "rawGroup": "default",
-   "group": "default（默认分组）"
-  },
-  "qwen3-8-max-c": {
-   "mode": "call",
-   "perCall": 0.03,
-   "creditRates": {
-    "perCall": 0.03
-   },
-   "rawModel": "qwen3.8-max-c",
-   "rawGroup": "default",
-   "group": "default（默认分组）"
-  },
-  "claude-opus-4-8-c": {
-   "mode": "call",
-   "perCall": 0.1,
-   "creditRates": {
-    "perCall": 0.1
-   },
-   "rawModel": "claude-opus-4-8-c",
-   "rawGroup": "default",
-   "group": "default（默认分组）"
-  },
-  "gemini-3-8-flash-c": {
-   "mode": "call",
-   "perCall": 0.01,
-   "creditRates": {
-    "perCall": 0.01
-   },
-   "rawModel": "gemini-3.8-flash-c",
-   "rawGroup": "default",
-   "group": "default（默认分组）"
-  },
-  "glm-5-3-c": {
-   "mode": "call",
-   "perCall": 0.02,
-   "creditRates": {
-    "perCall": 0.02
-   },
-   "rawModel": "glm-5.3-c",
+   "rawModel": "gemini-4-hydrogen-c",
    "rawGroup": "default",
    "group": "default（默认分组）"
   },
@@ -250,130 +202,6 @@
    "rawGroup": "OpenAI",
    "group": "OpenAI（GPT分组）"
   },
-  "gpt-6-2-sol": {
-   "mode": "token",
-   "input": 0.4,
-   "output": 2,
-   "cacheRead": 0.02,
-   "creditRates": {
-    "input": 0.4,
-    "output": 2,
-    "cacheRead": 0.02
-   },
-   "rawModel": "gpt-6.2-sol",
-   "rawGroup": "OpenAI",
-   "group": "OpenAI（GPT分组）"
-  },
-  "deepseek-v4-flash-0731": {
-   "mode": "token",
-   "input": 0.055,
-   "output": 0.055,
-   "cacheRead": null,
-   "creditRates": {
-    "input": 0.055,
-    "output": 0.055,
-    "cacheRead": null
-   },
-   "rawModel": "deepseek-ai/deepseek-v4-flash-0731",
-   "rawGroup": "限时公益",
-   "group": "限时公益（羊毛渠道，不定时限量供应）"
-  },
-  "gpt-5-6-sol": {
-   "mode": "token",
-   "input": 1,
-   "output": 6,
-   "cacheRead": 0.1,
-   "creditRates": {
-    "input": 1,
-    "output": 6,
-    "cacheRead": 0.1
-   },
-   "tiers": [
-    {
-     "maxTokens": 272000,
-     "input": 1,
-     "output": 6,
-     "cacheRead": 0.1,
-     "creditRates": {
-      "input": 1,
-      "output": 6,
-      "cacheRead": 0.1
-     }
-    },
-    {
-     "maxTokens": null,
-     "input": 2,
-     "output": 9,
-     "cacheRead": 0.2,
-     "creditRates": {
-      "input": 2,
-      "output": 9,
-      "cacheRead": 0.2
-     }
-    }
-   ],
-   "rawModel": "gpt-5.6-sol",
-   "rawGroup": "OpenAI",
-   "group": "OpenAI（GPT分组）"
-  },
-  "gpt-6-astra": {
-   "mode": "token",
-   "input": 2,
-   "output": 10,
-   "cacheRead": 0.2,
-   "creditRates": {
-    "input": 2,
-    "output": 10,
-    "cacheRead": 0.2
-   },
-   "tiers": [
-    {
-     "maxTokens": 272000,
-     "input": 2,
-     "output": 10,
-     "cacheRead": 0.2,
-     "creditRates": {
-      "input": 2,
-      "output": 10,
-      "cacheRead": 0.2
-     }
-    },
-    {
-     "maxTokens": null,
-     "input": 4,
-     "output": 15,
-     "cacheRead": 0.4,
-     "creditRates": {
-      "input": 4,
-      "output": 15,
-      "cacheRead": 0.4
-     }
-    }
-   ],
-   "rawModel": "gpt-6-astra",
-   "rawGroup": "OpenAI",
-   "group": "OpenAI（GPT分组）"
-  },
-  "gpt-5-4-c": {
-   "mode": "call",
-   "perCall": 0.03,
-   "creditRates": {
-    "perCall": 0.03
-   },
-   "rawModel": "gpt-5.4-c",
-   "rawGroup": "default",
-   "group": "default（默认分组）"
-  },
-  "grok-4-5-c": {
-   "mode": "call",
-   "perCall": 0.02,
-   "creditRates": {
-    "perCall": 0.02
-   },
-   "rawModel": "grok-4.5-c",
-   "rawGroup": "default",
-   "group": "default（默认分组）"
-  },
   "gemini-3-1-pro-high": {
    "mode": "call",
    "perCall": 0.025,
@@ -384,19 +212,35 @@
    "rawGroup": "default",
    "group": "default（默认分组）"
   },
-  "gpt-oss-120b": {
-   "mode": "token",
-   "input": 0.005,
-   "output": 0.005,
-   "cacheRead": null,
+  "gemini-3-1-pro-low": {
+   "mode": "call",
+   "perCall": 0.025,
    "creditRates": {
-    "input": 0.005,
-    "output": 0.005,
-    "cacheRead": null
+    "perCall": 0.025
    },
-   "rawModel": "openai/gpt-oss-120b",
-   "rawGroup": "限时公益",
-   "group": "限时公益（羊毛渠道，不定时限量供应）"
+   "rawModel": "[anti-c]gemini-3.1-pro-low",
+   "rawGroup": "default",
+   "group": "default（默认分组）"
+  },
+  "claude-opus-4-6-c": {
+   "mode": "call",
+   "perCall": 0.11,
+   "creditRates": {
+    "perCall": 0.11
+   },
+   "rawModel": "claude-opus-4-6-c",
+   "rawGroup": "default",
+   "group": "default（默认分组）"
+  },
+  "gpt-5-4-c": {
+   "mode": "call",
+   "perCall": 0.03,
+   "creditRates": {
+    "perCall": 0.03
+   },
+   "rawModel": "gpt-5.4-c",
+   "rawGroup": "default",
+   "group": "default（默认分组）"
   },
   "gpt-6-1-sol": {
    "mode": "token",
@@ -436,46 +280,6 @@
    "rawGroup": "OpenAI",
    "group": "OpenAI（GPT分组）"
   },
-  "claude-opus-5-c": {
-   "mode": "call",
-   "perCall": 0.1,
-   "creditRates": {
-    "perCall": 0.1
-   },
-   "rawModel": "claude-opus-5-c",
-   "rawGroup": "default",
-   "group": "default（默认分组）"
-  },
-  "deepseek-ai-v4-pro-c": {
-   "mode": "call",
-   "perCall": 0.03,
-   "creditRates": {
-    "perCall": 0.03
-   },
-   "rawModel": "deepseek-ai-v4-pro-c",
-   "rawGroup": "default",
-   "group": "default（默认分组）"
-  },
-  "deepseek-v4-1-flash-c": {
-   "mode": "call",
-   "perCall": 0.005,
-   "creditRates": {
-    "perCall": 0.005
-   },
-   "rawModel": "deepseek-v4.1-flash-c",
-   "rawGroup": "default",
-   "group": "default（默认分组）"
-  },
-  "gemini-4-argon-c": {
-   "mode": "call",
-   "perCall": 0.03,
-   "creditRates": {
-    "perCall": 0.03
-   },
-   "rawModel": "gemini-4-argon-c",
-   "rawGroup": "default",
-   "group": "default（默认分组）"
-  },
   "gemini-4-neon-c": {
    "mode": "call",
    "perCall": 0.025,
@@ -495,6 +299,54 @@
    "rawModel": "glm-5.3-flash-c",
    "rawGroup": "default",
    "group": "default（默认分组）"
+  },
+  "gpt-5-6-sol-c": {
+   "mode": "call",
+   "perCall": 0.03,
+   "creditRates": {
+    "perCall": 0.03
+   },
+   "rawModel": "gpt-5.6-sol-c",
+   "rawGroup": "default",
+   "group": "default（默认分组）"
+  },
+  "claude-opus-4-8": {
+   "mode": "token",
+   "input": 5,
+   "output": 25,
+   "cacheRead": 0.5,
+   "creditRates": {
+    "input": 5,
+    "output": 25,
+    "cacheRead": 0.5
+   },
+   "rawModel": "claude-opus-4-8",
+   "rawGroup": "vip3",
+   "group": "vip3"
+  },
+  "gemini-3-8-flash-c": {
+   "mode": "call",
+   "perCall": 0.01,
+   "creditRates": {
+    "perCall": 0.01
+   },
+   "rawModel": "gemini-3.8-flash-c",
+   "rawGroup": "default",
+   "group": "default（默认分组）"
+  },
+  "gpt-6-2-sol": {
+   "mode": "token",
+   "input": 0.4,
+   "output": 2,
+   "cacheRead": 0.02,
+   "creditRates": {
+    "input": 0.4,
+    "output": 2,
+    "cacheRead": 0.02
+   },
+   "rawModel": "gpt-6.2-sol",
+   "rawGroup": "OpenAI",
+   "group": "OpenAI（GPT分组）"
   },
   "claude-sonnet-5-c": {
    "mode": "call",
@@ -516,182 +368,250 @@
    "rawGroup": "default",
    "group": "default（默认分组）"
   },
-  "gemini-4-hydrogen-c": {
+  "gemini-4-argon-c": {
+   "mode": "call",
+   "perCall": 0.03,
+   "creditRates": {
+    "perCall": 0.03
+   },
+   "rawModel": "gemini-4-argon-c",
+   "rawGroup": "default",
+   "group": "default（默认分组）"
+  },
+  "glm-5-2-c": {
+   "mode": "call",
+   "perCall": 0.02,
+   "creditRates": {
+    "perCall": 0.02
+   },
+   "rawModel": "glm-5.2-c",
+   "rawGroup": "default",
+   "group": "default（默认分组）"
+  },
+  "gpt-5-6-sol": {
+   "mode": "token",
+   "input": 1,
+   "output": 6,
+   "cacheRead": 0.1,
+   "creditRates": {
+    "input": 1,
+    "output": 6,
+    "cacheRead": 0.1
+   },
+   "tiers": [
+    {
+     "maxTokens": 272000,
+     "input": 1,
+     "output": 6,
+     "cacheRead": 0.1,
+     "creditRates": {
+      "input": 1,
+      "output": 6,
+      "cacheRead": 0.1
+     }
+    },
+    {
+     "maxTokens": null,
+     "input": 2,
+     "output": 9,
+     "cacheRead": 0.2,
+     "creditRates": {
+      "input": 2,
+      "output": 9,
+      "cacheRead": 0.2
+     }
+    }
+   ],
+   "rawModel": "gpt-5.6-sol",
+   "rawGroup": "OpenAI",
+   "group": "OpenAI（GPT分组）"
+  },
+  "gpt-5-6-terra-c": {
+   "mode": "call",
+   "perCall": 0.015,
+   "creditRates": {
+    "perCall": 0.015
+   },
+   "rawModel": "gpt-5.6-terra-c",
+   "rawGroup": "default",
+   "group": "default（默认分组）"
+  },
+  "gpt-6-astra": {
+   "mode": "token",
+   "input": 2,
+   "output": 10,
+   "cacheRead": 0.2,
+   "creditRates": {
+    "input": 2,
+    "output": 10,
+    "cacheRead": 0.2
+   },
+   "tiers": [
+    {
+     "maxTokens": 272000,
+     "input": 2,
+     "output": 10,
+     "cacheRead": 0.2,
+     "creditRates": {
+      "input": 2,
+      "output": 10,
+      "cacheRead": 0.2
+     }
+    },
+    {
+     "maxTokens": null,
+     "input": 4,
+     "output": 15,
+     "cacheRead": 0.4,
+     "creditRates": {
+      "input": 4,
+      "output": 15,
+      "cacheRead": 0.4
+     }
+    }
+   ],
+   "rawModel": "gpt-6-astra",
+   "rawGroup": "OpenAI",
+   "group": "OpenAI（GPT分组）"
+  },
+  "gpt-6-sol": {
+   "mode": "token",
+   "input": 0.4,
+   "output": 2,
+   "cacheRead": 0.04,
+   "creditRates": {
+    "input": 0.4,
+    "output": 2,
+    "cacheRead": 0.04
+   },
+   "tiers": [
+    {
+     "maxTokens": 272000,
+     "input": 0.4,
+     "output": 2,
+     "cacheRead": 0.04,
+     "creditRates": {
+      "input": 0.4,
+      "output": 2,
+      "cacheRead": 0.04
+     }
+    },
+    {
+     "maxTokens": null,
+     "input": 0.8,
+     "output": 3,
+     "cacheRead": 0.08,
+     "creditRates": {
+      "input": 0.8,
+      "output": 3,
+      "cacheRead": 0.08
+     }
+    }
+   ],
+   "rawModel": "gpt-6-sol",
+   "rawGroup": "OpenAI",
+   "group": "OpenAI（GPT分组）"
+  },
+  "claude-opus-5-5-c": {
+   "mode": "call",
+   "perCall": 0.1,
+   "creditRates": {
+    "perCall": 0.1
+   },
+   "rawModel": "claude-opus-5-5-c",
+   "rawGroup": "default",
+   "group": "default（默认分组）"
+  },
+  "claude-opus-5-c": {
+   "mode": "call",
+   "perCall": 0.1,
+   "creditRates": {
+    "perCall": 0.1
+   },
+   "rawModel": "claude-opus-5-c",
+   "rawGroup": "default",
+   "group": "default（默认分组）"
+  },
+  "gemini-4-carbon-c": {
    "mode": "call",
    "perCall": 0.025,
    "creditRates": {
     "perCall": 0.025
    },
-   "rawModel": "gemini-4-hydrogen-c",
+   "rawModel": "gemini-4-carbon-c",
+   "rawGroup": "default",
+   "group": "default（默认分组）"
+  },
+  "glm-5-3-c": {
+   "mode": "call",
+   "perCall": 0.02,
+   "creditRates": {
+    "perCall": 0.02
+   },
+   "rawModel": "glm-5.3-c",
+   "rawGroup": "default",
+   "group": "default（默认分组）"
+  },
+  "gpt-5-5-c": {
+   "mode": "call",
+   "perCall": 0.03,
+   "creditRates": {
+    "perCall": 0.03
+   },
+   "rawModel": "gpt-5.5-c",
+   "rawGroup": "default",
+   "group": "default（默认分组）"
+  },
+  "grok-4-5-c": {
+   "mode": "call",
+   "perCall": 0.02,
+   "creditRates": {
+    "perCall": 0.02
+   },
+   "rawModel": "grok-4.5-c",
+   "rawGroup": "default",
+   "group": "default（默认分组）"
+  },
+  "claude-opus-4-6": {
+   "mode": "token",
+   "input": 5,
+   "output": 25,
+   "cacheRead": 0.5,
+   "creditRates": {
+    "input": 5,
+    "output": 25,
+    "cacheRead": 0.5
+   },
+   "rawModel": "claude-opus-4-6",
+   "rawGroup": "vip3",
+   "group": "vip3"
+  },
+  "claude-opus-4-7": {
+   "mode": "token",
+   "input": 5,
+   "output": 25,
+   "cacheRead": 0.5,
+   "creditRates": {
+    "input": 5,
+    "output": 25,
+    "cacheRead": 0.5
+   },
+   "rawModel": "claude-opus-4-7",
+   "rawGroup": "vip3",
+   "group": "vip3"
+  },
+  "claude-opus-4-8-c": {
+   "mode": "call",
+   "perCall": 0.1,
+   "creditRates": {
+    "perCall": 0.1
+   },
+   "rawModel": "claude-opus-4-8-c",
    "rawGroup": "default",
    "group": "default（默认分组）"
   }
  },
  "offerTiers": {
-  "grok-4-6-c": [
-   {
-    "mode": "call",
-    "perCall": 0.02,
-    "creditRates": {
-     "perCall": 0.02
-    },
-    "rawModel": "grok-4.6-c",
-    "rawGroup": "default",
-    "group": "default（默认分组）"
-   },
-   {
-    "mode": "call",
-    "perCall": 0.02,
-    "creditRates": {
-     "perCall": 0.02
-    },
-    "rawModel": "grok-4.6-c",
-    "rawGroup": "次卡模型",
-    "group": "次卡模型（按次计费分组）"
-   }
-  ],
-  "deepseek-v4-pro-0813": [
-   {
-    "mode": "token",
-    "input": 0.005,
-    "output": 0.005,
-    "cacheRead": null,
-    "creditRates": {
-     "input": 0.005,
-     "output": 0.005,
-     "cacheRead": null
-    },
-    "rawModel": "deepseek-ai/deepseek-v4-pro-0813",
-    "rawGroup": "限时公益",
-    "group": "限时公益（羊毛渠道，不定时限量供应）"
-   }
-  ],
-  "claude-opus-4-6-c": [
-   {
-    "mode": "call",
-    "perCall": 0.11,
-    "creditRates": {
-     "perCall": 0.11
-    },
-    "rawModel": "claude-opus-4-6-c",
-    "rawGroup": "default",
-    "group": "default（默认分组）"
-   },
-   {
-    "mode": "call",
-    "perCall": 0.11,
-    "creditRates": {
-     "perCall": 0.11
-    },
-    "rawModel": "claude-opus-4-6-c",
-    "rawGroup": "次卡模型",
-    "group": "次卡模型（按次计费分组）"
-   }
-  ],
-  "gpt-5-5-c": [
-   {
-    "mode": "call",
-    "perCall": 0.03,
-    "creditRates": {
-     "perCall": 0.03
-    },
-    "rawModel": "gpt-5.5-c",
-    "rawGroup": "default",
-    "group": "default（默认分组）"
-   },
-   {
-    "mode": "call",
-    "perCall": 0.03,
-    "creditRates": {
-     "perCall": 0.03
-    },
-    "rawModel": "gpt-5.5-c",
-    "rawGroup": "次卡模型",
-    "group": "次卡模型（按次计费分组）"
-   }
-  ],
-  "kimi-k3": [
-   {
-    "mode": "token",
-    "input": 0.055,
-    "output": 0.055,
-    "cacheRead": null,
-    "creditRates": {
-     "input": 0.055,
-     "output": 0.055,
-     "cacheRead": null
-    },
-    "rawModel": "moonshotai/kimi-k3",
-    "rawGroup": "限时公益",
-    "group": "限时公益（羊毛渠道，不定时限量供应）"
-   }
-  ],
-  "claude-opus-5-5-c": [
-   {
-    "mode": "call",
-    "perCall": 0.1,
-    "creditRates": {
-     "perCall": 0.1
-    },
-    "rawModel": "claude-opus-5-5-c",
-    "rawGroup": "default",
-    "group": "default（默认分组）"
-   },
-   {
-    "mode": "call",
-    "perCall": 0.1,
-    "creditRates": {
-     "perCall": 0.1
-    },
-    "rawModel": "claude-opus-5-5-c",
-    "rawGroup": "次卡模型",
-    "group": "次卡模型（按次计费分组）"
-   }
-  ],
-  "claude-sonnet-5-5-c": [
-   {
-    "mode": "call",
-    "perCall": 0.08,
-    "creditRates": {
-     "perCall": 0.08
-    },
-    "rawModel": "claude-sonnet-5-5-c",
-    "rawGroup": "default",
-    "group": "default（默认分组）"
-   },
-   {
-    "mode": "call",
-    "perCall": 0.08,
-    "creditRates": {
-     "perCall": 0.08
-    },
-    "rawModel": "claude-sonnet-5-5-c",
-    "rawGroup": "次卡模型",
-    "group": "次卡模型（按次计费分组）"
-   }
-  ],
-  "gpt-5-6-sol-c": [
-   {
-    "mode": "call",
-    "perCall": 0.03,
-    "creditRates": {
-     "perCall": 0.03
-    },
-    "rawModel": "gpt-5.6-sol-c",
-    "rawGroup": "default",
-    "group": "default（默认分组）"
-   },
-   {
-    "mode": "call",
-    "perCall": 0.03,
-    "creditRates": {
-     "perCall": 0.03
-    },
-    "rawModel": "gpt-5.6-sol-c",
-    "rawGroup": "次卡模型",
-    "group": "次卡模型（按次计费分组）"
-   }
-  ],
   "kimi-k3-c": [
    {
     "mode": "call",
@@ -714,136 +634,138 @@
     "group": "次卡模型（按次计费分组）"
    }
   ],
-  "gemini-3-1-pro-low": [
-   {
-    "mode": "call",
-    "perCall": 0.025,
-    "creditRates": {
-     "perCall": 0.025
-    },
-    "rawModel": "[anti-c]gemini-3.1-pro-low",
-    "rawGroup": "default",
-    "group": "default（默认分组）"
-   },
-   {
-    "mode": "call",
-    "perCall": 0.025,
-    "creditRates": {
-     "perCall": 0.025
-    },
-    "rawModel": "[anti-c]gemini-3.1-pro-low",
-    "rawGroup": "次卡模型",
-    "group": "次卡模型（按次计费分组）"
-   }
-  ],
-  "gpt-6-sol": [
+  "claude-opus-5": [
    {
     "mode": "token",
-    "input": 0.4,
-    "output": 2,
-    "cacheRead": 0.04,
+    "input": 5,
+    "output": 25,
+    "cacheRead": 0.5,
     "creditRates": {
-     "input": 0.4,
-     "output": 2,
-     "cacheRead": 0.04
+     "input": 5,
+     "output": 25,
+     "cacheRead": 0.5
     },
-    "tiers": [
-     {
-      "maxTokens": 272000,
-      "input": 0.4,
-      "output": 2,
-      "cacheRead": 0.04,
-      "creditRates": {
-       "input": 0.4,
-       "output": 2,
-       "cacheRead": 0.04
-      }
-     },
-     {
-      "maxTokens": null,
-      "input": 0.8,
-      "output": 3,
-      "cacheRead": 0.08,
-      "creditRates": {
-       "input": 0.8,
-       "output": 3,
-       "cacheRead": 0.08
-      }
-     }
-    ],
-    "rawModel": "gpt-6-sol",
-    "rawGroup": "OpenAI",
-    "group": "OpenAI（GPT分组）"
-   },
+    "rawModel": "claude-opus-5",
+    "rawGroup": "vip3",
+    "group": "vip3"
+   }
+  ],
+  "claude-sonnet-5-5": [
    {
     "mode": "token",
     "input": 2,
     "output": 10,
-    "cacheRead": 0.2,
+    "cacheRead": 0.1,
     "creditRates": {
      "input": 2,
      "output": 10,
-     "cacheRead": 0.2
+     "cacheRead": 0.1
     },
-    "tiers": [
-     {
-      "maxTokens": 272000,
-      "input": 2,
-      "output": 10,
-      "cacheRead": 0.2,
-      "creditRates": {
-       "input": 2,
-       "output": 10,
-       "cacheRead": 0.2
-      }
-     },
-     {
-      "maxTokens": null,
-      "input": 4,
-      "output": 15,
-      "cacheRead": 0.4,
-      "creditRates": {
-       "input": 4,
-       "output": 15,
-       "cacheRead": 0.4
-      }
-     }
-    ],
-    "rawModel": "gpt-6-sol",
-    "rawGroup": "default",
-    "group": "default（默认分组）"
+    "rawModel": "claude-sonnet-5-5",
+    "rawGroup": "vip3",
+    "group": "vip3"
    }
   ],
-  "gemini-4-carbon-c": [
+  "deepseek-v4-flash-0731": [
+   {
+    "mode": "token",
+    "input": 0.055,
+    "output": 0.055,
+    "cacheRead": null,
+    "creditRates": {
+     "input": 0.055,
+     "output": 0.055,
+     "cacheRead": null
+    },
+    "rawModel": "deepseek-ai/deepseek-v4-flash-0731",
+    "rawGroup": "限时公益",
+    "group": "限时公益（羊毛渠道，不定时限量供应）"
+   }
+  ],
+  "deepseek-v4-pro-0813": [
+   {
+    "mode": "token",
+    "input": 0.005,
+    "output": 0.005,
+    "cacheRead": null,
+    "creditRates": {
+     "input": 0.005,
+     "output": 0.005,
+     "cacheRead": null
+    },
+    "rawModel": "deepseek-ai/deepseek-v4-pro-0813",
+    "rawGroup": "限时公益",
+    "group": "限时公益（羊毛渠道，不定时限量供应）"
+   }
+  ],
+  "gpt-oss-120b": [
+   {
+    "mode": "token",
+    "input": 0.005,
+    "output": 0.005,
+    "cacheRead": null,
+    "creditRates": {
+     "input": 0.005,
+     "output": 0.005,
+     "cacheRead": null
+    },
+    "rawModel": "openai/gpt-oss-120b",
+    "rawGroup": "限时公益",
+    "group": "限时公益（羊毛渠道，不定时限量供应）"
+   }
+  ],
+  "deepseek-ai-v4-pro-c": [
    {
     "mode": "call",
-    "perCall": 0.025,
+    "perCall": 0.03,
     "creditRates": {
-     "perCall": 0.025
+     "perCall": 0.03
     },
-    "rawModel": "gemini-4-carbon-c",
+    "rawModel": "deepseek-ai-v4-pro-c",
     "rawGroup": "default",
     "group": "default（默认分组）"
    },
    {
     "mode": "call",
-    "perCall": 0.025,
+    "perCall": 0.03,
     "creditRates": {
-     "perCall": 0.025
+     "perCall": 0.03
     },
-    "rawModel": "gemini-4-carbon-c",
+    "rawModel": "deepseek-ai-v4-pro-c",
     "rawGroup": "次卡模型",
     "group": "次卡模型（按次计费分组）"
    }
   ],
-  "glm-5-2-c": [
+  "deepseek-v4-1-flash-c": [
+   {
+    "mode": "call",
+    "perCall": 0.005,
+    "creditRates": {
+     "perCall": 0.005
+    },
+    "rawModel": "deepseek-v4.1-flash-c",
+    "rawGroup": "default",
+    "group": "default（默认分组）"
+   },
+   {
+    "mode": "call",
+    "perCall": 0.005,
+    "creditRates": {
+     "perCall": 0.005
+    },
+    "rawModel": "deepseek-v4.1-flash-c",
+    "rawGroup": "次卡模型",
+    "group": "次卡模型（按次计费分组）"
+   }
+  ],
+  "grok-4-6-c": [
    {
     "mode": "call",
     "perCall": 0.02,
     "creditRates": {
      "perCall": 0.02
     },
-    "rawModel": "glm-5.2-c",
+    "rawModel": "grok-4.6-c",
     "rawGroup": "default",
     "group": "default（默认分组）"
    },
@@ -853,29 +775,7 @@
     "creditRates": {
      "perCall": 0.02
     },
-    "rawModel": "glm-5.2-c",
-    "rawGroup": "次卡模型",
-    "group": "次卡模型（按次计费分组）"
-   }
-  ],
-  "gpt-5-6-terra-c": [
-   {
-    "mode": "call",
-    "perCall": 0.015,
-    "creditRates": {
-     "perCall": 0.015
-    },
-    "rawModel": "gpt-5.6-terra-c",
-    "rawGroup": "default",
-    "group": "default（默认分组）"
-   },
-   {
-    "mode": "call",
-    "perCall": 0.015,
-    "creditRates": {
-     "perCall": 0.015
-    },
-    "rawModel": "gpt-5.6-terra-c",
+    "rawModel": "grok-4.6-c",
     "rawGroup": "次卡模型",
     "group": "次卡模型（按次计费分组）"
    }
@@ -902,68 +802,78 @@
     "group": "次卡模型（按次计费分组）"
    }
   ],
-  "claude-opus-4-8-c": [
+  "claude-opus-5-5": [
+   {
+    "mode": "token",
+    "input": 4,
+    "output": 20,
+    "cacheRead": 0.2,
+    "creditRates": {
+     "input": 4,
+     "output": 20,
+     "cacheRead": 0.2
+    },
+    "rawModel": "claude-opus-5-5",
+    "rawGroup": "vip3",
+    "group": "vip3"
+   }
+  ],
+  "kimi-k3": [
+   {
+    "mode": "token",
+    "input": 0.055,
+    "output": 0.055,
+    "cacheRead": null,
+    "creditRates": {
+     "input": 0.055,
+     "output": 0.055,
+     "cacheRead": null
+    },
+    "rawModel": "moonshotai/kimi-k3",
+    "rawGroup": "限时公益",
+    "group": "限时公益（羊毛渠道，不定时限量供应）"
+   }
+  ],
+  "claude-sonnet-5-5-c": [
    {
     "mode": "call",
-    "perCall": 0.1,
+    "perCall": 0.08,
     "creditRates": {
-     "perCall": 0.1
+     "perCall": 0.08
     },
-    "rawModel": "claude-opus-4-8-c",
+    "rawModel": "claude-sonnet-5-5-c",
     "rawGroup": "default",
     "group": "default（默认分组）"
    },
    {
     "mode": "call",
-    "perCall": 0.1,
+    "perCall": 0.08,
     "creditRates": {
-     "perCall": 0.1
+     "perCall": 0.08
     },
-    "rawModel": "claude-opus-4-8-c",
+    "rawModel": "claude-sonnet-5-5-c",
     "rawGroup": "次卡模型",
     "group": "次卡模型（按次计费分组）"
    }
   ],
-  "gemini-3-8-flash-c": [
+  "gemini-4-hydrogen-c": [
    {
     "mode": "call",
-    "perCall": 0.01,
+    "perCall": 0.025,
     "creditRates": {
-     "perCall": 0.01
+     "perCall": 0.025
     },
-    "rawModel": "gemini-3.8-flash-c",
+    "rawModel": "gemini-4-hydrogen-c",
     "rawGroup": "default",
     "group": "default（默认分组）"
    },
    {
     "mode": "call",
-    "perCall": 0.01,
+    "perCall": 0.025,
     "creditRates": {
-     "perCall": 0.01
+     "perCall": 0.025
     },
-    "rawModel": "gemini-3.8-flash-c",
-    "rawGroup": "次卡模型",
-    "group": "次卡模型（按次计费分组）"
-   }
-  ],
-  "glm-5-3-c": [
-   {
-    "mode": "call",
-    "perCall": 0.02,
-    "creditRates": {
-     "perCall": 0.02
-    },
-    "rawModel": "glm-5.3-c",
-    "rawGroup": "default",
-    "group": "default（默认分组）"
-   },
-   {
-    "mode": "call",
-    "perCall": 0.02,
-    "creditRates": {
-     "perCall": 0.02
-    },
-    "rawModel": "glm-5.3-c",
+    "rawModel": "gemini-4-hydrogen-c",
     "rawGroup": "次卡模型",
     "group": "次卡模型（按次计费分组）"
    }
@@ -1028,252 +938,6 @@
     "group": "default（默认分组）"
    }
   ],
-  "gpt-6-2-sol": [
-   {
-    "mode": "token",
-    "input": 0.4,
-    "output": 2,
-    "cacheRead": 0.02,
-    "creditRates": {
-     "input": 0.4,
-     "output": 2,
-     "cacheRead": 0.02
-    },
-    "rawModel": "gpt-6.2-sol",
-    "rawGroup": "OpenAI",
-    "group": "OpenAI（GPT分组）"
-   },
-   {
-    "mode": "token",
-    "input": 2,
-    "output": 10,
-    "cacheRead": 0.1,
-    "creditRates": {
-     "input": 2,
-     "output": 10,
-     "cacheRead": 0.1
-    },
-    "rawModel": "gpt-6.2-sol",
-    "rawGroup": "default",
-    "group": "default（默认分组）"
-   }
-  ],
-  "deepseek-v4-flash-0731": [
-   {
-    "mode": "token",
-    "input": 0.055,
-    "output": 0.055,
-    "cacheRead": null,
-    "creditRates": {
-     "input": 0.055,
-     "output": 0.055,
-     "cacheRead": null
-    },
-    "rawModel": "deepseek-ai/deepseek-v4-flash-0731",
-    "rawGroup": "限时公益",
-    "group": "限时公益（羊毛渠道，不定时限量供应）"
-   }
-  ],
-  "gpt-5-6-sol": [
-   {
-    "mode": "token",
-    "input": 1,
-    "output": 6,
-    "cacheRead": 0.1,
-    "creditRates": {
-     "input": 1,
-     "output": 6,
-     "cacheRead": 0.1
-    },
-    "tiers": [
-     {
-      "maxTokens": 272000,
-      "input": 1,
-      "output": 6,
-      "cacheRead": 0.1,
-      "creditRates": {
-       "input": 1,
-       "output": 6,
-       "cacheRead": 0.1
-      }
-     },
-     {
-      "maxTokens": null,
-      "input": 2,
-      "output": 9,
-      "cacheRead": 0.2,
-      "creditRates": {
-       "input": 2,
-       "output": 9,
-       "cacheRead": 0.2
-      }
-     }
-    ],
-    "rawModel": "gpt-5.6-sol",
-    "rawGroup": "OpenAI",
-    "group": "OpenAI（GPT分组）"
-   },
-   {
-    "mode": "token",
-    "input": 5,
-    "output": 30,
-    "cacheRead": 0.5,
-    "creditRates": {
-     "input": 5,
-     "output": 30,
-     "cacheRead": 0.5
-    },
-    "tiers": [
-     {
-      "maxTokens": 272000,
-      "input": 5,
-      "output": 30,
-      "cacheRead": 0.5,
-      "creditRates": {
-       "input": 5,
-       "output": 30,
-       "cacheRead": 0.5
-      }
-     },
-     {
-      "maxTokens": null,
-      "input": 10,
-      "output": 45,
-      "cacheRead": 1,
-      "creditRates": {
-       "input": 10,
-       "output": 45,
-       "cacheRead": 1
-      }
-     }
-    ],
-    "rawModel": "gpt-5.6-sol",
-    "rawGroup": "default",
-    "group": "default（默认分组）"
-   }
-  ],
-  "gpt-6-astra": [
-   {
-    "mode": "token",
-    "input": 2,
-    "output": 10,
-    "cacheRead": 0.2,
-    "creditRates": {
-     "input": 2,
-     "output": 10,
-     "cacheRead": 0.2
-    },
-    "tiers": [
-     {
-      "maxTokens": 272000,
-      "input": 2,
-      "output": 10,
-      "cacheRead": 0.2,
-      "creditRates": {
-       "input": 2,
-       "output": 10,
-       "cacheRead": 0.2
-      }
-     },
-     {
-      "maxTokens": null,
-      "input": 4,
-      "output": 15,
-      "cacheRead": 0.4,
-      "creditRates": {
-       "input": 4,
-       "output": 15,
-       "cacheRead": 0.4
-      }
-     }
-    ],
-    "rawModel": "gpt-6-astra",
-    "rawGroup": "OpenAI",
-    "group": "OpenAI（GPT分组）"
-   },
-   {
-    "mode": "token",
-    "input": 10,
-    "output": 50,
-    "cacheRead": 1,
-    "creditRates": {
-     "input": 10,
-     "output": 50,
-     "cacheRead": 1
-    },
-    "tiers": [
-     {
-      "maxTokens": 272000,
-      "input": 10,
-      "output": 50,
-      "cacheRead": 1,
-      "creditRates": {
-       "input": 10,
-       "output": 50,
-       "cacheRead": 1
-      }
-     },
-     {
-      "maxTokens": null,
-      "input": 20,
-      "output": 75,
-      "cacheRead": 2,
-      "creditRates": {
-       "input": 20,
-       "output": 75,
-       "cacheRead": 2
-      }
-     }
-    ],
-    "rawModel": "gpt-6-astra",
-    "rawGroup": "default",
-    "group": "default（默认分组）"
-   }
-  ],
-  "gpt-5-4-c": [
-   {
-    "mode": "call",
-    "perCall": 0.03,
-    "creditRates": {
-     "perCall": 0.03
-    },
-    "rawModel": "gpt-5.4-c",
-    "rawGroup": "default",
-    "group": "default（默认分组）"
-   },
-   {
-    "mode": "call",
-    "perCall": 0.03,
-    "creditRates": {
-     "perCall": 0.03
-    },
-    "rawModel": "gpt-5.4-c",
-    "rawGroup": "次卡模型",
-    "group": "次卡模型（按次计费分组）"
-   }
-  ],
-  "grok-4-5-c": [
-   {
-    "mode": "call",
-    "perCall": 0.02,
-    "creditRates": {
-     "perCall": 0.02
-    },
-    "rawModel": "grok-4.5-c",
-    "rawGroup": "default",
-    "group": "default（默认分组）"
-   },
-   {
-    "mode": "call",
-    "perCall": 0.02,
-    "creditRates": {
-     "perCall": 0.02
-    },
-    "rawModel": "grok-4.5-c",
-    "rawGroup": "次卡模型",
-    "group": "次卡模型（按次计费分组）"
-   }
-  ],
   "gemini-3-1-pro-high": [
    {
     "mode": "call",
@@ -1296,20 +960,70 @@
     "group": "次卡模型（按次计费分组）"
    }
   ],
-  "gpt-oss-120b": [
+  "gemini-3-1-pro-low": [
    {
-    "mode": "token",
-    "input": 0.005,
-    "output": 0.005,
-    "cacheRead": null,
+    "mode": "call",
+    "perCall": 0.025,
     "creditRates": {
-     "input": 0.005,
-     "output": 0.005,
-     "cacheRead": null
+     "perCall": 0.025
     },
-    "rawModel": "openai/gpt-oss-120b",
-    "rawGroup": "限时公益",
-    "group": "限时公益（羊毛渠道，不定时限量供应）"
+    "rawModel": "[anti-c]gemini-3.1-pro-low",
+    "rawGroup": "default",
+    "group": "default（默认分组）"
+   },
+   {
+    "mode": "call",
+    "perCall": 0.025,
+    "creditRates": {
+     "perCall": 0.025
+    },
+    "rawModel": "[anti-c]gemini-3.1-pro-low",
+    "rawGroup": "次卡模型",
+    "group": "次卡模型（按次计费分组）"
+   }
+  ],
+  "claude-opus-4-6-c": [
+   {
+    "mode": "call",
+    "perCall": 0.11,
+    "creditRates": {
+     "perCall": 0.11
+    },
+    "rawModel": "claude-opus-4-6-c",
+    "rawGroup": "default",
+    "group": "default（默认分组）"
+   },
+   {
+    "mode": "call",
+    "perCall": 0.11,
+    "creditRates": {
+     "perCall": 0.11
+    },
+    "rawModel": "claude-opus-4-6-c",
+    "rawGroup": "次卡模型",
+    "group": "次卡模型（按次计费分组）"
+   }
+  ],
+  "gpt-5-4-c": [
+   {
+    "mode": "call",
+    "perCall": 0.03,
+    "creditRates": {
+     "perCall": 0.03
+    },
+    "rawModel": "gpt-5.4-c",
+    "rawGroup": "default",
+    "group": "default（默认分组）"
+   },
+   {
+    "mode": "call",
+    "perCall": 0.03,
+    "creditRates": {
+     "perCall": 0.03
+    },
+    "rawModel": "gpt-5.4-c",
+    "rawGroup": "次卡模型",
+    "group": "次卡模型（按次计费分组）"
    }
   ],
   "gpt-6-1-sol": [
@@ -1390,94 +1104,6 @@
     "group": "default（默认分组）"
    }
   ],
-  "claude-opus-5-c": [
-   {
-    "mode": "call",
-    "perCall": 0.1,
-    "creditRates": {
-     "perCall": 0.1
-    },
-    "rawModel": "claude-opus-5-c",
-    "rawGroup": "default",
-    "group": "default（默认分组）"
-   },
-   {
-    "mode": "call",
-    "perCall": 0.1,
-    "creditRates": {
-     "perCall": 0.1
-    },
-    "rawModel": "claude-opus-5-c",
-    "rawGroup": "次卡模型",
-    "group": "次卡模型（按次计费分组）"
-   }
-  ],
-  "deepseek-ai-v4-pro-c": [
-   {
-    "mode": "call",
-    "perCall": 0.03,
-    "creditRates": {
-     "perCall": 0.03
-    },
-    "rawModel": "deepseek-ai-v4-pro-c",
-    "rawGroup": "default",
-    "group": "default（默认分组）"
-   },
-   {
-    "mode": "call",
-    "perCall": 0.03,
-    "creditRates": {
-     "perCall": 0.03
-    },
-    "rawModel": "deepseek-ai-v4-pro-c",
-    "rawGroup": "次卡模型",
-    "group": "次卡模型（按次计费分组）"
-   }
-  ],
-  "deepseek-v4-1-flash-c": [
-   {
-    "mode": "call",
-    "perCall": 0.005,
-    "creditRates": {
-     "perCall": 0.005
-    },
-    "rawModel": "deepseek-v4.1-flash-c",
-    "rawGroup": "default",
-    "group": "default（默认分组）"
-   },
-   {
-    "mode": "call",
-    "perCall": 0.005,
-    "creditRates": {
-     "perCall": 0.005
-    },
-    "rawModel": "deepseek-v4.1-flash-c",
-    "rawGroup": "次卡模型",
-    "group": "次卡模型（按次计费分组）"
-   }
-  ],
-  "gemini-4-argon-c": [
-   {
-    "mode": "call",
-    "perCall": 0.03,
-    "creditRates": {
-     "perCall": 0.03
-    },
-    "rawModel": "gemini-4-argon-c",
-    "rawGroup": "default",
-    "group": "default（默认分组）"
-   },
-   {
-    "mode": "call",
-    "perCall": 0.03,
-    "creditRates": {
-     "perCall": 0.03
-    },
-    "rawModel": "gemini-4-argon-c",
-    "rawGroup": "次卡模型",
-    "group": "次卡模型（按次计费分组）"
-   }
-  ],
   "gemini-4-neon-c": [
    {
     "mode": "call",
@@ -1520,6 +1146,96 @@
     "rawModel": "glm-5.3-flash-c",
     "rawGroup": "次卡模型",
     "group": "次卡模型（按次计费分组）"
+   }
+  ],
+  "gpt-5-6-sol-c": [
+   {
+    "mode": "call",
+    "perCall": 0.03,
+    "creditRates": {
+     "perCall": 0.03
+    },
+    "rawModel": "gpt-5.6-sol-c",
+    "rawGroup": "default",
+    "group": "default（默认分组）"
+   },
+   {
+    "mode": "call",
+    "perCall": 0.03,
+    "creditRates": {
+     "perCall": 0.03
+    },
+    "rawModel": "gpt-5.6-sol-c",
+    "rawGroup": "次卡模型",
+    "group": "次卡模型（按次计费分组）"
+   }
+  ],
+  "claude-opus-4-8": [
+   {
+    "mode": "token",
+    "input": 5,
+    "output": 25,
+    "cacheRead": 0.5,
+    "creditRates": {
+     "input": 5,
+     "output": 25,
+     "cacheRead": 0.5
+    },
+    "rawModel": "claude-opus-4-8",
+    "rawGroup": "vip3",
+    "group": "vip3"
+   }
+  ],
+  "gemini-3-8-flash-c": [
+   {
+    "mode": "call",
+    "perCall": 0.01,
+    "creditRates": {
+     "perCall": 0.01
+    },
+    "rawModel": "gemini-3.8-flash-c",
+    "rawGroup": "default",
+    "group": "default（默认分组）"
+   },
+   {
+    "mode": "call",
+    "perCall": 0.01,
+    "creditRates": {
+     "perCall": 0.01
+    },
+    "rawModel": "gemini-3.8-flash-c",
+    "rawGroup": "次卡模型",
+    "group": "次卡模型（按次计费分组）"
+   }
+  ],
+  "gpt-6-2-sol": [
+   {
+    "mode": "token",
+    "input": 0.4,
+    "output": 2,
+    "cacheRead": 0.02,
+    "creditRates": {
+     "input": 0.4,
+     "output": 2,
+     "cacheRead": 0.02
+    },
+    "rawModel": "gpt-6.2-sol",
+    "rawGroup": "OpenAI",
+    "group": "OpenAI（GPT分组）"
+   },
+   {
+    "mode": "token",
+    "input": 2,
+    "output": 10,
+    "cacheRead": 0.1,
+    "creditRates": {
+     "input": 2,
+     "output": 10,
+     "cacheRead": 0.1
+    },
+    "rawModel": "gpt-6.2-sol",
+    "rawGroup": "default",
+    "group": "default（默认分组）"
    }
   ],
   "claude-sonnet-5-c": [
@@ -1566,14 +1282,358 @@
     "group": "次卡模型（按次计费分组）"
    }
   ],
-  "gemini-4-hydrogen-c": [
+  "gemini-4-argon-c": [
+   {
+    "mode": "call",
+    "perCall": 0.03,
+    "creditRates": {
+     "perCall": 0.03
+    },
+    "rawModel": "gemini-4-argon-c",
+    "rawGroup": "default",
+    "group": "default（默认分组）"
+   },
+   {
+    "mode": "call",
+    "perCall": 0.03,
+    "creditRates": {
+     "perCall": 0.03
+    },
+    "rawModel": "gemini-4-argon-c",
+    "rawGroup": "次卡模型",
+    "group": "次卡模型（按次计费分组）"
+   }
+  ],
+  "glm-5-2-c": [
+   {
+    "mode": "call",
+    "perCall": 0.02,
+    "creditRates": {
+     "perCall": 0.02
+    },
+    "rawModel": "glm-5.2-c",
+    "rawGroup": "default",
+    "group": "default（默认分组）"
+   },
+   {
+    "mode": "call",
+    "perCall": 0.02,
+    "creditRates": {
+     "perCall": 0.02
+    },
+    "rawModel": "glm-5.2-c",
+    "rawGroup": "次卡模型",
+    "group": "次卡模型（按次计费分组）"
+   }
+  ],
+  "gpt-5-6-sol": [
+   {
+    "mode": "token",
+    "input": 1,
+    "output": 6,
+    "cacheRead": 0.1,
+    "creditRates": {
+     "input": 1,
+     "output": 6,
+     "cacheRead": 0.1
+    },
+    "tiers": [
+     {
+      "maxTokens": 272000,
+      "input": 1,
+      "output": 6,
+      "cacheRead": 0.1,
+      "creditRates": {
+       "input": 1,
+       "output": 6,
+       "cacheRead": 0.1
+      }
+     },
+     {
+      "maxTokens": null,
+      "input": 2,
+      "output": 9,
+      "cacheRead": 0.2,
+      "creditRates": {
+       "input": 2,
+       "output": 9,
+       "cacheRead": 0.2
+      }
+     }
+    ],
+    "rawModel": "gpt-5.6-sol",
+    "rawGroup": "OpenAI",
+    "group": "OpenAI（GPT分组）"
+   },
+   {
+    "mode": "token",
+    "input": 5,
+    "output": 30,
+    "cacheRead": 0.5,
+    "creditRates": {
+     "input": 5,
+     "output": 30,
+     "cacheRead": 0.5
+    },
+    "tiers": [
+     {
+      "maxTokens": 272000,
+      "input": 5,
+      "output": 30,
+      "cacheRead": 0.5,
+      "creditRates": {
+       "input": 5,
+       "output": 30,
+       "cacheRead": 0.5
+      }
+     },
+     {
+      "maxTokens": null,
+      "input": 10,
+      "output": 45,
+      "cacheRead": 1,
+      "creditRates": {
+       "input": 10,
+       "output": 45,
+       "cacheRead": 1
+      }
+     }
+    ],
+    "rawModel": "gpt-5.6-sol",
+    "rawGroup": "default",
+    "group": "default（默认分组）"
+   }
+  ],
+  "gpt-5-6-terra-c": [
+   {
+    "mode": "call",
+    "perCall": 0.015,
+    "creditRates": {
+     "perCall": 0.015
+    },
+    "rawModel": "gpt-5.6-terra-c",
+    "rawGroup": "default",
+    "group": "default（默认分组）"
+   },
+   {
+    "mode": "call",
+    "perCall": 0.015,
+    "creditRates": {
+     "perCall": 0.015
+    },
+    "rawModel": "gpt-5.6-terra-c",
+    "rawGroup": "次卡模型",
+    "group": "次卡模型（按次计费分组）"
+   }
+  ],
+  "gpt-6-astra": [
+   {
+    "mode": "token",
+    "input": 2,
+    "output": 10,
+    "cacheRead": 0.2,
+    "creditRates": {
+     "input": 2,
+     "output": 10,
+     "cacheRead": 0.2
+    },
+    "tiers": [
+     {
+      "maxTokens": 272000,
+      "input": 2,
+      "output": 10,
+      "cacheRead": 0.2,
+      "creditRates": {
+       "input": 2,
+       "output": 10,
+       "cacheRead": 0.2
+      }
+     },
+     {
+      "maxTokens": null,
+      "input": 4,
+      "output": 15,
+      "cacheRead": 0.4,
+      "creditRates": {
+       "input": 4,
+       "output": 15,
+       "cacheRead": 0.4
+      }
+     }
+    ],
+    "rawModel": "gpt-6-astra",
+    "rawGroup": "OpenAI",
+    "group": "OpenAI（GPT分组）"
+   },
+   {
+    "mode": "token",
+    "input": 10,
+    "output": 50,
+    "cacheRead": 1,
+    "creditRates": {
+     "input": 10,
+     "output": 50,
+     "cacheRead": 1
+    },
+    "tiers": [
+     {
+      "maxTokens": 272000,
+      "input": 10,
+      "output": 50,
+      "cacheRead": 1,
+      "creditRates": {
+       "input": 10,
+       "output": 50,
+       "cacheRead": 1
+      }
+     },
+     {
+      "maxTokens": null,
+      "input": 20,
+      "output": 75,
+      "cacheRead": 2,
+      "creditRates": {
+       "input": 20,
+       "output": 75,
+       "cacheRead": 2
+      }
+     }
+    ],
+    "rawModel": "gpt-6-astra",
+    "rawGroup": "default",
+    "group": "default（默认分组）"
+   }
+  ],
+  "gpt-6-sol": [
+   {
+    "mode": "token",
+    "input": 0.4,
+    "output": 2,
+    "cacheRead": 0.04,
+    "creditRates": {
+     "input": 0.4,
+     "output": 2,
+     "cacheRead": 0.04
+    },
+    "tiers": [
+     {
+      "maxTokens": 272000,
+      "input": 0.4,
+      "output": 2,
+      "cacheRead": 0.04,
+      "creditRates": {
+       "input": 0.4,
+       "output": 2,
+       "cacheRead": 0.04
+      }
+     },
+     {
+      "maxTokens": null,
+      "input": 0.8,
+      "output": 3,
+      "cacheRead": 0.08,
+      "creditRates": {
+       "input": 0.8,
+       "output": 3,
+       "cacheRead": 0.08
+      }
+     }
+    ],
+    "rawModel": "gpt-6-sol",
+    "rawGroup": "OpenAI",
+    "group": "OpenAI（GPT分组）"
+   },
+   {
+    "mode": "token",
+    "input": 2,
+    "output": 10,
+    "cacheRead": 0.2,
+    "creditRates": {
+     "input": 2,
+     "output": 10,
+     "cacheRead": 0.2
+    },
+    "tiers": [
+     {
+      "maxTokens": 272000,
+      "input": 2,
+      "output": 10,
+      "cacheRead": 0.2,
+      "creditRates": {
+       "input": 2,
+       "output": 10,
+       "cacheRead": 0.2
+      }
+     },
+     {
+      "maxTokens": null,
+      "input": 4,
+      "output": 15,
+      "cacheRead": 0.4,
+      "creditRates": {
+       "input": 4,
+       "output": 15,
+       "cacheRead": 0.4
+      }
+     }
+    ],
+    "rawModel": "gpt-6-sol",
+    "rawGroup": "default",
+    "group": "default（默认分组）"
+   }
+  ],
+  "claude-opus-5-5-c": [
+   {
+    "mode": "call",
+    "perCall": 0.1,
+    "creditRates": {
+     "perCall": 0.1
+    },
+    "rawModel": "claude-opus-5-5-c",
+    "rawGroup": "default",
+    "group": "default（默认分组）"
+   },
+   {
+    "mode": "call",
+    "perCall": 0.1,
+    "creditRates": {
+     "perCall": 0.1
+    },
+    "rawModel": "claude-opus-5-5-c",
+    "rawGroup": "次卡模型",
+    "group": "次卡模型（按次计费分组）"
+   }
+  ],
+  "claude-opus-5-c": [
+   {
+    "mode": "call",
+    "perCall": 0.1,
+    "creditRates": {
+     "perCall": 0.1
+    },
+    "rawModel": "claude-opus-5-c",
+    "rawGroup": "default",
+    "group": "default（默认分组）"
+   },
+   {
+    "mode": "call",
+    "perCall": 0.1,
+    "creditRates": {
+     "perCall": 0.1
+    },
+    "rawModel": "claude-opus-5-c",
+    "rawGroup": "次卡模型",
+    "group": "次卡模型（按次计费分组）"
+   }
+  ],
+  "gemini-4-carbon-c": [
    {
     "mode": "call",
     "perCall": 0.025,
     "creditRates": {
      "perCall": 0.025
     },
-    "rawModel": "gemini-4-hydrogen-c",
+    "rawModel": "gemini-4-carbon-c",
     "rawGroup": "default",
     "group": "default（默认分组）"
    },
@@ -1583,7 +1643,127 @@
     "creditRates": {
      "perCall": 0.025
     },
-    "rawModel": "gemini-4-hydrogen-c",
+    "rawModel": "gemini-4-carbon-c",
+    "rawGroup": "次卡模型",
+    "group": "次卡模型（按次计费分组）"
+   }
+  ],
+  "glm-5-3-c": [
+   {
+    "mode": "call",
+    "perCall": 0.02,
+    "creditRates": {
+     "perCall": 0.02
+    },
+    "rawModel": "glm-5.3-c",
+    "rawGroup": "default",
+    "group": "default（默认分组）"
+   },
+   {
+    "mode": "call",
+    "perCall": 0.02,
+    "creditRates": {
+     "perCall": 0.02
+    },
+    "rawModel": "glm-5.3-c",
+    "rawGroup": "次卡模型",
+    "group": "次卡模型（按次计费分组）"
+   }
+  ],
+  "gpt-5-5-c": [
+   {
+    "mode": "call",
+    "perCall": 0.03,
+    "creditRates": {
+     "perCall": 0.03
+    },
+    "rawModel": "gpt-5.5-c",
+    "rawGroup": "default",
+    "group": "default（默认分组）"
+   },
+   {
+    "mode": "call",
+    "perCall": 0.03,
+    "creditRates": {
+     "perCall": 0.03
+    },
+    "rawModel": "gpt-5.5-c",
+    "rawGroup": "次卡模型",
+    "group": "次卡模型（按次计费分组）"
+   }
+  ],
+  "grok-4-5-c": [
+   {
+    "mode": "call",
+    "perCall": 0.02,
+    "creditRates": {
+     "perCall": 0.02
+    },
+    "rawModel": "grok-4.5-c",
+    "rawGroup": "default",
+    "group": "default（默认分组）"
+   },
+   {
+    "mode": "call",
+    "perCall": 0.02,
+    "creditRates": {
+     "perCall": 0.02
+    },
+    "rawModel": "grok-4.5-c",
+    "rawGroup": "次卡模型",
+    "group": "次卡模型（按次计费分组）"
+   }
+  ],
+  "claude-opus-4-6": [
+   {
+    "mode": "token",
+    "input": 5,
+    "output": 25,
+    "cacheRead": 0.5,
+    "creditRates": {
+     "input": 5,
+     "output": 25,
+     "cacheRead": 0.5
+    },
+    "rawModel": "claude-opus-4-6",
+    "rawGroup": "vip3",
+    "group": "vip3"
+   }
+  ],
+  "claude-opus-4-7": [
+   {
+    "mode": "token",
+    "input": 5,
+    "output": 25,
+    "cacheRead": 0.5,
+    "creditRates": {
+     "input": 5,
+     "output": 25,
+     "cacheRead": 0.5
+    },
+    "rawModel": "claude-opus-4-7",
+    "rawGroup": "vip3",
+    "group": "vip3"
+   }
+  ],
+  "claude-opus-4-8-c": [
+   {
+    "mode": "call",
+    "perCall": 0.1,
+    "creditRates": {
+     "perCall": 0.1
+    },
+    "rawModel": "claude-opus-4-8-c",
+    "rawGroup": "default",
+    "group": "default（默认分组）"
+   },
+   {
+    "mode": "call",
+    "perCall": 0.1,
+    "creditRates": {
+     "perCall": 0.1
+    },
+    "rawModel": "claude-opus-4-8-c",
     "rawGroup": "次卡模型",
     "group": "次卡模型（按次计费分组）"
    }
