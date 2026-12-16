@@ -1,49 +1,11 @@
 {
  "pricingVersion": 2,
- "checkedAt": "2026-12-15",
+ "checkedAt": "2026-12-16",
  "recharge": {
   "rate": 7.3,
   "known": true
  },
  "offers": {
-  "gemini-3-1-pro-preview": {
-   "mode": "token",
-   "input": 58.4,
-   "output": 350.4,
-   "cacheRead": 5.84,
-   "creditRates": {
-    "input": 8,
-    "output": 48,
-    "cacheRead": 0.8
-   },
-   "rawModel": "[vertex]gemini-3.1-pro-preview",
-   "rawGroup": "按量计费",
-   "group": "按量计费（按量计费模型）"
-  },
-  "claude-opus-4-6-thinking": {
-   "mode": "call",
-   "perCall": 1.752,
-   "creditRates": {
-    "perCall": 0.24
-   },
-   "rawModel": "[个人kiro-0.24]claude-opus-4-6-thinking",
-   "rawGroup": "default",
-   "group": "default（请选我~）"
-  },
-  "gemini-3-8-flash": {
-   "mode": "token",
-   "input": 21.9,
-   "output": 109.5,
-   "cacheRead": 2.19,
-   "creditRates": {
-    "input": 3,
-    "output": 15,
-    "cacheRead": 0.3
-   },
-   "rawModel": "[vertex]gemini-3.8-flash",
-   "rawGroup": "按量计费",
-   "group": "按量计费（按量计费模型）"
-  },
   "gemini-3-7-flash": {
    "mode": "token",
    "input": 21.9,
@@ -58,33 +20,27 @@
    "rawGroup": "按量计费",
    "group": "按量计费（按量计费模型）"
   },
-  "gemini-3-5-flash": {
-   "mode": "call",
-   "perCall": 0.146,
+  "claude-opus-4-8": {
+   "mode": "token",
+   "input": 87.6,
+   "output": 438,
+   "cacheRead": 8.76,
    "creditRates": {
-    "perCall": 0.02
+    "input": 12,
+    "output": 60,
+    "cacheRead": 1.2
    },
-   "rawModel": "[As逆-0.02]gemini-3.5-flash",
-   "rawGroup": "default",
-   "group": "default（请选我~）"
+   "rawModel": "[冰咖啡]claude-opus-4-8",
+   "rawGroup": "按量计费",
+   "group": "按量计费（按量计费模型）"
   },
-  "gemini-3-flash-preview": {
+  "gemini-4-hydrogen": {
    "mode": "call",
-   "perCall": 0.146,
+   "perCall": 0.1825,
    "creditRates": {
-    "perCall": 0.02
+    "perCall": 0.025
    },
-   "rawModel": "[As逆-0.02]gemini-3-flash-preview",
-   "rawGroup": "default",
-   "group": "default（请选我~）"
-  },
-  "deepseek-v4-flash": {
-   "mode": "call",
-   "perCall": 0.0584,
-   "creditRates": {
-    "perCall": 0.008
-   },
-   "rawModel": "[栗子-英伟达-0.008]deepseek-v4-flash",
+   "rawModel": "[As逆-0.025]gemini-4-hydrogen",
    "rawGroup": "default",
    "group": "default（请选我~）"
   },
@@ -102,27 +58,13 @@
    "rawGroup": "按量计费",
    "group": "按量计费（按量计费模型）"
   },
-  "claude-opus-4-7": {
-   "mode": "token",
-   "input": 87.6,
-   "output": 438,
-   "cacheRead": 8.76,
-   "creditRates": {
-    "input": 12,
-    "output": 60,
-    "cacheRead": 1.2
-   },
-   "rawModel": "[冰咖啡]claude-opus-4-7",
-   "rawGroup": "按量计费",
-   "group": "按量计费（按量计费模型）"
-  },
-  "claude-opus-4-8-thinking": {
+  "gpt-5-5": {
    "mode": "call",
-   "perCall": 1.752,
+   "perCall": 0.1606,
    "creditRates": {
-    "perCall": 0.24
+    "perCall": 0.022
    },
-   "rawModel": "[个人kiro-0.24]claude-opus-4-8-thinking",
+   "rawModel": "[栗子-官逆-0.022]gpt-5.5",
    "rawGroup": "default",
    "group": "default（请选我~）"
   },
@@ -136,33 +78,61 @@
    "rawGroup": "default",
    "group": "default（请选我~）"
   },
-  "gemini-4-hydrogen": {
-   "mode": "call",
-   "perCall": 0.1825,
+  "gemini-3-8-flash": {
+   "mode": "token",
+   "input": 21.9,
+   "output": 109.5,
+   "cacheRead": 2.19,
    "creditRates": {
-    "perCall": 0.025
+    "input": 3,
+    "output": 15,
+    "cacheRead": 0.3
    },
-   "rawModel": "[As逆-0.025]gemini-4-hydrogen",
+   "rawModel": "[vertex]gemini-3.8-flash",
+   "rawGroup": "按量计费",
+   "group": "按量计费（按量计费模型）"
+  },
+  "gemini-3-1-pro-preview": {
+   "mode": "token",
+   "input": 58.4,
+   "output": 350.4,
+   "cacheRead": 5.84,
+   "creditRates": {
+    "input": 8,
+    "output": 48,
+    "cacheRead": 0.8
+   },
+   "rawModel": "[vertex]gemini-3.1-pro-preview",
+   "rawGroup": "按量计费",
+   "group": "按量计费（按量计费模型）"
+  },
+  "gemini-3-8-flash-nothinking": {
+   "mode": "call",
+   "perCall": 0.292,
+   "creditRates": {
+    "perCall": 0.04
+   },
+   "rawModel": "[奶油-官混-0.04]gemini-3.8-flash-nothinking",
    "rawGroup": "default",
    "group": "default（请选我~）"
   },
-  "grok-4-5": {
+  "gemini-3-5-flash": {
    "mode": "call",
-   "perCall": 0.073,
+   "perCall": 0.146,
    "creditRates": {
-    "perCall": 0.01
+    "perCall": 0.02
    },
-   "rawModel": "[栗子-官逆-0.01]grok-4.5",
+   "rawModel": "[As逆-0.02]gemini-3.5-flash",
    "rawGroup": "default",
    "group": "default（请选我~）"
   },
-  "claude-opus-5": {
+  "claude-opus-4-8-thinking": {
    "mode": "call",
    "perCall": 1.752,
    "creditRates": {
     "perCall": 0.24
    },
-   "rawModel": "[个人kiro-0.24]claude-opus-5",
+   "rawModel": "[个人kiro-0.24]claude-opus-4-8-thinking",
    "rawGroup": "default",
    "group": "default（请选我~）"
   },
@@ -176,107 +146,13 @@
    "rawGroup": "default",
    "group": "default（请选我~）"
   },
-  "gemini-3-6-flash": {
+  "deepseek-v4-flash": {
    "mode": "call",
-   "perCall": 0.146,
+   "perCall": 0.0584,
    "creditRates": {
-    "perCall": 0.02
+    "perCall": 0.008
    },
-   "rawModel": "[As逆-0.02]gemini-3.6-flash",
-   "rawGroup": "default",
-   "group": "default（请选我~）"
-  },
-  "gpt-5-5": {
-   "mode": "call",
-   "perCall": 0.1606,
-   "creditRates": {
-    "perCall": 0.022
-   },
-   "rawModel": "[栗子-官逆-0.022]gpt-5.5",
-   "rawGroup": "default",
-   "group": "default（请选我~）"
-  },
-  "gpt-5-6": {
-   "mode": "call",
-   "perCall": 0.1825,
-   "creditRates": {
-    "perCall": 0.025
-   },
-   "rawModel": "[栗子-官逆-0.025]gpt-5.6",
-   "rawGroup": "default",
-   "group": "default（请选我~）"
-  },
-  "claude-opus-4-8": {
-   "mode": "token",
-   "input": 87.6,
-   "output": 438,
-   "cacheRead": 8.76,
-   "creditRates": {
-    "input": 12,
-    "output": 60,
-    "cacheRead": 1.2
-   },
-   "rawModel": "[冰咖啡]claude-opus-4-8",
-   "rawGroup": "按量计费",
-   "group": "按量计费（按量计费模型）"
-  },
-  "gemini-3-5-flash-nothinking": {
-   "mode": "call",
-   "perCall": 0.292,
-   "creditRates": {
-    "perCall": 0.04
-   },
-   "rawModel": "[奶油-官混-0.04]gemini-3.5-flash-nothinking",
-   "rawGroup": "default",
-   "group": "default（请选我~）"
-  },
-  "claude-opus-4-7-thinking": {
-   "mode": "call",
-   "perCall": 1.752,
-   "creditRates": {
-    "perCall": 0.24
-   },
-   "rawModel": "[个人kiro-0.24]claude-opus-4-7-thinking",
-   "rawGroup": "default",
-   "group": "default（请选我~）"
-  },
-  "gemini-3-7-flash-nothinking": {
-   "mode": "call",
-   "perCall": 0.292,
-   "creditRates": {
-    "perCall": 0.04
-   },
-   "rawModel": "[奶油-官混-0.04]gemini-3.7-flash-nothinking",
-   "rawGroup": "default",
-   "group": "default（请选我~）"
-  },
-  "grok-4-2": {
-   "mode": "call",
-   "perCall": 0.1606,
-   "creditRates": {
-    "perCall": 0.022
-   },
-   "rawModel": "[栗子-官逆-0.022]grok-4.2",
-   "rawGroup": "default",
-   "group": "default（请选我~）"
-  },
-  "gemini-3-8-flash-nothinking": {
-   "mode": "call",
-   "perCall": 0.292,
-   "creditRates": {
-    "perCall": 0.04
-   },
-   "rawModel": "[奶油-官混-0.04]gemini-3.8-flash-nothinking",
-   "rawGroup": "default",
-   "group": "default（请选我~）"
-  },
-  "gpt-5-4": {
-   "mode": "call",
-   "perCall": 0.1606,
-   "creditRates": {
-    "perCall": 0.022
-   },
-   "rawModel": "[栗子-官逆-0.022]gpt-5.4",
+   "rawModel": "[栗子-英伟达-0.008]deepseek-v4-flash",
    "rawGroup": "default",
    "group": "default（请选我~）"
   },
@@ -293,6 +169,56 @@
    "rawModel": "[冰咖啡]claude-sonnet-4-6",
    "rawGroup": "按量计费",
    "group": "按量计费（按量计费模型）"
+  },
+  "claude-opus-4-6-thinking": {
+   "mode": "call",
+   "perCall": 1.752,
+   "creditRates": {
+    "perCall": 0.24
+   },
+   "rawModel": "[个人kiro-0.24]claude-opus-4-6-thinking",
+   "rawGroup": "default",
+   "group": "default（请选我~）"
+  },
+  "gemini-3-6-flash": {
+   "mode": "call",
+   "perCall": 0.146,
+   "creditRates": {
+    "perCall": 0.02
+   },
+   "rawModel": "[As逆-0.02]gemini-3.6-flash",
+   "rawGroup": "default",
+   "group": "default（请选我~）"
+  },
+  "grok-4-2": {
+   "mode": "call",
+   "perCall": 0.1606,
+   "creditRates": {
+    "perCall": 0.022
+   },
+   "rawModel": "[栗子-官逆-0.022]grok-4.2",
+   "rawGroup": "default",
+   "group": "default（请选我~）"
+  },
+  "gpt-5-6": {
+   "mode": "call",
+   "perCall": 0.1825,
+   "creditRates": {
+    "perCall": 0.025
+   },
+   "rawModel": "[栗子-官逆-0.025]gpt-5.6",
+   "rawGroup": "default",
+   "group": "default（请选我~）"
+  },
+  "gemini-3-5-flash-nothinking": {
+   "mode": "call",
+   "perCall": 0.292,
+   "creditRates": {
+    "perCall": 0.04
+   },
+   "rawModel": "[奶油-官混-0.04]gemini-3.5-flash-nothinking",
+   "rawGroup": "default",
+   "group": "default（请选我~）"
   },
   "claude-opus-5-5": {
    "mode": "call",
@@ -314,6 +240,26 @@
    "rawGroup": "default",
    "group": "default（请选我~）"
   },
+  "gemini-3-7-flash-nothinking": {
+   "mode": "call",
+   "perCall": 0.292,
+   "creditRates": {
+    "perCall": 0.04
+   },
+   "rawModel": "[奶油-官混-0.04]gemini-3.7-flash-nothinking",
+   "rawGroup": "default",
+   "group": "default（请选我~）"
+  },
+  "claude-opus-4-7-thinking": {
+   "mode": "call",
+   "perCall": 1.752,
+   "creditRates": {
+    "perCall": 0.24
+   },
+   "rawModel": "[个人kiro-0.24]claude-opus-4-7-thinking",
+   "rawGroup": "default",
+   "group": "default（请选我~）"
+  },
   "claude-opus-5-thinking": {
    "mode": "call",
    "perCall": 1.752,
@@ -323,6 +269,40 @@
    "rawModel": "[个人kiro-0.24]claude-opus-5-thinking",
    "rawGroup": "default",
    "group": "default（请选我~）"
+  },
+  "grok-4-5": {
+   "mode": "call",
+   "perCall": 0.073,
+   "creditRates": {
+    "perCall": 0.01
+   },
+   "rawModel": "[栗子-官逆-0.01]grok-4.5",
+   "rawGroup": "default",
+   "group": "default（请选我~）"
+  },
+  "gpt-5-4": {
+   "mode": "call",
+   "perCall": 0.1606,
+   "creditRates": {
+    "perCall": 0.022
+   },
+   "rawModel": "[栗子-官逆-0.022]gpt-5.4",
+   "rawGroup": "default",
+   "group": "default（请选我~）"
+  },
+  "claude-opus-4-7": {
+   "mode": "token",
+   "input": 87.6,
+   "output": 438,
+   "cacheRead": 8.76,
+   "creditRates": {
+    "input": 12,
+    "output": 60,
+    "cacheRead": 1.2
+   },
+   "rawModel": "[冰咖啡]claude-opus-4-7",
+   "rawGroup": "按量计费",
+   "group": "按量计费（按量计费模型）"
   },
   "gemini-3-6-flash-nothinking": {
    "mode": "call",
@@ -334,32 +314,52 @@
    "rawGroup": "default",
    "group": "default（请选我~）"
   },
-  "gemini-2-5-flash": {
+  "claude-opus-5": {
+   "mode": "call",
+   "perCall": 1.752,
+   "creditRates": {
+    "perCall": 0.24
+   },
+   "rawModel": "[个人kiro-0.24]claude-opus-5",
+   "rawGroup": "default",
+   "group": "default（请选我~）"
+  },
+  "gemini-3-flash-preview": {
    "mode": "call",
    "perCall": 0.146,
    "creditRates": {
     "perCall": 0.02
    },
-   "rawModel": "[As逆-0.02]gemini-2.5-flash",
+   "rawModel": "[As逆-0.02]gemini-3-flash-preview",
    "rawGroup": "default",
    "group": "default（请选我~）"
   }
  },
  "offerTiers": {
-  "gemini-3-1-pro-preview": [
+  "gemini-3-7-flash": [
    {
     "mode": "token",
-    "input": 58.4,
-    "output": 350.4,
-    "cacheRead": 5.84,
+    "input": 21.9,
+    "output": 109.5,
+    "cacheRead": 2.19,
     "creditRates": {
-     "input": 8,
-     "output": 48,
-     "cacheRead": 0.8
+     "input": 3,
+     "output": 15,
+     "cacheRead": 0.3
     },
-    "rawModel": "[vertex]gemini-3.1-pro-preview",
+    "rawModel": "[vertex]gemini-3.7-flash",
     "rawGroup": "按量计费",
     "group": "按量计费（按量计费模型）"
+   },
+   {
+    "mode": "call",
+    "perCall": 0.146,
+    "creditRates": {
+     "perCall": 0.02
+    },
+    "rawModel": "[As逆-0.02]gemini-3.7-flash",
+    "rawGroup": "default",
+    "group": "default（请选我~）"
    },
    {
     "mode": "call",
@@ -367,19 +367,145 @@
     "creditRates": {
      "perCall": 0.04
     },
-    "rawModel": "[As逆-0.04]gemini-3.1-pro-preview",
+    "rawModel": "[奶油-官混-0.04]gemini-3.7-flash",
     "rawGroup": "default",
     "group": "default（请选我~）"
    }
   ],
-  "claude-opus-4-6-thinking": [
+  "claude-opus-4-8": [
+   {
+    "mode": "token",
+    "input": 87.6,
+    "output": 438,
+    "cacheRead": 8.76,
+    "creditRates": {
+     "input": 12,
+     "output": 60,
+     "cacheRead": 1.2
+    },
+    "rawModel": "[冰咖啡]claude-opus-4-8",
+    "rawGroup": "按量计费",
+    "group": "按量计费（按量计费模型）"
+   },
    {
     "mode": "call",
     "perCall": 1.752,
     "creditRates": {
      "perCall": 0.24
     },
-    "rawModel": "[个人kiro-0.24]claude-opus-4-6-thinking",
+    "rawModel": "[个人kiro-0.24]claude-opus-4-8",
+    "rawGroup": "default",
+    "group": "default（请选我~）"
+   }
+  ],
+  "gemini-4-hydrogen": [
+   {
+    "mode": "call",
+    "perCall": 0.1825,
+    "creditRates": {
+     "perCall": 0.025
+    },
+    "rawModel": "[As逆-0.025]gemini-4-hydrogen",
+    "rawGroup": "default",
+    "group": "default（请选我~）"
+   },
+   {
+    "mode": "call",
+    "perCall": 0.365,
+    "creditRates": {
+     "perCall": 0.05
+    },
+    "rawModel": "[官逆-0.05]gemini-4-hydrogen",
+    "rawGroup": "default",
+    "group": "default（请选我~）"
+   }
+  ],
+  "claude-opus-4-6": [
+   {
+    "mode": "token",
+    "input": 87.6,
+    "output": 438,
+    "cacheRead": 8.76,
+    "creditRates": {
+     "input": 12,
+     "output": 60,
+     "cacheRead": 1.2
+    },
+    "rawModel": "[冰咖啡]claude-opus-4-6",
+    "rawGroup": "按量计费",
+    "group": "按量计费（按量计费模型）"
+   },
+   {
+    "mode": "call",
+    "perCall": 1.752,
+    "creditRates": {
+     "perCall": 0.24
+    },
+    "rawModel": "[个人kiro-0.24]claude-opus-4-6",
+    "rawGroup": "default",
+    "group": "default（请选我~）"
+   },
+   {
+    "mode": "call",
+    "perCall": 2.19,
+    "creditRates": {
+     "perCall": 0.3
+    },
+    "rawModel": "[awsb逆-0.3]claude-opus-4-6",
+    "rawGroup": "default",
+    "group": "default（请选我~）"
+   },
+   {
+    "mode": "call",
+    "perCall": 5.84,
+    "creditRates": {
+     "perCall": 0.8
+    },
+    "rawModel": "[开心果备用-aws-0.8]claude-opus-4-6",
+    "rawGroup": "default",
+    "group": "default（请选我~）"
+   }
+  ],
+  "gpt-5-5": [
+   {
+    "mode": "call",
+    "perCall": 0.1606,
+    "creditRates": {
+     "perCall": 0.022
+    },
+    "rawModel": "[栗子-官逆-0.022]gpt-5.5",
+    "rawGroup": "default",
+    "group": "default（请选我~）"
+   },
+   {
+    "mode": "call",
+    "perCall": 0.1606,
+    "creditRates": {
+     "perCall": 0.022
+    },
+    "rawModel": "gpt-5.5",
+    "rawGroup": "default",
+    "group": "default（请选我~）"
+   }
+  ],
+  "gemini-4-neon": [
+   {
+    "mode": "call",
+    "perCall": 0.438,
+    "creditRates": {
+     "perCall": 0.06
+    },
+    "rawModel": "[As逆-0.06]gemini-4-neon",
+    "rawGroup": "default",
+    "group": "default（请选我~）"
+   },
+   {
+    "mode": "call",
+    "perCall": 0.438,
+    "creditRates": {
+     "perCall": 0.06
+    },
+    "rawModel": "[官逆-0.06]gemini-4-neon",
     "rawGroup": "default",
     "group": "default（请选我~）"
    }
@@ -440,30 +566,20 @@
     "group": "default（请选我~）"
    }
   ],
-  "gemini-3-7-flash": [
+  "gemini-3-1-pro-preview": [
    {
     "mode": "token",
-    "input": 21.9,
-    "output": 109.5,
-    "cacheRead": 2.19,
+    "input": 58.4,
+    "output": 350.4,
+    "cacheRead": 5.84,
     "creditRates": {
-     "input": 3,
-     "output": 15,
-     "cacheRead": 0.3
+     "input": 8,
+     "output": 48,
+     "cacheRead": 0.8
     },
-    "rawModel": "[vertex]gemini-3.7-flash",
+    "rawModel": "[vertex]gemini-3.1-pro-preview",
     "rawGroup": "按量计费",
     "group": "按量计费（按量计费模型）"
-   },
-   {
-    "mode": "call",
-    "perCall": 0.146,
-    "creditRates": {
-     "perCall": 0.02
-    },
-    "rawModel": "[As逆-0.02]gemini-3.7-flash",
-    "rawGroup": "default",
-    "group": "default（请选我~）"
    },
    {
     "mode": "call",
@@ -471,7 +587,29 @@
     "creditRates": {
      "perCall": 0.04
     },
-    "rawModel": "[奶油-官混-0.04]gemini-3.7-flash",
+    "rawModel": "[As逆-0.04]gemini-3.1-pro-preview",
+    "rawGroup": "default",
+    "group": "default（请选我~）"
+   },
+   {
+    "mode": "call",
+    "perCall": 0.365,
+    "creditRates": {
+     "perCall": 0.05
+    },
+    "rawModel": "[官逆-0.05]gemini-3.1-pro-preview",
+    "rawGroup": "default",
+    "group": "default（请选我~）"
+   }
+  ],
+  "gemini-3-8-flash-nothinking": [
+   {
+    "mode": "call",
+    "perCall": 0.292,
+    "creditRates": {
+     "perCall": 0.04
+    },
+    "rawModel": "[奶油-官混-0.04]gemini-3.8-flash-nothinking",
     "rawGroup": "default",
     "group": "default（请选我~）"
    }
@@ -508,24 +646,26 @@
     "group": "default（请选我~）"
    }
   ],
-  "gemini-3-flash-preview": [
+  "claude-opus-4-8-thinking": [
    {
     "mode": "call",
-    "perCall": 0.146,
+    "perCall": 1.752,
     "creditRates": {
-     "perCall": 0.02
+     "perCall": 0.24
     },
-    "rawModel": "[As逆-0.02]gemini-3-flash-preview",
+    "rawModel": "[个人kiro-0.24]claude-opus-4-8-thinking",
     "rawGroup": "default",
     "group": "default（请选我~）"
-   },
+   }
+  ],
+  "claude-opus-5-5-thinking": [
    {
     "mode": "call",
-    "perCall": 0.1825,
+    "perCall": 1.752,
     "creditRates": {
-     "perCall": 0.025
+     "perCall": 0.24
     },
-    "rawModel": "[官逆/as-0.025]gemini-3-flash-preview",
+    "rawModel": "[个人kiro-0.24]claude-opus-5-5-thinking",
     "rawGroup": "default",
     "group": "default（请选我~）"
    }
@@ -542,156 +682,30 @@
     "group": "default（请选我~）"
    }
   ],
-  "claude-opus-4-6": [
+  "claude-sonnet-4-6": [
    {
     "mode": "token",
-    "input": 87.6,
-    "output": 438,
-    "cacheRead": 8.76,
+    "input": 52.56,
+    "output": 262.8,
+    "cacheRead": 5.256,
     "creditRates": {
-     "input": 12,
-     "output": 60,
-     "cacheRead": 1.2
+     "input": 7.2,
+     "output": 36,
+     "cacheRead": 0.72
     },
-    "rawModel": "[冰咖啡]claude-opus-4-6",
+    "rawModel": "[冰咖啡]claude-sonnet-4-6",
     "rawGroup": "按量计费",
     "group": "按量计费（按量计费模型）"
-   },
+   }
+  ],
+  "claude-opus-4-6-thinking": [
    {
     "mode": "call",
     "perCall": 1.752,
     "creditRates": {
      "perCall": 0.24
     },
-    "rawModel": "[个人kiro-0.24]claude-opus-4-6",
-    "rawGroup": "default",
-    "group": "default（请选我~）"
-   },
-   {
-    "mode": "call",
-    "perCall": 2.19,
-    "creditRates": {
-     "perCall": 0.3
-    },
-    "rawModel": "[awsb逆-0.3]claude-opus-4-6",
-    "rawGroup": "default",
-    "group": "default（请选我~）"
-   },
-   {
-    "mode": "call",
-    "perCall": 5.84,
-    "creditRates": {
-     "perCall": 0.8
-    },
-    "rawModel": "[开心果备用-aws-0.8]claude-opus-4-6",
-    "rawGroup": "default",
-    "group": "default（请选我~）"
-   }
-  ],
-  "claude-opus-4-7": [
-   {
-    "mode": "token",
-    "input": 87.6,
-    "output": 438,
-    "cacheRead": 8.76,
-    "creditRates": {
-     "input": 12,
-     "output": 60,
-     "cacheRead": 1.2
-    },
-    "rawModel": "[冰咖啡]claude-opus-4-7",
-    "rawGroup": "按量计费",
-    "group": "按量计费（按量计费模型）"
-   },
-   {
-    "mode": "call",
-    "perCall": 1.752,
-    "creditRates": {
-     "perCall": 0.24
-    },
-    "rawModel": "[个人kiro-0.24]claude-opus-4-7",
-    "rawGroup": "default",
-    "group": "default（请选我~）"
-   }
-  ],
-  "claude-opus-4-8-thinking": [
-   {
-    "mode": "call",
-    "perCall": 1.752,
-    "creditRates": {
-     "perCall": 0.24
-    },
-    "rawModel": "[个人kiro-0.24]claude-opus-4-8-thinking",
-    "rawGroup": "default",
-    "group": "default（请选我~）"
-   }
-  ],
-  "gemini-4-neon": [
-   {
-    "mode": "call",
-    "perCall": 0.438,
-    "creditRates": {
-     "perCall": 0.06
-    },
-    "rawModel": "[As逆-0.06]gemini-4-neon",
-    "rawGroup": "default",
-    "group": "default（请选我~）"
-   }
-  ],
-  "gemini-4-hydrogen": [
-   {
-    "mode": "call",
-    "perCall": 0.1825,
-    "creditRates": {
-     "perCall": 0.025
-    },
-    "rawModel": "[As逆-0.025]gemini-4-hydrogen",
-    "rawGroup": "default",
-    "group": "default（请选我~）"
-   },
-   {
-    "mode": "call",
-    "perCall": 0.365,
-    "creditRates": {
-     "perCall": 0.05
-    },
-    "rawModel": "[官逆-0.05]gemini-4-hydrogen",
-    "rawGroup": "default",
-    "group": "default（请选我~）"
-   }
-  ],
-  "grok-4-5": [
-   {
-    "mode": "call",
-    "perCall": 0.073,
-    "creditRates": {
-     "perCall": 0.01
-    },
-    "rawModel": "[栗子-官逆-0.01]grok-4.5",
-    "rawGroup": "default",
-    "group": "default（请选我~）"
-   }
-  ],
-  "claude-opus-5": [
-   {
-    "mode": "call",
-    "perCall": 1.752,
-    "creditRates": {
-     "perCall": 0.24
-    },
-    "rawModel": "[个人kiro-0.24]claude-opus-5",
-    "rawGroup": "default",
-    "group": "default（请选我~）"
-   }
-  ],
-  "claude-opus-5-5-thinking": [
-   {
-    "mode": "call",
-    "perCall": 1.752,
-    "creditRates": {
-     "perCall": 0.24
-    },
-    "rawModel": "[个人kiro-0.24]claude-opus-5-5-thinking",
+    "rawModel": "[个人kiro-0.24]claude-opus-4-6-thinking",
     "rawGroup": "default",
     "group": "default（请选我~）"
    }
@@ -728,24 +742,14 @@
     "group": "default（请选我~）"
    }
   ],
-  "gpt-5-5": [
+  "grok-4-2": [
    {
     "mode": "call",
     "perCall": 0.1606,
     "creditRates": {
      "perCall": 0.022
     },
-    "rawModel": "[栗子-官逆-0.022]gpt-5.5",
-    "rawGroup": "default",
-    "group": "default（请选我~）"
-   },
-   {
-    "mode": "call",
-    "perCall": 0.1606,
-    "creditRates": {
-     "perCall": 0.022
-    },
-    "rawModel": "gpt-5.5",
+    "rawModel": "[栗子-官逆-0.022]grok-4.2",
     "rawGroup": "default",
     "group": "default（请选我~）"
    }
@@ -772,32 +776,6 @@
     "group": "default（请选我~）"
    }
   ],
-  "claude-opus-4-8": [
-   {
-    "mode": "token",
-    "input": 87.6,
-    "output": 438,
-    "cacheRead": 8.76,
-    "creditRates": {
-     "input": 12,
-     "output": 60,
-     "cacheRead": 1.2
-    },
-    "rawModel": "[冰咖啡]claude-opus-4-8",
-    "rawGroup": "按量计费",
-    "group": "按量计费（按量计费模型）"
-   },
-   {
-    "mode": "call",
-    "perCall": 1.752,
-    "creditRates": {
-     "perCall": 0.24
-    },
-    "rawModel": "[个人kiro-0.24]claude-opus-4-8",
-    "rawGroup": "default",
-    "group": "default（请选我~）"
-   }
-  ],
   "gemini-3-5-flash-nothinking": [
    {
     "mode": "call",
@@ -808,82 +786,6 @@
     "rawModel": "[奶油-官混-0.04]gemini-3.5-flash-nothinking",
     "rawGroup": "default",
     "group": "default（请选我~）"
-   }
-  ],
-  "claude-opus-4-7-thinking": [
-   {
-    "mode": "call",
-    "perCall": 1.752,
-    "creditRates": {
-     "perCall": 0.24
-    },
-    "rawModel": "[个人kiro-0.24]claude-opus-4-7-thinking",
-    "rawGroup": "default",
-    "group": "default（请选我~）"
-   }
-  ],
-  "gemini-3-7-flash-nothinking": [
-   {
-    "mode": "call",
-    "perCall": 0.292,
-    "creditRates": {
-     "perCall": 0.04
-    },
-    "rawModel": "[奶油-官混-0.04]gemini-3.7-flash-nothinking",
-    "rawGroup": "default",
-    "group": "default（请选我~）"
-   }
-  ],
-  "grok-4-2": [
-   {
-    "mode": "call",
-    "perCall": 0.1606,
-    "creditRates": {
-     "perCall": 0.022
-    },
-    "rawModel": "[栗子-官逆-0.022]grok-4.2",
-    "rawGroup": "default",
-    "group": "default（请选我~）"
-   }
-  ],
-  "gemini-3-8-flash-nothinking": [
-   {
-    "mode": "call",
-    "perCall": 0.292,
-    "creditRates": {
-     "perCall": 0.04
-    },
-    "rawModel": "[奶油-官混-0.04]gemini-3.8-flash-nothinking",
-    "rawGroup": "default",
-    "group": "default（请选我~）"
-   }
-  ],
-  "gpt-5-4": [
-   {
-    "mode": "call",
-    "perCall": 0.1606,
-    "creditRates": {
-     "perCall": 0.022
-    },
-    "rawModel": "[栗子-官逆-0.022]gpt-5.4",
-    "rawGroup": "default",
-    "group": "default（请选我~）"
-   }
-  ],
-  "claude-sonnet-4-6": [
-   {
-    "mode": "token",
-    "input": 52.56,
-    "output": 262.8,
-    "cacheRead": 5.256,
-    "creditRates": {
-     "input": 7.2,
-     "output": 36,
-     "cacheRead": 0.72
-    },
-    "rawModel": "[冰咖啡]claude-sonnet-4-6",
-    "rawGroup": "按量计费",
-    "group": "按量计费（按量计费模型）"
    }
   ],
   "claude-opus-5-5": [
@@ -910,6 +812,30 @@
     "group": "default（请选我~）"
    }
   ],
+  "gemini-3-7-flash-nothinking": [
+   {
+    "mode": "call",
+    "perCall": 0.292,
+    "creditRates": {
+     "perCall": 0.04
+    },
+    "rawModel": "[奶油-官混-0.04]gemini-3.7-flash-nothinking",
+    "rawGroup": "default",
+    "group": "default（请选我~）"
+   }
+  ],
+  "claude-opus-4-7-thinking": [
+   {
+    "mode": "call",
+    "perCall": 1.752,
+    "creditRates": {
+     "perCall": 0.24
+    },
+    "rawModel": "[个人kiro-0.24]claude-opus-4-7-thinking",
+    "rawGroup": "default",
+    "group": "default（请选我~）"
+   }
+  ],
   "claude-opus-5-thinking": [
    {
     "mode": "call",
@@ -918,6 +844,56 @@
      "perCall": 0.24
     },
     "rawModel": "[个人kiro-0.24]claude-opus-5-thinking",
+    "rawGroup": "default",
+    "group": "default（请选我~）"
+   }
+  ],
+  "grok-4-5": [
+   {
+    "mode": "call",
+    "perCall": 0.073,
+    "creditRates": {
+     "perCall": 0.01
+    },
+    "rawModel": "[栗子-官逆-0.01]grok-4.5",
+    "rawGroup": "default",
+    "group": "default（请选我~）"
+   }
+  ],
+  "gpt-5-4": [
+   {
+    "mode": "call",
+    "perCall": 0.1606,
+    "creditRates": {
+     "perCall": 0.022
+    },
+    "rawModel": "[栗子-官逆-0.022]gpt-5.4",
+    "rawGroup": "default",
+    "group": "default（请选我~）"
+   }
+  ],
+  "claude-opus-4-7": [
+   {
+    "mode": "token",
+    "input": 87.6,
+    "output": 438,
+    "cacheRead": 8.76,
+    "creditRates": {
+     "input": 12,
+     "output": 60,
+     "cacheRead": 1.2
+    },
+    "rawModel": "[冰咖啡]claude-opus-4-7",
+    "rawGroup": "按量计费",
+    "group": "按量计费（按量计费模型）"
+   },
+   {
+    "mode": "call",
+    "perCall": 1.752,
+    "creditRates": {
+     "perCall": 0.24
+    },
+    "rawModel": "[个人kiro-0.24]claude-opus-4-7",
     "rawGroup": "default",
     "group": "default（请选我~）"
    }
@@ -934,14 +910,36 @@
     "group": "default（请选我~）"
    }
   ],
-  "gemini-2-5-flash": [
+  "claude-opus-5": [
+   {
+    "mode": "call",
+    "perCall": 1.752,
+    "creditRates": {
+     "perCall": 0.24
+    },
+    "rawModel": "[个人kiro-0.24]claude-opus-5",
+    "rawGroup": "default",
+    "group": "default（请选我~）"
+   }
+  ],
+  "gemini-3-flash-preview": [
    {
     "mode": "call",
     "perCall": 0.146,
     "creditRates": {
      "perCall": 0.02
     },
-    "rawModel": "[As逆-0.02]gemini-2.5-flash",
+    "rawModel": "[As逆-0.02]gemini-3-flash-preview",
+    "rawGroup": "default",
+    "group": "default（请选我~）"
+   },
+   {
+    "mode": "call",
+    "perCall": 0.1825,
+    "creditRates": {
+     "perCall": 0.025
+    },
+    "rawModel": "[官逆/as-0.025]gemini-3-flash-preview",
     "rawGroup": "default",
     "group": "default（请选我~）"
    }
