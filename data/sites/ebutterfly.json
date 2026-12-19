@@ -1,36 +1,26 @@
 {
  "pricingVersion": 2,
- "checkedAt": "2026-12-19",
+ "checkedAt": "2026-12-20",
  "recharge": {
   "rate": 1,
   "known": true
  },
  "offers": {
-  "gemini-4-hydrogen": {
+  "claude-haiku-4-5": {
    "mode": "token",
-   "input": 0.6,
-   "output": 3,
-   "cacheRead": 0.03,
+   "input": 1.4,
+   "output": 7,
+   "cacheRead": 0.14,
    "creditRates": {
-    "input": 0.6,
-    "output": 3,
-    "cacheRead": 0.03
+    "input": 1.4,
+    "output": 7,
+    "cacheRead": 0.14
    },
-   "rawModel": "【官逆按量】gemini-4-hydrogen",
+   "rawModel": "【T-蝴蝶人偶】claude-haiku-4-5",
    "rawGroup": "default",
    "group": "default（🦋包含站内全部模型）"
   },
-  "deepseek-v4-1-flash-1214": {
-   "mode": "call",
-   "perCall": 0.04,
-   "creditRates": {
-    "perCall": 0.04
-   },
-   "rawModel": "【按次】deepseek-v4.1-flash-1214",
-   "rawGroup": "default",
-   "group": "default（🦋包含站内全部模型）"
-  },
-  "claude-opus-4-5": {
+  "claude-opus-4-6-thinking": {
    "mode": "token",
    "input": 1.85,
    "output": 9.25,
@@ -40,11 +30,25 @@
     "output": 9.25,
     "cacheRead": 0.185
    },
-   "rawModel": "【机械信使】claude-opus-4-5",
+   "rawModel": "【机械信使】claude-opus-4-6-thinking",
    "rawGroup": "default",
    "group": "default（🦋包含站内全部模型）"
   },
-  "gemini-4-argon": {
+  "gemini-3-8-flash": {
+   "mode": "token",
+   "input": 0.3,
+   "output": 1.5,
+   "cacheRead": 0.03,
+   "creditRates": {
+    "input": 0.3,
+    "output": 1.5,
+    "cacheRead": 0.03
+   },
+   "rawModel": "【官逆按量】gemini-3.8-flash",
+   "rawGroup": "default",
+   "group": "default（🦋包含站内全部模型）"
+  },
+  "gemini-4-carbon": {
    "mode": "token",
    "input": 1.6,
    "output": 8,
@@ -54,7 +58,7 @@
     "output": 8,
     "cacheRead": 0.08
    },
-   "rawModel": "【官逆按量】gemini-4-argon",
+   "rawModel": "【官逆按量】gemini-4-carbon",
    "rawGroup": "default",
    "group": "default（🦋包含站内全部模型）"
   },
@@ -72,6 +76,20 @@
    "rawGroup": "default",
    "group": "default（🦋包含站内全部模型）"
   },
+  "gemini-4-hydrogen": {
+   "mode": "token",
+   "input": 0.6,
+   "output": 3,
+   "cacheRead": 0.03,
+   "creditRates": {
+    "input": 0.6,
+    "output": 3,
+    "cacheRead": 0.03
+   },
+   "rawModel": "【官逆按量】gemini-4-hydrogen",
+   "rawGroup": "default",
+   "group": "default（🦋包含站内全部模型）"
+  },
   "claude-sonnet-4-6": {
    "mode": "token",
    "input": 1.11,
@@ -86,6 +104,180 @@
    "rawGroup": "default",
    "group": "default（🦋包含站内全部模型）"
   },
+  "claude-opus-4-6": {
+   "mode": "token",
+   "input": 1.85,
+   "output": 9.25,
+   "cacheRead": 0.185,
+   "creditRates": {
+    "input": 1.85,
+    "output": 9.25,
+    "cacheRead": 0.185
+   },
+   "rawModel": "【机械信使】claude-opus-4-6",
+   "rawGroup": "default",
+   "group": "default（🦋包含站内全部模型）"
+  },
+  "claude-sonnet-5-5": {
+   "mode": "token",
+   "input": 0.74,
+   "output": 3.7,
+   "cacheRead": 0.037,
+   "creditRates": {
+    "input": 0.74,
+    "output": 3.7,
+    "cacheRead": 0.037
+   },
+   "rawModel": "【机械信使】claude-sonnet-5-5",
+   "rawGroup": "default",
+   "group": "default（🦋包含站内全部模型）"
+  },
+  "claude-opus-5": {
+   "mode": "token",
+   "input": 1.85,
+   "output": 9.25,
+   "cacheRead": 0.185,
+   "creditRates": {
+    "input": 1.85,
+    "output": 9.25,
+    "cacheRead": 0.185
+   },
+   "rawModel": "【机械信使】claude-opus-5",
+   "rawGroup": "default",
+   "group": "default（🦋包含站内全部模型）"
+  },
+  "claude-opus-4-7": {
+   "mode": "token",
+   "input": 1.85,
+   "output": 9.25,
+   "cacheRead": 0.185,
+   "creditRates": {
+    "input": 1.85,
+    "output": 9.25,
+    "cacheRead": 0.185
+   },
+   "rawModel": "【机械信使】claude-opus-4-7",
+   "rawGroup": "default",
+   "group": "default（🦋包含站内全部模型）"
+  },
+  "gpt-6-3-astra": {
+   "mode": "token",
+   "input": 2.64,
+   "output": 13.2,
+   "cacheRead": 0.132,
+   "creditRates": {
+    "input": 2.64,
+    "output": 13.2,
+    "cacheRead": 0.132
+   },
+   "tiers": [
+    {
+     "maxTokens": 272000,
+     "input": 2.64,
+     "output": 13.2,
+     "cacheRead": 0.132,
+     "creditRates": {
+      "input": 2.64,
+      "output": 13.2,
+      "cacheRead": 0.132
+     }
+    },
+    {
+     "maxTokens": null,
+     "input": 5.28,
+     "output": 19.8,
+     "cacheRead": 0.264,
+     "creditRates": {
+      "input": 5.28,
+      "output": 19.8,
+      "cacheRead": 0.264
+     }
+    }
+   ],
+   "rawModel": "【按量】gpt-6.3-astra",
+   "rawGroup": "default",
+   "group": "default（🦋包含站内全部模型）"
+  },
+  "deepseek-v3-2": {
+   "mode": "token",
+   "input": 4.8,
+   "output": 7.2,
+   "cacheRead": 0.48,
+   "creditRates": {
+    "input": 4.8,
+    "output": 7.2,
+    "cacheRead": 0.48
+   },
+   "rawModel": "【按量】deepseek-v3.2",
+   "rawGroup": "default",
+   "group": "default（🦋包含站内全部模型）"
+  },
+  "claude-haiku-5-5": {
+   "mode": "token",
+   "input": 0.18,
+   "output": 0.9,
+   "cacheRead": 0.018,
+   "creditRates": {
+    "input": 0.18,
+    "output": 0.9,
+    "cacheRead": 0.018
+   },
+   "tiers": [
+    {
+     "maxTokens": 100000,
+     "input": 0.18,
+     "output": 0.9,
+     "cacheRead": 0.018,
+     "creditRates": {
+      "input": 0.18,
+      "output": 0.9,
+      "cacheRead": 0.018
+     }
+    },
+    {
+     "maxTokens": null,
+     "input": 0.9,
+     "output": 4.5,
+     "cacheRead": 0.09,
+     "creditRates": {
+      "input": 0.9,
+      "output": 4.5,
+      "cacheRead": 0.09
+     }
+    }
+   ],
+   "rawModel": "【蝴蝶人偶】claude-haiku-5-5",
+   "rawGroup": "default",
+   "group": "default（🦋包含站内全部模型）"
+  },
+  "claude-opus-5-5-thinking": {
+   "mode": "token",
+   "input": 5.6,
+   "output": 28,
+   "cacheRead": 0.28,
+   "creditRates": {
+    "input": 5.6,
+    "output": 28,
+    "cacheRead": 0.28
+   },
+   "rawModel": "【T-蝴蝶人偶】claude-opus-5-5-thinking",
+   "rawGroup": "default",
+   "group": "default（🦋包含站内全部模型）"
+  },
+  "claude-opus-5-thinking": {
+   "mode": "token",
+   "input": 1.85,
+   "output": 9.25,
+   "cacheRead": 0.185,
+   "creditRates": {
+    "input": 1.85,
+    "output": 9.25,
+    "cacheRead": 0.185
+   },
+   "rawModel": "【机械信使】claude-opus-5-thinking",
+   "rawGroup": "default",
+   "group": "default（🦋包含站内全部模型）"
+  },
   "deepseek-v4-1-flash-1017": {
    "mode": "call",
    "perCall": 0.04,
@@ -93,6 +285,92 @@
     "perCall": 0.04
    },
    "rawModel": "【按次】deepseek-v4.1-flash-1017",
+   "rawGroup": "default",
+   "group": "default（🦋包含站内全部模型）"
+  },
+  "deepseek-v4-1-flash-1214": {
+   "mode": "call",
+   "perCall": 0.04,
+   "creditRates": {
+    "perCall": 0.04
+   },
+   "rawModel": "【按次】deepseek-v4.1-flash-1214",
+   "rawGroup": "default",
+   "group": "default（🦋包含站内全部模型）"
+  },
+  "gemini-helium": {
+   "mode": "call",
+   "perCall": 0.03,
+   "creditRates": {
+    "perCall": 0.03
+   },
+   "rawModel": "【Ais按次】gemini-helium",
+   "rawGroup": "default",
+   "group": "default（🦋包含站内全部模型）"
+  },
+  "gpt-6-sol": {
+   "mode": "token",
+   "input": 0.66,
+   "output": 3.3,
+   "cacheRead": 0.033,
+   "creditRates": {
+    "input": 0.66,
+    "output": 3.3,
+    "cacheRead": 0.033
+   },
+   "tiers": [
+    {
+     "maxTokens": 272000,
+     "input": 0.66,
+     "output": 3.3,
+     "cacheRead": 0.033,
+     "creditRates": {
+      "input": 0.66,
+      "output": 3.3,
+      "cacheRead": 0.033
+     }
+    },
+    {
+     "maxTokens": null,
+     "input": 1.32,
+     "output": 4.95,
+     "cacheRead": 0.066,
+     "creditRates": {
+      "input": 1.32,
+      "output": 4.95,
+      "cacheRead": 0.066
+     }
+    }
+   ],
+   "rawModel": "【按量】gpt-6-sol",
+   "rawGroup": "default",
+   "group": "default（🦋包含站内全部模型）"
+  },
+  "gemini-4-argon": {
+   "mode": "token",
+   "input": 1.6,
+   "output": 8,
+   "cacheRead": 0.08,
+   "creditRates": {
+    "input": 1.6,
+    "output": 8,
+    "cacheRead": 0.08
+   },
+   "rawModel": "【官逆按量】gemini-4-argon",
+   "rawGroup": "default",
+   "group": "default（🦋包含站内全部模型）"
+  },
+  "claude-opus-4-8": {
+   "mode": "token",
+   "input": 1.85,
+   "output": 9.25,
+   "cacheRead": 0.185,
+   "creditRates": {
+    "input": 1.85,
+    "output": 9.25,
+    "cacheRead": 0.185
+   },
+   "rawModel": "【机械信使】claude-opus-4-8",
    "rawGroup": "default",
    "group": "default（🦋包含站内全部模型）"
   },
@@ -134,17 +412,149 @@
    "rawGroup": "default",
    "group": "default（🦋包含站内全部模型）"
   },
-  "claude-haiku-4-5": {
+  "claude-opus-4-8-thinking": {
    "mode": "token",
-   "input": 1.4,
-   "output": 7,
-   "cacheRead": 0.14,
+   "input": 7,
+   "output": 35,
+   "cacheRead": 0.7,
    "creditRates": {
-    "input": 1.4,
-    "output": 7,
-    "cacheRead": 0.14
+    "input": 7,
+    "output": 35,
+    "cacheRead": 0.7
    },
-   "rawModel": "【T-蝴蝶人偶】claude-haiku-4-5",
+   "rawModel": "【T-蝴蝶人偶】claude-opus-4-8-thinking",
+   "rawGroup": "default",
+   "group": "default（🦋包含站内全部模型）"
+  },
+  "claude-fable-5": {
+   "mode": "token",
+   "input": 14,
+   "output": 70,
+   "cacheRead": 1.4,
+   "creditRates": {
+    "input": 14,
+    "output": 70,
+    "cacheRead": 1.4
+   },
+   "rawModel": "【T-蝴蝶人偶】claude-fable-5",
+   "rawGroup": "default",
+   "group": "default（🦋包含站内全部模型）"
+  },
+  "claude-opus-4-5": {
+   "mode": "token",
+   "input": 1.85,
+   "output": 9.25,
+   "cacheRead": 0.185,
+   "creditRates": {
+    "input": 1.85,
+    "output": 9.25,
+    "cacheRead": 0.185
+   },
+   "rawModel": "【机械信使】claude-opus-4-5",
+   "rawGroup": "default",
+   "group": "default（🦋包含站内全部模型）"
+  },
+  "claude-opus-4-7-thinking": {
+   "mode": "token",
+   "input": 7,
+   "output": 35,
+   "cacheRead": 0.7,
+   "creditRates": {
+    "input": 7,
+    "output": 35,
+    "cacheRead": 0.7
+   },
+   "rawModel": "【T-蝴蝶人偶】claude-opus-4-7-thinking",
+   "rawGroup": "default",
+   "group": "default（🦋包含站内全部模型）"
+  },
+  "claude-sonnet-5": {
+   "mode": "token",
+   "input": 0.74,
+   "output": 3.7,
+   "cacheRead": 0.074,
+   "creditRates": {
+    "input": 0.74,
+    "output": 3.7,
+    "cacheRead": 0.074
+   },
+   "rawModel": "【机械信使】claude-sonnet-5",
+   "rawGroup": "default",
+   "group": "default（🦋包含站内全部模型）"
+  },
+  "gemini-3-flash-preview": {
+   "mode": "call",
+   "perCall": 0.025,
+   "creditRates": {
+    "perCall": 0.025
+   },
+   "rawModel": "【按次】gemini-3-flash-preview",
+   "rawGroup": "default",
+   "group": "default（🦋包含站内全部模型）"
+  },
+  "gpt-6-1-sol": {
+   "mode": "token",
+   "input": 0.66,
+   "output": 3.3,
+   "cacheRead": 0.066,
+   "creditRates": {
+    "input": 0.66,
+    "output": 3.3,
+    "cacheRead": 0.066
+   },
+   "tiers": [
+    {
+     "maxTokens": 272000,
+     "input": 0.66,
+     "output": 3.3,
+     "cacheRead": 0.066,
+     "creditRates": {
+      "input": 0.66,
+      "output": 3.3,
+      "cacheRead": 0.066
+     }
+    },
+    {
+     "maxTokens": null,
+     "input": 1.32,
+     "output": 4.95,
+     "cacheRead": 0.132,
+     "creditRates": {
+      "input": 1.32,
+      "output": 4.95,
+      "cacheRead": 0.132
+     }
+    }
+   ],
+   "rawModel": "【按量】gpt-6.1-sol",
+   "rawGroup": "default",
+   "group": "default（🦋包含站内全部模型）"
+  },
+  "claude-opus-5-5": {
+   "mode": "token",
+   "input": 1.48,
+   "output": 7.4,
+   "cacheRead": 0.074,
+   "creditRates": {
+    "input": 1.48,
+    "output": 7.4,
+    "cacheRead": 0.074
+   },
+   "rawModel": "【机械信使】claude-opus-5-5",
+   "rawGroup": "default",
+   "group": "default（🦋包含站内全部模型）"
+  },
+  "claude-sonnet-4-6-thinking": {
+   "mode": "token",
+   "input": 1.11,
+   "output": 5.55,
+   "cacheRead": 0.11,
+   "creditRates": {
+    "input": 1.11,
+    "output": 5.55,
+    "cacheRead": 0.11
+   },
+   "rawModel": "【机械信使】claude-sonnet-4-6-thinking",
    "rawGroup": "default",
    "group": "default（🦋包含站内全部模型）"
   },
@@ -186,83 +596,51 @@
    "rawGroup": "default",
    "group": "default（🦋包含站内全部模型）"
   },
-  "gemini-helium": {
+  "gemini-2-5-pro": {
    "mode": "call",
-   "perCall": 0.03,
+   "perCall": 0.1,
    "creditRates": {
-    "perCall": 0.03
+    "perCall": 0.1
    },
-   "rawModel": "【Ais按次】gemini-helium",
+   "rawModel": "【Ver按次】gemini-2.5-pro",
    "rawGroup": "default",
    "group": "default（🦋包含站内全部模型）"
   },
-  "claude-sonnet-5": {
+  "gpt-6-2-astra": {
    "mode": "token",
-   "input": 0.74,
-   "output": 3.7,
-   "cacheRead": 0.074,
+   "input": 2.64,
+   "output": 13.2,
+   "cacheRead": 0.132,
    "creditRates": {
-    "input": 0.74,
-    "output": 3.7,
-    "cacheRead": 0.074
+    "input": 2.64,
+    "output": 13.2,
+    "cacheRead": 0.132
    },
-   "rawModel": "【机械信使】claude-sonnet-5",
-   "rawGroup": "default",
-   "group": "default（🦋包含站内全部模型）"
-  },
-  "claude-opus-5": {
-   "mode": "token",
-   "input": 1.85,
-   "output": 9.25,
-   "cacheRead": 0.185,
-   "creditRates": {
-    "input": 1.85,
-    "output": 9.25,
-    "cacheRead": 0.185
-   },
-   "rawModel": "【机械信使】claude-opus-5",
-   "rawGroup": "default",
-   "group": "default（🦋包含站内全部模型）"
-  },
-  "claude-opus-4-6": {
-   "mode": "token",
-   "input": 1.85,
-   "output": 9.25,
-   "cacheRead": 0.185,
-   "creditRates": {
-    "input": 1.85,
-    "output": 9.25,
-    "cacheRead": 0.185
-   },
-   "rawModel": "【机械信使】claude-opus-4-6",
-   "rawGroup": "default",
-   "group": "default（🦋包含站内全部模型）"
-  },
-  "gemini-3-8-flash": {
-   "mode": "token",
-   "input": 0.3,
-   "output": 1.5,
-   "cacheRead": 0.03,
-   "creditRates": {
-    "input": 0.3,
-    "output": 1.5,
-    "cacheRead": 0.03
-   },
-   "rawModel": "【官逆按量】gemini-3.8-flash",
-   "rawGroup": "default",
-   "group": "default（🦋包含站内全部模型）"
-  },
-  "gemini-4-carbon": {
-   "mode": "token",
-   "input": 1.6,
-   "output": 8,
-   "cacheRead": 0.08,
-   "creditRates": {
-    "input": 1.6,
-    "output": 8,
-    "cacheRead": 0.08
-   },
-   "rawModel": "【官逆按量】gemini-4-carbon",
+   "tiers": [
+    {
+     "maxTokens": 272000,
+     "input": 2.64,
+     "output": 13.2,
+     "cacheRead": 0.132,
+     "creditRates": {
+      "input": 2.64,
+      "output": 13.2,
+      "cacheRead": 0.132
+     }
+    },
+    {
+     "maxTokens": null,
+     "input": 5.28,
+     "output": 19.8,
+     "cacheRead": 0.264,
+     "creditRates": {
+      "input": 5.28,
+      "output": 19.8,
+      "cacheRead": 0.264
+     }
+    }
+   ],
+   "rawModel": "【按量】gpt-6.2-astra",
    "rawGroup": "default",
    "group": "default（🦋包含站内全部模型）"
   },
@@ -318,197 +696,13 @@
    "rawGroup": "default",
    "group": "default（🦋包含站内全部模型）"
   },
-  "claude-opus-4-8-thinking": {
-   "mode": "token",
-   "input": 7,
-   "output": 35,
-   "cacheRead": 0.7,
-   "creditRates": {
-    "input": 7,
-    "output": 35,
-    "cacheRead": 0.7
-   },
-   "rawModel": "【T-蝴蝶人偶】claude-opus-4-8-thinking",
-   "rawGroup": "default",
-   "group": "default（🦋包含站内全部模型）"
-  },
-  "claude-sonnet-4-6-thinking": {
-   "mode": "token",
-   "input": 1.11,
-   "output": 5.55,
-   "cacheRead": 0.11,
-   "creditRates": {
-    "input": 1.11,
-    "output": 5.55,
-    "cacheRead": 0.11
-   },
-   "rawModel": "【机械信使】claude-sonnet-4-6-thinking",
-   "rawGroup": "default",
-   "group": "default（🦋包含站内全部模型）"
-  },
-  "claude-opus-5-5-thinking": {
-   "mode": "token",
-   "input": 5.6,
-   "output": 28,
-   "cacheRead": 0.28,
-   "creditRates": {
-    "input": 5.6,
-    "output": 28,
-    "cacheRead": 0.28
-   },
-   "rawModel": "【T-蝴蝶人偶】claude-opus-5-5-thinking",
-   "rawGroup": "default",
-   "group": "default（🦋包含站内全部模型）"
-  },
-  "claude-sonnet-5-5": {
-   "mode": "token",
-   "input": 0.74,
-   "output": 3.7,
-   "cacheRead": 0.037,
-   "creditRates": {
-    "input": 0.74,
-    "output": 3.7,
-    "cacheRead": 0.037
-   },
-   "rawModel": "【机械信使】claude-sonnet-5-5",
-   "rawGroup": "default",
-   "group": "default（🦋包含站内全部模型）"
-  },
-  "gpt-6-sol": {
-   "mode": "token",
-   "input": 0.66,
-   "output": 3.3,
-   "cacheRead": 0.033,
-   "creditRates": {
-    "input": 0.66,
-    "output": 3.3,
-    "cacheRead": 0.033
-   },
-   "tiers": [
-    {
-     "maxTokens": 272000,
-     "input": 0.66,
-     "output": 3.3,
-     "cacheRead": 0.033,
-     "creditRates": {
-      "input": 0.66,
-      "output": 3.3,
-      "cacheRead": 0.033
-     }
-    },
-    {
-     "maxTokens": null,
-     "input": 1.32,
-     "output": 4.95,
-     "cacheRead": 0.066,
-     "creditRates": {
-      "input": 1.32,
-      "output": 4.95,
-      "cacheRead": 0.066
-     }
-    }
-   ],
-   "rawModel": "【按量】gpt-6-sol",
-   "rawGroup": "default",
-   "group": "default（🦋包含站内全部模型）"
-  },
-  "claude-opus-4-7-thinking": {
-   "mode": "token",
-   "input": 7,
-   "output": 35,
-   "cacheRead": 0.7,
-   "creditRates": {
-    "input": 7,
-    "output": 35,
-    "cacheRead": 0.7
-   },
-   "rawModel": "【T-蝴蝶人偶】claude-opus-4-7-thinking",
-   "rawGroup": "default",
-   "group": "default（🦋包含站内全部模型）"
-  },
-  "claude-opus-5-thinking": {
-   "mode": "token",
-   "input": 1.85,
-   "output": 9.25,
-   "cacheRead": 0.185,
-   "creditRates": {
-    "input": 1.85,
-    "output": 9.25,
-    "cacheRead": 0.185
-   },
-   "rawModel": "【机械信使】claude-opus-5-thinking",
-   "rawGroup": "default",
-   "group": "default（🦋包含站内全部模型）"
-  },
   "gemini-3-7-flash": {
    "mode": "call",
    "perCall": 0.04,
    "creditRates": {
     "perCall": 0.04
    },
-   "rawModel": "【Ais按次】 gemini-3.7-flash",
-   "rawGroup": "default",
-   "group": "default（🦋包含站内全部模型）"
-  },
-  "gemini-3-1-pro-preview-deepsearch": {
-   "mode": "call",
-   "perCall": 0.06,
-   "creditRates": {
-    "perCall": 0.06
-   },
-   "rawModel": "【Ais按次】gemini-3.1-pro-preview-deepsearch",
-   "rawGroup": "default",
-   "group": "default（🦋包含站内全部模型）"
-  },
-  "claude-haiku-5-5": {
-   "mode": "token",
-   "input": 0.18,
-   "output": 0.9,
-   "cacheRead": 0.018,
-   "creditRates": {
-    "input": 0.18,
-    "output": 0.9,
-    "cacheRead": 0.018
-   },
-   "tiers": [
-    {
-     "maxTokens": 100000,
-     "input": 0.18,
-     "output": 0.9,
-     "cacheRead": 0.018,
-     "creditRates": {
-      "input": 0.18,
-      "output": 0.9,
-      "cacheRead": 0.018
-     }
-    },
-    {
-     "maxTokens": null,
-     "input": 0.9,
-     "output": 4.5,
-     "cacheRead": 0.09,
-     "creditRates": {
-      "input": 0.9,
-      "output": 4.5,
-      "cacheRead": 0.09
-     }
-    }
-   ],
-   "rawModel": "【蝴蝶人偶】claude-haiku-5-5",
-   "rawGroup": "default",
-   "group": "default（🦋包含站内全部模型）"
-  },
-  "claude-opus-4-6-thinking": {
-   "mode": "token",
-   "input": 1.85,
-   "output": 9.25,
-   "cacheRead": 0.185,
-   "creditRates": {
-    "input": 1.85,
-    "output": 9.25,
-    "cacheRead": 0.185
-   },
-   "rawModel": "【机械信使】claude-opus-4-6-thinking",
+   "rawModel": "【Ais按次】gemini-3.7-flash",
    "rawGroup": "default",
    "group": "default（🦋包含站内全部模型）"
   },
@@ -525,1279 +719,9 @@
    "rawModel": "【蝴蝶人偶】claude-fable-5-1",
    "rawGroup": "default",
    "group": "default（🦋包含站内全部模型）"
-  },
-  "claude-fable-5": {
-   "mode": "token",
-   "input": 14,
-   "output": 70,
-   "cacheRead": 1.4,
-   "creditRates": {
-    "input": 14,
-    "output": 70,
-    "cacheRead": 1.4
-   },
-   "rawModel": "【T-蝴蝶人偶】claude-fable-5",
-   "rawGroup": "default",
-   "group": "default（🦋包含站内全部模型）"
-  },
-  "claude-opus-5-5": {
-   "mode": "token",
-   "input": 1.48,
-   "output": 7.4,
-   "cacheRead": 0.074,
-   "creditRates": {
-    "input": 1.48,
-    "output": 7.4,
-    "cacheRead": 0.074
-   },
-   "rawModel": "【机械信使】claude-opus-5-5",
-   "rawGroup": "default",
-   "group": "default（🦋包含站内全部模型）"
-  },
-  "claude-opus-4-7": {
-   "mode": "token",
-   "input": 1.85,
-   "output": 9.25,
-   "cacheRead": 0.185,
-   "creditRates": {
-    "input": 1.85,
-    "output": 9.25,
-    "cacheRead": 0.185
-   },
-   "rawModel": "【机械信使】claude-opus-4-7",
-   "rawGroup": "default",
-   "group": "default（🦋包含站内全部模型）"
-  },
-  "claude-opus-4-8": {
-   "mode": "token",
-   "input": 1.85,
-   "output": 9.25,
-   "cacheRead": 0.185,
-   "creditRates": {
-    "input": 1.85,
-    "output": 9.25,
-    "cacheRead": 0.185
-   },
-   "rawModel": "【机械信使】claude-opus-4-8",
-   "rawGroup": "default",
-   "group": "default（🦋包含站内全部模型）"
-  },
-  "gpt-6-1-sol": {
-   "mode": "token",
-   "input": 0.66,
-   "output": 3.3,
-   "cacheRead": 0.066,
-   "creditRates": {
-    "input": 0.66,
-    "output": 3.3,
-    "cacheRead": 0.066
-   },
-   "tiers": [
-    {
-     "maxTokens": 272000,
-     "input": 0.66,
-     "output": 3.3,
-     "cacheRead": 0.066,
-     "creditRates": {
-      "input": 0.66,
-      "output": 3.3,
-      "cacheRead": 0.066
-     }
-    },
-    {
-     "maxTokens": null,
-     "input": 1.32,
-     "output": 4.95,
-     "cacheRead": 0.132,
-     "creditRates": {
-      "input": 1.32,
-      "output": 4.95,
-      "cacheRead": 0.132
-     }
-    }
-   ],
-   "rawModel": "【按量】gpt-6.1-sol",
-   "rawGroup": "default",
-   "group": "default（🦋包含站内全部模型）"
-  },
-  "gpt-6-2-astra": {
-   "mode": "token",
-   "input": 2.64,
-   "output": 13.2,
-   "cacheRead": 0.132,
-   "creditRates": {
-    "input": 2.64,
-    "output": 13.2,
-    "cacheRead": 0.132
-   },
-   "tiers": [
-    {
-     "maxTokens": 272000,
-     "input": 2.64,
-     "output": 13.2,
-     "cacheRead": 0.132,
-     "creditRates": {
-      "input": 2.64,
-      "output": 13.2,
-      "cacheRead": 0.132
-     }
-    },
-    {
-     "maxTokens": null,
-     "input": 5.28,
-     "output": 19.8,
-     "cacheRead": 0.264,
-     "creditRates": {
-      "input": 5.28,
-      "output": 19.8,
-      "cacheRead": 0.264
-     }
-    }
-   ],
-   "rawModel": "【按量】gpt-6.2-astra",
-   "rawGroup": "default",
-   "group": "default（🦋包含站内全部模型）"
-  },
-  "gemini-3-7-flash-deepsearch": {
-   "mode": "call",
-   "perCall": 0.04,
-   "creditRates": {
-    "perCall": 0.04
-   },
-   "rawModel": "【Ais按次】 gemini-3.7-flash-deepsearch",
-   "rawGroup": "default",
-   "group": "default（🦋包含站内全部模型）"
-  },
-  "deepseek-v3-2": {
-   "mode": "token",
-   "input": 4.8,
-   "output": 7.2,
-   "cacheRead": 0.48,
-   "creditRates": {
-    "input": 4.8,
-    "output": 7.2,
-    "cacheRead": 0.48
-   },
-   "rawModel": "【按量】deepseek-v3.2",
-   "rawGroup": "default",
-   "group": "default（🦋包含站内全部模型）"
-  },
-  "gemini-2-5-pro": {
-   "mode": "call",
-   "perCall": 0.1,
-   "creditRates": {
-    "perCall": 0.1
-   },
-   "rawModel": "【Ver按次】gemini-2.5-pro",
-   "rawGroup": "default",
-   "group": "default（🦋包含站内全部模型）"
-  },
-  "gpt-6-3-astra": {
-   "mode": "token",
-   "input": 2.64,
-   "output": 13.2,
-   "cacheRead": 0.132,
-   "creditRates": {
-    "input": 2.64,
-    "output": 13.2,
-    "cacheRead": 0.132
-   },
-   "tiers": [
-    {
-     "maxTokens": 272000,
-     "input": 2.64,
-     "output": 13.2,
-     "cacheRead": 0.132,
-     "creditRates": {
-      "input": 2.64,
-      "output": 13.2,
-      "cacheRead": 0.132
-     }
-    },
-    {
-     "maxTokens": null,
-     "input": 5.28,
-     "output": 19.8,
-     "cacheRead": 0.264,
-     "creditRates": {
-      "input": 5.28,
-      "output": 19.8,
-      "cacheRead": 0.264
-     }
-    }
-   ],
-   "rawModel": "【按量】gpt-6.3-astra",
-   "rawGroup": "default",
-   "group": "default（🦋包含站内全部模型）"
-  },
-  "gemini-3-8-flash-deepsearch": {
-   "mode": "call",
-   "perCall": 0.04,
-   "creditRates": {
-    "perCall": 0.04
-   },
-   "rawModel": "【Ais按次】 gemini-3.8-flash-deepsearch",
-   "rawGroup": "default",
-   "group": "default（🦋包含站内全部模型）"
   }
  },
  "offerTiers": {
-  "gemini-4-hydrogen": [
-   {
-    "mode": "token",
-    "input": 0.6,
-    "output": 3,
-    "cacheRead": 0.03,
-    "creditRates": {
-     "input": 0.6,
-     "output": 3,
-     "cacheRead": 0.03
-    },
-    "rawModel": "【官逆按量】gemini-4-hydrogen",
-    "rawGroup": "default",
-    "group": "default（🦋包含站内全部模型）"
-   },
-   {
-    "mode": "token",
-    "input": 0.6,
-    "output": 3,
-    "cacheRead": 0.03,
-    "creditRates": {
-     "input": 0.6,
-     "output": 3,
-     "cacheRead": 0.03
-    },
-    "rawModel": "【官逆按量】gemini-4-hydrogen",
-    "rawGroup": "官逆按量",
-    "group": "官逆按量（🦋按量Gemini：官逆）"
-   },
-   {
-    "mode": "token",
-    "input": 1.05,
-    "output": 5.25,
-    "cacheRead": 0.0525,
-    "creditRates": {
-     "input": 1.05,
-     "output": 5.25,
-     "cacheRead": 0.0525
-    },
-    "rawModel": "【Ais按量】gemini-4-hydrogen",
-    "rawGroup": "default",
-    "group": "default（🦋包含站内全部模型）"
-   },
-   {
-    "mode": "token",
-    "input": 1.05,
-    "output": 5.25,
-    "cacheRead": 0.0525,
-    "creditRates": {
-     "input": 1.05,
-     "output": 5.25,
-     "cacheRead": 0.0525
-    },
-    "rawModel": "【Ais按量】gemini-4-hydrogen",
-    "rawGroup": "ais按量",
-    "group": "ais按量（🦋按量Gemini：ais逆向）"
-   },
-   {
-    "mode": "token",
-    "input": 1.08,
-    "output": 5.4,
-    "cacheRead": 0.054,
-    "creditRates": {
-     "input": 1.08,
-     "output": 5.4,
-     "cacheRead": 0.054
-    },
-    "rawModel": "【仿生玫瑰-anti】gemini-4-hydrogen",
-    "rawGroup": "default",
-    "group": "default（🦋包含站内全部模型）"
-   },
-   {
-    "mode": "token",
-    "input": 1.08,
-    "output": 5.4,
-    "cacheRead": 0.054,
-    "creditRates": {
-     "input": 1.08,
-     "output": 5.4,
-     "cacheRead": 0.054
-    },
-    "rawModel": "【仿生玫瑰-gcp】gemini-4-hydrogen",
-    "rawGroup": "default",
-    "group": "default（🦋包含站内全部模型）"
-   },
-   {
-    "mode": "token",
-    "input": 1.08,
-    "output": 5.4,
-    "cacheRead": 0.054,
-    "creditRates": {
-     "input": 1.08,
-     "output": 5.4,
-     "cacheRead": 0.054
-    },
-    "rawModel": "【仿生玫瑰-anti】gemini-4-hydrogen",
-    "rawGroup": "仿生玫瑰",
-    "group": "仿生玫瑰（🦋按量Gemini：anti和gcp）"
-   },
-   {
-    "mode": "token",
-    "input": 1.08,
-    "output": 5.4,
-    "cacheRead": 0.054,
-    "creditRates": {
-     "input": 1.08,
-     "output": 5.4,
-     "cacheRead": 0.054
-    },
-    "rawModel": "【仿生玫瑰-gcp】gemini-4-hydrogen",
-    "rawGroup": "仿生玫瑰",
-    "group": "仿生玫瑰（🦋按量Gemini：anti和gcp）"
-   },
-   {
-    "mode": "token",
-    "input": 4.35,
-    "output": 21.75,
-    "cacheRead": 0.2175,
-    "creditRates": {
-     "input": 4.35,
-     "output": 21.75,
-     "cacheRead": 0.2175
-    },
-    "rawModel": "【发条夜莺】gemini-4-hydrogen",
-    "rawGroup": "default",
-    "group": "default（🦋包含站内全部模型）"
-   },
-   {
-    "mode": "token",
-    "input": 4.35,
-    "output": 21.75,
-    "cacheRead": 0.2175,
-    "creditRates": {
-     "input": 4.35,
-     "output": 21.75,
-     "cacheRead": 0.2175
-    },
-    "rawModel": "【发条夜莺】gemini-4-hydrogen",
-    "rawGroup": "发条夜莺",
-    "group": "发条夜莺"
-   },
-   {
-    "mode": "call",
-    "perCall": 0.035,
-    "creditRates": {
-     "perCall": 0.035
-    },
-    "rawModel": "【官逆按次】gemini-4-hydrogen",
-    "rawGroup": "default",
-    "group": "default（🦋包含站内全部模型）"
-   },
-   {
-    "mode": "call",
-    "perCall": 0.035,
-    "creditRates": {
-     "perCall": 0.035
-    },
-    "rawModel": "【官逆按次】gemini-4-hydrogen",
-    "rawGroup": "所有按次",
-    "group": "所有按次（🦋所有按次计费模型）"
-   },
-   {
-    "mode": "call",
-    "perCall": 0.04,
-    "creditRates": {
-     "perCall": 0.04
-    },
-    "rawModel": "【Ais按次】gemini-4-hydrogen",
-    "rawGroup": "default",
-    "group": "default（🦋包含站内全部模型）"
-   },
-   {
-    "mode": "call",
-    "perCall": 0.04,
-    "creditRates": {
-     "perCall": 0.04
-    },
-    "rawModel": "【Ais按次】gemini-4-hydrogen",
-    "rawGroup": "所有按次",
-    "group": "所有按次（🦋所有按次计费模型）"
-   },
-   {
-    "mode": "call",
-    "perCall": 0.05,
-    "creditRates": {
-     "perCall": 0.05
-    },
-    "rawModel": "【Anti按次】gemini-4-hydrogen",
-    "rawGroup": "default",
-    "group": "default（🦋包含站内全部模型）"
-   },
-   {
-    "mode": "call",
-    "perCall": 0.05,
-    "creditRates": {
-     "perCall": 0.05
-    },
-    "rawModel": "【Anti按次】gemini-4-hydrogen",
-    "rawGroup": "所有按次",
-    "group": "所有按次（🦋所有按次计费模型）"
-   },
-   {
-    "mode": "call",
-    "perCall": 0.12,
-    "creditRates": {
-     "perCall": 0.12
-    },
-    "rawModel": "【按次】gemini-4-hydrogen",
-    "rawGroup": "default",
-    "group": "default（🦋包含站内全部模型）"
-   },
-   {
-    "mode": "call",
-    "perCall": 0.12,
-    "creditRates": {
-     "perCall": 0.12
-    },
-    "rawModel": "【按次】gemini-4-hydrogen",
-    "rawGroup": "所有按次",
-    "group": "所有按次（🦋所有按次计费模型）"
-   },
-   {
-    "mode": "call",
-    "perCall": 0.15,
-    "creditRates": {
-     "perCall": 0.15
-    },
-    "rawModel": "【Ver按次】gemini-4-hydrogen",
-    "rawGroup": "default",
-    "group": "default（🦋包含站内全部模型）"
-   },
-   {
-    "mode": "call",
-    "perCall": 0.15,
-    "creditRates": {
-     "perCall": 0.15
-    },
-    "rawModel": "【Ver按次】gemini-4-hydrogen",
-    "rawGroup": "所有按次",
-    "group": "所有按次（🦋所有按次计费模型）"
-   }
-  ],
-  "deepseek-v4-1-flash-1214": [
-   {
-    "mode": "call",
-    "perCall": 0.04,
-    "creditRates": {
-     "perCall": 0.04
-    },
-    "rawModel": "【按次】deepseek-v4.1-flash-1214",
-    "rawGroup": "default",
-    "group": "default（🦋包含站内全部模型）"
-   },
-   {
-    "mode": "call",
-    "perCall": 0.04,
-    "creditRates": {
-     "perCall": 0.04
-    },
-    "rawModel": "【按次】deepseek-v4.1-flash-1214",
-    "rawGroup": "所有按次",
-    "group": "所有按次（🦋所有按次计费模型）"
-   },
-   {
-    "mode": "unpriced",
-    "reason": "计费公式包含未能核实的条件或用量",
-    "rawModel": "【按量】deepseek-v4.1-flash-1214",
-    "rawGroup": "default",
-    "group": "default（🦋包含站内全部模型）"
-   },
-   {
-    "mode": "unpriced",
-    "reason": "计费公式包含未能核实的条件或用量",
-    "rawModel": "【按量】deepseek-v4.1-flash-1214",
-    "rawGroup": "ds按量",
-    "group": "ds按量（🦋按量DeepSeek）"
-   }
-  ],
-  "claude-opus-4-5": [
-   {
-    "mode": "token",
-    "input": 1.85,
-    "output": 9.25,
-    "cacheRead": 0.185,
-    "creditRates": {
-     "input": 1.85,
-     "output": 9.25,
-     "cacheRead": 0.185
-    },
-    "rawModel": "【机械信使】claude-opus-4-5",
-    "rawGroup": "default",
-    "group": "default（🦋包含站内全部模型）"
-   },
-   {
-    "mode": "token",
-    "input": 1.85,
-    "output": 9.25,
-    "cacheRead": 0.185,
-    "creditRates": {
-     "input": 1.85,
-     "output": 9.25,
-     "cacheRead": 0.185
-    },
-    "rawModel": "【机械信使】claude-opus-4-5",
-    "rawGroup": "机械信使",
-    "group": "机械信使（🦋按量Claude：按量kiro，带缓存）"
-   }
-  ],
-  "gemini-4-argon": [
-   {
-    "mode": "token",
-    "input": 1.6,
-    "output": 8,
-    "cacheRead": 0.08,
-    "creditRates": {
-     "input": 1.6,
-     "output": 8,
-     "cacheRead": 0.08
-    },
-    "rawModel": "【官逆按量】gemini-4-argon",
-    "rawGroup": "default",
-    "group": "default（🦋包含站内全部模型）"
-   },
-   {
-    "mode": "token",
-    "input": 1.6,
-    "output": 8,
-    "cacheRead": 0.08,
-    "creditRates": {
-     "input": 1.6,
-     "output": 8,
-     "cacheRead": 0.08
-    },
-    "rawModel": "【官逆按量】gemini-4-argon",
-    "rawGroup": "官逆按量",
-    "group": "官逆按量（🦋按量Gemini：官逆）"
-   },
-   {
-    "mode": "token",
-    "input": 11.6,
-    "output": 58,
-    "cacheRead": 0.58,
-    "creditRates": {
-     "input": 11.6,
-     "output": 58,
-     "cacheRead": 0.58
-    },
-    "rawModel": "【发条夜莺】gemini-4-argon",
-    "rawGroup": "default",
-    "group": "default（🦋包含站内全部模型）"
-   },
-   {
-    "mode": "token",
-    "input": 11.6,
-    "output": 58,
-    "cacheRead": 0.58,
-    "creditRates": {
-     "input": 11.6,
-     "output": 58,
-     "cacheRead": 0.58
-    },
-    "rawModel": "【发条夜莺】gemini-4-argon",
-    "rawGroup": "发条夜莺",
-    "group": "发条夜莺"
-   },
-   {
-    "mode": "call",
-    "perCall": 0.04,
-    "creditRates": {
-     "perCall": 0.04
-    },
-    "rawModel": "【官逆按次】gemini-4-argon",
-    "rawGroup": "default",
-    "group": "default（🦋包含站内全部模型）"
-   },
-   {
-    "mode": "call",
-    "perCall": 0.04,
-    "creditRates": {
-     "perCall": 0.04
-    },
-    "rawModel": "【官逆按次】gemini-4-argon",
-    "rawGroup": "所有按次",
-    "group": "所有按次（🦋所有按次计费模型）"
-   },
-   {
-    "mode": "call",
-    "perCall": 0.1,
-    "creditRates": {
-     "perCall": 0.1
-    },
-    "rawModel": "【按次】gemini-4-argon",
-    "rawGroup": "default",
-    "group": "default（🦋包含站内全部模型）"
-   },
-   {
-    "mode": "call",
-    "perCall": 0.1,
-    "creditRates": {
-     "perCall": 0.1
-    },
-    "rawModel": "【按次】gemini-4-argon",
-    "rawGroup": "所有按次",
-    "group": "所有按次（🦋所有按次计费模型）"
-   },
-   {
-    "mode": "call",
-    "perCall": 0.15,
-    "creditRates": {
-     "perCall": 0.15
-    },
-    "rawModel": "【按次S】gemini-4-argon",
-    "rawGroup": "default",
-    "group": "default（🦋包含站内全部模型）"
-   },
-   {
-    "mode": "call",
-    "perCall": 0.15,
-    "creditRates": {
-     "perCall": 0.15
-    },
-    "rawModel": "【按次S】gemini-4-argon",
-    "rawGroup": "所有按次",
-    "group": "所有按次（🦋所有按次计费模型）"
-   },
-   {
-    "mode": "call",
-    "perCall": 0.2,
-    "creditRates": {
-     "perCall": 0.2
-    },
-    "rawModel": "【Ver按次】gemini-4-argon",
-    "rawGroup": "default",
-    "group": "default（🦋包含站内全部模型）"
-   },
-   {
-    "mode": "call",
-    "perCall": 0.2,
-    "creditRates": {
-     "perCall": 0.2
-    },
-    "rawModel": "【Ver按次】gemini-4-argon",
-    "rawGroup": "所有按次",
-    "group": "所有按次（🦋所有按次计费模型）"
-   },
-   {
-    "mode": "call",
-    "perCall": 0.5,
-    "creditRates": {
-     "perCall": 0.5
-    },
-    "rawModel": "【混合按次】gemini-4-argon",
-    "rawGroup": "default",
-    "group": "default（🦋包含站内全部模型）"
-   },
-   {
-    "mode": "call",
-    "perCall": 0.5,
-    "creditRates": {
-     "perCall": 0.5
-    },
-    "rawModel": "【混合按次】gemini-4-argon",
-    "rawGroup": "所有按次",
-    "group": "所有按次（🦋所有按次计费模型）"
-   },
-   {
-    "mode": "call",
-    "perCall": 0.8,
-    "creditRates": {
-     "perCall": 0.8
-    },
-    "rawModel": "【正ver按次】gemini-4-argon",
-    "rawGroup": "default",
-    "group": "default（🦋包含站内全部模型）"
-   },
-   {
-    "mode": "call",
-    "perCall": 0.8,
-    "creditRates": {
-     "perCall": 0.8
-    },
-    "rawModel": "【正ver按次】gemini-4-argon",
-    "rawGroup": "所有按次",
-    "group": "所有按次（🦋所有按次计费模型）"
-   }
-  ],
-  "gemini-4-neon": [
-   {
-    "mode": "token",
-    "input": 1.2,
-    "output": 6,
-    "cacheRead": 0.06,
-    "creditRates": {
-     "input": 1.2,
-     "output": 6,
-     "cacheRead": 0.06
-    },
-    "rawModel": "【官逆按量】gemini-4-neon",
-    "rawGroup": "default",
-    "group": "default（🦋包含站内全部模型）"
-   },
-   {
-    "mode": "token",
-    "input": 1.2,
-    "output": 6,
-    "cacheRead": 0.06,
-    "creditRates": {
-     "input": 1.2,
-     "output": 6,
-     "cacheRead": 0.06
-    },
-    "rawModel": "【官逆按量】gemini-4-neon",
-    "rawGroup": "官逆按量",
-    "group": "官逆按量（🦋按量Gemini：官逆）"
-   },
-   {
-    "mode": "token",
-    "input": 2.16,
-    "output": 10.8,
-    "cacheRead": 0.108,
-    "creditRates": {
-     "input": 2.16,
-     "output": 10.8,
-     "cacheRead": 0.108
-    },
-    "rawModel": "【仿生玫瑰-anti】gemini-4-neon",
-    "rawGroup": "default",
-    "group": "default（🦋包含站内全部模型）"
-   },
-   {
-    "mode": "token",
-    "input": 2.16,
-    "output": 10.8,
-    "cacheRead": 0.108,
-    "creditRates": {
-     "input": 2.16,
-     "output": 10.8,
-     "cacheRead": 0.108
-    },
-    "rawModel": "【仿生玫瑰-anti】gemini-4-neon",
-    "rawGroup": "仿生玫瑰",
-    "group": "仿生玫瑰（🦋按量Gemini：anti和gcp）"
-   },
-   {
-    "mode": "token",
-    "input": 8.7,
-    "output": 43.5,
-    "cacheRead": 0.435,
-    "creditRates": {
-     "input": 8.7,
-     "output": 43.5,
-     "cacheRead": 0.435
-    },
-    "rawModel": "【发条夜莺】gemini-4-neon",
-    "rawGroup": "default",
-    "group": "default（🦋包含站内全部模型）"
-   },
-   {
-    "mode": "token",
-    "input": 8.7,
-    "output": 43.5,
-    "cacheRead": 0.435,
-    "creditRates": {
-     "input": 8.7,
-     "output": 43.5,
-     "cacheRead": 0.435
-    },
-    "rawModel": "【发条夜莺】gemini-4-neon",
-    "rawGroup": "发条夜莺",
-    "group": "发条夜莺"
-   },
-   {
-    "mode": "call",
-    "perCall": 0.04,
-    "creditRates": {
-     "perCall": 0.04
-    },
-    "rawModel": "【官逆按次】gemini-4-neon",
-    "rawGroup": "default",
-    "group": "default（🦋包含站内全部模型）"
-   },
-   {
-    "mode": "call",
-    "perCall": 0.04,
-    "creditRates": {
-     "perCall": 0.04
-    },
-    "rawModel": "【官逆按次】gemini-4-neon",
-    "rawGroup": "所有按次",
-    "group": "所有按次（🦋所有按次计费模型）"
-   },
-   {
-    "mode": "call",
-    "perCall": 0.1,
-    "creditRates": {
-     "perCall": 0.1
-    },
-    "rawModel": "【Anti按次】gemini-4-neon",
-    "rawGroup": "default",
-    "group": "default（🦋包含站内全部模型）"
-   },
-   {
-    "mode": "call",
-    "perCall": 0.1,
-    "creditRates": {
-     "perCall": 0.1
-    },
-    "rawModel": "【Anti按次】gemini-4-neon",
-    "rawGroup": "所有按次",
-    "group": "所有按次（🦋所有按次计费模型）"
-   },
-   {
-    "mode": "call",
-    "perCall": 0.12,
-    "creditRates": {
-     "perCall": 0.12
-    },
-    "rawModel": "【按次】gemini-4-Neon",
-    "rawGroup": "default",
-    "group": "default（🦋包含站内全部模型）"
-   },
-   {
-    "mode": "call",
-    "perCall": 0.12,
-    "creditRates": {
-     "perCall": 0.12
-    },
-    "rawModel": "【按次】gemini-4-Neon",
-    "rawGroup": "所有按次",
-    "group": "所有按次（🦋所有按次计费模型）"
-   },
-   {
-    "mode": "call",
-    "perCall": 0.13,
-    "creditRates": {
-     "perCall": 0.13
-    },
-    "rawModel": "【Ais按次】gemini-4-neon",
-    "rawGroup": "default",
-    "group": "default（🦋包含站内全部模型）"
-   },
-   {
-    "mode": "call",
-    "perCall": 0.13,
-    "creditRates": {
-     "perCall": 0.13
-    },
-    "rawModel": "【Ais按次】gemini-4-neon",
-    "rawGroup": "所有按次",
-    "group": "所有按次（🦋所有按次计费模型）"
-   },
-   {
-    "mode": "call",
-    "perCall": 0.15,
-    "creditRates": {
-     "perCall": 0.15
-    },
-    "rawModel": "【Ver按次】gemini-4-neon",
-    "rawGroup": "default",
-    "group": "default（🦋包含站内全部模型）"
-   },
-   {
-    "mode": "call",
-    "perCall": 0.15,
-    "creditRates": {
-     "perCall": 0.15
-    },
-    "rawModel": "【按次S】gemini-4-neon",
-    "rawGroup": "default",
-    "group": "default（🦋包含站内全部模型）"
-   },
-   {
-    "mode": "call",
-    "perCall": 0.15,
-    "creditRates": {
-     "perCall": 0.15
-    },
-    "rawModel": "【Ver按次】gemini-4-neon",
-    "rawGroup": "所有按次",
-    "group": "所有按次（🦋所有按次计费模型）"
-   },
-   {
-    "mode": "call",
-    "perCall": 0.15,
-    "creditRates": {
-     "perCall": 0.15
-    },
-    "rawModel": "【按次S】gemini-4-neon",
-    "rawGroup": "所有按次",
-    "group": "所有按次（🦋所有按次计费模型）"
-   },
-   {
-    "mode": "call",
-    "perCall": 0.7,
-    "creditRates": {
-     "perCall": 0.7
-    },
-    "rawModel": "【正ver按次】gemini-4-neon",
-    "rawGroup": "default",
-    "group": "default（🦋包含站内全部模型）"
-   },
-   {
-    "mode": "call",
-    "perCall": 0.7,
-    "creditRates": {
-     "perCall": 0.7
-    },
-    "rawModel": "【正ver按次】gemini-4-neon",
-    "rawGroup": "所有按次",
-    "group": "所有按次（🦋所有按次计费模型）"
-   }
-  ],
-  "claude-sonnet-4-6": [
-   {
-    "mode": "token",
-    "input": 1.11,
-    "output": 5.55,
-    "cacheRead": 0.11,
-    "creditRates": {
-     "input": 1.11,
-     "output": 5.55,
-     "cacheRead": 0.11
-    },
-    "rawModel": "【机械信使】claude-sonnet-4-6",
-    "rawGroup": "default",
-    "group": "default（🦋包含站内全部模型）"
-   },
-   {
-    "mode": "token",
-    "input": 1.11,
-    "output": 5.55,
-    "cacheRead": 0.11,
-    "creditRates": {
-     "input": 1.11,
-     "output": 5.55,
-     "cacheRead": 0.11
-    },
-    "rawModel": "【机械信使】claude-sonnet-4-6",
-    "rawGroup": "机械信使",
-    "group": "机械信使（🦋按量Claude：按量kiro，带缓存）"
-   },
-   {
-    "mode": "token",
-    "input": 4.2,
-    "output": 21,
-    "cacheRead": 0.42,
-    "creditRates": {
-     "input": 4.2,
-     "output": 21,
-     "cacheRead": 0.42
-    },
-    "rawModel": "【T-蝴蝶人偶】claude-sonnet-4-6",
-    "rawGroup": "default",
-    "group": "default（🦋包含站内全部模型）"
-   },
-   {
-    "mode": "token",
-    "input": 4.2,
-    "output": 21,
-    "cacheRead": 0.42,
-    "creditRates": {
-     "input": 4.2,
-     "output": 21,
-     "cacheRead": 0.42
-    },
-    "rawModel": "【爱神的箭】claude-sonnet-4-6",
-    "rawGroup": "default",
-    "group": "default（🦋包含站内全部模型）"
-   },
-   {
-    "mode": "token",
-    "input": 4.2,
-    "output": 21,
-    "cacheRead": 0.42,
-    "creditRates": {
-     "input": 4.2,
-     "output": 21,
-     "cacheRead": 0.42
-    },
-    "rawModel": "【T-蝴蝶人偶】claude-sonnet-4-6",
-    "rawGroup": "蝴蝶人偶",
-    "group": "蝴蝶人偶（🦋按量Claude：CCMAX号池）"
-   },
-   {
-    "mode": "token",
-    "input": 4.2,
-    "output": 21,
-    "cacheRead": 0.42,
-    "creditRates": {
-     "input": 4.2,
-     "output": 21,
-     "cacheRead": 0.42
-    },
-    "rawModel": "【爱神的箭】claude-sonnet-4-6",
-    "rawGroup": "爱神的箭",
-    "group": "爱神的箭（🦋按量Claude：逆向混合CC）"
-   },
-   {
-    "mode": "token",
-    "input": 5.4,
-    "output": 27,
-    "cacheRead": 0.54,
-    "creditRates": {
-     "input": 5.4,
-     "output": 27,
-     "cacheRead": 0.54
-    },
-    "rawModel": "【蝴蝶人偶】claude-sonnet-4-6",
-    "rawGroup": "default",
-    "group": "default（🦋包含站内全部模型）"
-   },
-   {
-    "mode": "token",
-    "input": 5.4,
-    "output": 27,
-    "cacheRead": 0.54,
-    "creditRates": {
-     "input": 5.4,
-     "output": 27,
-     "cacheRead": 0.54
-    },
-    "rawModel": "【蝴蝶人偶】claude-sonnet-4-6",
-    "rawGroup": "蝴蝶人偶",
-    "group": "蝴蝶人偶（🦋按量Claude：CCMAX号池）"
-   }
-  ],
-  "deepseek-v4-1-flash-1017": [
-   {
-    "mode": "call",
-    "perCall": 0.04,
-    "creditRates": {
-     "perCall": 0.04
-    },
-    "rawModel": "【按次】deepseek-v4.1-flash-1017",
-    "rawGroup": "default",
-    "group": "default（🦋包含站内全部模型）"
-   },
-   {
-    "mode": "call",
-    "perCall": 0.04,
-    "creditRates": {
-     "perCall": 0.04
-    },
-    "rawModel": "【按次】deepseek-v4.1-flash-1017",
-    "rawGroup": "所有按次",
-    "group": "所有按次（🦋所有按次计费模型）"
-   },
-   {
-    "mode": "unpriced",
-    "reason": "计费公式包含未能核实的条件或用量",
-    "rawModel": "【按量】deepseek-v4.1-flash-1017",
-    "rawGroup": "default",
-    "group": "default（🦋包含站内全部模型）"
-   },
-   {
-    "mode": "unpriced",
-    "reason": "计费公式包含未能核实的条件或用量",
-    "rawModel": "【按量】deepseek-v4.1-flash-1017",
-    "rawGroup": "ds按量",
-    "group": "ds按量（🦋按量DeepSeek）"
-   }
-  ],
-  "gemini-3-1-pro-preview": [
-   {
-    "mode": "token",
-    "input": 0.8,
-    "output": 4.8,
-    "cacheRead": 0.08,
-    "creditRates": {
-     "input": 0.8,
-     "output": 4.8,
-     "cacheRead": 0.08
-    },
-    "tiers": [
-     {
-      "maxTokens": 200000,
-      "input": 0.8,
-      "output": 4.8,
-      "cacheRead": 0.08,
-      "creditRates": {
-       "input": 0.8,
-       "output": 4.8,
-       "cacheRead": 0.08
-      }
-     },
-     {
-      "maxTokens": null,
-      "input": 1.6,
-      "output": 7.2,
-      "cacheRead": 0.16,
-      "creditRates": {
-       "input": 1.6,
-       "output": 7.2,
-       "cacheRead": 0.16
-      }
-     }
-    ],
-    "rawModel": "【官逆按量】gemini-3.1-pro-preview",
-    "rawGroup": "default",
-    "group": "default（🦋包含站内全部模型）"
-   },
-   {
-    "mode": "token",
-    "input": 0.8,
-    "output": 4.8,
-    "cacheRead": 0.08,
-    "creditRates": {
-     "input": 0.8,
-     "output": 4.8,
-     "cacheRead": 0.08
-    },
-    "tiers": [
-     {
-      "maxTokens": 200000,
-      "input": 0.8,
-      "output": 4.8,
-      "cacheRead": 0.08,
-      "creditRates": {
-       "input": 0.8,
-       "output": 4.8,
-       "cacheRead": 0.08
-      }
-     },
-     {
-      "maxTokens": null,
-      "input": 1.6,
-      "output": 7.2,
-      "cacheRead": 0.16,
-      "creditRates": {
-       "input": 1.6,
-       "output": 7.2,
-       "cacheRead": 0.16
-      }
-     }
-    ],
-    "rawModel": "【官逆按量】gemini-3.1-pro-preview",
-    "rawGroup": "官逆按量",
-    "group": "官逆按量（🦋按量Gemini：官逆）"
-   },
-   {
-    "mode": "token",
-    "input": 5.8,
-    "output": 34.8,
-    "cacheRead": 0.58,
-    "creditRates": {
-     "input": 5.8,
-     "output": 34.8,
-     "cacheRead": 0.58
-    },
-    "tiers": [
-     {
-      "maxTokens": 200000,
-      "input": 5.8,
-      "output": 34.8,
-      "cacheRead": 0.58,
-      "creditRates": {
-       "input": 5.8,
-       "output": 34.8,
-       "cacheRead": 0.58
-      }
-     },
-     {
-      "maxTokens": null,
-      "input": 11.6,
-      "output": 52.2,
-      "cacheRead": 1.16,
-      "creditRates": {
-       "input": 11.6,
-       "output": 52.2,
-       "cacheRead": 1.16
-      }
-     }
-    ],
-    "rawModel": "【发条夜莺】gemini-3.1-pro-preview",
-    "rawGroup": "default",
-    "group": "default（🦋包含站内全部模型）"
-   },
-   {
-    "mode": "token",
-    "input": 5.8,
-    "output": 34.8,
-    "cacheRead": 0.58,
-    "creditRates": {
-     "input": 5.8,
-     "output": 34.8,
-     "cacheRead": 0.58
-    },
-    "tiers": [
-     {
-      "maxTokens": 200000,
-      "input": 5.8,
-      "output": 34.8,
-      "cacheRead": 0.58,
-      "creditRates": {
-       "input": 5.8,
-       "output": 34.8,
-       "cacheRead": 0.58
-      }
-     },
-     {
-      "maxTokens": null,
-      "input": 11.6,
-      "output": 52.2,
-      "cacheRead": 1.16,
-      "creditRates": {
-       "input": 11.6,
-       "output": 52.2,
-       "cacheRead": 1.16
-      }
-     }
-    ],
-    "rawModel": "【发条夜莺】gemini-3.1-pro-preview",
-    "rawGroup": "发条夜莺",
-    "group": "发条夜莺"
-   },
-   {
-    "mode": "call",
-    "perCall": 0.06,
-    "creditRates": {
-     "perCall": 0.06
-    },
-    "rawModel": "【Ais按次】gemini-3.1-pro-preview",
-    "rawGroup": "default",
-    "group": "default（🦋包含站内全部模型）"
-   },
-   {
-    "mode": "call",
-    "perCall": 0.06,
-    "creditRates": {
-     "perCall": 0.06
-    },
-    "rawModel": "【Ais按次】gemini-3.1-pro-preview",
-    "rawGroup": "所有按次",
-    "group": "所有按次（🦋所有按次计费模型）"
-   },
-   {
-    "mode": "call",
-    "perCall": 0.1,
-    "creditRates": {
-     "perCall": 0.1
-    },
-    "rawModel": "【Ver按次】gemini-3.1-pro-preview",
-    "rawGroup": "default",
-    "group": "default（🦋包含站内全部模型）"
-   },
-   {
-    "mode": "call",
-    "perCall": 0.1,
-    "creditRates": {
-     "perCall": 0.1
-    },
-    "rawModel": "【Ver按次】gemini-3.1-pro-preview",
-    "rawGroup": "所有按次",
-    "group": "所有按次（🦋所有按次计费模型）"
-   }
-  ],
   "claude-haiku-4-5": [
    {
     "mode": "token",
@@ -1884,241 +808,7 @@
     "group": "蝴蝶人偶（🦋按量Claude：CCMAX号池）"
    }
   ],
-  "gpt-6-2-sol": [
-   {
-    "mode": "token",
-    "input": 0.66,
-    "output": 3.3,
-    "cacheRead": 0.033,
-    "creditRates": {
-     "input": 0.66,
-     "output": 3.3,
-     "cacheRead": 0.033
-    },
-    "tiers": [
-     {
-      "maxTokens": 272000,
-      "input": 0.66,
-      "output": 3.3,
-      "cacheRead": 0.033,
-      "creditRates": {
-       "input": 0.66,
-       "output": 3.3,
-       "cacheRead": 0.033
-      }
-     },
-     {
-      "maxTokens": null,
-      "input": 1.32,
-      "output": 4.95,
-      "cacheRead": 0.066,
-      "creditRates": {
-       "input": 1.32,
-       "output": 4.95,
-       "cacheRead": 0.066
-      }
-     }
-    ],
-    "rawModel": "【按量】gpt-6.2-sol",
-    "rawGroup": "default",
-    "group": "default（🦋包含站内全部模型）"
-   },
-   {
-    "mode": "token",
-    "input": 0.66,
-    "output": 3.3,
-    "cacheRead": 0.033,
-    "creditRates": {
-     "input": 0.66,
-     "output": 3.3,
-     "cacheRead": 0.033
-    },
-    "tiers": [
-     {
-      "maxTokens": 272000,
-      "input": 0.66,
-      "output": 3.3,
-      "cacheRead": 0.033,
-      "creditRates": {
-       "input": 0.66,
-       "output": 3.3,
-       "cacheRead": 0.033
-      }
-     },
-     {
-      "maxTokens": null,
-      "input": 1.32,
-      "output": 4.95,
-      "cacheRead": 0.066,
-      "creditRates": {
-       "input": 1.32,
-       "output": 4.95,
-       "cacheRead": 0.066
-      }
-     }
-    ],
-    "rawModel": "【按量】gpt-6.2-sol",
-    "rawGroup": "gpt-ultra-fast",
-    "group": "gpt-ultra-fast（🦋按量GPT：ultra-fast）"
-   }
-  ],
-  "gemini-helium": [
-   {
-    "mode": "call",
-    "perCall": 0.03,
-    "creditRates": {
-     "perCall": 0.03
-    },
-    "rawModel": "【Ais按次】gemini-helium",
-    "rawGroup": "default",
-    "group": "default（🦋包含站内全部模型）"
-   },
-   {
-    "mode": "call",
-    "perCall": 0.03,
-    "creditRates": {
-     "perCall": 0.03
-    },
-    "rawModel": "【Ais按次】gemini-helium",
-    "rawGroup": "所有按次",
-    "group": "所有按次（🦋所有按次计费模型）"
-   },
-   {
-    "mode": "call",
-    "perCall": 0.035,
-    "creditRates": {
-     "perCall": 0.035
-    },
-    "rawModel": "【官逆按次】gemini-helium",
-    "rawGroup": "default",
-    "group": "default（🦋包含站内全部模型）"
-   },
-   {
-    "mode": "call",
-    "perCall": 0.035,
-    "creditRates": {
-     "perCall": 0.035
-    },
-    "rawModel": "【官逆按次】gemini-helium",
-    "rawGroup": "所有按次",
-    "group": "所有按次（🦋所有按次计费模型）"
-   }
-  ],
-  "claude-sonnet-5": [
-   {
-    "mode": "token",
-    "input": 0.74,
-    "output": 3.7,
-    "cacheRead": 0.074,
-    "creditRates": {
-     "input": 0.74,
-     "output": 3.7,
-     "cacheRead": 0.074
-    },
-    "rawModel": "【机械信使】claude-sonnet-5",
-    "rawGroup": "default",
-    "group": "default（🦋包含站内全部模型）"
-   },
-   {
-    "mode": "token",
-    "input": 0.74,
-    "output": 3.7,
-    "cacheRead": 0.074,
-    "creditRates": {
-     "input": 0.74,
-     "output": 3.7,
-     "cacheRead": 0.074
-    },
-    "rawModel": "【机械信使】claude-sonnet-5",
-    "rawGroup": "机械信使",
-    "group": "机械信使（🦋按量Claude：按量kiro，带缓存）"
-   },
-   {
-    "mode": "token",
-    "input": 2.8,
-    "output": 14,
-    "cacheRead": 0.28,
-    "creditRates": {
-     "input": 2.8,
-     "output": 14,
-     "cacheRead": 0.28
-    },
-    "rawModel": "【T-蝴蝶人偶】claude-sonnet-5",
-    "rawGroup": "default",
-    "group": "default（🦋包含站内全部模型）"
-   },
-   {
-    "mode": "token",
-    "input": 2.8,
-    "output": 14,
-    "cacheRead": 0.28,
-    "creditRates": {
-     "input": 2.8,
-     "output": 14,
-     "cacheRead": 0.28
-    },
-    "rawModel": "【爱神的箭】claude-sonnet-5",
-    "rawGroup": "default",
-    "group": "default（🦋包含站内全部模型）"
-   },
-   {
-    "mode": "token",
-    "input": 2.8,
-    "output": 14,
-    "cacheRead": 0.28,
-    "creditRates": {
-     "input": 2.8,
-     "output": 14,
-     "cacheRead": 0.28
-    },
-    "rawModel": "【T-蝴蝶人偶】claude-sonnet-5",
-    "rawGroup": "蝴蝶人偶",
-    "group": "蝴蝶人偶（🦋按量Claude：CCMAX号池）"
-   },
-   {
-    "mode": "token",
-    "input": 2.8,
-    "output": 14,
-    "cacheRead": 0.28,
-    "creditRates": {
-     "input": 2.8,
-     "output": 14,
-     "cacheRead": 0.28
-    },
-    "rawModel": "【爱神的箭】claude-sonnet-5",
-    "rawGroup": "爱神的箭",
-    "group": "爱神的箭（🦋按量Claude：逆向混合CC）"
-   },
-   {
-    "mode": "token",
-    "input": 3.6,
-    "output": 18,
-    "cacheRead": 0.36,
-    "creditRates": {
-     "input": 3.6,
-     "output": 18,
-     "cacheRead": 0.36
-    },
-    "rawModel": "【蝴蝶人偶】claude-sonnet-5",
-    "rawGroup": "default",
-    "group": "default（🦋包含站内全部模型）"
-   },
-   {
-    "mode": "token",
-    "input": 3.6,
-    "output": 18,
-    "cacheRead": 0.36,
-    "creditRates": {
-     "input": 3.6,
-     "output": 18,
-     "cacheRead": 0.36
-    },
-    "rawModel": "【蝴蝶人偶】claude-sonnet-5",
-    "rawGroup": "蝴蝶人偶",
-    "group": "蝴蝶人偶（🦋按量Claude：CCMAX号池）"
-   }
-  ],
-  "claude-opus-5": [
+  "claude-opus-4-6-thinking": [
    {
     "mode": "token",
     "input": 1.85,
@@ -2129,7 +819,7 @@
      "output": 9.25,
      "cacheRead": 0.185
     },
-    "rawModel": "【机械信使】claude-opus-5",
+    "rawModel": "【机械信使】claude-opus-4-6-thinking",
     "rawGroup": "default",
     "group": "default（🦋包含站内全部模型）"
    },
@@ -2143,7 +833,7 @@
      "output": 9.25,
      "cacheRead": 0.185
     },
-    "rawModel": "【机械信使】claude-opus-5",
+    "rawModel": "【机械信使】claude-opus-4-6-thinking",
     "rawGroup": "机械信使",
     "group": "机械信使（🦋按量Claude：按量kiro，带缓存）"
    },
@@ -2157,7 +847,7 @@
      "output": 35,
      "cacheRead": 0.7
     },
-    "rawModel": "【T-蝴蝶人偶】claude-opus-5",
+    "rawModel": "【T-蝴蝶人偶】claude-opus-4-6-thinking",
     "rawGroup": "default",
     "group": "default（🦋包含站内全部模型）"
    },
@@ -2171,40 +861,12 @@
      "output": 35,
      "cacheRead": 0.7
     },
-    "rawModel": "【爱神的箭】claude-opus-5",
-    "rawGroup": "default",
-    "group": "default（🦋包含站内全部模型）"
-   },
-   {
-    "mode": "token",
-    "input": 7,
-    "output": 35,
-    "cacheRead": 0.7,
-    "creditRates": {
-     "input": 7,
-     "output": 35,
-     "cacheRead": 0.7
-    },
-    "rawModel": "【T-蝴蝶人偶】claude-opus-5",
+    "rawModel": "【T-蝴蝶人偶】claude-opus-4-6-thinking",
     "rawGroup": "蝴蝶人偶",
     "group": "蝴蝶人偶（🦋按量Claude：CCMAX号池）"
    },
    {
     "mode": "token",
-    "input": 7,
-    "output": 35,
-    "cacheRead": 0.7,
-    "creditRates": {
-     "input": 7,
-     "output": 35,
-     "cacheRead": 0.7
-    },
-    "rawModel": "【爱神的箭】claude-opus-5",
-    "rawGroup": "爱神的箭",
-    "group": "爱神的箭（🦋按量Claude：逆向混合CC）"
-   },
-   {
-    "mode": "token",
     "input": 9,
     "output": 45,
     "cacheRead": 0.9,
@@ -2213,7 +875,7 @@
      "output": 45,
      "cacheRead": 0.9
     },
-    "rawModel": "【蝴蝶人偶】claude-opus-5",
+    "rawModel": "【蝴蝶人偶】claude-opus-4-6-thinking",
     "rawGroup": "default",
     "group": "default（🦋包含站内全部模型）"
    },
@@ -2227,121 +889,7 @@
      "output": 45,
      "cacheRead": 0.9
     },
-    "rawModel": "【蝴蝶人偶】claude-opus-5",
-    "rawGroup": "蝴蝶人偶",
-    "group": "蝴蝶人偶（🦋按量Claude：CCMAX号池）"
-   }
-  ],
-  "claude-opus-4-6": [
-   {
-    "mode": "token",
-    "input": 1.85,
-    "output": 9.25,
-    "cacheRead": 0.185,
-    "creditRates": {
-     "input": 1.85,
-     "output": 9.25,
-     "cacheRead": 0.185
-    },
-    "rawModel": "【机械信使】claude-opus-4-6",
-    "rawGroup": "default",
-    "group": "default（🦋包含站内全部模型）"
-   },
-   {
-    "mode": "token",
-    "input": 1.85,
-    "output": 9.25,
-    "cacheRead": 0.185,
-    "creditRates": {
-     "input": 1.85,
-     "output": 9.25,
-     "cacheRead": 0.185
-    },
-    "rawModel": "【机械信使】claude-opus-4-6",
-    "rawGroup": "机械信使",
-    "group": "机械信使（🦋按量Claude：按量kiro，带缓存）"
-   },
-   {
-    "mode": "token",
-    "input": 7,
-    "output": 35,
-    "cacheRead": 0.7,
-    "creditRates": {
-     "input": 7,
-     "output": 35,
-     "cacheRead": 0.7
-    },
-    "rawModel": "【T-蝴蝶人偶】claude-opus-4-6",
-    "rawGroup": "default",
-    "group": "default（🦋包含站内全部模型）"
-   },
-   {
-    "mode": "token",
-    "input": 7,
-    "output": 35,
-    "cacheRead": 0.7,
-    "creditRates": {
-     "input": 7,
-     "output": 35,
-     "cacheRead": 0.7
-    },
-    "rawModel": "【爱神的箭】claude-opus-4-6",
-    "rawGroup": "default",
-    "group": "default（🦋包含站内全部模型）"
-   },
-   {
-    "mode": "token",
-    "input": 7,
-    "output": 35,
-    "cacheRead": 0.7,
-    "creditRates": {
-     "input": 7,
-     "output": 35,
-     "cacheRead": 0.7
-    },
-    "rawModel": "【T-蝴蝶人偶】claude-opus-4-6",
-    "rawGroup": "蝴蝶人偶",
-    "group": "蝴蝶人偶（🦋按量Claude：CCMAX号池）"
-   },
-   {
-    "mode": "token",
-    "input": 7,
-    "output": 35,
-    "cacheRead": 0.7,
-    "creditRates": {
-     "input": 7,
-     "output": 35,
-     "cacheRead": 0.7
-    },
-    "rawModel": "【爱神的箭】claude-opus-4-6",
-    "rawGroup": "爱神的箭",
-    "group": "爱神的箭（🦋按量Claude：逆向混合CC）"
-   },
-   {
-    "mode": "token",
-    "input": 9,
-    "output": 45,
-    "cacheRead": 0.9,
-    "creditRates": {
-     "input": 9,
-     "output": 45,
-     "cacheRead": 0.9
-    },
-    "rawModel": "【蝴蝶人偶】claude-opus-4-6",
-    "rawGroup": "default",
-    "group": "default（🦋包含站内全部模型）"
-   },
-   {
-    "mode": "token",
-    "input": 9,
-    "output": 45,
-    "cacheRead": 0.9,
-    "creditRates": {
-     "input": 9,
-     "output": 45,
-     "cacheRead": 0.9
-    },
-    "rawModel": "【蝴蝶人偶】claude-opus-4-6",
+    "rawModel": "【蝴蝶人偶】claude-opus-4-6-thinking",
     "rawGroup": "蝴蝶人偶",
     "group": "蝴蝶人偶（🦋按量Claude：CCMAX号池）"
    }
@@ -2655,6 +1203,26 @@
    },
    {
     "mode": "call",
+    "perCall": 0.14,
+    "creditRates": {
+     "perCall": 0.14
+    },
+    "rawModel": "【Ais按次】gemini-4-carbon",
+    "rawGroup": "default",
+    "group": "default（🦋包含站内全部模型）"
+   },
+   {
+    "mode": "call",
+    "perCall": 0.14,
+    "creditRates": {
+     "perCall": 0.14
+    },
+    "rawModel": "【Ais按次】gemini-4-carbon",
+    "rawGroup": "所有按次",
+    "group": "所有按次（🦋所有按次计费模型）"
+   },
+   {
+    "mode": "call",
     "perCall": 0.15,
     "creditRates": {
      "perCall": 0.15
@@ -2669,7 +1237,27 @@
     "creditRates": {
      "perCall": 0.15
     },
+    "rawModel": "【按次S】gemini-4-carbon",
+    "rawGroup": "default",
+    "group": "default（🦋包含站内全部模型）"
+   },
+   {
+    "mode": "call",
+    "perCall": 0.15,
+    "creditRates": {
+     "perCall": 0.15
+    },
     "rawModel": "【按次】gemini-4-carbon",
+    "rawGroup": "所有按次",
+    "group": "所有按次（🦋所有按次计费模型）"
+   },
+   {
+    "mode": "call",
+    "perCall": 0.15,
+    "creditRates": {
+     "perCall": 0.15
+    },
+    "rawModel": "【按次S】gemini-4-carbon",
     "rawGroup": "所有按次",
     "group": "所有按次（🦋所有按次计费模型）"
    },
@@ -2712,6 +1300,2800 @@
     "rawModel": "【正ver按次】gemini-4-carbon",
     "rawGroup": "所有按次",
     "group": "所有按次（🦋所有按次计费模型）"
+   }
+  ],
+  "gemini-4-neon": [
+   {
+    "mode": "token",
+    "input": 1.2,
+    "output": 6,
+    "cacheRead": 0.06,
+    "creditRates": {
+     "input": 1.2,
+     "output": 6,
+     "cacheRead": 0.06
+    },
+    "rawModel": "【官逆按量】gemini-4-neon",
+    "rawGroup": "default",
+    "group": "default（🦋包含站内全部模型）"
+   },
+   {
+    "mode": "token",
+    "input": 1.2,
+    "output": 6,
+    "cacheRead": 0.06,
+    "creditRates": {
+     "input": 1.2,
+     "output": 6,
+     "cacheRead": 0.06
+    },
+    "rawModel": "【官逆按量】gemini-4-neon",
+    "rawGroup": "官逆按量",
+    "group": "官逆按量（🦋按量Gemini：官逆）"
+   },
+   {
+    "mode": "token",
+    "input": 2.16,
+    "output": 10.8,
+    "cacheRead": 0.108,
+    "creditRates": {
+     "input": 2.16,
+     "output": 10.8,
+     "cacheRead": 0.108
+    },
+    "rawModel": "【仿生玫瑰-anti】gemini-4-neon",
+    "rawGroup": "default",
+    "group": "default（🦋包含站内全部模型）"
+   },
+   {
+    "mode": "token",
+    "input": 2.16,
+    "output": 10.8,
+    "cacheRead": 0.108,
+    "creditRates": {
+     "input": 2.16,
+     "output": 10.8,
+     "cacheRead": 0.108
+    },
+    "rawModel": "【仿生玫瑰-anti】gemini-4-neon",
+    "rawGroup": "仿生玫瑰",
+    "group": "仿生玫瑰（🦋按量Gemini：anti和gcp）"
+   },
+   {
+    "mode": "token",
+    "input": 8.7,
+    "output": 43.5,
+    "cacheRead": 0.435,
+    "creditRates": {
+     "input": 8.7,
+     "output": 43.5,
+     "cacheRead": 0.435
+    },
+    "rawModel": "【发条夜莺】gemini-4-neon",
+    "rawGroup": "default",
+    "group": "default（🦋包含站内全部模型）"
+   },
+   {
+    "mode": "token",
+    "input": 8.7,
+    "output": 43.5,
+    "cacheRead": 0.435,
+    "creditRates": {
+     "input": 8.7,
+     "output": 43.5,
+     "cacheRead": 0.435
+    },
+    "rawModel": "【发条夜莺】gemini-4-neon",
+    "rawGroup": "发条夜莺",
+    "group": "发条夜莺"
+   },
+   {
+    "mode": "call",
+    "perCall": 0.04,
+    "creditRates": {
+     "perCall": 0.04
+    },
+    "rawModel": "【官逆按次】gemini-4-neon",
+    "rawGroup": "default",
+    "group": "default（🦋包含站内全部模型）"
+   },
+   {
+    "mode": "call",
+    "perCall": 0.04,
+    "creditRates": {
+     "perCall": 0.04
+    },
+    "rawModel": "【官逆按次】gemini-4-neon",
+    "rawGroup": "所有按次",
+    "group": "所有按次（🦋所有按次计费模型）"
+   },
+   {
+    "mode": "call",
+    "perCall": 0.1,
+    "creditRates": {
+     "perCall": 0.1
+    },
+    "rawModel": "【Anti按次】gemini-4-neon",
+    "rawGroup": "default",
+    "group": "default（🦋包含站内全部模型）"
+   },
+   {
+    "mode": "call",
+    "perCall": 0.1,
+    "creditRates": {
+     "perCall": 0.1
+    },
+    "rawModel": "【Anti按次】gemini-4-neon",
+    "rawGroup": "所有按次",
+    "group": "所有按次（🦋所有按次计费模型）"
+   },
+   {
+    "mode": "call",
+    "perCall": 0.12,
+    "creditRates": {
+     "perCall": 0.12
+    },
+    "rawModel": "【按次】gemini-4-Neon",
+    "rawGroup": "default",
+    "group": "default（🦋包含站内全部模型）"
+   },
+   {
+    "mode": "call",
+    "perCall": 0.12,
+    "creditRates": {
+     "perCall": 0.12
+    },
+    "rawModel": "【按次】gemini-4-Neon",
+    "rawGroup": "所有按次",
+    "group": "所有按次（🦋所有按次计费模型）"
+   },
+   {
+    "mode": "call",
+    "perCall": 0.13,
+    "creditRates": {
+     "perCall": 0.13
+    },
+    "rawModel": "【Ais按次】gemini-4-neon",
+    "rawGroup": "default",
+    "group": "default（🦋包含站内全部模型）"
+   },
+   {
+    "mode": "call",
+    "perCall": 0.13,
+    "creditRates": {
+     "perCall": 0.13
+    },
+    "rawModel": "【Ais按次】gemini-4-neon",
+    "rawGroup": "所有按次",
+    "group": "所有按次（🦋所有按次计费模型）"
+   },
+   {
+    "mode": "call",
+    "perCall": 0.15,
+    "creditRates": {
+     "perCall": 0.15
+    },
+    "rawModel": "【Ver按次】gemini-4-neon",
+    "rawGroup": "default",
+    "group": "default（🦋包含站内全部模型）"
+   },
+   {
+    "mode": "call",
+    "perCall": 0.15,
+    "creditRates": {
+     "perCall": 0.15
+    },
+    "rawModel": "【Ver按次】gemini-4-neon",
+    "rawGroup": "所有按次",
+    "group": "所有按次（🦋所有按次计费模型）"
+   },
+   {
+    "mode": "call",
+    "perCall": 0.5,
+    "creditRates": {
+     "perCall": 0.5
+    },
+    "rawModel": "【混合按次】gemini-4-neon",
+    "rawGroup": "default",
+    "group": "default（🦋包含站内全部模型）"
+   },
+   {
+    "mode": "call",
+    "perCall": 0.5,
+    "creditRates": {
+     "perCall": 0.5
+    },
+    "rawModel": "【混合按次】gemini-4-neon",
+    "rawGroup": "所有按次",
+    "group": "所有按次（🦋所有按次计费模型）"
+   },
+   {
+    "mode": "call",
+    "perCall": 0.7,
+    "creditRates": {
+     "perCall": 0.7
+    },
+    "rawModel": "【正ver按次】gemini-4-neon",
+    "rawGroup": "default",
+    "group": "default（🦋包含站内全部模型）"
+   },
+   {
+    "mode": "call",
+    "perCall": 0.7,
+    "creditRates": {
+     "perCall": 0.7
+    },
+    "rawModel": "【正ver按次】gemini-4-neon",
+    "rawGroup": "所有按次",
+    "group": "所有按次（🦋所有按次计费模型）"
+   }
+  ],
+  "gemini-4-hydrogen": [
+   {
+    "mode": "token",
+    "input": 0.6,
+    "output": 3,
+    "cacheRead": 0.03,
+    "creditRates": {
+     "input": 0.6,
+     "output": 3,
+     "cacheRead": 0.03
+    },
+    "rawModel": "【官逆按量】gemini-4-hydrogen",
+    "rawGroup": "default",
+    "group": "default（🦋包含站内全部模型）"
+   },
+   {
+    "mode": "token",
+    "input": 0.6,
+    "output": 3,
+    "cacheRead": 0.03,
+    "creditRates": {
+     "input": 0.6,
+     "output": 3,
+     "cacheRead": 0.03
+    },
+    "rawModel": "【官逆按量】gemini-4-hydrogen",
+    "rawGroup": "官逆按量",
+    "group": "官逆按量（🦋按量Gemini：官逆）"
+   },
+   {
+    "mode": "token",
+    "input": 1.05,
+    "output": 5.25,
+    "cacheRead": 0.0525,
+    "creditRates": {
+     "input": 1.05,
+     "output": 5.25,
+     "cacheRead": 0.0525
+    },
+    "rawModel": "【Ais按量】gemini-4-hydrogen",
+    "rawGroup": "default",
+    "group": "default（🦋包含站内全部模型）"
+   },
+   {
+    "mode": "token",
+    "input": 1.05,
+    "output": 5.25,
+    "cacheRead": 0.0525,
+    "creditRates": {
+     "input": 1.05,
+     "output": 5.25,
+     "cacheRead": 0.0525
+    },
+    "rawModel": "【Ais按量】gemini-4-hydrogen",
+    "rawGroup": "ais按量",
+    "group": "ais按量（🦋按量Gemini：ais逆向）"
+   },
+   {
+    "mode": "token",
+    "input": 1.08,
+    "output": 5.4,
+    "cacheRead": 0.054,
+    "creditRates": {
+     "input": 1.08,
+     "output": 5.4,
+     "cacheRead": 0.054
+    },
+    "rawModel": "【仿生玫瑰-anti】gemini-4-hydrogen",
+    "rawGroup": "default",
+    "group": "default（🦋包含站内全部模型）"
+   },
+   {
+    "mode": "token",
+    "input": 1.08,
+    "output": 5.4,
+    "cacheRead": 0.054,
+    "creditRates": {
+     "input": 1.08,
+     "output": 5.4,
+     "cacheRead": 0.054
+    },
+    "rawModel": "【仿生玫瑰-gcp】gemini-4-hydrogen",
+    "rawGroup": "default",
+    "group": "default（🦋包含站内全部模型）"
+   },
+   {
+    "mode": "token",
+    "input": 1.08,
+    "output": 5.4,
+    "cacheRead": 0.054,
+    "creditRates": {
+     "input": 1.08,
+     "output": 5.4,
+     "cacheRead": 0.054
+    },
+    "rawModel": "【仿生玫瑰-anti】gemini-4-hydrogen",
+    "rawGroup": "仿生玫瑰",
+    "group": "仿生玫瑰（🦋按量Gemini：anti和gcp）"
+   },
+   {
+    "mode": "token",
+    "input": 1.08,
+    "output": 5.4,
+    "cacheRead": 0.054,
+    "creditRates": {
+     "input": 1.08,
+     "output": 5.4,
+     "cacheRead": 0.054
+    },
+    "rawModel": "【仿生玫瑰-gcp】gemini-4-hydrogen",
+    "rawGroup": "仿生玫瑰",
+    "group": "仿生玫瑰（🦋按量Gemini：anti和gcp）"
+   },
+   {
+    "mode": "token",
+    "input": 4.35,
+    "output": 21.75,
+    "cacheRead": 0.2175,
+    "creditRates": {
+     "input": 4.35,
+     "output": 21.75,
+     "cacheRead": 0.2175
+    },
+    "rawModel": "【发条夜莺】gemini-4-hydrogen",
+    "rawGroup": "default",
+    "group": "default（🦋包含站内全部模型）"
+   },
+   {
+    "mode": "token",
+    "input": 4.35,
+    "output": 21.75,
+    "cacheRead": 0.2175,
+    "creditRates": {
+     "input": 4.35,
+     "output": 21.75,
+     "cacheRead": 0.2175
+    },
+    "rawModel": "【发条夜莺】gemini-4-hydrogen",
+    "rawGroup": "发条夜莺",
+    "group": "发条夜莺"
+   },
+   {
+    "mode": "call",
+    "perCall": 0.035,
+    "creditRates": {
+     "perCall": 0.035
+    },
+    "rawModel": "【官逆按次】gemini-4-hydrogen",
+    "rawGroup": "default",
+    "group": "default（🦋包含站内全部模型）"
+   },
+   {
+    "mode": "call",
+    "perCall": 0.035,
+    "creditRates": {
+     "perCall": 0.035
+    },
+    "rawModel": "【官逆按次】gemini-4-hydrogen",
+    "rawGroup": "所有按次",
+    "group": "所有按次（🦋所有按次计费模型）"
+   },
+   {
+    "mode": "call",
+    "perCall": 0.04,
+    "creditRates": {
+     "perCall": 0.04
+    },
+    "rawModel": "【Ais按次】gemini-4-hydrogen",
+    "rawGroup": "default",
+    "group": "default（🦋包含站内全部模型）"
+   },
+   {
+    "mode": "call",
+    "perCall": 0.04,
+    "creditRates": {
+     "perCall": 0.04
+    },
+    "rawModel": "【Ais按次】gemini-4-hydrogen",
+    "rawGroup": "所有按次",
+    "group": "所有按次（🦋所有按次计费模型）"
+   },
+   {
+    "mode": "call",
+    "perCall": 0.05,
+    "creditRates": {
+     "perCall": 0.05
+    },
+    "rawModel": "【Anti按次】gemini-4-hydrogen",
+    "rawGroup": "default",
+    "group": "default（🦋包含站内全部模型）"
+   },
+   {
+    "mode": "call",
+    "perCall": 0.05,
+    "creditRates": {
+     "perCall": 0.05
+    },
+    "rawModel": "【Anti按次】gemini-4-hydrogen",
+    "rawGroup": "所有按次",
+    "group": "所有按次（🦋所有按次计费模型）"
+   },
+   {
+    "mode": "call",
+    "perCall": 0.12,
+    "creditRates": {
+     "perCall": 0.12
+    },
+    "rawModel": "【按次】gemini-4-hydrogen",
+    "rawGroup": "default",
+    "group": "default（🦋包含站内全部模型）"
+   },
+   {
+    "mode": "call",
+    "perCall": 0.12,
+    "creditRates": {
+     "perCall": 0.12
+    },
+    "rawModel": "【按次】gemini-4-hydrogen",
+    "rawGroup": "所有按次",
+    "group": "所有按次（🦋所有按次计费模型）"
+   },
+   {
+    "mode": "call",
+    "perCall": 0.15,
+    "creditRates": {
+     "perCall": 0.15
+    },
+    "rawModel": "【Ver按次】gemini-4-hydrogen",
+    "rawGroup": "default",
+    "group": "default（🦋包含站内全部模型）"
+   },
+   {
+    "mode": "call",
+    "perCall": 0.15,
+    "creditRates": {
+     "perCall": 0.15
+    },
+    "rawModel": "【Ver按次】gemini-4-hydrogen",
+    "rawGroup": "所有按次",
+    "group": "所有按次（🦋所有按次计费模型）"
+   }
+  ],
+  "claude-sonnet-4-6": [
+   {
+    "mode": "token",
+    "input": 1.11,
+    "output": 5.55,
+    "cacheRead": 0.11,
+    "creditRates": {
+     "input": 1.11,
+     "output": 5.55,
+     "cacheRead": 0.11
+    },
+    "rawModel": "【机械信使】claude-sonnet-4-6",
+    "rawGroup": "default",
+    "group": "default（🦋包含站内全部模型）"
+   },
+   {
+    "mode": "token",
+    "input": 1.11,
+    "output": 5.55,
+    "cacheRead": 0.11,
+    "creditRates": {
+     "input": 1.11,
+     "output": 5.55,
+     "cacheRead": 0.11
+    },
+    "rawModel": "【机械信使】claude-sonnet-4-6",
+    "rawGroup": "机械信使",
+    "group": "机械信使（🦋按量Claude：按量kiro，带缓存）"
+   },
+   {
+    "mode": "token",
+    "input": 4.2,
+    "output": 21,
+    "cacheRead": 0.42,
+    "creditRates": {
+     "input": 4.2,
+     "output": 21,
+     "cacheRead": 0.42
+    },
+    "rawModel": "【T-蝴蝶人偶】claude-sonnet-4-6",
+    "rawGroup": "default",
+    "group": "default（🦋包含站内全部模型）"
+   },
+   {
+    "mode": "token",
+    "input": 4.2,
+    "output": 21,
+    "cacheRead": 0.42,
+    "creditRates": {
+     "input": 4.2,
+     "output": 21,
+     "cacheRead": 0.42
+    },
+    "rawModel": "【爱神的箭】claude-sonnet-4-6",
+    "rawGroup": "default",
+    "group": "default（🦋包含站内全部模型）"
+   },
+   {
+    "mode": "token",
+    "input": 4.2,
+    "output": 21,
+    "cacheRead": 0.42,
+    "creditRates": {
+     "input": 4.2,
+     "output": 21,
+     "cacheRead": 0.42
+    },
+    "rawModel": "【T-蝴蝶人偶】claude-sonnet-4-6",
+    "rawGroup": "蝴蝶人偶",
+    "group": "蝴蝶人偶（🦋按量Claude：CCMAX号池）"
+   },
+   {
+    "mode": "token",
+    "input": 4.2,
+    "output": 21,
+    "cacheRead": 0.42,
+    "creditRates": {
+     "input": 4.2,
+     "output": 21,
+     "cacheRead": 0.42
+    },
+    "rawModel": "【爱神的箭】claude-sonnet-4-6",
+    "rawGroup": "爱神的箭",
+    "group": "爱神的箭（🦋按量Claude：逆向混合CC）"
+   },
+   {
+    "mode": "token",
+    "input": 5.4,
+    "output": 27,
+    "cacheRead": 0.54,
+    "creditRates": {
+     "input": 5.4,
+     "output": 27,
+     "cacheRead": 0.54
+    },
+    "rawModel": "【蝴蝶人偶】claude-sonnet-4-6",
+    "rawGroup": "default",
+    "group": "default（🦋包含站内全部模型）"
+   },
+   {
+    "mode": "token",
+    "input": 5.4,
+    "output": 27,
+    "cacheRead": 0.54,
+    "creditRates": {
+     "input": 5.4,
+     "output": 27,
+     "cacheRead": 0.54
+    },
+    "rawModel": "【蝴蝶人偶】claude-sonnet-4-6",
+    "rawGroup": "蝴蝶人偶",
+    "group": "蝴蝶人偶（🦋按量Claude：CCMAX号池）"
+   }
+  ],
+  "claude-opus-4-6": [
+   {
+    "mode": "token",
+    "input": 1.85,
+    "output": 9.25,
+    "cacheRead": 0.185,
+    "creditRates": {
+     "input": 1.85,
+     "output": 9.25,
+     "cacheRead": 0.185
+    },
+    "rawModel": "【机械信使】claude-opus-4-6",
+    "rawGroup": "default",
+    "group": "default（🦋包含站内全部模型）"
+   },
+   {
+    "mode": "token",
+    "input": 1.85,
+    "output": 9.25,
+    "cacheRead": 0.185,
+    "creditRates": {
+     "input": 1.85,
+     "output": 9.25,
+     "cacheRead": 0.185
+    },
+    "rawModel": "【机械信使】claude-opus-4-6",
+    "rawGroup": "机械信使",
+    "group": "机械信使（🦋按量Claude：按量kiro，带缓存）"
+   },
+   {
+    "mode": "token",
+    "input": 7,
+    "output": 35,
+    "cacheRead": 0.7,
+    "creditRates": {
+     "input": 7,
+     "output": 35,
+     "cacheRead": 0.7
+    },
+    "rawModel": "【T-蝴蝶人偶】claude-opus-4-6",
+    "rawGroup": "default",
+    "group": "default（🦋包含站内全部模型）"
+   },
+   {
+    "mode": "token",
+    "input": 7,
+    "output": 35,
+    "cacheRead": 0.7,
+    "creditRates": {
+     "input": 7,
+     "output": 35,
+     "cacheRead": 0.7
+    },
+    "rawModel": "【爱神的箭】claude-opus-4-6",
+    "rawGroup": "default",
+    "group": "default（🦋包含站内全部模型）"
+   },
+   {
+    "mode": "token",
+    "input": 7,
+    "output": 35,
+    "cacheRead": 0.7,
+    "creditRates": {
+     "input": 7,
+     "output": 35,
+     "cacheRead": 0.7
+    },
+    "rawModel": "【T-蝴蝶人偶】claude-opus-4-6",
+    "rawGroup": "蝴蝶人偶",
+    "group": "蝴蝶人偶（🦋按量Claude：CCMAX号池）"
+   },
+   {
+    "mode": "token",
+    "input": 7,
+    "output": 35,
+    "cacheRead": 0.7,
+    "creditRates": {
+     "input": 7,
+     "output": 35,
+     "cacheRead": 0.7
+    },
+    "rawModel": "【爱神的箭】claude-opus-4-6",
+    "rawGroup": "爱神的箭",
+    "group": "爱神的箭（🦋按量Claude：逆向混合CC）"
+   },
+   {
+    "mode": "token",
+    "input": 9,
+    "output": 45,
+    "cacheRead": 0.9,
+    "creditRates": {
+     "input": 9,
+     "output": 45,
+     "cacheRead": 0.9
+    },
+    "rawModel": "【蝴蝶人偶】claude-opus-4-6",
+    "rawGroup": "default",
+    "group": "default（🦋包含站内全部模型）"
+   },
+   {
+    "mode": "token",
+    "input": 9,
+    "output": 45,
+    "cacheRead": 0.9,
+    "creditRates": {
+     "input": 9,
+     "output": 45,
+     "cacheRead": 0.9
+    },
+    "rawModel": "【蝴蝶人偶】claude-opus-4-6",
+    "rawGroup": "蝴蝶人偶",
+    "group": "蝴蝶人偶（🦋按量Claude：CCMAX号池）"
+   }
+  ],
+  "claude-sonnet-5-5": [
+   {
+    "mode": "token",
+    "input": 0.74,
+    "output": 3.7,
+    "cacheRead": 0.037,
+    "creditRates": {
+     "input": 0.74,
+     "output": 3.7,
+     "cacheRead": 0.037
+    },
+    "rawModel": "【机械信使】claude-sonnet-5-5",
+    "rawGroup": "default",
+    "group": "default（🦋包含站内全部模型）"
+   },
+   {
+    "mode": "token",
+    "input": 0.74,
+    "output": 3.7,
+    "cacheRead": 0.037,
+    "creditRates": {
+     "input": 0.74,
+     "output": 3.7,
+     "cacheRead": 0.037
+    },
+    "rawModel": "【机械信使】claude-sonnet-5-5",
+    "rawGroup": "机械信使",
+    "group": "机械信使（🦋按量Claude：按量kiro，带缓存）"
+   },
+   {
+    "mode": "token",
+    "input": 2.8,
+    "output": 14,
+    "cacheRead": 0.28,
+    "creditRates": {
+     "input": 2.8,
+     "output": 14,
+     "cacheRead": 0.28
+    },
+    "rawModel": "【T-蝴蝶人偶】claude-sonnet-5-5",
+    "rawGroup": "default",
+    "group": "default（🦋包含站内全部模型）"
+   },
+   {
+    "mode": "token",
+    "input": 2.8,
+    "output": 14,
+    "cacheRead": 0.28,
+    "creditRates": {
+     "input": 2.8,
+     "output": 14,
+     "cacheRead": 0.28
+    },
+    "rawModel": "【T-蝴蝶人偶】claude-sonnet-5-5",
+    "rawGroup": "蝴蝶人偶",
+    "group": "蝴蝶人偶（🦋按量Claude：CCMAX号池）"
+   },
+   {
+    "mode": "token",
+    "input": 3.6,
+    "output": 18,
+    "cacheRead": 0.36,
+    "creditRates": {
+     "input": 3.6,
+     "output": 18,
+     "cacheRead": 0.36
+    },
+    "rawModel": "【蝴蝶人偶】claude-sonnet-5-5",
+    "rawGroup": "default",
+    "group": "default（🦋包含站内全部模型）"
+   },
+   {
+    "mode": "token",
+    "input": 3.6,
+    "output": 18,
+    "cacheRead": 0.36,
+    "creditRates": {
+     "input": 3.6,
+     "output": 18,
+     "cacheRead": 0.36
+    },
+    "rawModel": "【蝴蝶人偶】claude-sonnet-5-5",
+    "rawGroup": "蝴蝶人偶",
+    "group": "蝴蝶人偶（🦋按量Claude：CCMAX号池）"
+   }
+  ],
+  "claude-opus-5": [
+   {
+    "mode": "token",
+    "input": 1.85,
+    "output": 9.25,
+    "cacheRead": 0.185,
+    "creditRates": {
+     "input": 1.85,
+     "output": 9.25,
+     "cacheRead": 0.185
+    },
+    "rawModel": "【机械信使】claude-opus-5",
+    "rawGroup": "default",
+    "group": "default（🦋包含站内全部模型）"
+   },
+   {
+    "mode": "token",
+    "input": 1.85,
+    "output": 9.25,
+    "cacheRead": 0.185,
+    "creditRates": {
+     "input": 1.85,
+     "output": 9.25,
+     "cacheRead": 0.185
+    },
+    "rawModel": "【机械信使】claude-opus-5",
+    "rawGroup": "机械信使",
+    "group": "机械信使（🦋按量Claude：按量kiro，带缓存）"
+   },
+   {
+    "mode": "token",
+    "input": 7,
+    "output": 35,
+    "cacheRead": 0.7,
+    "creditRates": {
+     "input": 7,
+     "output": 35,
+     "cacheRead": 0.7
+    },
+    "rawModel": "【T-蝴蝶人偶】claude-opus-5",
+    "rawGroup": "default",
+    "group": "default（🦋包含站内全部模型）"
+   },
+   {
+    "mode": "token",
+    "input": 7,
+    "output": 35,
+    "cacheRead": 0.7,
+    "creditRates": {
+     "input": 7,
+     "output": 35,
+     "cacheRead": 0.7
+    },
+    "rawModel": "【爱神的箭】claude-opus-5",
+    "rawGroup": "default",
+    "group": "default（🦋包含站内全部模型）"
+   },
+   {
+    "mode": "token",
+    "input": 7,
+    "output": 35,
+    "cacheRead": 0.7,
+    "creditRates": {
+     "input": 7,
+     "output": 35,
+     "cacheRead": 0.7
+    },
+    "rawModel": "【T-蝴蝶人偶】claude-opus-5",
+    "rawGroup": "蝴蝶人偶",
+    "group": "蝴蝶人偶（🦋按量Claude：CCMAX号池）"
+   },
+   {
+    "mode": "token",
+    "input": 7,
+    "output": 35,
+    "cacheRead": 0.7,
+    "creditRates": {
+     "input": 7,
+     "output": 35,
+     "cacheRead": 0.7
+    },
+    "rawModel": "【爱神的箭】claude-opus-5",
+    "rawGroup": "爱神的箭",
+    "group": "爱神的箭（🦋按量Claude：逆向混合CC）"
+   },
+   {
+    "mode": "token",
+    "input": 9,
+    "output": 45,
+    "cacheRead": 0.9,
+    "creditRates": {
+     "input": 9,
+     "output": 45,
+     "cacheRead": 0.9
+    },
+    "rawModel": "【蝴蝶人偶】claude-opus-5",
+    "rawGroup": "default",
+    "group": "default（🦋包含站内全部模型）"
+   },
+   {
+    "mode": "token",
+    "input": 9,
+    "output": 45,
+    "cacheRead": 0.9,
+    "creditRates": {
+     "input": 9,
+     "output": 45,
+     "cacheRead": 0.9
+    },
+    "rawModel": "【蝴蝶人偶】claude-opus-5",
+    "rawGroup": "蝴蝶人偶",
+    "group": "蝴蝶人偶（🦋按量Claude：CCMAX号池）"
+   }
+  ],
+  "claude-opus-4-7": [
+   {
+    "mode": "token",
+    "input": 1.85,
+    "output": 9.25,
+    "cacheRead": 0.185,
+    "creditRates": {
+     "input": 1.85,
+     "output": 9.25,
+     "cacheRead": 0.185
+    },
+    "rawModel": "【机械信使】claude-opus-4-7",
+    "rawGroup": "default",
+    "group": "default（🦋包含站内全部模型）"
+   },
+   {
+    "mode": "token",
+    "input": 1.85,
+    "output": 9.25,
+    "cacheRead": 0.185,
+    "creditRates": {
+     "input": 1.85,
+     "output": 9.25,
+     "cacheRead": 0.185
+    },
+    "rawModel": "【机械信使】claude-opus-4-7",
+    "rawGroup": "机械信使",
+    "group": "机械信使（🦋按量Claude：按量kiro，带缓存）"
+   },
+   {
+    "mode": "token",
+    "input": 7,
+    "output": 35,
+    "cacheRead": 0.7,
+    "creditRates": {
+     "input": 7,
+     "output": 35,
+     "cacheRead": 0.7
+    },
+    "rawModel": "【T-蝴蝶人偶】claude-opus-4-7",
+    "rawGroup": "default",
+    "group": "default（🦋包含站内全部模型）"
+   },
+   {
+    "mode": "token",
+    "input": 7,
+    "output": 35,
+    "cacheRead": 0.7,
+    "creditRates": {
+     "input": 7,
+     "output": 35,
+     "cacheRead": 0.7
+    },
+    "rawModel": "【爱神的箭】claude-opus-4-7",
+    "rawGroup": "default",
+    "group": "default（🦋包含站内全部模型）"
+   },
+   {
+    "mode": "token",
+    "input": 7,
+    "output": 35,
+    "cacheRead": 0.7,
+    "creditRates": {
+     "input": 7,
+     "output": 35,
+     "cacheRead": 0.7
+    },
+    "rawModel": "【T-蝴蝶人偶】claude-opus-4-7",
+    "rawGroup": "蝴蝶人偶",
+    "group": "蝴蝶人偶（🦋按量Claude：CCMAX号池）"
+   },
+   {
+    "mode": "token",
+    "input": 7,
+    "output": 35,
+    "cacheRead": 0.7,
+    "creditRates": {
+     "input": 7,
+     "output": 35,
+     "cacheRead": 0.7
+    },
+    "rawModel": "【爱神的箭】claude-opus-4-7",
+    "rawGroup": "爱神的箭",
+    "group": "爱神的箭（🦋按量Claude：逆向混合CC）"
+   },
+   {
+    "mode": "token",
+    "input": 9,
+    "output": 45,
+    "cacheRead": 0.9,
+    "creditRates": {
+     "input": 9,
+     "output": 45,
+     "cacheRead": 0.9
+    },
+    "rawModel": "【蝴蝶人偶】claude-opus-4-7",
+    "rawGroup": "default",
+    "group": "default（🦋包含站内全部模型）"
+   },
+   {
+    "mode": "token",
+    "input": 9,
+    "output": 45,
+    "cacheRead": 0.9,
+    "creditRates": {
+     "input": 9,
+     "output": 45,
+     "cacheRead": 0.9
+    },
+    "rawModel": "【蝴蝶人偶】claude-opus-4-7",
+    "rawGroup": "蝴蝶人偶",
+    "group": "蝴蝶人偶（🦋按量Claude：CCMAX号池）"
+   }
+  ],
+  "gpt-6-3-astra": [
+   {
+    "mode": "token",
+    "input": 2.64,
+    "output": 13.2,
+    "cacheRead": 0.132,
+    "creditRates": {
+     "input": 2.64,
+     "output": 13.2,
+     "cacheRead": 0.132
+    },
+    "tiers": [
+     {
+      "maxTokens": 272000,
+      "input": 2.64,
+      "output": 13.2,
+      "cacheRead": 0.132,
+      "creditRates": {
+       "input": 2.64,
+       "output": 13.2,
+       "cacheRead": 0.132
+      }
+     },
+     {
+      "maxTokens": null,
+      "input": 5.28,
+      "output": 19.8,
+      "cacheRead": 0.264,
+      "creditRates": {
+       "input": 5.28,
+       "output": 19.8,
+       "cacheRead": 0.264
+      }
+     }
+    ],
+    "rawModel": "【按量】gpt-6.3-astra",
+    "rawGroup": "default",
+    "group": "default（🦋包含站内全部模型）"
+   },
+   {
+    "mode": "token",
+    "input": 2.64,
+    "output": 13.2,
+    "cacheRead": 0.132,
+    "creditRates": {
+     "input": 2.64,
+     "output": 13.2,
+     "cacheRead": 0.132
+    },
+    "tiers": [
+     {
+      "maxTokens": 272000,
+      "input": 2.64,
+      "output": 13.2,
+      "cacheRead": 0.132,
+      "creditRates": {
+       "input": 2.64,
+       "output": 13.2,
+       "cacheRead": 0.132
+      }
+     },
+     {
+      "maxTokens": null,
+      "input": 5.28,
+      "output": 19.8,
+      "cacheRead": 0.264,
+      "creditRates": {
+       "input": 5.28,
+       "output": 19.8,
+       "cacheRead": 0.264
+      }
+     }
+    ],
+    "rawModel": "【按量】gpt-6.3-astra",
+    "rawGroup": "gpt-ultra-fast",
+    "group": "gpt-ultra-fast（🦋按量GPT：ultra-fast）"
+   }
+  ],
+  "deepseek-v3-2": [
+   {
+    "mode": "token",
+    "input": 4.8,
+    "output": 7.2,
+    "cacheRead": 0.48,
+    "creditRates": {
+     "input": 4.8,
+     "output": 7.2,
+     "cacheRead": 0.48
+    },
+    "rawModel": "【按量】deepseek-v3.2",
+    "rawGroup": "default",
+    "group": "default（🦋包含站内全部模型）"
+   },
+   {
+    "mode": "token",
+    "input": 4.8,
+    "output": 7.2,
+    "cacheRead": 0.48,
+    "creditRates": {
+     "input": 4.8,
+     "output": 7.2,
+     "cacheRead": 0.48
+    },
+    "rawModel": "【按量】deepseek-v3.2",
+    "rawGroup": "ds按量",
+    "group": "ds按量（🦋按量DeepSeek）"
+   }
+  ],
+  "claude-haiku-5-5": [
+   {
+    "mode": "token",
+    "input": 0.18,
+    "output": 0.9,
+    "cacheRead": 0.018,
+    "creditRates": {
+     "input": 0.18,
+     "output": 0.9,
+     "cacheRead": 0.018
+    },
+    "tiers": [
+     {
+      "maxTokens": 100000,
+      "input": 0.18,
+      "output": 0.9,
+      "cacheRead": 0.018,
+      "creditRates": {
+       "input": 0.18,
+       "output": 0.9,
+       "cacheRead": 0.018
+      }
+     },
+     {
+      "maxTokens": null,
+      "input": 0.9,
+      "output": 4.5,
+      "cacheRead": 0.09,
+      "creditRates": {
+       "input": 0.9,
+       "output": 4.5,
+       "cacheRead": 0.09
+      }
+     }
+    ],
+    "rawModel": "【蝴蝶人偶】claude-haiku-5-5",
+    "rawGroup": "default",
+    "group": "default（🦋包含站内全部模型）"
+   },
+   {
+    "mode": "token",
+    "input": 0.18,
+    "output": 0.9,
+    "cacheRead": 0.018,
+    "creditRates": {
+     "input": 0.18,
+     "output": 0.9,
+     "cacheRead": 0.018
+    },
+    "tiers": [
+     {
+      "maxTokens": 100000,
+      "input": 0.18,
+      "output": 0.9,
+      "cacheRead": 0.018,
+      "creditRates": {
+       "input": 0.18,
+       "output": 0.9,
+       "cacheRead": 0.018
+      }
+     },
+     {
+      "maxTokens": null,
+      "input": 0.9,
+      "output": 4.5,
+      "cacheRead": 0.09,
+      "creditRates": {
+       "input": 0.9,
+       "output": 4.5,
+       "cacheRead": 0.09
+      }
+     }
+    ],
+    "rawModel": "【蝴蝶人偶】claude-haiku-5-5",
+    "rawGroup": "蝴蝶人偶",
+    "group": "蝴蝶人偶（🦋按量Claude：CCMAX号池）"
+   }
+  ],
+  "claude-opus-5-5-thinking": [
+   {
+    "mode": "token",
+    "input": 5.6,
+    "output": 28,
+    "cacheRead": 0.28,
+    "creditRates": {
+     "input": 5.6,
+     "output": 28,
+     "cacheRead": 0.28
+    },
+    "rawModel": "【T-蝴蝶人偶】claude-opus-5-5-thinking",
+    "rawGroup": "default",
+    "group": "default（🦋包含站内全部模型）"
+   },
+   {
+    "mode": "token",
+    "input": 5.6,
+    "output": 28,
+    "cacheRead": 0.28,
+    "creditRates": {
+     "input": 5.6,
+     "output": 28,
+     "cacheRead": 0.28
+    },
+    "rawModel": "【T-蝴蝶人偶】claude-opus-5-5-thinking",
+    "rawGroup": "蝴蝶人偶",
+    "group": "蝴蝶人偶（🦋按量Claude：CCMAX号池）"
+   },
+   {
+    "mode": "token",
+    "input": 7.2,
+    "output": 36,
+    "cacheRead": 0.36,
+    "creditRates": {
+     "input": 7.2,
+     "output": 36,
+     "cacheRead": 0.36
+    },
+    "rawModel": "【蝴蝶人偶】claude-opus-5-5-thinking",
+    "rawGroup": "default",
+    "group": "default（🦋包含站内全部模型）"
+   },
+   {
+    "mode": "token",
+    "input": 7.2,
+    "output": 36,
+    "cacheRead": 0.36,
+    "creditRates": {
+     "input": 7.2,
+     "output": 36,
+     "cacheRead": 0.36
+    },
+    "rawModel": "【蝴蝶人偶】claude-opus-5-5-thinking",
+    "rawGroup": "蝴蝶人偶",
+    "group": "蝴蝶人偶（🦋按量Claude：CCMAX号池）"
+   }
+  ],
+  "claude-opus-5-thinking": [
+   {
+    "mode": "token",
+    "input": 1.85,
+    "output": 9.25,
+    "cacheRead": 0.185,
+    "creditRates": {
+     "input": 1.85,
+     "output": 9.25,
+     "cacheRead": 0.185
+    },
+    "rawModel": "【机械信使】claude-opus-5-thinking",
+    "rawGroup": "default",
+    "group": "default（🦋包含站内全部模型）"
+   },
+   {
+    "mode": "token",
+    "input": 1.85,
+    "output": 9.25,
+    "cacheRead": 0.185,
+    "creditRates": {
+     "input": 1.85,
+     "output": 9.25,
+     "cacheRead": 0.185
+    },
+    "rawModel": "【机械信使】claude-opus-5-thinking",
+    "rawGroup": "机械信使",
+    "group": "机械信使（🦋按量Claude：按量kiro，带缓存）"
+   },
+   {
+    "mode": "token",
+    "input": 7,
+    "output": 35,
+    "cacheRead": 0.7,
+    "creditRates": {
+     "input": 7,
+     "output": 35,
+     "cacheRead": 0.7
+    },
+    "rawModel": "【T-蝴蝶人偶】claude-opus-5-thinking",
+    "rawGroup": "default",
+    "group": "default（🦋包含站内全部模型）"
+   },
+   {
+    "mode": "token",
+    "input": 7,
+    "output": 35,
+    "cacheRead": 0.7,
+    "creditRates": {
+     "input": 7,
+     "output": 35,
+     "cacheRead": 0.7
+    },
+    "rawModel": "【T-蝴蝶人偶】claude-opus-5-thinking",
+    "rawGroup": "蝴蝶人偶",
+    "group": "蝴蝶人偶（🦋按量Claude：CCMAX号池）"
+   },
+   {
+    "mode": "token",
+    "input": 9,
+    "output": 45,
+    "cacheRead": 0.9,
+    "creditRates": {
+     "input": 9,
+     "output": 45,
+     "cacheRead": 0.9
+    },
+    "rawModel": "【蝴蝶人偶】claude-opus-5-thinking",
+    "rawGroup": "default",
+    "group": "default（🦋包含站内全部模型）"
+   },
+   {
+    "mode": "token",
+    "input": 9,
+    "output": 45,
+    "cacheRead": 0.9,
+    "creditRates": {
+     "input": 9,
+     "output": 45,
+     "cacheRead": 0.9
+    },
+    "rawModel": "【蝴蝶人偶】claude-opus-5-thinking",
+    "rawGroup": "蝴蝶人偶",
+    "group": "蝴蝶人偶（🦋按量Claude：CCMAX号池）"
+   }
+  ],
+  "deepseek-v4-1-flash-1017": [
+   {
+    "mode": "call",
+    "perCall": 0.04,
+    "creditRates": {
+     "perCall": 0.04
+    },
+    "rawModel": "【按次】deepseek-v4.1-flash-1017",
+    "rawGroup": "default",
+    "group": "default（🦋包含站内全部模型）"
+   },
+   {
+    "mode": "call",
+    "perCall": 0.04,
+    "creditRates": {
+     "perCall": 0.04
+    },
+    "rawModel": "【按次】deepseek-v4.1-flash-1017",
+    "rawGroup": "所有按次",
+    "group": "所有按次（🦋所有按次计费模型）"
+   },
+   {
+    "mode": "unpriced",
+    "reason": "计费公式包含未能核实的条件或用量",
+    "rawModel": "【按量】deepseek-v4.1-flash-1017",
+    "rawGroup": "default",
+    "group": "default（🦋包含站内全部模型）"
+   },
+   {
+    "mode": "unpriced",
+    "reason": "计费公式包含未能核实的条件或用量",
+    "rawModel": "【按量】deepseek-v4.1-flash-1017",
+    "rawGroup": "ds按量",
+    "group": "ds按量（🦋按量DeepSeek）"
+   }
+  ],
+  "deepseek-v4-1-flash-1214": [
+   {
+    "mode": "call",
+    "perCall": 0.04,
+    "creditRates": {
+     "perCall": 0.04
+    },
+    "rawModel": "【按次】deepseek-v4.1-flash-1214",
+    "rawGroup": "default",
+    "group": "default（🦋包含站内全部模型）"
+   },
+   {
+    "mode": "call",
+    "perCall": 0.04,
+    "creditRates": {
+     "perCall": 0.04
+    },
+    "rawModel": "【按次】deepseek-v4.1-flash-1214",
+    "rawGroup": "所有按次",
+    "group": "所有按次（🦋所有按次计费模型）"
+   },
+   {
+    "mode": "unpriced",
+    "reason": "计费公式包含未能核实的条件或用量",
+    "rawModel": "【按量】deepseek-v4.1-flash-1214",
+    "rawGroup": "default",
+    "group": "default（🦋包含站内全部模型）"
+   },
+   {
+    "mode": "unpriced",
+    "reason": "计费公式包含未能核实的条件或用量",
+    "rawModel": "【按量】deepseek-v4.1-flash-1214",
+    "rawGroup": "ds按量",
+    "group": "ds按量（🦋按量DeepSeek）"
+   }
+  ],
+  "gemini-helium": [
+   {
+    "mode": "call",
+    "perCall": 0.03,
+    "creditRates": {
+     "perCall": 0.03
+    },
+    "rawModel": "【Ais按次】gemini-helium",
+    "rawGroup": "default",
+    "group": "default（🦋包含站内全部模型）"
+   },
+   {
+    "mode": "call",
+    "perCall": 0.03,
+    "creditRates": {
+     "perCall": 0.03
+    },
+    "rawModel": "【Ais按次】gemini-helium",
+    "rawGroup": "所有按次",
+    "group": "所有按次（🦋所有按次计费模型）"
+   },
+   {
+    "mode": "call",
+    "perCall": 0.035,
+    "creditRates": {
+     "perCall": 0.035
+    },
+    "rawModel": "【官逆按次】gemini-helium",
+    "rawGroup": "default",
+    "group": "default（🦋包含站内全部模型）"
+   },
+   {
+    "mode": "call",
+    "perCall": 0.035,
+    "creditRates": {
+     "perCall": 0.035
+    },
+    "rawModel": "【官逆按次】gemini-helium",
+    "rawGroup": "所有按次",
+    "group": "所有按次（🦋所有按次计费模型）"
+   }
+  ],
+  "gpt-6-sol": [
+   {
+    "mode": "token",
+    "input": 0.66,
+    "output": 3.3,
+    "cacheRead": 0.033,
+    "creditRates": {
+     "input": 0.66,
+     "output": 3.3,
+     "cacheRead": 0.033
+    },
+    "tiers": [
+     {
+      "maxTokens": 272000,
+      "input": 0.66,
+      "output": 3.3,
+      "cacheRead": 0.033,
+      "creditRates": {
+       "input": 0.66,
+       "output": 3.3,
+       "cacheRead": 0.033
+      }
+     },
+     {
+      "maxTokens": null,
+      "input": 1.32,
+      "output": 4.95,
+      "cacheRead": 0.066,
+      "creditRates": {
+       "input": 1.32,
+       "output": 4.95,
+       "cacheRead": 0.066
+      }
+     }
+    ],
+    "rawModel": "【按量】gpt-6-sol",
+    "rawGroup": "default",
+    "group": "default（🦋包含站内全部模型）"
+   },
+   {
+    "mode": "token",
+    "input": 0.66,
+    "output": 3.3,
+    "cacheRead": 0.033,
+    "creditRates": {
+     "input": 0.66,
+     "output": 3.3,
+     "cacheRead": 0.033
+    },
+    "tiers": [
+     {
+      "maxTokens": 272000,
+      "input": 0.66,
+      "output": 3.3,
+      "cacheRead": 0.033,
+      "creditRates": {
+       "input": 0.66,
+       "output": 3.3,
+       "cacheRead": 0.033
+      }
+     },
+     {
+      "maxTokens": null,
+      "input": 1.32,
+      "output": 4.95,
+      "cacheRead": 0.066,
+      "creditRates": {
+       "input": 1.32,
+       "output": 4.95,
+       "cacheRead": 0.066
+      }
+     }
+    ],
+    "rawModel": "【按量】gpt-6-sol",
+    "rawGroup": "gpt-ultra-fast",
+    "group": "gpt-ultra-fast（🦋按量GPT：ultra-fast）"
+   }
+  ],
+  "gemini-4-argon": [
+   {
+    "mode": "token",
+    "input": 1.6,
+    "output": 8,
+    "cacheRead": 0.08,
+    "creditRates": {
+     "input": 1.6,
+     "output": 8,
+     "cacheRead": 0.08
+    },
+    "rawModel": "【官逆按量】gemini-4-argon",
+    "rawGroup": "default",
+    "group": "default（🦋包含站内全部模型）"
+   },
+   {
+    "mode": "token",
+    "input": 1.6,
+    "output": 8,
+    "cacheRead": 0.08,
+    "creditRates": {
+     "input": 1.6,
+     "output": 8,
+     "cacheRead": 0.08
+    },
+    "rawModel": "【官逆按量】gemini-4-argon",
+    "rawGroup": "官逆按量",
+    "group": "官逆按量（🦋按量Gemini：官逆）"
+   },
+   {
+    "mode": "token",
+    "input": 11.6,
+    "output": 58,
+    "cacheRead": 0.58,
+    "creditRates": {
+     "input": 11.6,
+     "output": 58,
+     "cacheRead": 0.58
+    },
+    "rawModel": "【发条夜莺】gemini-4-argon",
+    "rawGroup": "default",
+    "group": "default（🦋包含站内全部模型）"
+   },
+   {
+    "mode": "token",
+    "input": 11.6,
+    "output": 58,
+    "cacheRead": 0.58,
+    "creditRates": {
+     "input": 11.6,
+     "output": 58,
+     "cacheRead": 0.58
+    },
+    "rawModel": "【发条夜莺】gemini-4-argon",
+    "rawGroup": "发条夜莺",
+    "group": "发条夜莺"
+   },
+   {
+    "mode": "call",
+    "perCall": 0.04,
+    "creditRates": {
+     "perCall": 0.04
+    },
+    "rawModel": "【官逆按次】gemini-4-argon",
+    "rawGroup": "default",
+    "group": "default（🦋包含站内全部模型）"
+   },
+   {
+    "mode": "call",
+    "perCall": 0.04,
+    "creditRates": {
+     "perCall": 0.04
+    },
+    "rawModel": "【官逆按次】gemini-4-argon",
+    "rawGroup": "所有按次",
+    "group": "所有按次（🦋所有按次计费模型）"
+   },
+   {
+    "mode": "call",
+    "perCall": 0.1,
+    "creditRates": {
+     "perCall": 0.1
+    },
+    "rawModel": "【按次】gemini-4-argon",
+    "rawGroup": "default",
+    "group": "default（🦋包含站内全部模型）"
+   },
+   {
+    "mode": "call",
+    "perCall": 0.1,
+    "creditRates": {
+     "perCall": 0.1
+    },
+    "rawModel": "【按次】gemini-4-argon",
+    "rawGroup": "所有按次",
+    "group": "所有按次（🦋所有按次计费模型）"
+   },
+   {
+    "mode": "call",
+    "perCall": 0.2,
+    "creditRates": {
+     "perCall": 0.2
+    },
+    "rawModel": "【Ver按次】gemini-4-argon",
+    "rawGroup": "default",
+    "group": "default（🦋包含站内全部模型）"
+   },
+   {
+    "mode": "call",
+    "perCall": 0.2,
+    "creditRates": {
+     "perCall": 0.2
+    },
+    "rawModel": "【Ver按次】gemini-4-argon",
+    "rawGroup": "所有按次",
+    "group": "所有按次（🦋所有按次计费模型）"
+   },
+   {
+    "mode": "call",
+    "perCall": 0.5,
+    "creditRates": {
+     "perCall": 0.5
+    },
+    "rawModel": "【混合按次】gemini-4-argon",
+    "rawGroup": "default",
+    "group": "default（🦋包含站内全部模型）"
+   },
+   {
+    "mode": "call",
+    "perCall": 0.5,
+    "creditRates": {
+     "perCall": 0.5
+    },
+    "rawModel": "【混合按次】gemini-4-argon",
+    "rawGroup": "所有按次",
+    "group": "所有按次（🦋所有按次计费模型）"
+   },
+   {
+    "mode": "call",
+    "perCall": 0.8,
+    "creditRates": {
+     "perCall": 0.8
+    },
+    "rawModel": "【正ver按次】gemini-4-argon",
+    "rawGroup": "default",
+    "group": "default（🦋包含站内全部模型）"
+   },
+   {
+    "mode": "call",
+    "perCall": 0.8,
+    "creditRates": {
+     "perCall": 0.8
+    },
+    "rawModel": "【正ver按次】gemini-4-argon",
+    "rawGroup": "所有按次",
+    "group": "所有按次（🦋所有按次计费模型）"
+   }
+  ],
+  "claude-opus-4-8": [
+   {
+    "mode": "token",
+    "input": 1.85,
+    "output": 9.25,
+    "cacheRead": 0.185,
+    "creditRates": {
+     "input": 1.85,
+     "output": 9.25,
+     "cacheRead": 0.185
+    },
+    "rawModel": "【机械信使】claude-opus-4-8",
+    "rawGroup": "default",
+    "group": "default（🦋包含站内全部模型）"
+   },
+   {
+    "mode": "token",
+    "input": 1.85,
+    "output": 9.25,
+    "cacheRead": 0.185,
+    "creditRates": {
+     "input": 1.85,
+     "output": 9.25,
+     "cacheRead": 0.185
+    },
+    "rawModel": "【机械信使】claude-opus-4-8",
+    "rawGroup": "机械信使",
+    "group": "机械信使（🦋按量Claude：按量kiro，带缓存）"
+   },
+   {
+    "mode": "token",
+    "input": 7,
+    "output": 35,
+    "cacheRead": 0.7,
+    "creditRates": {
+     "input": 7,
+     "output": 35,
+     "cacheRead": 0.7
+    },
+    "rawModel": "【T-蝴蝶人偶】claude-opus-4-8",
+    "rawGroup": "default",
+    "group": "default（🦋包含站内全部模型）"
+   },
+   {
+    "mode": "token",
+    "input": 7,
+    "output": 35,
+    "cacheRead": 0.7,
+    "creditRates": {
+     "input": 7,
+     "output": 35,
+     "cacheRead": 0.7
+    },
+    "rawModel": "【爱神的箭】claude-opus-4-8",
+    "rawGroup": "default",
+    "group": "default（🦋包含站内全部模型）"
+   },
+   {
+    "mode": "token",
+    "input": 7,
+    "output": 35,
+    "cacheRead": 0.7,
+    "creditRates": {
+     "input": 7,
+     "output": 35,
+     "cacheRead": 0.7
+    },
+    "rawModel": "【T-蝴蝶人偶】claude-opus-4-8",
+    "rawGroup": "蝴蝶人偶",
+    "group": "蝴蝶人偶（🦋按量Claude：CCMAX号池）"
+   },
+   {
+    "mode": "token",
+    "input": 7,
+    "output": 35,
+    "cacheRead": 0.7,
+    "creditRates": {
+     "input": 7,
+     "output": 35,
+     "cacheRead": 0.7
+    },
+    "rawModel": "【爱神的箭】claude-opus-4-8",
+    "rawGroup": "爱神的箭",
+    "group": "爱神的箭（🦋按量Claude：逆向混合CC）"
+   },
+   {
+    "mode": "token",
+    "input": 9,
+    "output": 45,
+    "cacheRead": 0.9,
+    "creditRates": {
+     "input": 9,
+     "output": 45,
+     "cacheRead": 0.9
+    },
+    "rawModel": "【蝴蝶人偶】claude-opus-4-8",
+    "rawGroup": "default",
+    "group": "default（🦋包含站内全部模型）"
+   },
+   {
+    "mode": "token",
+    "input": 9,
+    "output": 45,
+    "cacheRead": 0.9,
+    "creditRates": {
+     "input": 9,
+     "output": 45,
+     "cacheRead": 0.9
+    },
+    "rawModel": "【蝴蝶人偶】claude-opus-4-8",
+    "rawGroup": "蝴蝶人偶",
+    "group": "蝴蝶人偶（🦋按量Claude：CCMAX号池）"
+   }
+  ],
+  "gemini-3-1-pro-preview": [
+   {
+    "mode": "token",
+    "input": 0.8,
+    "output": 4.8,
+    "cacheRead": 0.08,
+    "creditRates": {
+     "input": 0.8,
+     "output": 4.8,
+     "cacheRead": 0.08
+    },
+    "tiers": [
+     {
+      "maxTokens": 200000,
+      "input": 0.8,
+      "output": 4.8,
+      "cacheRead": 0.08,
+      "creditRates": {
+       "input": 0.8,
+       "output": 4.8,
+       "cacheRead": 0.08
+      }
+     },
+     {
+      "maxTokens": null,
+      "input": 1.6,
+      "output": 7.2,
+      "cacheRead": 0.16,
+      "creditRates": {
+       "input": 1.6,
+       "output": 7.2,
+       "cacheRead": 0.16
+      }
+     }
+    ],
+    "rawModel": "【官逆按量】gemini-3.1-pro-preview",
+    "rawGroup": "default",
+    "group": "default（🦋包含站内全部模型）"
+   },
+   {
+    "mode": "token",
+    "input": 0.8,
+    "output": 4.8,
+    "cacheRead": 0.08,
+    "creditRates": {
+     "input": 0.8,
+     "output": 4.8,
+     "cacheRead": 0.08
+    },
+    "tiers": [
+     {
+      "maxTokens": 200000,
+      "input": 0.8,
+      "output": 4.8,
+      "cacheRead": 0.08,
+      "creditRates": {
+       "input": 0.8,
+       "output": 4.8,
+       "cacheRead": 0.08
+      }
+     },
+     {
+      "maxTokens": null,
+      "input": 1.6,
+      "output": 7.2,
+      "cacheRead": 0.16,
+      "creditRates": {
+       "input": 1.6,
+       "output": 7.2,
+       "cacheRead": 0.16
+      }
+     }
+    ],
+    "rawModel": "【官逆按量】gemini-3.1-pro-preview",
+    "rawGroup": "官逆按量",
+    "group": "官逆按量（🦋按量Gemini：官逆）"
+   },
+   {
+    "mode": "token",
+    "input": 5.8,
+    "output": 34.8,
+    "cacheRead": 0.58,
+    "creditRates": {
+     "input": 5.8,
+     "output": 34.8,
+     "cacheRead": 0.58
+    },
+    "tiers": [
+     {
+      "maxTokens": 200000,
+      "input": 5.8,
+      "output": 34.8,
+      "cacheRead": 0.58,
+      "creditRates": {
+       "input": 5.8,
+       "output": 34.8,
+       "cacheRead": 0.58
+      }
+     },
+     {
+      "maxTokens": null,
+      "input": 11.6,
+      "output": 52.2,
+      "cacheRead": 1.16,
+      "creditRates": {
+       "input": 11.6,
+       "output": 52.2,
+       "cacheRead": 1.16
+      }
+     }
+    ],
+    "rawModel": "【发条夜莺】gemini-3.1-pro-preview",
+    "rawGroup": "default",
+    "group": "default（🦋包含站内全部模型）"
+   },
+   {
+    "mode": "token",
+    "input": 5.8,
+    "output": 34.8,
+    "cacheRead": 0.58,
+    "creditRates": {
+     "input": 5.8,
+     "output": 34.8,
+     "cacheRead": 0.58
+    },
+    "tiers": [
+     {
+      "maxTokens": 200000,
+      "input": 5.8,
+      "output": 34.8,
+      "cacheRead": 0.58,
+      "creditRates": {
+       "input": 5.8,
+       "output": 34.8,
+       "cacheRead": 0.58
+      }
+     },
+     {
+      "maxTokens": null,
+      "input": 11.6,
+      "output": 52.2,
+      "cacheRead": 1.16,
+      "creditRates": {
+       "input": 11.6,
+       "output": 52.2,
+       "cacheRead": 1.16
+      }
+     }
+    ],
+    "rawModel": "【发条夜莺】gemini-3.1-pro-preview",
+    "rawGroup": "发条夜莺",
+    "group": "发条夜莺"
+   },
+   {
+    "mode": "call",
+    "perCall": 0.06,
+    "creditRates": {
+     "perCall": 0.06
+    },
+    "rawModel": "【Ais按次】gemini-3.1-pro-preview",
+    "rawGroup": "default",
+    "group": "default（🦋包含站内全部模型）"
+   },
+   {
+    "mode": "call",
+    "perCall": 0.06,
+    "creditRates": {
+     "perCall": 0.06
+    },
+    "rawModel": "【Ais按次】gemini-3.1-pro-preview",
+    "rawGroup": "所有按次",
+    "group": "所有按次（🦋所有按次计费模型）"
+   },
+   {
+    "mode": "call",
+    "perCall": 0.1,
+    "creditRates": {
+     "perCall": 0.1
+    },
+    "rawModel": "【Ver按次】gemini-3.1-pro-preview",
+    "rawGroup": "default",
+    "group": "default（🦋包含站内全部模型）"
+   },
+   {
+    "mode": "call",
+    "perCall": 0.1,
+    "creditRates": {
+     "perCall": 0.1
+    },
+    "rawModel": "【Ver按次】gemini-3.1-pro-preview",
+    "rawGroup": "所有按次",
+    "group": "所有按次（🦋所有按次计费模型）"
+   }
+  ],
+  "claude-opus-4-8-thinking": [
+   {
+    "mode": "token",
+    "input": 7,
+    "output": 35,
+    "cacheRead": 0.7,
+    "creditRates": {
+     "input": 7,
+     "output": 35,
+     "cacheRead": 0.7
+    },
+    "rawModel": "【T-蝴蝶人偶】claude-opus-4-8-thinking",
+    "rawGroup": "default",
+    "group": "default（🦋包含站内全部模型）"
+   },
+   {
+    "mode": "token",
+    "input": 7,
+    "output": 35,
+    "cacheRead": 0.7,
+    "creditRates": {
+     "input": 7,
+     "output": 35,
+     "cacheRead": 0.7
+    },
+    "rawModel": "【T-蝴蝶人偶】claude-opus-4-8-thinking",
+    "rawGroup": "蝴蝶人偶",
+    "group": "蝴蝶人偶（🦋按量Claude：CCMAX号池）"
+   },
+   {
+    "mode": "token",
+    "input": 9,
+    "output": 45,
+    "cacheRead": 0.9,
+    "creditRates": {
+     "input": 9,
+     "output": 45,
+     "cacheRead": 0.9
+    },
+    "rawModel": "【蝴蝶人偶】claude-opus-4-8-thinking",
+    "rawGroup": "default",
+    "group": "default（🦋包含站内全部模型）"
+   },
+   {
+    "mode": "token",
+    "input": 9,
+    "output": 45,
+    "cacheRead": 0.9,
+    "creditRates": {
+     "input": 9,
+     "output": 45,
+     "cacheRead": 0.9
+    },
+    "rawModel": "【蝴蝶人偶】claude-opus-4-8-thinking",
+    "rawGroup": "蝴蝶人偶",
+    "group": "蝴蝶人偶（🦋按量Claude：CCMAX号池）"
+   }
+  ],
+  "claude-fable-5": [
+   {
+    "mode": "token",
+    "input": 14,
+    "output": 70,
+    "cacheRead": 1.4,
+    "creditRates": {
+     "input": 14,
+     "output": 70,
+     "cacheRead": 1.4
+    },
+    "rawModel": "【T-蝴蝶人偶】claude-fable-5",
+    "rawGroup": "default",
+    "group": "default（🦋包含站内全部模型）"
+   },
+   {
+    "mode": "token",
+    "input": 14,
+    "output": 70,
+    "cacheRead": 1.4,
+    "creditRates": {
+     "input": 14,
+     "output": 70,
+     "cacheRead": 1.4
+    },
+    "rawModel": "【T-蝴蝶人偶】claude-fable-5",
+    "rawGroup": "蝴蝶人偶",
+    "group": "蝴蝶人偶（🦋按量Claude：CCMAX号池）"
+   },
+   {
+    "mode": "token",
+    "input": 18,
+    "output": 90,
+    "cacheRead": 1.8,
+    "creditRates": {
+     "input": 18,
+     "output": 90,
+     "cacheRead": 1.8
+    },
+    "rawModel": "【蝴蝶人偶】claude-fable-5",
+    "rawGroup": "default",
+    "group": "default（🦋包含站内全部模型）"
+   },
+   {
+    "mode": "token",
+    "input": 18,
+    "output": 90,
+    "cacheRead": 1.8,
+    "creditRates": {
+     "input": 18,
+     "output": 90,
+     "cacheRead": 1.8
+    },
+    "rawModel": "【蝴蝶人偶】claude-fable-5",
+    "rawGroup": "蝴蝶人偶",
+    "group": "蝴蝶人偶（🦋按量Claude：CCMAX号池）"
+   }
+  ],
+  "claude-opus-4-5": [
+   {
+    "mode": "token",
+    "input": 1.85,
+    "output": 9.25,
+    "cacheRead": 0.185,
+    "creditRates": {
+     "input": 1.85,
+     "output": 9.25,
+     "cacheRead": 0.185
+    },
+    "rawModel": "【机械信使】claude-opus-4-5",
+    "rawGroup": "default",
+    "group": "default（🦋包含站内全部模型）"
+   },
+   {
+    "mode": "token",
+    "input": 1.85,
+    "output": 9.25,
+    "cacheRead": 0.185,
+    "creditRates": {
+     "input": 1.85,
+     "output": 9.25,
+     "cacheRead": 0.185
+    },
+    "rawModel": "【机械信使】claude-opus-4-5",
+    "rawGroup": "机械信使",
+    "group": "机械信使（🦋按量Claude：按量kiro，带缓存）"
+   }
+  ],
+  "claude-opus-4-7-thinking": [
+   {
+    "mode": "token",
+    "input": 7,
+    "output": 35,
+    "cacheRead": 0.7,
+    "creditRates": {
+     "input": 7,
+     "output": 35,
+     "cacheRead": 0.7
+    },
+    "rawModel": "【T-蝴蝶人偶】claude-opus-4-7-thinking",
+    "rawGroup": "default",
+    "group": "default（🦋包含站内全部模型）"
+   },
+   {
+    "mode": "token",
+    "input": 7,
+    "output": 35,
+    "cacheRead": 0.7,
+    "creditRates": {
+     "input": 7,
+     "output": 35,
+     "cacheRead": 0.7
+    },
+    "rawModel": "【T-蝴蝶人偶】claude-opus-4-7-thinking",
+    "rawGroup": "蝴蝶人偶",
+    "group": "蝴蝶人偶（🦋按量Claude：CCMAX号池）"
+   },
+   {
+    "mode": "token",
+    "input": 9,
+    "output": 45,
+    "cacheRead": 0.9,
+    "creditRates": {
+     "input": 9,
+     "output": 45,
+     "cacheRead": 0.9
+    },
+    "rawModel": "【蝴蝶人偶】claude-opus-4-7-thinking",
+    "rawGroup": "default",
+    "group": "default（🦋包含站内全部模型）"
+   },
+   {
+    "mode": "token",
+    "input": 9,
+    "output": 45,
+    "cacheRead": 0.9,
+    "creditRates": {
+     "input": 9,
+     "output": 45,
+     "cacheRead": 0.9
+    },
+    "rawModel": "【蝴蝶人偶】claude-opus-4-7-thinking",
+    "rawGroup": "蝴蝶人偶",
+    "group": "蝴蝶人偶（🦋按量Claude：CCMAX号池）"
+   }
+  ],
+  "claude-sonnet-5": [
+   {
+    "mode": "token",
+    "input": 0.74,
+    "output": 3.7,
+    "cacheRead": 0.074,
+    "creditRates": {
+     "input": 0.74,
+     "output": 3.7,
+     "cacheRead": 0.074
+    },
+    "rawModel": "【机械信使】claude-sonnet-5",
+    "rawGroup": "default",
+    "group": "default（🦋包含站内全部模型）"
+   },
+   {
+    "mode": "token",
+    "input": 0.74,
+    "output": 3.7,
+    "cacheRead": 0.074,
+    "creditRates": {
+     "input": 0.74,
+     "output": 3.7,
+     "cacheRead": 0.074
+    },
+    "rawModel": "【机械信使】claude-sonnet-5",
+    "rawGroup": "机械信使",
+    "group": "机械信使（🦋按量Claude：按量kiro，带缓存）"
+   },
+   {
+    "mode": "token",
+    "input": 2.8,
+    "output": 14,
+    "cacheRead": 0.28,
+    "creditRates": {
+     "input": 2.8,
+     "output": 14,
+     "cacheRead": 0.28
+    },
+    "rawModel": "【T-蝴蝶人偶】claude-sonnet-5",
+    "rawGroup": "default",
+    "group": "default（🦋包含站内全部模型）"
+   },
+   {
+    "mode": "token",
+    "input": 2.8,
+    "output": 14,
+    "cacheRead": 0.28,
+    "creditRates": {
+     "input": 2.8,
+     "output": 14,
+     "cacheRead": 0.28
+    },
+    "rawModel": "【爱神的箭】claude-sonnet-5",
+    "rawGroup": "default",
+    "group": "default（🦋包含站内全部模型）"
+   },
+   {
+    "mode": "token",
+    "input": 2.8,
+    "output": 14,
+    "cacheRead": 0.28,
+    "creditRates": {
+     "input": 2.8,
+     "output": 14,
+     "cacheRead": 0.28
+    },
+    "rawModel": "【T-蝴蝶人偶】claude-sonnet-5",
+    "rawGroup": "蝴蝶人偶",
+    "group": "蝴蝶人偶（🦋按量Claude：CCMAX号池）"
+   },
+   {
+    "mode": "token",
+    "input": 2.8,
+    "output": 14,
+    "cacheRead": 0.28,
+    "creditRates": {
+     "input": 2.8,
+     "output": 14,
+     "cacheRead": 0.28
+    },
+    "rawModel": "【爱神的箭】claude-sonnet-5",
+    "rawGroup": "爱神的箭",
+    "group": "爱神的箭（🦋按量Claude：逆向混合CC）"
+   },
+   {
+    "mode": "token",
+    "input": 3.6,
+    "output": 18,
+    "cacheRead": 0.36,
+    "creditRates": {
+     "input": 3.6,
+     "output": 18,
+     "cacheRead": 0.36
+    },
+    "rawModel": "【蝴蝶人偶】claude-sonnet-5",
+    "rawGroup": "default",
+    "group": "default（🦋包含站内全部模型）"
+   },
+   {
+    "mode": "token",
+    "input": 3.6,
+    "output": 18,
+    "cacheRead": 0.36,
+    "creditRates": {
+     "input": 3.6,
+     "output": 18,
+     "cacheRead": 0.36
+    },
+    "rawModel": "【蝴蝶人偶】claude-sonnet-5",
+    "rawGroup": "蝴蝶人偶",
+    "group": "蝴蝶人偶（🦋按量Claude：CCMAX号池）"
+   }
+  ],
+  "gemini-3-flash-preview": [
+   {
+    "mode": "call",
+    "perCall": 0.025,
+    "creditRates": {
+     "perCall": 0.025
+    },
+    "rawModel": "【按次】gemini-3-flash-preview",
+    "rawGroup": "default",
+    "group": "default（🦋包含站内全部模型）"
+   },
+   {
+    "mode": "call",
+    "perCall": 0.025,
+    "creditRates": {
+     "perCall": 0.025
+    },
+    "rawModel": "【按次】gemini-3-flash-preview",
+    "rawGroup": "所有按次",
+    "group": "所有按次（🦋所有按次计费模型）"
+   }
+  ],
+  "gpt-6-1-sol": [
+   {
+    "mode": "token",
+    "input": 0.66,
+    "output": 3.3,
+    "cacheRead": 0.066,
+    "creditRates": {
+     "input": 0.66,
+     "output": 3.3,
+     "cacheRead": 0.066
+    },
+    "tiers": [
+     {
+      "maxTokens": 272000,
+      "input": 0.66,
+      "output": 3.3,
+      "cacheRead": 0.066,
+      "creditRates": {
+       "input": 0.66,
+       "output": 3.3,
+       "cacheRead": 0.066
+      }
+     },
+     {
+      "maxTokens": null,
+      "input": 1.32,
+      "output": 4.95,
+      "cacheRead": 0.132,
+      "creditRates": {
+       "input": 1.32,
+       "output": 4.95,
+       "cacheRead": 0.132
+      }
+     }
+    ],
+    "rawModel": "【按量】gpt-6.1-sol",
+    "rawGroup": "default",
+    "group": "default（🦋包含站内全部模型）"
+   },
+   {
+    "mode": "token",
+    "input": 0.66,
+    "output": 3.3,
+    "cacheRead": 0.066,
+    "creditRates": {
+     "input": 0.66,
+     "output": 3.3,
+     "cacheRead": 0.066
+    },
+    "tiers": [
+     {
+      "maxTokens": 272000,
+      "input": 0.66,
+      "output": 3.3,
+      "cacheRead": 0.066,
+      "creditRates": {
+       "input": 0.66,
+       "output": 3.3,
+       "cacheRead": 0.066
+      }
+     },
+     {
+      "maxTokens": null,
+      "input": 1.32,
+      "output": 4.95,
+      "cacheRead": 0.132,
+      "creditRates": {
+       "input": 1.32,
+       "output": 4.95,
+       "cacheRead": 0.132
+      }
+     }
+    ],
+    "rawModel": "【按量】gpt-6.1-sol",
+    "rawGroup": "gpt-ultra-fast",
+    "group": "gpt-ultra-fast（🦋按量GPT：ultra-fast）"
+   }
+  ],
+  "claude-opus-5-5": [
+   {
+    "mode": "token",
+    "input": 1.48,
+    "output": 7.4,
+    "cacheRead": 0.074,
+    "creditRates": {
+     "input": 1.48,
+     "output": 7.4,
+     "cacheRead": 0.074
+    },
+    "rawModel": "【机械信使】claude-opus-5-5",
+    "rawGroup": "default",
+    "group": "default（🦋包含站内全部模型）"
+   },
+   {
+    "mode": "token",
+    "input": 1.48,
+    "output": 7.4,
+    "cacheRead": 0.074,
+    "creditRates": {
+     "input": 1.48,
+     "output": 7.4,
+     "cacheRead": 0.074
+    },
+    "rawModel": "【机械信使】claude-opus-5-5",
+    "rawGroup": "机械信使",
+    "group": "机械信使（🦋按量Claude：按量kiro，带缓存）"
+   },
+   {
+    "mode": "token",
+    "input": 5.6,
+    "output": 28,
+    "cacheRead": 0.28,
+    "creditRates": {
+     "input": 5.6,
+     "output": 28,
+     "cacheRead": 0.28
+    },
+    "rawModel": "【T-蝴蝶人偶】claude-opus-5-5",
+    "rawGroup": "default",
+    "group": "default（🦋包含站内全部模型）"
+   },
+   {
+    "mode": "token",
+    "input": 5.6,
+    "output": 28,
+    "cacheRead": 0.28,
+    "creditRates": {
+     "input": 5.6,
+     "output": 28,
+     "cacheRead": 0.28
+    },
+    "rawModel": "【爱神的箭】claude-opus-5-5",
+    "rawGroup": "default",
+    "group": "default（🦋包含站内全部模型）"
+   },
+   {
+    "mode": "token",
+    "input": 5.6,
+    "output": 28,
+    "cacheRead": 0.28,
+    "creditRates": {
+     "input": 5.6,
+     "output": 28,
+     "cacheRead": 0.28
+    },
+    "rawModel": "【T-蝴蝶人偶】claude-opus-5-5",
+    "rawGroup": "蝴蝶人偶",
+    "group": "蝴蝶人偶（🦋按量Claude：CCMAX号池）"
+   },
+   {
+    "mode": "token",
+    "input": 5.6,
+    "output": 28,
+    "cacheRead": 0.28,
+    "creditRates": {
+     "input": 5.6,
+     "output": 28,
+     "cacheRead": 0.28
+    },
+    "rawModel": "【爱神的箭】claude-opus-5-5",
+    "rawGroup": "爱神的箭",
+    "group": "爱神的箭（🦋按量Claude：逆向混合CC）"
+   },
+   {
+    "mode": "token",
+    "input": 7.2,
+    "output": 36,
+    "cacheRead": 0.36,
+    "creditRates": {
+     "input": 7.2,
+     "output": 36,
+     "cacheRead": 0.36
+    },
+    "rawModel": "【蝴蝶人偶】claude-opus-5-5",
+    "rawGroup": "default",
+    "group": "default（🦋包含站内全部模型）"
+   },
+   {
+    "mode": "token",
+    "input": 7.2,
+    "output": 36,
+    "cacheRead": 0.36,
+    "creditRates": {
+     "input": 7.2,
+     "output": 36,
+     "cacheRead": 0.36
+    },
+    "rawModel": "【蝴蝶人偶】claude-opus-5-5",
+    "rawGroup": "蝴蝶人偶",
+    "group": "蝴蝶人偶（🦋按量Claude：CCMAX号池）"
+   }
+  ],
+  "claude-sonnet-4-6-thinking": [
+   {
+    "mode": "token",
+    "input": 1.11,
+    "output": 5.55,
+    "cacheRead": 0.11,
+    "creditRates": {
+     "input": 1.11,
+     "output": 5.55,
+     "cacheRead": 0.11
+    },
+    "rawModel": "【机械信使】claude-sonnet-4-6-thinking",
+    "rawGroup": "default",
+    "group": "default（🦋包含站内全部模型）"
+   },
+   {
+    "mode": "token",
+    "input": 1.11,
+    "output": 5.55,
+    "cacheRead": 0.11,
+    "creditRates": {
+     "input": 1.11,
+     "output": 5.55,
+     "cacheRead": 0.11
+    },
+    "rawModel": "【机械信使】claude-sonnet-4-6-thinking",
+    "rawGroup": "机械信使",
+    "group": "机械信使（🦋按量Claude：按量kiro，带缓存）"
+   },
+   {
+    "mode": "token",
+    "input": 4.2,
+    "output": 21,
+    "cacheRead": 0.42,
+    "creditRates": {
+     "input": 4.2,
+     "output": 21,
+     "cacheRead": 0.42
+    },
+    "rawModel": "【T-蝴蝶人偶】claude-sonnet-4-6-thinking",
+    "rawGroup": "default",
+    "group": "default（🦋包含站内全部模型）"
+   },
+   {
+    "mode": "token",
+    "input": 4.2,
+    "output": 21,
+    "cacheRead": 0.42,
+    "creditRates": {
+     "input": 4.2,
+     "output": 21,
+     "cacheRead": 0.42
+    },
+    "rawModel": "【T-蝴蝶人偶】claude-sonnet-4-6-thinking",
+    "rawGroup": "蝴蝶人偶",
+    "group": "蝴蝶人偶（🦋按量Claude：CCMAX号池）"
+   },
+   {
+    "mode": "token",
+    "input": 5.4,
+    "output": 27,
+    "cacheRead": 0.54,
+    "creditRates": {
+     "input": 5.4,
+     "output": 27,
+     "cacheRead": 0.54
+    },
+    "rawModel": "【蝴蝶人偶】claude-sonnet-4-6-thinking",
+    "rawGroup": "default",
+    "group": "default（🦋包含站内全部模型）"
+   },
+   {
+    "mode": "token",
+    "input": 5.4,
+    "output": 27,
+    "cacheRead": 0.54,
+    "creditRates": {
+     "input": 5.4,
+     "output": 27,
+     "cacheRead": 0.54
+    },
+    "rawModel": "【蝴蝶人偶】claude-sonnet-4-6-thinking",
+    "rawGroup": "蝴蝶人偶",
+    "group": "蝴蝶人偶（🦋按量Claude：CCMAX号池）"
+   }
+  ],
+  "gpt-6-2-sol": [
+   {
+    "mode": "token",
+    "input": 0.66,
+    "output": 3.3,
+    "cacheRead": 0.033,
+    "creditRates": {
+     "input": 0.66,
+     "output": 3.3,
+     "cacheRead": 0.033
+    },
+    "tiers": [
+     {
+      "maxTokens": 272000,
+      "input": 0.66,
+      "output": 3.3,
+      "cacheRead": 0.033,
+      "creditRates": {
+       "input": 0.66,
+       "output": 3.3,
+       "cacheRead": 0.033
+      }
+     },
+     {
+      "maxTokens": null,
+      "input": 1.32,
+      "output": 4.95,
+      "cacheRead": 0.066,
+      "creditRates": {
+       "input": 1.32,
+       "output": 4.95,
+       "cacheRead": 0.066
+      }
+     }
+    ],
+    "rawModel": "【按量】gpt-6.2-sol",
+    "rawGroup": "default",
+    "group": "default（🦋包含站内全部模型）"
+   },
+   {
+    "mode": "token",
+    "input": 0.66,
+    "output": 3.3,
+    "cacheRead": 0.033,
+    "creditRates": {
+     "input": 0.66,
+     "output": 3.3,
+     "cacheRead": 0.033
+    },
+    "tiers": [
+     {
+      "maxTokens": 272000,
+      "input": 0.66,
+      "output": 3.3,
+      "cacheRead": 0.033,
+      "creditRates": {
+       "input": 0.66,
+       "output": 3.3,
+       "cacheRead": 0.033
+      }
+     },
+     {
+      "maxTokens": null,
+      "input": 1.32,
+      "output": 4.95,
+      "cacheRead": 0.066,
+      "creditRates": {
+       "input": 1.32,
+       "output": 4.95,
+       "cacheRead": 0.066
+      }
+     }
+    ],
+    "rawModel": "【按量】gpt-6.2-sol",
+    "rawGroup": "gpt-ultra-fast",
+    "group": "gpt-ultra-fast（🦋按量GPT：ultra-fast）"
+   }
+  ],
+  "gemini-2-5-pro": [
+   {
+    "mode": "call",
+    "perCall": 0.1,
+    "creditRates": {
+     "perCall": 0.1
+    },
+    "rawModel": "【Ver按次】gemini-2.5-pro",
+    "rawGroup": "default",
+    "group": "default（🦋包含站内全部模型）"
+   },
+   {
+    "mode": "call",
+    "perCall": 0.1,
+    "creditRates": {
+     "perCall": 0.1
+    },
+    "rawModel": "【Ver按次】gemini-2.5-pro",
+    "rawGroup": "所有按次",
+    "group": "所有按次（🦋所有按次计费模型）"
+   }
+  ],
+  "gpt-6-2-astra": [
+   {
+    "mode": "token",
+    "input": 2.64,
+    "output": 13.2,
+    "cacheRead": 0.132,
+    "creditRates": {
+     "input": 2.64,
+     "output": 13.2,
+     "cacheRead": 0.132
+    },
+    "tiers": [
+     {
+      "maxTokens": 272000,
+      "input": 2.64,
+      "output": 13.2,
+      "cacheRead": 0.132,
+      "creditRates": {
+       "input": 2.64,
+       "output": 13.2,
+       "cacheRead": 0.132
+      }
+     },
+     {
+      "maxTokens": null,
+      "input": 5.28,
+      "output": 19.8,
+      "cacheRead": 0.264,
+      "creditRates": {
+       "input": 5.28,
+       "output": 19.8,
+       "cacheRead": 0.264
+      }
+     }
+    ],
+    "rawModel": "【按量】gpt-6.2-astra",
+    "rawGroup": "default",
+    "group": "default（🦋包含站内全部模型）"
+   },
+   {
+    "mode": "token",
+    "input": 2.64,
+    "output": 13.2,
+    "cacheRead": 0.132,
+    "creditRates": {
+     "input": 2.64,
+     "output": 13.2,
+     "cacheRead": 0.132
+    },
+    "tiers": [
+     {
+      "maxTokens": 272000,
+      "input": 2.64,
+      "output": 13.2,
+      "cacheRead": 0.132,
+      "creditRates": {
+       "input": 2.64,
+       "output": 13.2,
+       "cacheRead": 0.132
+      }
+     },
+     {
+      "maxTokens": null,
+      "input": 5.28,
+      "output": 19.8,
+      "cacheRead": 0.264,
+      "creditRates": {
+       "input": 5.28,
+       "output": 19.8,
+       "cacheRead": 0.264
+      }
+     }
+    ],
+    "rawModel": "【按量】gpt-6.2-astra",
+    "rawGroup": "gpt-ultra-fast",
+    "group": "gpt-ultra-fast（🦋按量GPT：ultra-fast）"
    }
   ],
   "claude-fable-5-2": [
@@ -2850,516 +4232,6 @@
     "group": "gpt-ultra-fast（🦋按量GPT：ultra-fast）"
    }
   ],
-  "claude-opus-4-8-thinking": [
-   {
-    "mode": "token",
-    "input": 7,
-    "output": 35,
-    "cacheRead": 0.7,
-    "creditRates": {
-     "input": 7,
-     "output": 35,
-     "cacheRead": 0.7
-    },
-    "rawModel": "【T-蝴蝶人偶】claude-opus-4-8-thinking",
-    "rawGroup": "default",
-    "group": "default（🦋包含站内全部模型）"
-   },
-   {
-    "mode": "token",
-    "input": 7,
-    "output": 35,
-    "cacheRead": 0.7,
-    "creditRates": {
-     "input": 7,
-     "output": 35,
-     "cacheRead": 0.7
-    },
-    "rawModel": "【T-蝴蝶人偶】claude-opus-4-8-thinking",
-    "rawGroup": "蝴蝶人偶",
-    "group": "蝴蝶人偶（🦋按量Claude：CCMAX号池）"
-   },
-   {
-    "mode": "token",
-    "input": 9,
-    "output": 45,
-    "cacheRead": 0.9,
-    "creditRates": {
-     "input": 9,
-     "output": 45,
-     "cacheRead": 0.9
-    },
-    "rawModel": "【蝴蝶人偶】claude-opus-4-8-thinking",
-    "rawGroup": "default",
-    "group": "default（🦋包含站内全部模型）"
-   },
-   {
-    "mode": "token",
-    "input": 9,
-    "output": 45,
-    "cacheRead": 0.9,
-    "creditRates": {
-     "input": 9,
-     "output": 45,
-     "cacheRead": 0.9
-    },
-    "rawModel": "【蝴蝶人偶】claude-opus-4-8-thinking",
-    "rawGroup": "蝴蝶人偶",
-    "group": "蝴蝶人偶（🦋按量Claude：CCMAX号池）"
-   }
-  ],
-  "claude-sonnet-4-6-thinking": [
-   {
-    "mode": "token",
-    "input": 1.11,
-    "output": 5.55,
-    "cacheRead": 0.11,
-    "creditRates": {
-     "input": 1.11,
-     "output": 5.55,
-     "cacheRead": 0.11
-    },
-    "rawModel": "【机械信使】claude-sonnet-4-6-thinking",
-    "rawGroup": "default",
-    "group": "default（🦋包含站内全部模型）"
-   },
-   {
-    "mode": "token",
-    "input": 1.11,
-    "output": 5.55,
-    "cacheRead": 0.11,
-    "creditRates": {
-     "input": 1.11,
-     "output": 5.55,
-     "cacheRead": 0.11
-    },
-    "rawModel": "【机械信使】claude-sonnet-4-6-thinking",
-    "rawGroup": "机械信使",
-    "group": "机械信使（🦋按量Claude：按量kiro，带缓存）"
-   },
-   {
-    "mode": "token",
-    "input": 4.2,
-    "output": 21,
-    "cacheRead": 0.42,
-    "creditRates": {
-     "input": 4.2,
-     "output": 21,
-     "cacheRead": 0.42
-    },
-    "rawModel": "【T-蝴蝶人偶】claude-sonnet-4-6-thinking",
-    "rawGroup": "default",
-    "group": "default（🦋包含站内全部模型）"
-   },
-   {
-    "mode": "token",
-    "input": 4.2,
-    "output": 21,
-    "cacheRead": 0.42,
-    "creditRates": {
-     "input": 4.2,
-     "output": 21,
-     "cacheRead": 0.42
-    },
-    "rawModel": "【T-蝴蝶人偶】claude-sonnet-4-6-thinking",
-    "rawGroup": "蝴蝶人偶",
-    "group": "蝴蝶人偶（🦋按量Claude：CCMAX号池）"
-   },
-   {
-    "mode": "token",
-    "input": 5.4,
-    "output": 27,
-    "cacheRead": 0.54,
-    "creditRates": {
-     "input": 5.4,
-     "output": 27,
-     "cacheRead": 0.54
-    },
-    "rawModel": "【蝴蝶人偶】claude-sonnet-4-6-thinking",
-    "rawGroup": "default",
-    "group": "default（🦋包含站内全部模型）"
-   },
-   {
-    "mode": "token",
-    "input": 5.4,
-    "output": 27,
-    "cacheRead": 0.54,
-    "creditRates": {
-     "input": 5.4,
-     "output": 27,
-     "cacheRead": 0.54
-    },
-    "rawModel": "【蝴蝶人偶】claude-sonnet-4-6-thinking",
-    "rawGroup": "蝴蝶人偶",
-    "group": "蝴蝶人偶（🦋按量Claude：CCMAX号池）"
-   }
-  ],
-  "claude-opus-5-5-thinking": [
-   {
-    "mode": "token",
-    "input": 5.6,
-    "output": 28,
-    "cacheRead": 0.28,
-    "creditRates": {
-     "input": 5.6,
-     "output": 28,
-     "cacheRead": 0.28
-    },
-    "rawModel": "【T-蝴蝶人偶】claude-opus-5-5-thinking",
-    "rawGroup": "default",
-    "group": "default（🦋包含站内全部模型）"
-   },
-   {
-    "mode": "token",
-    "input": 5.6,
-    "output": 28,
-    "cacheRead": 0.28,
-    "creditRates": {
-     "input": 5.6,
-     "output": 28,
-     "cacheRead": 0.28
-    },
-    "rawModel": "【T-蝴蝶人偶】claude-opus-5-5-thinking",
-    "rawGroup": "蝴蝶人偶",
-    "group": "蝴蝶人偶（🦋按量Claude：CCMAX号池）"
-   },
-   {
-    "mode": "token",
-    "input": 7.2,
-    "output": 36,
-    "cacheRead": 0.36,
-    "creditRates": {
-     "input": 7.2,
-     "output": 36,
-     "cacheRead": 0.36
-    },
-    "rawModel": "【蝴蝶人偶】claude-opus-5-5-thinking",
-    "rawGroup": "default",
-    "group": "default（🦋包含站内全部模型）"
-   },
-   {
-    "mode": "token",
-    "input": 7.2,
-    "output": 36,
-    "cacheRead": 0.36,
-    "creditRates": {
-     "input": 7.2,
-     "output": 36,
-     "cacheRead": 0.36
-    },
-    "rawModel": "【蝴蝶人偶】claude-opus-5-5-thinking",
-    "rawGroup": "蝴蝶人偶",
-    "group": "蝴蝶人偶（🦋按量Claude：CCMAX号池）"
-   }
-  ],
-  "claude-sonnet-5-5": [
-   {
-    "mode": "token",
-    "input": 0.74,
-    "output": 3.7,
-    "cacheRead": 0.037,
-    "creditRates": {
-     "input": 0.74,
-     "output": 3.7,
-     "cacheRead": 0.037
-    },
-    "rawModel": "【机械信使】claude-sonnet-5-5",
-    "rawGroup": "default",
-    "group": "default（🦋包含站内全部模型）"
-   },
-   {
-    "mode": "token",
-    "input": 0.74,
-    "output": 3.7,
-    "cacheRead": 0.037,
-    "creditRates": {
-     "input": 0.74,
-     "output": 3.7,
-     "cacheRead": 0.037
-    },
-    "rawModel": "【机械信使】claude-sonnet-5-5",
-    "rawGroup": "机械信使",
-    "group": "机械信使（🦋按量Claude：按量kiro，带缓存）"
-   },
-   {
-    "mode": "token",
-    "input": 2.8,
-    "output": 14,
-    "cacheRead": 0.28,
-    "creditRates": {
-     "input": 2.8,
-     "output": 14,
-     "cacheRead": 0.28
-    },
-    "rawModel": "【T-蝴蝶人偶】claude-sonnet-5-5",
-    "rawGroup": "default",
-    "group": "default（🦋包含站内全部模型）"
-   },
-   {
-    "mode": "token",
-    "input": 2.8,
-    "output": 14,
-    "cacheRead": 0.28,
-    "creditRates": {
-     "input": 2.8,
-     "output": 14,
-     "cacheRead": 0.28
-    },
-    "rawModel": "【T-蝴蝶人偶】claude-sonnet-5-5",
-    "rawGroup": "蝴蝶人偶",
-    "group": "蝴蝶人偶（🦋按量Claude：CCMAX号池）"
-   },
-   {
-    "mode": "token",
-    "input": 3.6,
-    "output": 18,
-    "cacheRead": 0.36,
-    "creditRates": {
-     "input": 3.6,
-     "output": 18,
-     "cacheRead": 0.36
-    },
-    "rawModel": "【蝴蝶人偶】claude-sonnet-5-5",
-    "rawGroup": "default",
-    "group": "default（🦋包含站内全部模型）"
-   },
-   {
-    "mode": "token",
-    "input": 3.6,
-    "output": 18,
-    "cacheRead": 0.36,
-    "creditRates": {
-     "input": 3.6,
-     "output": 18,
-     "cacheRead": 0.36
-    },
-    "rawModel": "【蝴蝶人偶】claude-sonnet-5-5",
-    "rawGroup": "蝴蝶人偶",
-    "group": "蝴蝶人偶（🦋按量Claude：CCMAX号池）"
-   }
-  ],
-  "gpt-6-sol": [
-   {
-    "mode": "token",
-    "input": 0.66,
-    "output": 3.3,
-    "cacheRead": 0.033,
-    "creditRates": {
-     "input": 0.66,
-     "output": 3.3,
-     "cacheRead": 0.033
-    },
-    "tiers": [
-     {
-      "maxTokens": 272000,
-      "input": 0.66,
-      "output": 3.3,
-      "cacheRead": 0.033,
-      "creditRates": {
-       "input": 0.66,
-       "output": 3.3,
-       "cacheRead": 0.033
-      }
-     },
-     {
-      "maxTokens": null,
-      "input": 1.32,
-      "output": 4.95,
-      "cacheRead": 0.066,
-      "creditRates": {
-       "input": 1.32,
-       "output": 4.95,
-       "cacheRead": 0.066
-      }
-     }
-    ],
-    "rawModel": "【按量】gpt-6-sol",
-    "rawGroup": "default",
-    "group": "default（🦋包含站内全部模型）"
-   },
-   {
-    "mode": "token",
-    "input": 0.66,
-    "output": 3.3,
-    "cacheRead": 0.033,
-    "creditRates": {
-     "input": 0.66,
-     "output": 3.3,
-     "cacheRead": 0.033
-    },
-    "tiers": [
-     {
-      "maxTokens": 272000,
-      "input": 0.66,
-      "output": 3.3,
-      "cacheRead": 0.033,
-      "creditRates": {
-       "input": 0.66,
-       "output": 3.3,
-       "cacheRead": 0.033
-      }
-     },
-     {
-      "maxTokens": null,
-      "input": 1.32,
-      "output": 4.95,
-      "cacheRead": 0.066,
-      "creditRates": {
-       "input": 1.32,
-       "output": 4.95,
-       "cacheRead": 0.066
-      }
-     }
-    ],
-    "rawModel": "【按量】gpt-6-sol",
-    "rawGroup": "gpt-ultra-fast",
-    "group": "gpt-ultra-fast（🦋按量GPT：ultra-fast）"
-   }
-  ],
-  "claude-opus-4-7-thinking": [
-   {
-    "mode": "token",
-    "input": 7,
-    "output": 35,
-    "cacheRead": 0.7,
-    "creditRates": {
-     "input": 7,
-     "output": 35,
-     "cacheRead": 0.7
-    },
-    "rawModel": "【T-蝴蝶人偶】claude-opus-4-7-thinking",
-    "rawGroup": "default",
-    "group": "default（🦋包含站内全部模型）"
-   },
-   {
-    "mode": "token",
-    "input": 7,
-    "output": 35,
-    "cacheRead": 0.7,
-    "creditRates": {
-     "input": 7,
-     "output": 35,
-     "cacheRead": 0.7
-    },
-    "rawModel": "【T-蝴蝶人偶】claude-opus-4-7-thinking",
-    "rawGroup": "蝴蝶人偶",
-    "group": "蝴蝶人偶（🦋按量Claude：CCMAX号池）"
-   },
-   {
-    "mode": "token",
-    "input": 9,
-    "output": 45,
-    "cacheRead": 0.9,
-    "creditRates": {
-     "input": 9,
-     "output": 45,
-     "cacheRead": 0.9
-    },
-    "rawModel": "【蝴蝶人偶】claude-opus-4-7-thinking",
-    "rawGroup": "default",
-    "group": "default（🦋包含站内全部模型）"
-   },
-   {
-    "mode": "token",
-    "input": 9,
-    "output": 45,
-    "cacheRead": 0.9,
-    "creditRates": {
-     "input": 9,
-     "output": 45,
-     "cacheRead": 0.9
-    },
-    "rawModel": "【蝴蝶人偶】claude-opus-4-7-thinking",
-    "rawGroup": "蝴蝶人偶",
-    "group": "蝴蝶人偶（🦋按量Claude：CCMAX号池）"
-   }
-  ],
-  "claude-opus-5-thinking": [
-   {
-    "mode": "token",
-    "input": 1.85,
-    "output": 9.25,
-    "cacheRead": 0.185,
-    "creditRates": {
-     "input": 1.85,
-     "output": 9.25,
-     "cacheRead": 0.185
-    },
-    "rawModel": "【机械信使】claude-opus-5-thinking",
-    "rawGroup": "default",
-    "group": "default（🦋包含站内全部模型）"
-   },
-   {
-    "mode": "token",
-    "input": 1.85,
-    "output": 9.25,
-    "cacheRead": 0.185,
-    "creditRates": {
-     "input": 1.85,
-     "output": 9.25,
-     "cacheRead": 0.185
-    },
-    "rawModel": "【机械信使】claude-opus-5-thinking",
-    "rawGroup": "机械信使",
-    "group": "机械信使（🦋按量Claude：按量kiro，带缓存）"
-   },
-   {
-    "mode": "token",
-    "input": 7,
-    "output": 35,
-    "cacheRead": 0.7,
-    "creditRates": {
-     "input": 7,
-     "output": 35,
-     "cacheRead": 0.7
-    },
-    "rawModel": "【T-蝴蝶人偶】claude-opus-5-thinking",
-    "rawGroup": "default",
-    "group": "default（🦋包含站内全部模型）"
-   },
-   {
-    "mode": "token",
-    "input": 7,
-    "output": 35,
-    "cacheRead": 0.7,
-    "creditRates": {
-     "input": 7,
-     "output": 35,
-     "cacheRead": 0.7
-    },
-    "rawModel": "【T-蝴蝶人偶】claude-opus-5-thinking",
-    "rawGroup": "蝴蝶人偶",
-    "group": "蝴蝶人偶（🦋按量Claude：CCMAX号池）"
-   },
-   {
-    "mode": "token",
-    "input": 9,
-    "output": 45,
-    "cacheRead": 0.9,
-    "creditRates": {
-     "input": 9,
-     "output": 45,
-     "cacheRead": 0.9
-    },
-    "rawModel": "【蝴蝶人偶】claude-opus-5-thinking",
-    "rawGroup": "default",
-    "group": "default（🦋包含站内全部模型）"
-   },
-   {
-    "mode": "token",
-    "input": 9,
-    "output": 45,
-    "cacheRead": 0.9,
-    "creditRates": {
-     "input": 9,
-     "output": 45,
-     "cacheRead": 0.9
-    },
-    "rawModel": "【蝴蝶人偶】claude-opus-5-thinking",
-    "rawGroup": "蝴蝶人偶",
-    "group": "蝴蝶人偶（🦋按量Claude：CCMAX号池）"
-   }
-  ],
   "gemini-3-7-flash": [
    {
     "mode": "call",
@@ -3367,16 +4239,6 @@
     "creditRates": {
      "perCall": 0.04
     },
-    "rawModel": "【Ais按次】 gemini-3.7-flash",
-    "rawGroup": "default",
-    "group": "default（🦋包含站内全部模型）"
-   },
-   {
-    "mode": "call",
-    "perCall": 0.04,
-    "creditRates": {
-     "perCall": 0.04
-    },
     "rawModel": "【Ais按次】gemini-3.7-flash",
     "rawGroup": "default",
     "group": "default（🦋包含站内全部模型）"
@@ -3387,205 +4249,9 @@
     "creditRates": {
      "perCall": 0.04
     },
-    "rawModel": "【Ais按次】 gemini-3.7-flash",
-    "rawGroup": "所有按次",
-    "group": "所有按次（🦋所有按次计费模型）"
-   },
-   {
-    "mode": "call",
-    "perCall": 0.04,
-    "creditRates": {
-     "perCall": 0.04
-    },
     "rawModel": "【Ais按次】gemini-3.7-flash",
     "rawGroup": "所有按次",
     "group": "所有按次（🦋所有按次计费模型）"
-   }
-  ],
-  "gemini-3-1-pro-preview-deepsearch": [
-   {
-    "mode": "call",
-    "perCall": 0.06,
-    "creditRates": {
-     "perCall": 0.06
-    },
-    "rawModel": "【Ais按次】gemini-3.1-pro-preview-deepsearch",
-    "rawGroup": "default",
-    "group": "default（🦋包含站内全部模型）"
-   },
-   {
-    "mode": "call",
-    "perCall": 0.06,
-    "creditRates": {
-     "perCall": 0.06
-    },
-    "rawModel": "【Ais按次】gemini-3.1-pro-preview-deepsearch",
-    "rawGroup": "所有按次",
-    "group": "所有按次（🦋所有按次计费模型）"
-   }
-  ],
-  "claude-haiku-5-5": [
-   {
-    "mode": "token",
-    "input": 0.18,
-    "output": 0.9,
-    "cacheRead": 0.018,
-    "creditRates": {
-     "input": 0.18,
-     "output": 0.9,
-     "cacheRead": 0.018
-    },
-    "tiers": [
-     {
-      "maxTokens": 100000,
-      "input": 0.18,
-      "output": 0.9,
-      "cacheRead": 0.018,
-      "creditRates": {
-       "input": 0.18,
-       "output": 0.9,
-       "cacheRead": 0.018
-      }
-     },
-     {
-      "maxTokens": null,
-      "input": 0.9,
-      "output": 4.5,
-      "cacheRead": 0.09,
-      "creditRates": {
-       "input": 0.9,
-       "output": 4.5,
-       "cacheRead": 0.09
-      }
-     }
-    ],
-    "rawModel": "【蝴蝶人偶】claude-haiku-5-5",
-    "rawGroup": "default",
-    "group": "default（🦋包含站内全部模型）"
-   },
-   {
-    "mode": "token",
-    "input": 0.18,
-    "output": 0.9,
-    "cacheRead": 0.018,
-    "creditRates": {
-     "input": 0.18,
-     "output": 0.9,
-     "cacheRead": 0.018
-    },
-    "tiers": [
-     {
-      "maxTokens": 100000,
-      "input": 0.18,
-      "output": 0.9,
-      "cacheRead": 0.018,
-      "creditRates": {
-       "input": 0.18,
-       "output": 0.9,
-       "cacheRead": 0.018
-      }
-     },
-     {
-      "maxTokens": null,
-      "input": 0.9,
-      "output": 4.5,
-      "cacheRead": 0.09,
-      "creditRates": {
-       "input": 0.9,
-       "output": 4.5,
-       "cacheRead": 0.09
-      }
-     }
-    ],
-    "rawModel": "【蝴蝶人偶】claude-haiku-5-5",
-    "rawGroup": "蝴蝶人偶",
-    "group": "蝴蝶人偶（🦋按量Claude：CCMAX号池）"
-   }
-  ],
-  "claude-opus-4-6-thinking": [
-   {
-    "mode": "token",
-    "input": 1.85,
-    "output": 9.25,
-    "cacheRead": 0.185,
-    "creditRates": {
-     "input": 1.85,
-     "output": 9.25,
-     "cacheRead": 0.185
-    },
-    "rawModel": "【机械信使】claude-opus-4-6-thinking",
-    "rawGroup": "default",
-    "group": "default（🦋包含站内全部模型）"
-   },
-   {
-    "mode": "token",
-    "input": 1.85,
-    "output": 9.25,
-    "cacheRead": 0.185,
-    "creditRates": {
-     "input": 1.85,
-     "output": 9.25,
-     "cacheRead": 0.185
-    },
-    "rawModel": "【机械信使】claude-opus-4-6-thinking",
-    "rawGroup": "机械信使",
-    "group": "机械信使（🦋按量Claude：按量kiro，带缓存）"
-   },
-   {
-    "mode": "token",
-    "input": 7,
-    "output": 35,
-    "cacheRead": 0.7,
-    "creditRates": {
-     "input": 7,
-     "output": 35,
-     "cacheRead": 0.7
-    },
-    "rawModel": "【T-蝴蝶人偶】claude-opus-4-6-thinking",
-    "rawGroup": "default",
-    "group": "default（🦋包含站内全部模型）"
-   },
-   {
-    "mode": "token",
-    "input": 7,
-    "output": 35,
-    "cacheRead": 0.7,
-    "creditRates": {
-     "input": 7,
-     "output": 35,
-     "cacheRead": 0.7
-    },
-    "rawModel": "【T-蝴蝶人偶】claude-opus-4-6-thinking",
-    "rawGroup": "蝴蝶人偶",
-    "group": "蝴蝶人偶（🦋按量Claude：CCMAX号池）"
-   },
-   {
-    "mode": "token",
-    "input": 9,
-    "output": 45,
-    "cacheRead": 0.9,
-    "creditRates": {
-     "input": 9,
-     "output": 45,
-     "cacheRead": 0.9
-    },
-    "rawModel": "【蝴蝶人偶】claude-opus-4-6-thinking",
-    "rawGroup": "default",
-    "group": "default（🦋包含站内全部模型）"
-   },
-   {
-    "mode": "token",
-    "input": 9,
-    "output": 45,
-    "cacheRead": 0.9,
-    "creditRates": {
-     "input": 9,
-     "output": 45,
-     "cacheRead": 0.9
-    },
-    "rawModel": "【蝴蝶人偶】claude-opus-4-6-thinking",
-    "rawGroup": "蝴蝶人偶",
-    "group": "蝴蝶人偶（🦋按量Claude：CCMAX号池）"
    }
   ],
   "claude-fable-5-1": [
@@ -3616,736 +4282,6 @@
     "rawModel": "【蝴蝶人偶】claude-fable-5-1",
     "rawGroup": "蝴蝶人偶",
     "group": "蝴蝶人偶（🦋按量Claude：CCMAX号池）"
-   }
-  ],
-  "claude-fable-5": [
-   {
-    "mode": "token",
-    "input": 14,
-    "output": 70,
-    "cacheRead": 1.4,
-    "creditRates": {
-     "input": 14,
-     "output": 70,
-     "cacheRead": 1.4
-    },
-    "rawModel": "【T-蝴蝶人偶】claude-fable-5",
-    "rawGroup": "default",
-    "group": "default（🦋包含站内全部模型）"
-   },
-   {
-    "mode": "token",
-    "input": 14,
-    "output": 70,
-    "cacheRead": 1.4,
-    "creditRates": {
-     "input": 14,
-     "output": 70,
-     "cacheRead": 1.4
-    },
-    "rawModel": "【T-蝴蝶人偶】claude-fable-5",
-    "rawGroup": "蝴蝶人偶",
-    "group": "蝴蝶人偶（🦋按量Claude：CCMAX号池）"
-   },
-   {
-    "mode": "token",
-    "input": 18,
-    "output": 90,
-    "cacheRead": 1.8,
-    "creditRates": {
-     "input": 18,
-     "output": 90,
-     "cacheRead": 1.8
-    },
-    "rawModel": "【蝴蝶人偶】claude-fable-5",
-    "rawGroup": "default",
-    "group": "default（🦋包含站内全部模型）"
-   },
-   {
-    "mode": "token",
-    "input": 18,
-    "output": 90,
-    "cacheRead": 1.8,
-    "creditRates": {
-     "input": 18,
-     "output": 90,
-     "cacheRead": 1.8
-    },
-    "rawModel": "【蝴蝶人偶】claude-fable-5",
-    "rawGroup": "蝴蝶人偶",
-    "group": "蝴蝶人偶（🦋按量Claude：CCMAX号池）"
-   }
-  ],
-  "claude-opus-5-5": [
-   {
-    "mode": "token",
-    "input": 1.48,
-    "output": 7.4,
-    "cacheRead": 0.074,
-    "creditRates": {
-     "input": 1.48,
-     "output": 7.4,
-     "cacheRead": 0.074
-    },
-    "rawModel": "【机械信使】claude-opus-5-5",
-    "rawGroup": "default",
-    "group": "default（🦋包含站内全部模型）"
-   },
-   {
-    "mode": "token",
-    "input": 1.48,
-    "output": 7.4,
-    "cacheRead": 0.074,
-    "creditRates": {
-     "input": 1.48,
-     "output": 7.4,
-     "cacheRead": 0.074
-    },
-    "rawModel": "【机械信使】claude-opus-5-5",
-    "rawGroup": "机械信使",
-    "group": "机械信使（🦋按量Claude：按量kiro，带缓存）"
-   },
-   {
-    "mode": "token",
-    "input": 5.6,
-    "output": 28,
-    "cacheRead": 0.28,
-    "creditRates": {
-     "input": 5.6,
-     "output": 28,
-     "cacheRead": 0.28
-    },
-    "rawModel": "【T-蝴蝶人偶】claude-opus-5-5",
-    "rawGroup": "default",
-    "group": "default（🦋包含站内全部模型）"
-   },
-   {
-    "mode": "token",
-    "input": 5.6,
-    "output": 28,
-    "cacheRead": 0.28,
-    "creditRates": {
-     "input": 5.6,
-     "output": 28,
-     "cacheRead": 0.28
-    },
-    "rawModel": "【爱神的箭】claude-opus-5-5",
-    "rawGroup": "default",
-    "group": "default（🦋包含站内全部模型）"
-   },
-   {
-    "mode": "token",
-    "input": 5.6,
-    "output": 28,
-    "cacheRead": 0.28,
-    "creditRates": {
-     "input": 5.6,
-     "output": 28,
-     "cacheRead": 0.28
-    },
-    "rawModel": "【T-蝴蝶人偶】claude-opus-5-5",
-    "rawGroup": "蝴蝶人偶",
-    "group": "蝴蝶人偶（🦋按量Claude：CCMAX号池）"
-   },
-   {
-    "mode": "token",
-    "input": 5.6,
-    "output": 28,
-    "cacheRead": 0.28,
-    "creditRates": {
-     "input": 5.6,
-     "output": 28,
-     "cacheRead": 0.28
-    },
-    "rawModel": "【爱神的箭】claude-opus-5-5",
-    "rawGroup": "爱神的箭",
-    "group": "爱神的箭（🦋按量Claude：逆向混合CC）"
-   },
-   {
-    "mode": "token",
-    "input": 7.2,
-    "output": 36,
-    "cacheRead": 0.36,
-    "creditRates": {
-     "input": 7.2,
-     "output": 36,
-     "cacheRead": 0.36
-    },
-    "rawModel": "【蝴蝶人偶】claude-opus-5-5",
-    "rawGroup": "default",
-    "group": "default（🦋包含站内全部模型）"
-   },
-   {
-    "mode": "token",
-    "input": 7.2,
-    "output": 36,
-    "cacheRead": 0.36,
-    "creditRates": {
-     "input": 7.2,
-     "output": 36,
-     "cacheRead": 0.36
-    },
-    "rawModel": "【蝴蝶人偶】claude-opus-5-5",
-    "rawGroup": "蝴蝶人偶",
-    "group": "蝴蝶人偶（🦋按量Claude：CCMAX号池）"
-   }
-  ],
-  "claude-opus-4-7": [
-   {
-    "mode": "token",
-    "input": 1.85,
-    "output": 9.25,
-    "cacheRead": 0.185,
-    "creditRates": {
-     "input": 1.85,
-     "output": 9.25,
-     "cacheRead": 0.185
-    },
-    "rawModel": "【机械信使】claude-opus-4-7",
-    "rawGroup": "default",
-    "group": "default（🦋包含站内全部模型）"
-   },
-   {
-    "mode": "token",
-    "input": 1.85,
-    "output": 9.25,
-    "cacheRead": 0.185,
-    "creditRates": {
-     "input": 1.85,
-     "output": 9.25,
-     "cacheRead": 0.185
-    },
-    "rawModel": "【机械信使】claude-opus-4-7",
-    "rawGroup": "机械信使",
-    "group": "机械信使（🦋按量Claude：按量kiro，带缓存）"
-   },
-   {
-    "mode": "token",
-    "input": 7,
-    "output": 35,
-    "cacheRead": 0.7,
-    "creditRates": {
-     "input": 7,
-     "output": 35,
-     "cacheRead": 0.7
-    },
-    "rawModel": "【T-蝴蝶人偶】claude-opus-4-7",
-    "rawGroup": "default",
-    "group": "default（🦋包含站内全部模型）"
-   },
-   {
-    "mode": "token",
-    "input": 7,
-    "output": 35,
-    "cacheRead": 0.7,
-    "creditRates": {
-     "input": 7,
-     "output": 35,
-     "cacheRead": 0.7
-    },
-    "rawModel": "【爱神的箭】claude-opus-4-7",
-    "rawGroup": "default",
-    "group": "default（🦋包含站内全部模型）"
-   },
-   {
-    "mode": "token",
-    "input": 7,
-    "output": 35,
-    "cacheRead": 0.7,
-    "creditRates": {
-     "input": 7,
-     "output": 35,
-     "cacheRead": 0.7
-    },
-    "rawModel": "【T-蝴蝶人偶】claude-opus-4-7",
-    "rawGroup": "蝴蝶人偶",
-    "group": "蝴蝶人偶（🦋按量Claude：CCMAX号池）"
-   },
-   {
-    "mode": "token",
-    "input": 7,
-    "output": 35,
-    "cacheRead": 0.7,
-    "creditRates": {
-     "input": 7,
-     "output": 35,
-     "cacheRead": 0.7
-    },
-    "rawModel": "【爱神的箭】claude-opus-4-7",
-    "rawGroup": "爱神的箭",
-    "group": "爱神的箭（🦋按量Claude：逆向混合CC）"
-   },
-   {
-    "mode": "token",
-    "input": 9,
-    "output": 45,
-    "cacheRead": 0.9,
-    "creditRates": {
-     "input": 9,
-     "output": 45,
-     "cacheRead": 0.9
-    },
-    "rawModel": "【蝴蝶人偶】claude-opus-4-7",
-    "rawGroup": "default",
-    "group": "default（🦋包含站内全部模型）"
-   },
-   {
-    "mode": "token",
-    "input": 9,
-    "output": 45,
-    "cacheRead": 0.9,
-    "creditRates": {
-     "input": 9,
-     "output": 45,
-     "cacheRead": 0.9
-    },
-    "rawModel": "【蝴蝶人偶】claude-opus-4-7",
-    "rawGroup": "蝴蝶人偶",
-    "group": "蝴蝶人偶（🦋按量Claude：CCMAX号池）"
-   }
-  ],
-  "claude-opus-4-8": [
-   {
-    "mode": "token",
-    "input": 1.85,
-    "output": 9.25,
-    "cacheRead": 0.185,
-    "creditRates": {
-     "input": 1.85,
-     "output": 9.25,
-     "cacheRead": 0.185
-    },
-    "rawModel": "【机械信使】claude-opus-4-8",
-    "rawGroup": "default",
-    "group": "default（🦋包含站内全部模型）"
-   },
-   {
-    "mode": "token",
-    "input": 1.85,
-    "output": 9.25,
-    "cacheRead": 0.185,
-    "creditRates": {
-     "input": 1.85,
-     "output": 9.25,
-     "cacheRead": 0.185
-    },
-    "rawModel": "【机械信使】claude-opus-4-8",
-    "rawGroup": "机械信使",
-    "group": "机械信使（🦋按量Claude：按量kiro，带缓存）"
-   },
-   {
-    "mode": "token",
-    "input": 7,
-    "output": 35,
-    "cacheRead": 0.7,
-    "creditRates": {
-     "input": 7,
-     "output": 35,
-     "cacheRead": 0.7
-    },
-    "rawModel": "【T-蝴蝶人偶】claude-opus-4-8",
-    "rawGroup": "default",
-    "group": "default（🦋包含站内全部模型）"
-   },
-   {
-    "mode": "token",
-    "input": 7,
-    "output": 35,
-    "cacheRead": 0.7,
-    "creditRates": {
-     "input": 7,
-     "output": 35,
-     "cacheRead": 0.7
-    },
-    "rawModel": "【爱神的箭】claude-opus-4-8",
-    "rawGroup": "default",
-    "group": "default（🦋包含站内全部模型）"
-   },
-   {
-    "mode": "token",
-    "input": 7,
-    "output": 35,
-    "cacheRead": 0.7,
-    "creditRates": {
-     "input": 7,
-     "output": 35,
-     "cacheRead": 0.7
-    },
-    "rawModel": "【T-蝴蝶人偶】claude-opus-4-8",
-    "rawGroup": "蝴蝶人偶",
-    "group": "蝴蝶人偶（🦋按量Claude：CCMAX号池）"
-   },
-   {
-    "mode": "token",
-    "input": 7,
-    "output": 35,
-    "cacheRead": 0.7,
-    "creditRates": {
-     "input": 7,
-     "output": 35,
-     "cacheRead": 0.7
-    },
-    "rawModel": "【爱神的箭】claude-opus-4-8",
-    "rawGroup": "爱神的箭",
-    "group": "爱神的箭（🦋按量Claude：逆向混合CC）"
-   },
-   {
-    "mode": "token",
-    "input": 9,
-    "output": 45,
-    "cacheRead": 0.9,
-    "creditRates": {
-     "input": 9,
-     "output": 45,
-     "cacheRead": 0.9
-    },
-    "rawModel": "【蝴蝶人偶】claude-opus-4-8",
-    "rawGroup": "default",
-    "group": "default（🦋包含站内全部模型）"
-   },
-   {
-    "mode": "token",
-    "input": 9,
-    "output": 45,
-    "cacheRead": 0.9,
-    "creditRates": {
-     "input": 9,
-     "output": 45,
-     "cacheRead": 0.9
-    },
-    "rawModel": "【蝴蝶人偶】claude-opus-4-8",
-    "rawGroup": "蝴蝶人偶",
-    "group": "蝴蝶人偶（🦋按量Claude：CCMAX号池）"
-   }
-  ],
-  "gpt-6-1-sol": [
-   {
-    "mode": "token",
-    "input": 0.66,
-    "output": 3.3,
-    "cacheRead": 0.066,
-    "creditRates": {
-     "input": 0.66,
-     "output": 3.3,
-     "cacheRead": 0.066
-    },
-    "tiers": [
-     {
-      "maxTokens": 272000,
-      "input": 0.66,
-      "output": 3.3,
-      "cacheRead": 0.066,
-      "creditRates": {
-       "input": 0.66,
-       "output": 3.3,
-       "cacheRead": 0.066
-      }
-     },
-     {
-      "maxTokens": null,
-      "input": 1.32,
-      "output": 4.95,
-      "cacheRead": 0.132,
-      "creditRates": {
-       "input": 1.32,
-       "output": 4.95,
-       "cacheRead": 0.132
-      }
-     }
-    ],
-    "rawModel": "【按量】gpt-6.1-sol",
-    "rawGroup": "default",
-    "group": "default（🦋包含站内全部模型）"
-   },
-   {
-    "mode": "token",
-    "input": 0.66,
-    "output": 3.3,
-    "cacheRead": 0.066,
-    "creditRates": {
-     "input": 0.66,
-     "output": 3.3,
-     "cacheRead": 0.066
-    },
-    "tiers": [
-     {
-      "maxTokens": 272000,
-      "input": 0.66,
-      "output": 3.3,
-      "cacheRead": 0.066,
-      "creditRates": {
-       "input": 0.66,
-       "output": 3.3,
-       "cacheRead": 0.066
-      }
-     },
-     {
-      "maxTokens": null,
-      "input": 1.32,
-      "output": 4.95,
-      "cacheRead": 0.132,
-      "creditRates": {
-       "input": 1.32,
-       "output": 4.95,
-       "cacheRead": 0.132
-      }
-     }
-    ],
-    "rawModel": "【按量】gpt-6.1-sol",
-    "rawGroup": "gpt-ultra-fast",
-    "group": "gpt-ultra-fast（🦋按量GPT：ultra-fast）"
-   }
-  ],
-  "gpt-6-2-astra": [
-   {
-    "mode": "token",
-    "input": 2.64,
-    "output": 13.2,
-    "cacheRead": 0.132,
-    "creditRates": {
-     "input": 2.64,
-     "output": 13.2,
-     "cacheRead": 0.132
-    },
-    "tiers": [
-     {
-      "maxTokens": 272000,
-      "input": 2.64,
-      "output": 13.2,
-      "cacheRead": 0.132,
-      "creditRates": {
-       "input": 2.64,
-       "output": 13.2,
-       "cacheRead": 0.132
-      }
-     },
-     {
-      "maxTokens": null,
-      "input": 5.28,
-      "output": 19.8,
-      "cacheRead": 0.264,
-      "creditRates": {
-       "input": 5.28,
-       "output": 19.8,
-       "cacheRead": 0.264
-      }
-     }
-    ],
-    "rawModel": "【按量】gpt-6.2-astra",
-    "rawGroup": "default",
-    "group": "default（🦋包含站内全部模型）"
-   },
-   {
-    "mode": "token",
-    "input": 2.64,
-    "output": 13.2,
-    "cacheRead": 0.132,
-    "creditRates": {
-     "input": 2.64,
-     "output": 13.2,
-     "cacheRead": 0.132
-    },
-    "tiers": [
-     {
-      "maxTokens": 272000,
-      "input": 2.64,
-      "output": 13.2,
-      "cacheRead": 0.132,
-      "creditRates": {
-       "input": 2.64,
-       "output": 13.2,
-       "cacheRead": 0.132
-      }
-     },
-     {
-      "maxTokens": null,
-      "input": 5.28,
-      "output": 19.8,
-      "cacheRead": 0.264,
-      "creditRates": {
-       "input": 5.28,
-       "output": 19.8,
-       "cacheRead": 0.264
-      }
-     }
-    ],
-    "rawModel": "【按量】gpt-6.2-astra",
-    "rawGroup": "gpt-ultra-fast",
-    "group": "gpt-ultra-fast（🦋按量GPT：ultra-fast）"
-   }
-  ],
-  "gemini-3-7-flash-deepsearch": [
-   {
-    "mode": "call",
-    "perCall": 0.04,
-    "creditRates": {
-     "perCall": 0.04
-    },
-    "rawModel": "【Ais按次】 gemini-3.7-flash-deepsearch",
-    "rawGroup": "default",
-    "group": "default（🦋包含站内全部模型）"
-   },
-   {
-    "mode": "call",
-    "perCall": 0.04,
-    "creditRates": {
-     "perCall": 0.04
-    },
-    "rawModel": "【Ais按次】 gemini-3.7-flash-deepsearch",
-    "rawGroup": "所有按次",
-    "group": "所有按次（🦋所有按次计费模型）"
-   }
-  ],
-  "deepseek-v3-2": [
-   {
-    "mode": "token",
-    "input": 4.8,
-    "output": 7.2,
-    "cacheRead": 0.48,
-    "creditRates": {
-     "input": 4.8,
-     "output": 7.2,
-     "cacheRead": 0.48
-    },
-    "rawModel": "【按量】deepseek-v3.2",
-    "rawGroup": "default",
-    "group": "default（🦋包含站内全部模型）"
-   },
-   {
-    "mode": "token",
-    "input": 4.8,
-    "output": 7.2,
-    "cacheRead": 0.48,
-    "creditRates": {
-     "input": 4.8,
-     "output": 7.2,
-     "cacheRead": 0.48
-    },
-    "rawModel": "【按量】deepseek-v3.2",
-    "rawGroup": "ds按量",
-    "group": "ds按量（🦋按量DeepSeek）"
-   }
-  ],
-  "gemini-2-5-pro": [
-   {
-    "mode": "call",
-    "perCall": 0.1,
-    "creditRates": {
-     "perCall": 0.1
-    },
-    "rawModel": "【Ver按次】gemini-2.5-pro",
-    "rawGroup": "default",
-    "group": "default（🦋包含站内全部模型）"
-   },
-   {
-    "mode": "call",
-    "perCall": 0.1,
-    "creditRates": {
-     "perCall": 0.1
-    },
-    "rawModel": "【Ver按次】gemini-2.5-pro",
-    "rawGroup": "所有按次",
-    "group": "所有按次（🦋所有按次计费模型）"
-   }
-  ],
-  "gpt-6-3-astra": [
-   {
-    "mode": "token",
-    "input": 2.64,
-    "output": 13.2,
-    "cacheRead": 0.132,
-    "creditRates": {
-     "input": 2.64,
-     "output": 13.2,
-     "cacheRead": 0.132
-    },
-    "tiers": [
-     {
-      "maxTokens": 272000,
-      "input": 2.64,
-      "output": 13.2,
-      "cacheRead": 0.132,
-      "creditRates": {
-       "input": 2.64,
-       "output": 13.2,
-       "cacheRead": 0.132
-      }
-     },
-     {
-      "maxTokens": null,
-      "input": 5.28,
-      "output": 19.8,
-      "cacheRead": 0.264,
-      "creditRates": {
-       "input": 5.28,
-       "output": 19.8,
-       "cacheRead": 0.264
-      }
-     }
-    ],
-    "rawModel": "【按量】gpt-6.3-astra",
-    "rawGroup": "default",
-    "group": "default（🦋包含站内全部模型）"
-   },
-   {
-    "mode": "token",
-    "input": 2.64,
-    "output": 13.2,
-    "cacheRead": 0.132,
-    "creditRates": {
-     "input": 2.64,
-     "output": 13.2,
-     "cacheRead": 0.132
-    },
-    "tiers": [
-     {
-      "maxTokens": 272000,
-      "input": 2.64,
-      "output": 13.2,
-      "cacheRead": 0.132,
-      "creditRates": {
-       "input": 2.64,
-       "output": 13.2,
-       "cacheRead": 0.132
-      }
-     },
-     {
-      "maxTokens": null,
-      "input": 5.28,
-      "output": 19.8,
-      "cacheRead": 0.264,
-      "creditRates": {
-       "input": 5.28,
-       "output": 19.8,
-       "cacheRead": 0.264
-      }
-     }
-    ],
-    "rawModel": "【按量】gpt-6.3-astra",
-    "rawGroup": "gpt-ultra-fast",
-    "group": "gpt-ultra-fast（🦋按量GPT：ultra-fast）"
-   }
-  ],
-  "gemini-3-8-flash-deepsearch": [
-   {
-    "mode": "call",
-    "perCall": 0.04,
-    "creditRates": {
-     "perCall": 0.04
-    },
-    "rawModel": "【Ais按次】 gemini-3.8-flash-deepsearch",
-    "rawGroup": "default",
-    "group": "default（🦋包含站内全部模型）"
-   },
-   {
-    "mode": "call",
-    "perCall": 0.04,
-    "creditRates": {
-     "perCall": 0.04
-    },
-    "rawModel": "【Ais按次】 gemini-3.8-flash-deepsearch",
-    "rawGroup": "所有按次",
-    "group": "所有按次（🦋所有按次计费模型）"
    }
   ]
  }

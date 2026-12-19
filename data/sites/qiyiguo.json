@@ -1,80 +1,30 @@
 {
  "pricingVersion": 2,
- "checkedAt": "2026-12-19",
+ "checkedAt": "2026-12-20",
  "recharge": {
   "rate": 1,
   "known": true
  },
  "offers": {
-  "gpt-6-3-astra": {
-   "mode": "token",
-   "input": 4.8,
-   "output": 24,
-   "cacheRead": 0.24,
+  "grok-4-5": {
+   "mode": "call",
+   "perCall": 0.06,
    "creditRates": {
-    "input": 4.8,
-    "output": 24,
-    "cacheRead": 0.24
+    "perCall": 0.06
    },
-   "rawModel": "gpt-6.3-astra",
+   "rawModel": "grok-4.5",
    "rawGroup": "default",
    "group": "default（默认分组，所有模型都在这里）"
   },
-  "claude-opus-5": {
-   "mode": "token",
-   "input": 8,
-   "output": 40,
-   "cacheRead": 0.8,
+  "gemini-4-neon": {
+   "mode": "call",
+   "perCall": 0.14,
    "creditRates": {
-    "input": 8,
-    "output": 40,
-    "cacheRead": 0.8
+    "perCall": 0.14
    },
-   "rawModel": "claude-opus-5",
-   "rawGroup": "claude code专用",
-   "group": "claude code专用（claude code专用 其他客户端不可用）"
-  },
-  "claude-fable-5": {
-   "mode": "token",
-   "input": 16,
-   "output": 80,
-   "cacheRead": 1.6,
-   "creditRates": {
-    "input": 16,
-    "output": 80,
-    "cacheRead": 1.6
-   },
-   "rawModel": "claude-fable-5",
-   "rawGroup": "claude code专用",
-   "group": "claude code专用（claude code专用 其他客户端不可用）"
-  },
-  "deepseek-v4-1-flash": {
-   "mode": "token",
-   "input": 75,
-   "output": 75,
-   "cacheRead": null,
-   "creditRates": {
-    "input": 75,
-    "output": 75,
-    "cacheRead": null
-   },
-   "rawModel": "deepseek-v4.1-flash",
+   "rawModel": "[as-pg-抗截断]gemini-4-neon",
    "rawGroup": "default",
    "group": "default（默认分组，所有模型都在这里）"
-  },
-  "gemini-4-argon": {
-   "mode": "token",
-   "input": 12.8,
-   "output": 64,
-   "cacheRead": 12.8,
-   "creditRates": {
-    "input": 12.8,
-    "output": 64,
-    "cacheRead": 12.8
-   },
-   "rawModel": "gemini-4-argon",
-   "rawGroup": "紫晶萄",
-   "group": "紫晶萄（纯正vertex渠道，价高且易风控，但是保真）"
   },
   "gemini-3-1-pro-preview": {
    "mode": "token",
@@ -114,178 +64,6 @@
    "rawGroup": "紫晶萄",
    "group": "紫晶萄（纯正vertex渠道，价高且易风控，但是保真）"
   },
-  "claude-opus-4-7-thinking": {
-   "mode": "token",
-   "input": 8,
-   "output": 40,
-   "cacheRead": 0.8,
-   "creditRates": {
-    "input": 8,
-    "output": 40,
-    "cacheRead": 0.8
-   },
-   "rawModel": "claude-opus-4-7-thinking",
-   "rawGroup": "claude code专用",
-   "group": "claude code专用（claude code专用 其他客户端不可用）"
-  },
-  "claude-sonnet-4-6": {
-   "mode": "token",
-   "input": 4.8,
-   "output": 24,
-   "cacheRead": 0.48,
-   "creditRates": {
-    "input": 4.8,
-    "output": 24,
-    "cacheRead": 0.48
-   },
-   "rawModel": "claude-sonnet-4-6",
-   "rawGroup": "claude code专用",
-   "group": "claude code专用（claude code专用 其他客户端不可用）"
-  },
-  "claude-opus-4-6-thinking": {
-   "mode": "token",
-   "input": 8,
-   "output": 40,
-   "cacheRead": 0.8,
-   "creditRates": {
-    "input": 8,
-    "output": 40,
-    "cacheRead": 0.8
-   },
-   "rawModel": "claude-opus-4-6-thinking",
-   "rawGroup": "claude code专用",
-   "group": "claude code专用（claude code专用 其他客户端不可用）"
-  },
-  "claude-opus-4-8-thinking": {
-   "mode": "token",
-   "input": 8,
-   "output": 40,
-   "cacheRead": 0.8,
-   "creditRates": {
-    "input": 8,
-    "output": 40,
-    "cacheRead": 0.8
-   },
-   "rawModel": "claude-opus-4-8-thinking",
-   "rawGroup": "claude code专用",
-   "group": "claude code专用（claude code专用 其他客户端不可用）"
-  },
-  "gemini-3-8-flash": {
-   "mode": "call",
-   "perCall": 0.026,
-   "creditRates": {
-    "perCall": 0.026
-   },
-   "rawModel": "[1000k按次计费]gemini-3.8-flash",
-   "rawGroup": "default",
-   "group": "default（默认分组，所有模型都在这里）"
-  },
-  "gemini-4-hydrogen": {
-   "mode": "call",
-   "perCall": 0.05,
-   "creditRates": {
-    "perCall": 0.05
-   },
-   "rawModel": "[as-pg-抗截断]gemini-4-hydrogen",
-   "rawGroup": "default",
-   "group": "default（默认分组，所有模型都在这里）"
-  },
-  "gemini-3-6-flash": {
-   "mode": "call",
-   "perCall": 0.015,
-   "creditRates": {
-    "perCall": 0.015
-   },
-   "rawModel": "[as-pg]gemini-3.6-flash",
-   "rawGroup": "default",
-   "group": "default（默认分组，所有模型都在这里）"
-  },
-  "gemini-4-neon": {
-   "mode": "call",
-   "perCall": 0.14,
-   "creditRates": {
-    "perCall": 0.14
-   },
-   "rawModel": "[as-pg-抗截断]gemini-4-neon",
-   "rawGroup": "default",
-   "group": "default（默认分组，所有模型都在这里）"
-  },
-  "grok-4-5": {
-   "mode": "call",
-   "perCall": 0.06,
-   "creditRates": {
-    "perCall": 0.06
-   },
-   "rawModel": "grok-4.5",
-   "rawGroup": "default",
-   "group": "default（默认分组，所有模型都在这里）"
-  },
-  "deepseek-v4-flash": {
-   "mode": "call",
-   "perCall": 0.03,
-   "creditRates": {
-    "perCall": 0.03
-   },
-   "rawModel": "[次]deepseek-v4-flash",
-   "rawGroup": "default",
-   "group": "default（默认分组，所有模型都在这里）"
-  },
-  "grok-4-3": {
-   "mode": "token",
-   "input": 75,
-   "output": 75,
-   "cacheRead": null,
-   "creditRates": {
-    "input": 75,
-    "output": 75,
-    "cacheRead": null
-   },
-   "rawModel": "grok-4.3",
-   "rawGroup": "default",
-   "group": "default（默认分组，所有模型都在这里）"
-  },
-  "claude-opus-4-5-thinking": {
-   "mode": "token",
-   "input": 750,
-   "output": 3750,
-   "cacheRead": null,
-   "creditRates": {
-    "input": 750,
-    "output": 3750,
-    "cacheRead": null
-   },
-   "rawModel": "claude-opus-4.5-thinking",
-   "rawGroup": "蜜露柑",
-   "group": "蜜露柑（测试分组，勿选）"
-  },
-  "claude-sonnet-4-5-thinking": {
-   "mode": "token",
-   "input": 750,
-   "output": 3750,
-   "cacheRead": null,
-   "creditRates": {
-    "input": 750,
-    "output": 3750,
-    "cacheRead": null
-   },
-   "rawModel": "claude-sonnet-4.5-thinking",
-   "rawGroup": "蜜露柑",
-   "group": "蜜露柑（测试分组，勿选）"
-  },
-  "gpt-5-6-sol": {
-   "mode": "token",
-   "input": 3,
-   "output": 18,
-   "cacheRead": 0.3,
-   "creditRates": {
-    "input": 3,
-    "output": 18,
-    "cacheRead": 0.3
-   },
-   "rawModel": "gpt-5.6-sol",
-   "rawGroup": "default",
-   "group": "default（默认分组，所有模型都在这里）"
-  },
   "glm-5-2": {
    "mode": "call",
    "perCall": 0.06,
@@ -293,308 +71,6 @@
     "perCall": 0.06
    },
    "rawModel": "[次]glm-5.2",
-   "rawGroup": "default",
-   "group": "default（默认分组，所有模型都在这里）"
-  },
-  "claude-opus-4-6": {
-   "mode": "token",
-   "input": 8,
-   "output": 40,
-   "cacheRead": 0.8,
-   "creditRates": {
-    "input": 8,
-    "output": 40,
-    "cacheRead": 0.8
-   },
-   "rawModel": "claude-opus-4-6",
-   "rawGroup": "claude code专用",
-   "group": "claude code专用（claude code专用 其他客户端不可用）"
-  },
-  "gpt-6-astra": {
-   "mode": "token",
-   "input": 6,
-   "output": 30,
-   "cacheRead": 0.6,
-   "creditRates": {
-    "input": 6,
-    "output": 30,
-    "cacheRead": 0.6
-   },
-   "rawModel": "gpt-6-astra",
-   "rawGroup": "default",
-   "group": "default（默认分组，所有模型都在这里）"
-  },
-  "claude-haiku-4-5-20251001-thinking": {
-   "mode": "token",
-   "input": 1.6,
-   "output": 8,
-   "cacheRead": 0.16,
-   "creditRates": {
-    "input": 1.6,
-    "output": 8,
-    "cacheRead": 0.16
-   },
-   "rawModel": "claude-haiku-4-5-20251001-thinking",
-   "rawGroup": "claude code专用",
-   "group": "claude code专用（claude code专用 其他客户端不可用）"
-  },
-  "claude-sonnet-4-6-thinking": {
-   "mode": "token",
-   "input": 4.8,
-   "output": 24,
-   "cacheRead": 0.48,
-   "creditRates": {
-    "input": 4.8,
-    "output": 24,
-    "cacheRead": 0.48
-   },
-   "rawModel": "claude-sonnet-4-6-thinking",
-   "rawGroup": "claude code专用",
-   "group": "claude code专用（claude code专用 其他客户端不可用）"
-  },
-  "claude-haiku-4-5": {
-   "mode": "token",
-   "input": 1.6,
-   "output": 8,
-   "cacheRead": 0.16,
-   "creditRates": {
-    "input": 1.6,
-    "output": 8,
-    "cacheRead": 0.16
-   },
-   "rawModel": "claude-haiku-4-5-20251001",
-   "rawGroup": "claude code专用",
-   "group": "claude code专用（claude code专用 其他客户端不可用）"
-  },
-  "claude-haiku-4-5-thinking": {
-   "mode": "token",
-   "input": 750,
-   "output": 3750,
-   "cacheRead": null,
-   "creditRates": {
-    "input": 750,
-    "output": 3750,
-    "cacheRead": null
-   },
-   "rawModel": "claude-haiku-4.5-thinking",
-   "rawGroup": "蜜露柑",
-   "group": "蜜露柑（测试分组，勿选）"
-  },
-  "claude-fable-5-thinking": {
-   "mode": "token",
-   "input": 16,
-   "output": 80,
-   "cacheRead": 1.6,
-   "creditRates": {
-    "input": 16,
-    "output": 80,
-    "cacheRead": 1.6
-   },
-   "rawModel": "claude-fable-5-thinking",
-   "rawGroup": "claude code专用",
-   "group": "claude code专用（claude code专用 其他客户端不可用）"
-  },
-  "claude-sonnet-5": {
-   "mode": "token",
-   "input": 4.8,
-   "output": 24,
-   "cacheRead": 0.48,
-   "creditRates": {
-    "input": 4.8,
-    "output": 24,
-    "cacheRead": 0.48
-   },
-   "rawModel": "claude-sonnet-5",
-   "rawGroup": "claude code专用",
-   "group": "claude code专用（claude code专用 其他客户端不可用）"
-  },
-  "claude-sonnet-5-thinking": {
-   "mode": "token",
-   "input": 4.8,
-   "output": 24,
-   "cacheRead": 0.48,
-   "creditRates": {
-    "input": 4.8,
-    "output": 24,
-    "cacheRead": 0.48
-   },
-   "rawModel": "claude-sonnet-5-thinking",
-   "rawGroup": "claude code专用",
-   "group": "claude code专用（claude code专用 其他客户端不可用）"
-  },
-  "grok-4-6": {
-   "mode": "call",
-   "perCall": 0.06,
-   "creditRates": {
-    "perCall": 0.06
-   },
-   "rawModel": "grok-4.6",
-   "rawGroup": "default",
-   "group": "default（默认分组，所有模型都在这里）"
-  },
-  "gpt-6-2-sol": {
-   "mode": "token",
-   "input": 1.2,
-   "output": 6,
-   "cacheRead": 0.06,
-   "creditRates": {
-    "input": 1.2,
-    "output": 6,
-    "cacheRead": 0.06
-   },
-   "rawModel": "gpt-6.2-sol",
-   "rawGroup": "default",
-   "group": "default（默认分组，所有模型都在这里）"
-  },
-  "claude-fable-5-1": {
-   "mode": "token",
-   "input": 16,
-   "output": 80,
-   "cacheRead": 1.6,
-   "creditRates": {
-    "input": 16,
-    "output": 80,
-    "cacheRead": 1.6
-   },
-   "rawModel": "claude-fable-5-1",
-   "rawGroup": "claude code专用",
-   "group": "claude code专用（claude code专用 其他客户端不可用）"
-  },
-  "claude-opus-4-7": {
-   "mode": "token",
-   "input": 8,
-   "output": 40,
-   "cacheRead": 0.8,
-   "creditRates": {
-    "input": 8,
-    "output": 40,
-    "cacheRead": 0.8
-   },
-   "rawModel": "claude-opus-4-7",
-   "rawGroup": "claude code专用",
-   "group": "claude code专用（claude code专用 其他客户端不可用）"
-  },
-  "gemini-helium": {
-   "mode": "call",
-   "perCall": 0.03,
-   "creditRates": {
-    "perCall": 0.03
-   },
-   "rawModel": "[as-pg]gemini-helium",
-   "rawGroup": "default",
-   "group": "default（默认分组，所有模型都在这里）"
-  },
-  "gemini-4-carbon": {
-   "mode": "token",
-   "input": 12.8,
-   "output": 64,
-   "cacheRead": 12.8,
-   "creditRates": {
-    "input": 12.8,
-    "output": 64,
-    "cacheRead": 12.8
-   },
-   "rawModel": "gemini-4-carbon",
-   "rawGroup": "紫晶萄",
-   "group": "紫晶萄（纯正vertex渠道，价高且易风控，但是保真）"
-  },
-  "gpt-6-2-astra": {
-   "mode": "token",
-   "input": 4.8,
-   "output": 24,
-   "cacheRead": 0.24,
-   "creditRates": {
-    "input": 4.8,
-    "output": 24,
-    "cacheRead": 0.24
-   },
-   "rawModel": "gpt-6.2-astra",
-   "rawGroup": "default",
-   "group": "default（默认分组，所有模型都在这里）"
-  },
-  "gemini-3-1-flash-lite": {
-   "mode": "call",
-   "perCall": 0.01,
-   "creditRates": {
-    "perCall": 0.01
-   },
-   "rawModel": "[as-pg]gemini-3.1-flash-lite",
-   "rawGroup": "default",
-   "group": "default（默认分组，所有模型都在这里）"
-  },
-  "glm-5-3": {
-   "mode": "token",
-   "input": 3.2,
-   "output": 11.2,
-   "cacheRead": 2,
-   "creditRates": {
-    "input": 3.2,
-    "output": 11.2,
-    "cacheRead": 2
-   },
-   "rawModel": "glm-5.3",
-   "rawGroup": "default",
-   "group": "default（默认分组，所有模型都在这里）"
-  },
-  "claude-opus-4-8": {
-   "mode": "token",
-   "input": 8,
-   "output": 40,
-   "cacheRead": 0.8,
-   "creditRates": {
-    "input": 8,
-    "output": 40,
-    "cacheRead": 0.8
-   },
-   "rawModel": "claude-opus-4-8",
-   "rawGroup": "claude code专用",
-   "group": "claude code专用（claude code专用 其他客户端不可用）"
-  },
-  "gpt-5-6-terra": {
-   "mode": "token",
-   "input": 1.5,
-   "output": 9,
-   "cacheRead": 0.15,
-   "creditRates": {
-    "input": 1.5,
-    "output": 9,
-    "cacheRead": 0.15
-   },
-   "rawModel": "gpt-5.6-terra",
-   "rawGroup": "default",
-   "group": "default（默认分组，所有模型都在这里）"
-  },
-  "gpt-6-1-sol": {
-   "mode": "token",
-   "input": 1.2,
-   "output": 6,
-   "cacheRead": 0.06,
-   "creditRates": {
-    "input": 1.2,
-    "output": 6,
-    "cacheRead": 0.06
-   },
-   "rawModel": "gpt-6.1-sol",
-   "rawGroup": "default",
-   "group": "default（默认分组，所有模型都在这里）"
-  },
-  "glm-5-1": {
-   "mode": "call",
-   "perCall": 0.04,
-   "creditRates": {
-    "perCall": 0.04
-   },
-   "rawModel": "[次]glm-5.1",
-   "rawGroup": "default",
-   "group": "default（默认分组，所有模型都在这里）"
-  },
-  "gemini-3-flash-preview": {
-   "mode": "call",
-   "perCall": 0.015,
-   "creditRates": {
-    "perCall": 0.015
-   },
-   "rawModel": "[as-pg]gemini-3-flash-preview",
    "rawGroup": "default",
    "group": "default（默认分组，所有模型都在这里）"
   },
@@ -612,43 +88,29 @@
    "rawGroup": "claude code专用",
    "group": "claude code专用（claude code专用 其他客户端不可用）"
   },
-  "gpt-6-sol": {
+  "gpt-6-2-astra": {
    "mode": "token",
-   "input": 1.2,
-   "output": 6,
-   "cacheRead": 0.12,
+   "input": 4.8,
+   "output": 24,
+   "cacheRead": 0.24,
    "creditRates": {
-    "input": 1.2,
-    "output": 6,
-    "cacheRead": 0.12
+    "input": 4.8,
+    "output": 24,
+    "cacheRead": 0.24
    },
-   "rawModel": "gpt-6-sol",
+   "rawModel": "gpt-6.2-astra",
    "rawGroup": "default",
    "group": "default（默认分组，所有模型都在这里）"
   },
-  "gemini-3-5-flash-lite": {
+  "gemini-4-hydrogen": {
    "mode": "call",
-   "perCall": 0.01,
+   "perCall": 0.05,
    "creditRates": {
-    "perCall": 0.01
+    "perCall": 0.05
    },
-   "rawModel": "[as-pg]gemini-3.5-flash-lite",
+   "rawModel": "[as-pg-抗截断]gemini-4-hydrogen",
    "rawGroup": "default",
    "group": "default（默认分组，所有模型都在这里）"
-  },
-  "claude-sonnet-5-5": {
-   "mode": "token",
-   "input": 3.2,
-   "output": 16,
-   "cacheRead": 0.32,
-   "creditRates": {
-    "input": 3.2,
-    "output": 16,
-    "cacheRead": 0.32
-   },
-   "rawModel": "claude-sonnet-5-5",
-   "rawGroup": "claude code专用",
-   "group": "claude code专用（claude code专用 其他客户端不可用）"
   },
   "gemini-4-carbon-low": {
    "mode": "call",
@@ -660,13 +122,27 @@
    "rawGroup": "default",
    "group": "default（默认分组，所有模型都在这里）"
   },
-  "gemini-2-5-pro": {
-   "mode": "call",
-   "perCall": 0.1,
+  "claude-opus-4-7": {
+   "mode": "token",
+   "input": 8,
+   "output": 40,
+   "cacheRead": 0.8,
    "creditRates": {
-    "perCall": 0.1
+    "input": 8,
+    "output": 40,
+    "cacheRead": 0.8
    },
-   "rawModel": "[ep-按次计费]gemini-2.5-pro",
+   "rawModel": "claude-opus-4-7",
+   "rawGroup": "claude code专用",
+   "group": "claude code专用（claude code专用 其他客户端不可用）"
+  },
+  "grok-4-6": {
+   "mode": "call",
+   "perCall": 0.06,
+   "creditRates": {
+    "perCall": 0.06
+   },
+   "rawModel": "grok-4.6",
    "rawGroup": "default",
    "group": "default（默认分组，所有模型都在这里）"
   },
@@ -684,6 +160,48 @@
    "rawGroup": "蜜露柑",
    "group": "蜜露柑（测试分组，勿选）"
   },
+  "claude-opus-4-7-thinking": {
+   "mode": "token",
+   "input": 8,
+   "output": 40,
+   "cacheRead": 0.8,
+   "creditRates": {
+    "input": 8,
+    "output": 40,
+    "cacheRead": 0.8
+   },
+   "rawModel": "claude-opus-4-7-thinking",
+   "rawGroup": "claude code专用",
+   "group": "claude code专用（claude code专用 其他客户端不可用）"
+  },
+  "claude-opus-5": {
+   "mode": "token",
+   "input": 8,
+   "output": 40,
+   "cacheRead": 0.8,
+   "creditRates": {
+    "input": 8,
+    "output": 40,
+    "cacheRead": 0.8
+   },
+   "rawModel": "claude-opus-5",
+   "rawGroup": "claude code专用",
+   "group": "claude code专用（claude code专用 其他客户端不可用）"
+  },
+  "claude-haiku-4-5": {
+   "mode": "token",
+   "input": 1.6,
+   "output": 8,
+   "cacheRead": 0.16,
+   "creditRates": {
+    "input": 1.6,
+    "output": 8,
+    "cacheRead": 0.16
+   },
+   "rawModel": "claude-haiku-4-5-20251001",
+   "rawGroup": "claude code专用",
+   "group": "claude code专用（claude code专用 其他客户端不可用）"
+  },
   "claude-sonnet-4-5": {
    "mode": "token",
    "input": 750,
@@ -697,6 +215,308 @@
    "rawModel": "claude-sonnet-4.5",
    "rawGroup": "蜜露柑",
    "group": "蜜露柑（测试分组，勿选）"
+  },
+  "claude-fable-5-thinking": {
+   "mode": "token",
+   "input": 16,
+   "output": 80,
+   "cacheRead": 1.6,
+   "creditRates": {
+    "input": 16,
+    "output": 80,
+    "cacheRead": 1.6
+   },
+   "rawModel": "claude-fable-5-thinking",
+   "rawGroup": "claude code专用",
+   "group": "claude code专用（claude code专用 其他客户端不可用）"
+  },
+  "claude-opus-4-8-thinking": {
+   "mode": "token",
+   "input": 8,
+   "output": 40,
+   "cacheRead": 0.8,
+   "creditRates": {
+    "input": 8,
+    "output": 40,
+    "cacheRead": 0.8
+   },
+   "rawModel": "claude-opus-4-8-thinking",
+   "rawGroup": "claude code专用",
+   "group": "claude code专用（claude code专用 其他客户端不可用）"
+  },
+  "gemini-3-5-flash-lite": {
+   "mode": "call",
+   "perCall": 0.01,
+   "creditRates": {
+    "perCall": 0.01
+   },
+   "rawModel": "[as-pg]gemini-3.5-flash-lite",
+   "rawGroup": "default",
+   "group": "default（默认分组，所有模型都在这里）"
+  },
+  "glm-5-1": {
+   "mode": "call",
+   "perCall": 0.04,
+   "creditRates": {
+    "perCall": 0.04
+   },
+   "rawModel": "[次]glm-5.1",
+   "rawGroup": "default",
+   "group": "default（默认分组，所有模型都在这里）"
+  },
+  "deepseek-v4-1-flash": {
+   "mode": "token",
+   "input": 75,
+   "output": 75,
+   "cacheRead": null,
+   "creditRates": {
+    "input": 75,
+    "output": 75,
+    "cacheRead": null
+   },
+   "rawModel": "deepseek-v4.1-flash",
+   "rawGroup": "default",
+   "group": "default（默认分组，所有模型都在这里）"
+  },
+  "claude-opus-4-8": {
+   "mode": "token",
+   "input": 8,
+   "output": 40,
+   "cacheRead": 0.8,
+   "creditRates": {
+    "input": 8,
+    "output": 40,
+    "cacheRead": 0.8
+   },
+   "rawModel": "claude-opus-4-8",
+   "rawGroup": "claude code专用",
+   "group": "claude code专用（claude code专用 其他客户端不可用）"
+  },
+  "gemini-4-carbon": {
+   "mode": "token",
+   "input": 12.8,
+   "output": 64,
+   "cacheRead": 12.8,
+   "creditRates": {
+    "input": 12.8,
+    "output": 64,
+    "cacheRead": 12.8
+   },
+   "rawModel": "gemini-4-carbon",
+   "rawGroup": "紫晶萄",
+   "group": "紫晶萄（纯正vertex渠道，价高且易风控，但是保真）"
+  },
+  "claude-opus-4-5-thinking": {
+   "mode": "token",
+   "input": 750,
+   "output": 3750,
+   "cacheRead": null,
+   "creditRates": {
+    "input": 750,
+    "output": 3750,
+    "cacheRead": null
+   },
+   "rawModel": "claude-opus-4.5-thinking",
+   "rawGroup": "蜜露柑",
+   "group": "蜜露柑（测试分组，勿选）"
+  },
+  "claude-fable-5-1": {
+   "mode": "token",
+   "input": 16,
+   "output": 80,
+   "cacheRead": 1.6,
+   "creditRates": {
+    "input": 16,
+    "output": 80,
+    "cacheRead": 1.6
+   },
+   "rawModel": "claude-fable-5-1",
+   "rawGroup": "claude code专用",
+   "group": "claude code专用（claude code专用 其他客户端不可用）"
+  },
+  "gpt-6-2-sol": {
+   "mode": "token",
+   "input": 1.2,
+   "output": 6,
+   "cacheRead": 0.06,
+   "creditRates": {
+    "input": 1.2,
+    "output": 6,
+    "cacheRead": 0.06
+   },
+   "rawModel": "gpt-6.2-sol",
+   "rawGroup": "default",
+   "group": "default（默认分组，所有模型都在这里）"
+  },
+  "grok-4-3": {
+   "mode": "token",
+   "input": 75,
+   "output": 75,
+   "cacheRead": null,
+   "creditRates": {
+    "input": 75,
+    "output": 75,
+    "cacheRead": null
+   },
+   "rawModel": "grok-4.3",
+   "rawGroup": "default",
+   "group": "default（默认分组，所有模型都在这里）"
+  },
+  "claude-haiku-4-5-20251001-thinking": {
+   "mode": "token",
+   "input": 1.6,
+   "output": 8,
+   "cacheRead": 0.16,
+   "creditRates": {
+    "input": 1.6,
+    "output": 8,
+    "cacheRead": 0.16
+   },
+   "rawModel": "claude-haiku-4-5-20251001-thinking",
+   "rawGroup": "claude code专用",
+   "group": "claude code专用（claude code专用 其他客户端不可用）"
+  },
+  "gpt-6-astra": {
+   "mode": "token",
+   "input": 6,
+   "output": 30,
+   "cacheRead": 0.6,
+   "creditRates": {
+    "input": 6,
+    "output": 30,
+    "cacheRead": 0.6
+   },
+   "rawModel": "gpt-6-astra",
+   "rawGroup": "default",
+   "group": "default（默认分组，所有模型都在这里）"
+  },
+  "gpt-6-sol": {
+   "mode": "token",
+   "input": 1.2,
+   "output": 6,
+   "cacheRead": 0.12,
+   "creditRates": {
+    "input": 1.2,
+    "output": 6,
+    "cacheRead": 0.12
+   },
+   "rawModel": "gpt-6-sol",
+   "rawGroup": "default",
+   "group": "default（默认分组，所有模型都在这里）"
+  },
+  "glm-5-3": {
+   "mode": "token",
+   "input": 3.2,
+   "output": 11.2,
+   "cacheRead": 2,
+   "creditRates": {
+    "input": 3.2,
+    "output": 11.2,
+    "cacheRead": 2
+   },
+   "rawModel": "glm-5.3",
+   "rawGroup": "default",
+   "group": "default（默认分组，所有模型都在这里）"
+  },
+  "gemini-3-1-flash-lite": {
+   "mode": "call",
+   "perCall": 0.01,
+   "creditRates": {
+    "perCall": 0.01
+   },
+   "rawModel": "[as-pg]gemini-3.1-flash-lite",
+   "rawGroup": "default",
+   "group": "default（默认分组，所有模型都在这里）"
+  },
+  "claude-opus-5-5": {
+   "mode": "token",
+   "input": 6.4,
+   "output": 32,
+   "cacheRead": 0.32,
+   "creditRates": {
+    "input": 6.4,
+    "output": 32,
+    "cacheRead": 0.32
+   },
+   "rawModel": "claude-opus-5-5",
+   "rawGroup": "claude code专用",
+   "group": "claude code专用（claude code专用 其他客户端不可用）"
+  },
+  "gpt-5-6-terra": {
+   "mode": "token",
+   "input": 1.5,
+   "output": 9,
+   "cacheRead": 0.15,
+   "creditRates": {
+    "input": 1.5,
+    "output": 9,
+    "cacheRead": 0.15
+   },
+   "rawModel": "gpt-5.6-terra",
+   "rawGroup": "default",
+   "group": "default（默认分组，所有模型都在这里）"
+  },
+  "claude-fable-5": {
+   "mode": "token",
+   "input": 16,
+   "output": 80,
+   "cacheRead": 1.6,
+   "creditRates": {
+    "input": 16,
+    "output": 80,
+    "cacheRead": 1.6
+   },
+   "rawModel": "claude-fable-5",
+   "rawGroup": "claude code专用",
+   "group": "claude code专用（claude code专用 其他客户端不可用）"
+  },
+  "claude-opus-4-6-thinking": {
+   "mode": "token",
+   "input": 8,
+   "output": 40,
+   "cacheRead": 0.8,
+   "creditRates": {
+    "input": 8,
+    "output": 40,
+    "cacheRead": 0.8
+   },
+   "rawModel": "claude-opus-4-6-thinking",
+   "rawGroup": "claude code专用",
+   "group": "claude code专用（claude code专用 其他客户端不可用）"
+  },
+  "claude-sonnet-5-thinking": {
+   "mode": "token",
+   "input": 4.8,
+   "output": 24,
+   "cacheRead": 0.48,
+   "creditRates": {
+    "input": 4.8,
+    "output": 24,
+    "cacheRead": 0.48
+   },
+   "rawModel": "claude-sonnet-5-thinking",
+   "rawGroup": "claude code专用",
+   "group": "claude code专用（claude code专用 其他客户端不可用）"
+  },
+  "gemini-3-8-flash": {
+   "mode": "call",
+   "perCall": 0.026,
+   "creditRates": {
+    "perCall": 0.026
+   },
+   "rawModel": "[1000k按次计费]gemini-3.8-flash",
+   "rawGroup": "default",
+   "group": "default（默认分组，所有模型都在这里）"
+  },
+  "gemini-3-flash-preview": {
+   "mode": "call",
+   "perCall": 0.015,
+   "creditRates": {
+    "perCall": 0.015
+   },
+   "rawModel": "[as-pg]gemini-3-flash-preview",
+   "rawGroup": "default",
+   "group": "default（默认分组，所有模型都在这里）"
   },
   "claude-fable-5-2": {
    "mode": "token",
@@ -712,314 +532,282 @@
    "rawGroup": "claude code专用",
    "group": "claude code专用（claude code专用 其他客户端不可用）"
   },
-  "claude-opus-5-5": {
+  "claude-sonnet-5-5": {
    "mode": "token",
-   "input": 6.4,
-   "output": 32,
+   "input": 3.2,
+   "output": 16,
    "cacheRead": 0.32,
    "creditRates": {
-    "input": 6.4,
-    "output": 32,
+    "input": 3.2,
+    "output": 16,
     "cacheRead": 0.32
    },
-   "rawModel": "claude-opus-5-5",
+   "rawModel": "claude-sonnet-5-5",
    "rawGroup": "claude code专用",
    "group": "claude code专用（claude code专用 其他客户端不可用）"
+  },
+  "claude-opus-4-6": {
+   "mode": "token",
+   "input": 8,
+   "output": 40,
+   "cacheRead": 0.8,
+   "creditRates": {
+    "input": 8,
+    "output": 40,
+    "cacheRead": 0.8
+   },
+   "rawModel": "claude-opus-4-6",
+   "rawGroup": "claude code专用",
+   "group": "claude code专用（claude code专用 其他客户端不可用）"
+  },
+  "deepseek-v4-flash": {
+   "mode": "call",
+   "perCall": 0.03,
+   "creditRates": {
+    "perCall": 0.03
+   },
+   "rawModel": "[次]deepseek-v4-flash",
+   "rawGroup": "default",
+   "group": "default（默认分组，所有模型都在这里）"
+  },
+  "claude-sonnet-4-5-thinking": {
+   "mode": "token",
+   "input": 750,
+   "output": 3750,
+   "cacheRead": null,
+   "creditRates": {
+    "input": 750,
+    "output": 3750,
+    "cacheRead": null
+   },
+   "rawModel": "claude-sonnet-4.5-thinking",
+   "rawGroup": "蜜露柑",
+   "group": "蜜露柑（测试分组，勿选）"
+  },
+  "claude-sonnet-4-6": {
+   "mode": "token",
+   "input": 4.8,
+   "output": 24,
+   "cacheRead": 0.48,
+   "creditRates": {
+    "input": 4.8,
+    "output": 24,
+    "cacheRead": 0.48
+   },
+   "rawModel": "claude-sonnet-4-6",
+   "rawGroup": "claude code专用",
+   "group": "claude code专用（claude code专用 其他客户端不可用）"
+  },
+  "gpt-6-1-sol": {
+   "mode": "token",
+   "input": 1.2,
+   "output": 6,
+   "cacheRead": 0.06,
+   "creditRates": {
+    "input": 1.2,
+    "output": 6,
+    "cacheRead": 0.06
+   },
+   "rawModel": "gpt-6.1-sol",
+   "rawGroup": "default",
+   "group": "default（默认分组，所有模型都在这里）"
+  },
+  "gpt-5-6-sol": {
+   "mode": "token",
+   "input": 3,
+   "output": 18,
+   "cacheRead": 0.3,
+   "creditRates": {
+    "input": 3,
+    "output": 18,
+    "cacheRead": 0.3
+   },
+   "rawModel": "gpt-5.6-sol",
+   "rawGroup": "default",
+   "group": "default（默认分组，所有模型都在这里）"
+  },
+  "claude-sonnet-5": {
+   "mode": "token",
+   "input": 4.8,
+   "output": 24,
+   "cacheRead": 0.48,
+   "creditRates": {
+    "input": 4.8,
+    "output": 24,
+    "cacheRead": 0.48
+   },
+   "rawModel": "claude-sonnet-5",
+   "rawGroup": "claude code专用",
+   "group": "claude code专用（claude code专用 其他客户端不可用）"
+  },
+  "gemini-3-6-flash": {
+   "mode": "call",
+   "perCall": 0.015,
+   "creditRates": {
+    "perCall": 0.015
+   },
+   "rawModel": "[as-pg]gemini-3.6-flash",
+   "rawGroup": "default",
+   "group": "default（默认分组，所有模型都在这里）"
+  },
+  "claude-haiku-4-5-thinking": {
+   "mode": "token",
+   "input": 750,
+   "output": 3750,
+   "cacheRead": null,
+   "creditRates": {
+    "input": 750,
+    "output": 3750,
+    "cacheRead": null
+   },
+   "rawModel": "claude-haiku-4.5-thinking",
+   "rawGroup": "蜜露柑",
+   "group": "蜜露柑（测试分组，勿选）"
+  },
+  "claude-sonnet-4-6-thinking": {
+   "mode": "token",
+   "input": 4.8,
+   "output": 24,
+   "cacheRead": 0.48,
+   "creditRates": {
+    "input": 4.8,
+    "output": 24,
+    "cacheRead": 0.48
+   },
+   "rawModel": "claude-sonnet-4-6-thinking",
+   "rawGroup": "claude code专用",
+   "group": "claude code专用（claude code专用 其他客户端不可用）"
+  },
+  "gpt-6-3-astra": {
+   "mode": "token",
+   "input": 4.8,
+   "output": 24,
+   "cacheRead": 0.24,
+   "creditRates": {
+    "input": 4.8,
+    "output": 24,
+    "cacheRead": 0.24
+   },
+   "rawModel": "gpt-6.3-astra",
+   "rawGroup": "default",
+   "group": "default（默认分组，所有模型都在这里）"
+  },
+  "gemini-helium": {
+   "mode": "call",
+   "perCall": 0.03,
+   "creditRates": {
+    "perCall": 0.03
+   },
+   "rawModel": "[as-pg]gemini-helium",
+   "rawGroup": "default",
+   "group": "default（默认分组，所有模型都在这里）"
+  },
+  "gemini-4-argon": {
+   "mode": "token",
+   "input": 12.8,
+   "output": 64,
+   "cacheRead": 12.8,
+   "creditRates": {
+    "input": 12.8,
+    "output": 64,
+    "cacheRead": 12.8
+   },
+   "rawModel": "gemini-4-argon",
+   "rawGroup": "紫晶萄",
+   "group": "紫晶萄（纯正vertex渠道，价高且易风控，但是保真）"
+  },
+  "gemini-2-5-pro": {
+   "mode": "call",
+   "perCall": 0.1,
+   "creditRates": {
+    "perCall": 0.1
+   },
+   "rawModel": "[ep-按次计费]gemini-2.5-pro",
+   "rawGroup": "default",
+   "group": "default（默认分组，所有模型都在这里）"
   }
  },
  "offerTiers": {
-  "gpt-6-3-astra": [
+  "grok-4-5": [
    {
-    "mode": "token",
-    "input": 4.8,
-    "output": 24,
-    "cacheRead": 0.24,
+    "mode": "call",
+    "perCall": 0.06,
     "creditRates": {
-     "input": 4.8,
-     "output": 24,
-     "cacheRead": 0.24
+     "perCall": 0.06
     },
-    "rawModel": "gpt-6.3-astra",
+    "rawModel": "grok-4.5",
     "rawGroup": "default",
     "group": "default（默认分组，所有模型都在这里）"
    },
    {
-    "mode": "token",
-    "input": 4.8,
-    "output": 24,
-    "cacheRead": 0.24,
+    "mode": "call",
+    "perCall": 0.06,
     "creditRates": {
-     "input": 4.8,
-     "output": 24,
-     "cacheRead": 0.24
+     "perCall": 0.06
     },
-    "rawModel": "gpt-6.3-astra",
-    "rawGroup": "codex专用",
-    "group": "codex专用（codex专用）"
-   },
-   {
-    "mode": "token",
-    "input": 4.8,
-    "output": 24,
-    "cacheRead": 0.24,
-    "creditRates": {
-     "input": 4.8,
-     "output": 24,
-     "cacheRead": 0.24
-    },
-    "rawModel": "gpt-6.3-astra",
+    "rawModel": "grok-4.5",
     "rawGroup": "雪椰芯",
     "group": "雪椰芯（官方正向哈基米，稳定好吃）"
-   },
-   {
-    "mode": "token",
-    "input": 48,
-    "output": 240,
-    "cacheRead": 2.4,
-    "creditRates": {
-     "input": 48,
-     "output": 240,
-     "cacheRead": 2.4
-    },
-    "rawModel": "gpt-6.3-astra",
-    "rawGroup": "蜜露柑",
-    "group": "蜜露柑（测试分组，勿选）"
    }
   ],
-  "claude-opus-5": [
-   {
-    "mode": "token",
-    "input": 8,
-    "output": 40,
-    "cacheRead": 0.8,
-    "creditRates": {
-     "input": 8,
-     "output": 40,
-     "cacheRead": 0.8
-    },
-    "rawModel": "claude-opus-5",
-    "rawGroup": "claude code专用",
-    "group": "claude code专用（claude code专用 其他客户端不可用）"
-   },
-   {
-    "mode": "token",
-    "input": 8,
-    "output": 40,
-    "cacheRead": 0.8,
-    "creditRates": {
-     "input": 8,
-     "output": 40,
-     "cacheRead": 0.8
-    },
-    "rawModel": "claude-opus-5",
-    "rawGroup": "胭脂莓",
-    "group": "胭脂莓（备用高价小克渠道）"
-   },
-   {
-    "mode": "token",
-    "input": 12,
-    "output": 60,
-    "cacheRead": 1.2,
-    "creditRates": {
-     "input": 12,
-     "output": 60,
-     "cacheRead": 1.2
-    },
-    "rawModel": "claude-opus-5",
-    "rawGroup": "龙晴荔",
-    "group": "龙晴荔（超级贵的小克,寒冬给需要的老师）"
-   },
+  "gemini-4-neon": [
    {
     "mode": "call",
-    "perCall": 0.1,
+    "perCall": 0.14,
     "creditRates": {
-     "perCall": 0.1
+     "perCall": 0.14
     },
-    "rawModel": "[k-逆向按次-8k]claude-opus-5",
+    "rawModel": "[as-pg-抗截断]gemini-4-neon",
     "rawGroup": "default",
     "group": "default（默认分组，所有模型都在这里）"
    },
    {
     "mode": "call",
-    "perCall": 0.1,
+    "perCall": 0.14,
     "creditRates": {
-     "perCall": 0.1
+     "perCall": 0.14
     },
-    "rawModel": "[k-逆向按次-8k]claude-opus-5",
+    "rawModel": "[as-pg]gemini-4-neon",
+    "rawGroup": "default",
+    "group": "default（默认分组，所有模型都在这里）"
+   },
+   {
+    "mode": "call",
+    "perCall": 0.14,
+    "creditRates": {
+     "perCall": 0.14
+    },
+    "rawModel": "[as-pg-抗截断]gemini-4-neon",
     "rawGroup": "珊瑚柚",
     "group": "珊瑚柚（倍率1，备用分组，没有特殊情况勿选）"
    },
    {
     "mode": "call",
-    "perCall": 0.1,
+    "perCall": 0.14,
     "creditRates": {
-     "perCall": 0.1
+     "perCall": 0.14
     },
-    "rawModel": "[k-逆向按次-8k]claude-opus-5",
-    "rawGroup": "雪椰芯",
-    "group": "雪椰芯（官方正向哈基米，稳定好吃）"
-   }
-  ],
-  "claude-fable-5": [
-   {
-    "mode": "token",
-    "input": 16,
-    "output": 80,
-    "cacheRead": 1.6,
-    "creditRates": {
-     "input": 16,
-     "output": 80,
-     "cacheRead": 1.6
-    },
-    "rawModel": "claude-fable-5",
-    "rawGroup": "claude code专用",
-    "group": "claude code专用（claude code专用 其他客户端不可用）"
-   },
-   {
-    "mode": "token",
-    "input": 16,
-    "output": 80,
-    "cacheRead": 1.6,
-    "creditRates": {
-     "input": 16,
-     "output": 80,
-     "cacheRead": 1.6
-    },
-    "rawModel": "claude-fable-5",
-    "rawGroup": "胭脂莓",
-    "group": "胭脂莓（备用高价小克渠道）"
-   },
-   {
-    "mode": "token",
-    "input": 24,
-    "output": 120,
-    "cacheRead": 2.4,
-    "creditRates": {
-     "input": 24,
-     "output": 120,
-     "cacheRead": 2.4
-    },
-    "rawModel": "claude-fable-5",
-    "rawGroup": "龙晴荔",
-    "group": "龙晴荔（超级贵的小克,寒冬给需要的老师）"
-   }
-  ],
-  "deepseek-v4-1-flash": [
-   {
-    "mode": "token",
-    "input": 75,
-    "output": 75,
-    "cacheRead": null,
-    "creditRates": {
-     "input": 75,
-     "output": 75,
-     "cacheRead": null
-    },
-    "rawModel": "deepseek-v4.1-flash",
-    "rawGroup": "default",
-    "group": "default（默认分组，所有模型都在这里）"
-   },
-   {
-    "mode": "token",
-    "input": 75,
-    "output": 75,
-    "cacheRead": null,
-    "creditRates": {
-     "input": 75,
-     "output": 75,
-     "cacheRead": null
-    },
-    "rawModel": "deepseek-v4.1-flash",
-    "rawGroup": "珊瑚柚",
-    "group": "珊瑚柚（倍率1，备用分组，没有特殊情况勿选）"
-   },
-   {
-    "mode": "token",
-    "input": 75,
-    "output": 75,
-    "cacheRead": null,
-    "creditRates": {
-     "input": 75,
-     "output": 75,
-     "cacheRead": null
-    },
-    "rawModel": "deepseek-v4.1-flash",
+    "rawModel": "[as-pg-抗截断]gemini-4-neon",
     "rawGroup": "雪椰芯",
     "group": "雪椰芯（官方正向哈基米，稳定好吃）"
    },
    {
     "mode": "call",
-    "perCall": 0.03,
+    "perCall": 0.14,
     "creditRates": {
-     "perCall": 0.03
+     "perCall": 0.14
     },
-    "rawModel": "[次]deepseek-v4.1-flash",
-    "rawGroup": "default",
-    "group": "default（默认分组，所有模型都在这里）"
-   },
-   {
-    "mode": "call",
-    "perCall": 0.03,
-    "creditRates": {
-     "perCall": 0.03
-    },
-    "rawModel": "[次]deepseek-v4.1-flash",
+    "rawModel": "[as-pg]gemini-4-neon",
     "rawGroup": "珊瑚柚",
     "group": "珊瑚柚（倍率1，备用分组，没有特殊情况勿选）"
    },
    {
     "mode": "call",
-    "perCall": 0.03,
+    "perCall": 0.14,
     "creditRates": {
-     "perCall": 0.03
+     "perCall": 0.14
     },
-    "rawModel": "[次]deepseek-v4.1-flash",
-    "rawGroup": "雪椰芯",
-    "group": "雪椰芯（官方正向哈基米，稳定好吃）"
-   }
-  ],
-  "gemini-4-argon": [
-   {
-    "mode": "token",
-    "input": 12.8,
-    "output": 64,
-    "cacheRead": 12.8,
-    "creditRates": {
-     "input": 12.8,
-     "output": 64,
-     "cacheRead": 12.8
-    },
-    "rawModel": "gemini-4-argon",
-    "rawGroup": "紫晶萄",
-    "group": "紫晶萄（纯正vertex渠道，价高且易风控，但是保真）"
-   },
-   {
-    "mode": "call",
-    "perCall": 0.16,
-    "creditRates": {
-     "perCall": 0.16
-    },
-    "rawModel": "[ep-按次计费]gemini-4-argon",
-    "rawGroup": "default",
-    "group": "default（默认分组，所有模型都在这里）"
-   },
-   {
-    "mode": "call",
-    "perCall": 0.16,
-    "creditRates": {
-     "perCall": 0.16
-    },
-    "rawModel": "[ep-按次计费]gemini-4-argon",
-    "rawGroup": "珊瑚柚",
-    "group": "珊瑚柚（倍率1，备用分组，没有特殊情况勿选）"
-   },
-   {
-    "mode": "call",
-    "perCall": 0.16,
-    "creditRates": {
-     "perCall": 0.16
-    },
-    "rawModel": "[ep-按次计费]gemini-4-argon",
+    "rawModel": "[as-pg]gemini-4-neon",
     "rawGroup": "雪椰芯",
     "group": "雪椰芯（官方正向哈基米，稳定好吃）"
    }
@@ -1184,6 +972,376 @@
     "group": "雪椰芯（官方正向哈基米，稳定好吃）"
    }
   ],
+  "glm-5-2": [
+   {
+    "mode": "call",
+    "perCall": 0.06,
+    "creditRates": {
+     "perCall": 0.06
+    },
+    "rawModel": "[次]glm-5.2",
+    "rawGroup": "default",
+    "group": "default（默认分组，所有模型都在这里）"
+   },
+   {
+    "mode": "call",
+    "perCall": 0.06,
+    "creditRates": {
+     "perCall": 0.06
+    },
+    "rawModel": "[次]glm-5.2",
+    "rawGroup": "珊瑚柚",
+    "group": "珊瑚柚（倍率1，备用分组，没有特殊情况勿选）"
+   },
+   {
+    "mode": "call",
+    "perCall": 0.06,
+    "creditRates": {
+     "perCall": 0.06
+    },
+    "rawModel": "[次]glm-5.2",
+    "rawGroup": "雪椰芯",
+    "group": "雪椰芯（官方正向哈基米，稳定好吃）"
+   }
+  ],
+  "claude-opus-5-thinking": [
+   {
+    "mode": "token",
+    "input": 8,
+    "output": 40,
+    "cacheRead": 0.8,
+    "creditRates": {
+     "input": 8,
+     "output": 40,
+     "cacheRead": 0.8
+    },
+    "rawModel": "claude-opus-5-thinking",
+    "rawGroup": "claude code专用",
+    "group": "claude code专用（claude code专用 其他客户端不可用）"
+   },
+   {
+    "mode": "token",
+    "input": 8,
+    "output": 40,
+    "cacheRead": 0.8,
+    "creditRates": {
+     "input": 8,
+     "output": 40,
+     "cacheRead": 0.8
+    },
+    "rawModel": "claude-opus-5-thinking",
+    "rawGroup": "胭脂莓",
+    "group": "胭脂莓（备用高价小克渠道）"
+   },
+   {
+    "mode": "token",
+    "input": 12,
+    "output": 60,
+    "cacheRead": 1.2,
+    "creditRates": {
+     "input": 12,
+     "output": 60,
+     "cacheRead": 1.2
+    },
+    "rawModel": "claude-opus-5-thinking",
+    "rawGroup": "龙晴荔",
+    "group": "龙晴荔（超级贵的小克,寒冬给需要的老师）"
+   }
+  ],
+  "gpt-6-2-astra": [
+   {
+    "mode": "token",
+    "input": 4.8,
+    "output": 24,
+    "cacheRead": 0.24,
+    "creditRates": {
+     "input": 4.8,
+     "output": 24,
+     "cacheRead": 0.24
+    },
+    "rawModel": "gpt-6.2-astra",
+    "rawGroup": "default",
+    "group": "default（默认分组，所有模型都在这里）"
+   },
+   {
+    "mode": "token",
+    "input": 4.8,
+    "output": 24,
+    "cacheRead": 0.24,
+    "creditRates": {
+     "input": 4.8,
+     "output": 24,
+     "cacheRead": 0.24
+    },
+    "rawModel": "gpt-6.2-astra",
+    "rawGroup": "codex专用",
+    "group": "codex专用（codex专用）"
+   },
+   {
+    "mode": "token",
+    "input": 4.8,
+    "output": 24,
+    "cacheRead": 0.24,
+    "creditRates": {
+     "input": 4.8,
+     "output": 24,
+     "cacheRead": 0.24
+    },
+    "rawModel": "gpt-6.2-astra",
+    "rawGroup": "雪椰芯",
+    "group": "雪椰芯（官方正向哈基米，稳定好吃）"
+   },
+   {
+    "mode": "token",
+    "input": 48,
+    "output": 240,
+    "cacheRead": 2.4,
+    "creditRates": {
+     "input": 48,
+     "output": 240,
+     "cacheRead": 2.4
+    },
+    "rawModel": "gpt-6.2-astra",
+    "rawGroup": "蜜露柑",
+    "group": "蜜露柑（测试分组，勿选）"
+   }
+  ],
+  "gemini-4-hydrogen": [
+   {
+    "mode": "call",
+    "perCall": 0.05,
+    "creditRates": {
+     "perCall": 0.05
+    },
+    "rawModel": "[as-pg-抗截断]gemini-4-hydrogen",
+    "rawGroup": "default",
+    "group": "default（默认分组，所有模型都在这里）"
+   },
+   {
+    "mode": "call",
+    "perCall": 0.05,
+    "creditRates": {
+     "perCall": 0.05
+    },
+    "rawModel": "[as-pg-抗截断]gemini-4-hydrogen",
+    "rawGroup": "珊瑚柚",
+    "group": "珊瑚柚（倍率1，备用分组，没有特殊情况勿选）"
+   },
+   {
+    "mode": "call",
+    "perCall": 0.05,
+    "creditRates": {
+     "perCall": 0.05
+    },
+    "rawModel": "[as-pg-抗截断]gemini-4-hydrogen",
+    "rawGroup": "雪椰芯",
+    "group": "雪椰芯（官方正向哈基米，稳定好吃）"
+   },
+   {
+    "mode": "call",
+    "perCall": 0.06,
+    "creditRates": {
+     "perCall": 0.06
+    },
+    "rawModel": "[as-pg]gemini-4-hydrogen",
+    "rawGroup": "default",
+    "group": "default（默认分组，所有模型都在这里）"
+   },
+   {
+    "mode": "call",
+    "perCall": 0.06,
+    "creditRates": {
+     "perCall": 0.06
+    },
+    "rawModel": "[as-pg]gemini-4-hydrogen",
+    "rawGroup": "珊瑚柚",
+    "group": "珊瑚柚（倍率1，备用分组，没有特殊情况勿选）"
+   },
+   {
+    "mode": "call",
+    "perCall": 0.06,
+    "creditRates": {
+     "perCall": 0.06
+    },
+    "rawModel": "[as-pg]gemini-4-hydrogen",
+    "rawGroup": "雪椰芯",
+    "group": "雪椰芯（官方正向哈基米，稳定好吃）"
+   },
+   {
+    "mode": "call",
+    "perCall": 0.08,
+    "creditRates": {
+     "perCall": 0.08
+    },
+    "rawModel": "[1000k按次计费]gemini-4-hydrogen",
+    "rawGroup": "default",
+    "group": "default（默认分组，所有模型都在这里）"
+   },
+   {
+    "mode": "call",
+    "perCall": 0.08,
+    "creditRates": {
+     "perCall": 0.08
+    },
+    "rawModel": "[1000k按次计费]gemini-4-hydrogen",
+    "rawGroup": "珊瑚柚",
+    "group": "珊瑚柚（倍率1，备用分组，没有特殊情况勿选）"
+   },
+   {
+    "mode": "call",
+    "perCall": 0.08,
+    "creditRates": {
+     "perCall": 0.08
+    },
+    "rawModel": "[1000k按次计费]gemini-4-hydrogen",
+    "rawGroup": "雪椰芯",
+    "group": "雪椰芯（官方正向哈基米，稳定好吃）"
+   }
+  ],
+  "gemini-4-carbon-low": [
+   {
+    "mode": "call",
+    "perCall": 0.24,
+    "creditRates": {
+     "perCall": 0.24
+    },
+    "rawModel": "[as-pg]gemini-4-carbon-low",
+    "rawGroup": "default",
+    "group": "default（默认分组，所有模型都在这里）"
+   },
+   {
+    "mode": "call",
+    "perCall": 0.24,
+    "creditRates": {
+     "perCall": 0.24
+    },
+    "rawModel": "[as-pg]gemini-4-carbon-low",
+    "rawGroup": "珊瑚柚",
+    "group": "珊瑚柚（倍率1，备用分组，没有特殊情况勿选）"
+   },
+   {
+    "mode": "call",
+    "perCall": 0.24,
+    "creditRates": {
+     "perCall": 0.24
+    },
+    "rawModel": "[as-pg]gemini-4-carbon-low",
+    "rawGroup": "雪椰芯",
+    "group": "雪椰芯（官方正向哈基米，稳定好吃）"
+   }
+  ],
+  "claude-opus-4-7": [
+   {
+    "mode": "token",
+    "input": 8,
+    "output": 40,
+    "cacheRead": 0.8,
+    "creditRates": {
+     "input": 8,
+     "output": 40,
+     "cacheRead": 0.8
+    },
+    "rawModel": "claude-opus-4-7",
+    "rawGroup": "claude code专用",
+    "group": "claude code专用（claude code专用 其他客户端不可用）"
+   },
+   {
+    "mode": "token",
+    "input": 8,
+    "output": 40,
+    "cacheRead": 0.8,
+    "creditRates": {
+     "input": 8,
+     "output": 40,
+     "cacheRead": 0.8
+    },
+    "rawModel": "claude-opus-4-7",
+    "rawGroup": "胭脂莓",
+    "group": "胭脂莓（备用高价小克渠道）"
+   },
+   {
+    "mode": "token",
+    "input": 12,
+    "output": 60,
+    "cacheRead": 1.2,
+    "creditRates": {
+     "input": 12,
+     "output": 60,
+     "cacheRead": 1.2
+    },
+    "rawModel": "claude-opus-4-7",
+    "rawGroup": "龙晴荔",
+    "group": "龙晴荔（超级贵的小克,寒冬给需要的老师）"
+   },
+   {
+    "mode": "call",
+    "perCall": 0.1,
+    "creditRates": {
+     "perCall": 0.1
+    },
+    "rawModel": "[k-逆向按次-8k]claude-opus-4-7",
+    "rawGroup": "default",
+    "group": "default（默认分组，所有模型都在这里）"
+   },
+   {
+    "mode": "call",
+    "perCall": 0.1,
+    "creditRates": {
+     "perCall": 0.1
+    },
+    "rawModel": "[k-逆向按次-8k]claude-opus-4-7",
+    "rawGroup": "珊瑚柚",
+    "group": "珊瑚柚（倍率1，备用分组，没有特殊情况勿选）"
+   },
+   {
+    "mode": "call",
+    "perCall": 0.1,
+    "creditRates": {
+     "perCall": 0.1
+    },
+    "rawModel": "[k-逆向按次-8k]claude-opus-4-7",
+    "rawGroup": "雪椰芯",
+    "group": "雪椰芯（官方正向哈基米，稳定好吃）"
+   }
+  ],
+  "grok-4-6": [
+   {
+    "mode": "call",
+    "perCall": 0.06,
+    "creditRates": {
+     "perCall": 0.06
+    },
+    "rawModel": "grok-4.6",
+    "rawGroup": "default",
+    "group": "default（默认分组，所有模型都在这里）"
+   },
+   {
+    "mode": "call",
+    "perCall": 0.06,
+    "creditRates": {
+     "perCall": 0.06
+    },
+    "rawModel": "grok-4.6",
+    "rawGroup": "雪椰芯",
+    "group": "雪椰芯（官方正向哈基米，稳定好吃）"
+   }
+  ],
+  "claude-opus-4-5": [
+   {
+    "mode": "token",
+    "input": 750,
+    "output": 3750,
+    "cacheRead": null,
+    "creditRates": {
+     "input": 750,
+     "output": 3750,
+     "cacheRead": null
+    },
+    "rawModel": "claude-opus-4.5",
+    "rawGroup": "蜜露柑",
+    "group": "蜜露柑（测试分组，勿选）"
+   }
+  ],
   "claude-opus-4-7-thinking": [
    {
     "mode": "token",
@@ -1238,46 +1396,120 @@
     "group": "蜜露柑（测试分组，勿选）"
    }
   ],
-  "claude-sonnet-4-6": [
+  "claude-opus-5": [
    {
     "mode": "token",
-    "input": 4.8,
-    "output": 24,
-    "cacheRead": 0.48,
+    "input": 8,
+    "output": 40,
+    "cacheRead": 0.8,
     "creditRates": {
-     "input": 4.8,
-     "output": 24,
-     "cacheRead": 0.48
+     "input": 8,
+     "output": 40,
+     "cacheRead": 0.8
     },
-    "rawModel": "claude-sonnet-4-6",
+    "rawModel": "claude-opus-5",
     "rawGroup": "claude code专用",
     "group": "claude code专用（claude code专用 其他客户端不可用）"
    },
    {
     "mode": "token",
-    "input": 4.8,
-    "output": 24,
-    "cacheRead": 0.48,
+    "input": 8,
+    "output": 40,
+    "cacheRead": 0.8,
     "creditRates": {
-     "input": 4.8,
-     "output": 24,
-     "cacheRead": 0.48
+     "input": 8,
+     "output": 40,
+     "cacheRead": 0.8
     },
-    "rawModel": "claude-sonnet-4-6",
+    "rawModel": "claude-opus-5",
     "rawGroup": "胭脂莓",
     "group": "胭脂莓（备用高价小克渠道）"
    },
    {
     "mode": "token",
-    "input": 7.2,
-    "output": 36,
-    "cacheRead": 0.72,
+    "input": 12,
+    "output": 60,
+    "cacheRead": 1.2,
     "creditRates": {
-     "input": 7.2,
-     "output": 36,
-     "cacheRead": 0.72
+     "input": 12,
+     "output": 60,
+     "cacheRead": 1.2
     },
-    "rawModel": "claude-sonnet-4-6",
+    "rawModel": "claude-opus-5",
+    "rawGroup": "龙晴荔",
+    "group": "龙晴荔（超级贵的小克,寒冬给需要的老师）"
+   },
+   {
+    "mode": "call",
+    "perCall": 0.1,
+    "creditRates": {
+     "perCall": 0.1
+    },
+    "rawModel": "[k-逆向按次-8k]claude-opus-5",
+    "rawGroup": "default",
+    "group": "default（默认分组，所有模型都在这里）"
+   },
+   {
+    "mode": "call",
+    "perCall": 0.1,
+    "creditRates": {
+     "perCall": 0.1
+    },
+    "rawModel": "[k-逆向按次-8k]claude-opus-5",
+    "rawGroup": "珊瑚柚",
+    "group": "珊瑚柚（倍率1，备用分组，没有特殊情况勿选）"
+   },
+   {
+    "mode": "call",
+    "perCall": 0.1,
+    "creditRates": {
+     "perCall": 0.1
+    },
+    "rawModel": "[k-逆向按次-8k]claude-opus-5",
+    "rawGroup": "雪椰芯",
+    "group": "雪椰芯（官方正向哈基米，稳定好吃）"
+   }
+  ],
+  "claude-haiku-4-5": [
+   {
+    "mode": "token",
+    "input": 1.6,
+    "output": 8,
+    "cacheRead": 0.16,
+    "creditRates": {
+     "input": 1.6,
+     "output": 8,
+     "cacheRead": 0.16
+    },
+    "rawModel": "claude-haiku-4-5-20251001",
+    "rawGroup": "claude code专用",
+    "group": "claude code专用（claude code专用 其他客户端不可用）"
+   },
+   {
+    "mode": "token",
+    "input": 1.6,
+    "output": 8,
+    "cacheRead": 0.16,
+    "creditRates": {
+     "input": 1.6,
+     "output": 8,
+     "cacheRead": 0.16
+    },
+    "rawModel": "claude-haiku-4-5-20251001",
+    "rawGroup": "胭脂莓",
+    "group": "胭脂莓（备用高价小克渠道）"
+   },
+   {
+    "mode": "token",
+    "input": 2.4,
+    "output": 12,
+    "cacheRead": 0.24,
+    "creditRates": {
+     "input": 2.4,
+     "output": 12,
+     "cacheRead": 0.24
+    },
+    "rawModel": "claude-haiku-4-5-20251001",
     "rawGroup": "龙晴荔",
     "group": "龙晴荔（超级贵的小克,寒冬给需要的老师）"
    },
@@ -1291,9 +1523,991 @@
      "output": 3750,
      "cacheRead": null
     },
-    "rawModel": "claude-sonnet-4.6",
+    "rawModel": "claude-haiku-4.5",
     "rawGroup": "蜜露柑",
     "group": "蜜露柑（测试分组，勿选）"
+   }
+  ],
+  "claude-sonnet-4-5": [
+   {
+    "mode": "token",
+    "input": 750,
+    "output": 3750,
+    "cacheRead": null,
+    "creditRates": {
+     "input": 750,
+     "output": 3750,
+     "cacheRead": null
+    },
+    "rawModel": "claude-sonnet-4.5",
+    "rawGroup": "蜜露柑",
+    "group": "蜜露柑（测试分组，勿选）"
+   }
+  ],
+  "claude-fable-5-thinking": [
+   {
+    "mode": "token",
+    "input": 16,
+    "output": 80,
+    "cacheRead": 1.6,
+    "creditRates": {
+     "input": 16,
+     "output": 80,
+     "cacheRead": 1.6
+    },
+    "rawModel": "claude-fable-5-thinking",
+    "rawGroup": "claude code专用",
+    "group": "claude code专用（claude code专用 其他客户端不可用）"
+   },
+   {
+    "mode": "token",
+    "input": 16,
+    "output": 80,
+    "cacheRead": 1.6,
+    "creditRates": {
+     "input": 16,
+     "output": 80,
+     "cacheRead": 1.6
+    },
+    "rawModel": "claude-fable-5-thinking",
+    "rawGroup": "胭脂莓",
+    "group": "胭脂莓（备用高价小克渠道）"
+   },
+   {
+    "mode": "token",
+    "input": 24,
+    "output": 120,
+    "cacheRead": 2.4,
+    "creditRates": {
+     "input": 24,
+     "output": 120,
+     "cacheRead": 2.4
+    },
+    "rawModel": "claude-fable-5-thinking",
+    "rawGroup": "龙晴荔",
+    "group": "龙晴荔（超级贵的小克,寒冬给需要的老师）"
+   }
+  ],
+  "claude-opus-4-8-thinking": [
+   {
+    "mode": "token",
+    "input": 8,
+    "output": 40,
+    "cacheRead": 0.8,
+    "creditRates": {
+     "input": 8,
+     "output": 40,
+     "cacheRead": 0.8
+    },
+    "rawModel": "claude-opus-4-8-thinking",
+    "rawGroup": "claude code专用",
+    "group": "claude code专用（claude code专用 其他客户端不可用）"
+   },
+   {
+    "mode": "token",
+    "input": 8,
+    "output": 40,
+    "cacheRead": 0.8,
+    "creditRates": {
+     "input": 8,
+     "output": 40,
+     "cacheRead": 0.8
+    },
+    "rawModel": "claude-opus-4-8-thinking",
+    "rawGroup": "胭脂莓",
+    "group": "胭脂莓（备用高价小克渠道）"
+   },
+   {
+    "mode": "token",
+    "input": 12,
+    "output": 60,
+    "cacheRead": 1.2,
+    "creditRates": {
+     "input": 12,
+     "output": 60,
+     "cacheRead": 1.2
+    },
+    "rawModel": "claude-opus-4-8-thinking",
+    "rawGroup": "龙晴荔",
+    "group": "龙晴荔（超级贵的小克,寒冬给需要的老师）"
+   }
+  ],
+  "gemini-3-5-flash-lite": [
+   {
+    "mode": "call",
+    "perCall": 0.01,
+    "creditRates": {
+     "perCall": 0.01
+    },
+    "rawModel": "[as-pg]gemini-3.5-flash-lite",
+    "rawGroup": "default",
+    "group": "default（默认分组，所有模型都在这里）"
+   },
+   {
+    "mode": "call",
+    "perCall": 0.01,
+    "creditRates": {
+     "perCall": 0.01
+    },
+    "rawModel": "[as-pg]gemini-3.5-flash-lite",
+    "rawGroup": "珊瑚柚",
+    "group": "珊瑚柚（倍率1，备用分组，没有特殊情况勿选）"
+   },
+   {
+    "mode": "call",
+    "perCall": 0.01,
+    "creditRates": {
+     "perCall": 0.01
+    },
+    "rawModel": "[as-pg]gemini-3.5-flash-lite",
+    "rawGroup": "雪椰芯",
+    "group": "雪椰芯（官方正向哈基米，稳定好吃）"
+   }
+  ],
+  "glm-5-1": [
+   {
+    "mode": "call",
+    "perCall": 0.04,
+    "creditRates": {
+     "perCall": 0.04
+    },
+    "rawModel": "[次]glm-5.1",
+    "rawGroup": "default",
+    "group": "default（默认分组，所有模型都在这里）"
+   },
+   {
+    "mode": "call",
+    "perCall": 0.04,
+    "creditRates": {
+     "perCall": 0.04
+    },
+    "rawModel": "[次]glm-5.1",
+    "rawGroup": "珊瑚柚",
+    "group": "珊瑚柚（倍率1，备用分组，没有特殊情况勿选）"
+   },
+   {
+    "mode": "call",
+    "perCall": 0.04,
+    "creditRates": {
+     "perCall": 0.04
+    },
+    "rawModel": "[次]glm-5.1",
+    "rawGroup": "雪椰芯",
+    "group": "雪椰芯（官方正向哈基米，稳定好吃）"
+   }
+  ],
+  "deepseek-v4-1-flash": [
+   {
+    "mode": "token",
+    "input": 75,
+    "output": 75,
+    "cacheRead": null,
+    "creditRates": {
+     "input": 75,
+     "output": 75,
+     "cacheRead": null
+    },
+    "rawModel": "deepseek-v4.1-flash",
+    "rawGroup": "default",
+    "group": "default（默认分组，所有模型都在这里）"
+   },
+   {
+    "mode": "token",
+    "input": 75,
+    "output": 75,
+    "cacheRead": null,
+    "creditRates": {
+     "input": 75,
+     "output": 75,
+     "cacheRead": null
+    },
+    "rawModel": "deepseek-v4.1-flash",
+    "rawGroup": "珊瑚柚",
+    "group": "珊瑚柚（倍率1，备用分组，没有特殊情况勿选）"
+   },
+   {
+    "mode": "token",
+    "input": 75,
+    "output": 75,
+    "cacheRead": null,
+    "creditRates": {
+     "input": 75,
+     "output": 75,
+     "cacheRead": null
+    },
+    "rawModel": "deepseek-v4.1-flash",
+    "rawGroup": "雪椰芯",
+    "group": "雪椰芯（官方正向哈基米，稳定好吃）"
+   },
+   {
+    "mode": "call",
+    "perCall": 0.03,
+    "creditRates": {
+     "perCall": 0.03
+    },
+    "rawModel": "[次]deepseek-v4.1-flash",
+    "rawGroup": "default",
+    "group": "default（默认分组，所有模型都在这里）"
+   },
+   {
+    "mode": "call",
+    "perCall": 0.03,
+    "creditRates": {
+     "perCall": 0.03
+    },
+    "rawModel": "[次]deepseek-v4.1-flash",
+    "rawGroup": "珊瑚柚",
+    "group": "珊瑚柚（倍率1，备用分组，没有特殊情况勿选）"
+   },
+   {
+    "mode": "call",
+    "perCall": 0.03,
+    "creditRates": {
+     "perCall": 0.03
+    },
+    "rawModel": "[次]deepseek-v4.1-flash",
+    "rawGroup": "雪椰芯",
+    "group": "雪椰芯（官方正向哈基米，稳定好吃）"
+   }
+  ],
+  "claude-opus-4-8": [
+   {
+    "mode": "token",
+    "input": 8,
+    "output": 40,
+    "cacheRead": 0.8,
+    "creditRates": {
+     "input": 8,
+     "output": 40,
+     "cacheRead": 0.8
+    },
+    "rawModel": "claude-opus-4-8",
+    "rawGroup": "claude code专用",
+    "group": "claude code专用（claude code专用 其他客户端不可用）"
+   },
+   {
+    "mode": "token",
+    "input": 8,
+    "output": 40,
+    "cacheRead": 0.8,
+    "creditRates": {
+     "input": 8,
+     "output": 40,
+     "cacheRead": 0.8
+    },
+    "rawModel": "claude-opus-4-8",
+    "rawGroup": "胭脂莓",
+    "group": "胭脂莓（备用高价小克渠道）"
+   },
+   {
+    "mode": "token",
+    "input": 12,
+    "output": 60,
+    "cacheRead": 1.2,
+    "creditRates": {
+     "input": 12,
+     "output": 60,
+     "cacheRead": 1.2
+    },
+    "rawModel": "claude-opus-4-8",
+    "rawGroup": "龙晴荔",
+    "group": "龙晴荔（超级贵的小克,寒冬给需要的老师）"
+   },
+   {
+    "mode": "call",
+    "perCall": 0.1,
+    "creditRates": {
+     "perCall": 0.1
+    },
+    "rawModel": "[k-逆向按次-8k]claude-opus-4-8",
+    "rawGroup": "default",
+    "group": "default（默认分组，所有模型都在这里）"
+   },
+   {
+    "mode": "call",
+    "perCall": 0.1,
+    "creditRates": {
+     "perCall": 0.1
+    },
+    "rawModel": "[k-逆向按次-8k]claude-opus-4-8",
+    "rawGroup": "珊瑚柚",
+    "group": "珊瑚柚（倍率1，备用分组，没有特殊情况勿选）"
+   },
+   {
+    "mode": "call",
+    "perCall": 0.1,
+    "creditRates": {
+     "perCall": 0.1
+    },
+    "rawModel": "[k-逆向按次-8k]claude-opus-4-8",
+    "rawGroup": "雪椰芯",
+    "group": "雪椰芯（官方正向哈基米，稳定好吃）"
+   }
+  ],
+  "gemini-4-carbon": [
+   {
+    "mode": "token",
+    "input": 12.8,
+    "output": 64,
+    "cacheRead": 12.8,
+    "creditRates": {
+     "input": 12.8,
+     "output": 64,
+     "cacheRead": 12.8
+    },
+    "rawModel": "gemini-4-carbon",
+    "rawGroup": "紫晶萄",
+    "group": "紫晶萄（纯正vertex渠道，价高且易风控，但是保真）"
+   },
+   {
+    "mode": "call",
+    "perCall": 0.24,
+    "creditRates": {
+     "perCall": 0.24
+    },
+    "rawModel": "[as-pg-抗截断]gemini-4-carbon",
+    "rawGroup": "default",
+    "group": "default（默认分组，所有模型都在这里）"
+   },
+   {
+    "mode": "call",
+    "perCall": 0.24,
+    "creditRates": {
+     "perCall": 0.24
+    },
+    "rawModel": "[as-pg]gemini-4-carbon",
+    "rawGroup": "default",
+    "group": "default（默认分组，所有模型都在这里）"
+   },
+   {
+    "mode": "call",
+    "perCall": 0.24,
+    "creditRates": {
+     "perCall": 0.24
+    },
+    "rawModel": "[as-pg-抗截断]gemini-4-carbon",
+    "rawGroup": "珊瑚柚",
+    "group": "珊瑚柚（倍率1，备用分组，没有特殊情况勿选）"
+   },
+   {
+    "mode": "call",
+    "perCall": 0.24,
+    "creditRates": {
+     "perCall": 0.24
+    },
+    "rawModel": "[as-pg-抗截断]gemini-4-carbon",
+    "rawGroup": "雪椰芯",
+    "group": "雪椰芯（官方正向哈基米，稳定好吃）"
+   },
+   {
+    "mode": "call",
+    "perCall": 0.24,
+    "creditRates": {
+     "perCall": 0.24
+    },
+    "rawModel": "[as-pg]gemini-4-carbon",
+    "rawGroup": "珊瑚柚",
+    "group": "珊瑚柚（倍率1，备用分组，没有特殊情况勿选）"
+   },
+   {
+    "mode": "call",
+    "perCall": 0.24,
+    "creditRates": {
+     "perCall": 0.24
+    },
+    "rawModel": "[as-pg]gemini-4-carbon",
+    "rawGroup": "雪椰芯",
+    "group": "雪椰芯（官方正向哈基米，稳定好吃）"
+   }
+  ],
+  "claude-opus-4-5-thinking": [
+   {
+    "mode": "token",
+    "input": 750,
+    "output": 3750,
+    "cacheRead": null,
+    "creditRates": {
+     "input": 750,
+     "output": 3750,
+     "cacheRead": null
+    },
+    "rawModel": "claude-opus-4.5-thinking",
+    "rawGroup": "蜜露柑",
+    "group": "蜜露柑（测试分组，勿选）"
+   }
+  ],
+  "claude-fable-5-1": [
+   {
+    "mode": "token",
+    "input": 16,
+    "output": 80,
+    "cacheRead": 1.6,
+    "creditRates": {
+     "input": 16,
+     "output": 80,
+     "cacheRead": 1.6
+    },
+    "rawModel": "claude-fable-5-1",
+    "rawGroup": "claude code专用",
+    "group": "claude code专用（claude code专用 其他客户端不可用）"
+   },
+   {
+    "mode": "token",
+    "input": 16,
+    "output": 80,
+    "cacheRead": 1.6,
+    "creditRates": {
+     "input": 16,
+     "output": 80,
+     "cacheRead": 1.6
+    },
+    "rawModel": "claude-fable-5-1",
+    "rawGroup": "胭脂莓",
+    "group": "胭脂莓（备用高价小克渠道）"
+   },
+   {
+    "mode": "token",
+    "input": 24,
+    "output": 120,
+    "cacheRead": 2.4,
+    "creditRates": {
+     "input": 24,
+     "output": 120,
+     "cacheRead": 2.4
+    },
+    "rawModel": "claude-fable-5-1",
+    "rawGroup": "龙晴荔",
+    "group": "龙晴荔（超级贵的小克,寒冬给需要的老师）"
+   }
+  ],
+  "gpt-6-2-sol": [
+   {
+    "mode": "token",
+    "input": 1.2,
+    "output": 6,
+    "cacheRead": 0.06,
+    "creditRates": {
+     "input": 1.2,
+     "output": 6,
+     "cacheRead": 0.06
+    },
+    "rawModel": "gpt-6.2-sol",
+    "rawGroup": "default",
+    "group": "default（默认分组，所有模型都在这里）"
+   },
+   {
+    "mode": "token",
+    "input": 1.2,
+    "output": 6,
+    "cacheRead": 0.06,
+    "creditRates": {
+     "input": 1.2,
+     "output": 6,
+     "cacheRead": 0.06
+    },
+    "rawModel": "gpt-6.2-sol",
+    "rawGroup": "codex专用",
+    "group": "codex专用（codex专用）"
+   },
+   {
+    "mode": "token",
+    "input": 1.2,
+    "output": 6,
+    "cacheRead": 0.06,
+    "creditRates": {
+     "input": 1.2,
+     "output": 6,
+     "cacheRead": 0.06
+    },
+    "rawModel": "gpt-6.2-sol",
+    "rawGroup": "雪椰芯",
+    "group": "雪椰芯（官方正向哈基米，稳定好吃）"
+   },
+   {
+    "mode": "token",
+    "input": 12,
+    "output": 60,
+    "cacheRead": 0.6,
+    "creditRates": {
+     "input": 12,
+     "output": 60,
+     "cacheRead": 0.6
+    },
+    "rawModel": "gpt-6.2-sol",
+    "rawGroup": "蜜露柑",
+    "group": "蜜露柑（测试分组，勿选）"
+   }
+  ],
+  "grok-4-3": [
+   {
+    "mode": "token",
+    "input": 75,
+    "output": 75,
+    "cacheRead": null,
+    "creditRates": {
+     "input": 75,
+     "output": 75,
+     "cacheRead": null
+    },
+    "rawModel": "grok-4.3",
+    "rawGroup": "default",
+    "group": "default（默认分组，所有模型都在这里）"
+   },
+   {
+    "mode": "token",
+    "input": 75,
+    "output": 75,
+    "cacheRead": null,
+    "creditRates": {
+     "input": 75,
+     "output": 75,
+     "cacheRead": null
+    },
+    "rawModel": "grok-4.3",
+    "rawGroup": "雪椰芯",
+    "group": "雪椰芯（官方正向哈基米，稳定好吃）"
+   }
+  ],
+  "claude-haiku-4-5-20251001-thinking": [
+   {
+    "mode": "token",
+    "input": 1.6,
+    "output": 8,
+    "cacheRead": 0.16,
+    "creditRates": {
+     "input": 1.6,
+     "output": 8,
+     "cacheRead": 0.16
+    },
+    "rawModel": "claude-haiku-4-5-20251001-thinking",
+    "rawGroup": "claude code专用",
+    "group": "claude code专用（claude code专用 其他客户端不可用）"
+   },
+   {
+    "mode": "token",
+    "input": 1.6,
+    "output": 8,
+    "cacheRead": 0.16,
+    "creditRates": {
+     "input": 1.6,
+     "output": 8,
+     "cacheRead": 0.16
+    },
+    "rawModel": "claude-haiku-4-5-20251001-thinking",
+    "rawGroup": "胭脂莓",
+    "group": "胭脂莓（备用高价小克渠道）"
+   },
+   {
+    "mode": "token",
+    "input": 2.4,
+    "output": 12,
+    "cacheRead": 0.24,
+    "creditRates": {
+     "input": 2.4,
+     "output": 12,
+     "cacheRead": 0.24
+    },
+    "rawModel": "claude-haiku-4-5-20251001-thinking",
+    "rawGroup": "龙晴荔",
+    "group": "龙晴荔（超级贵的小克,寒冬给需要的老师）"
+   }
+  ],
+  "gpt-6-astra": [
+   {
+    "mode": "token",
+    "input": 6,
+    "output": 30,
+    "cacheRead": 0.6,
+    "creditRates": {
+     "input": 6,
+     "output": 30,
+     "cacheRead": 0.6
+    },
+    "rawModel": "gpt-6-astra",
+    "rawGroup": "default",
+    "group": "default（默认分组，所有模型都在这里）"
+   },
+   {
+    "mode": "token",
+    "input": 6,
+    "output": 30,
+    "cacheRead": 0.6,
+    "creditRates": {
+     "input": 6,
+     "output": 30,
+     "cacheRead": 0.6
+    },
+    "rawModel": "gpt-6-astra",
+    "rawGroup": "codex专用",
+    "group": "codex专用（codex专用）"
+   },
+   {
+    "mode": "token",
+    "input": 6,
+    "output": 30,
+    "cacheRead": 0.6,
+    "creditRates": {
+     "input": 6,
+     "output": 30,
+     "cacheRead": 0.6
+    },
+    "rawModel": "gpt-6-astra",
+    "rawGroup": "雪椰芯",
+    "group": "雪椰芯（官方正向哈基米，稳定好吃）"
+   },
+   {
+    "mode": "token",
+    "input": 60,
+    "output": 300,
+    "cacheRead": 6,
+    "creditRates": {
+     "input": 60,
+     "output": 300,
+     "cacheRead": 6
+    },
+    "rawModel": "gpt-6-astra",
+    "rawGroup": "蜜露柑",
+    "group": "蜜露柑（测试分组，勿选）"
+   }
+  ],
+  "gpt-6-sol": [
+   {
+    "mode": "token",
+    "input": 1.2,
+    "output": 6,
+    "cacheRead": 0.12,
+    "creditRates": {
+     "input": 1.2,
+     "output": 6,
+     "cacheRead": 0.12
+    },
+    "rawModel": "gpt-6-sol",
+    "rawGroup": "default",
+    "group": "default（默认分组，所有模型都在这里）"
+   },
+   {
+    "mode": "token",
+    "input": 1.2,
+    "output": 6,
+    "cacheRead": 0.12,
+    "creditRates": {
+     "input": 1.2,
+     "output": 6,
+     "cacheRead": 0.12
+    },
+    "rawModel": "gpt-6-sol",
+    "rawGroup": "codex专用",
+    "group": "codex专用（codex专用）"
+   },
+   {
+    "mode": "token",
+    "input": 1.2,
+    "output": 6,
+    "cacheRead": 0.12,
+    "creditRates": {
+     "input": 1.2,
+     "output": 6,
+     "cacheRead": 0.12
+    },
+    "rawModel": "gpt-6-sol",
+    "rawGroup": "雪椰芯",
+    "group": "雪椰芯（官方正向哈基米，稳定好吃）"
+   },
+   {
+    "mode": "token",
+    "input": 12,
+    "output": 60,
+    "cacheRead": 1.2,
+    "creditRates": {
+     "input": 12,
+     "output": 60,
+     "cacheRead": 1.2
+    },
+    "rawModel": "gpt-6-sol",
+    "rawGroup": "蜜露柑",
+    "group": "蜜露柑（测试分组，勿选）"
+   }
+  ],
+  "glm-5-3": [
+   {
+    "mode": "token",
+    "input": 3.2,
+    "output": 11.2,
+    "cacheRead": 2,
+    "creditRates": {
+     "input": 3.2,
+     "output": 11.2,
+     "cacheRead": 2
+    },
+    "rawModel": "glm-5.3",
+    "rawGroup": "default",
+    "group": "default（默认分组，所有模型都在这里）"
+   },
+   {
+    "mode": "token",
+    "input": 3.2,
+    "output": 11.2,
+    "cacheRead": 2,
+    "creditRates": {
+     "input": 3.2,
+     "output": 11.2,
+     "cacheRead": 2
+    },
+    "rawModel": "glm-5.3",
+    "rawGroup": "珊瑚柚",
+    "group": "珊瑚柚（倍率1，备用分组，没有特殊情况勿选）"
+   },
+   {
+    "mode": "token",
+    "input": 3.2,
+    "output": 11.2,
+    "cacheRead": 2,
+    "creditRates": {
+     "input": 3.2,
+     "output": 11.2,
+     "cacheRead": 2
+    },
+    "rawModel": "glm-5.3",
+    "rawGroup": "雪椰芯",
+    "group": "雪椰芯（官方正向哈基米，稳定好吃）"
+   },
+   {
+    "mode": "call",
+    "perCall": 0.06,
+    "creditRates": {
+     "perCall": 0.06
+    },
+    "rawModel": "[次]glm-5.3",
+    "rawGroup": "default",
+    "group": "default（默认分组，所有模型都在这里）"
+   },
+   {
+    "mode": "call",
+    "perCall": 0.06,
+    "creditRates": {
+     "perCall": 0.06
+    },
+    "rawModel": "[次]glm-5.3",
+    "rawGroup": "珊瑚柚",
+    "group": "珊瑚柚（倍率1，备用分组，没有特殊情况勿选）"
+   },
+   {
+    "mode": "call",
+    "perCall": 0.06,
+    "creditRates": {
+     "perCall": 0.06
+    },
+    "rawModel": "[次]glm-5.3",
+    "rawGroup": "雪椰芯",
+    "group": "雪椰芯（官方正向哈基米，稳定好吃）"
+   }
+  ],
+  "gemini-3-1-flash-lite": [
+   {
+    "mode": "call",
+    "perCall": 0.01,
+    "creditRates": {
+     "perCall": 0.01
+    },
+    "rawModel": "[as-pg]gemini-3.1-flash-lite",
+    "rawGroup": "default",
+    "group": "default（默认分组，所有模型都在这里）"
+   },
+   {
+    "mode": "call",
+    "perCall": 0.01,
+    "creditRates": {
+     "perCall": 0.01
+    },
+    "rawModel": "[as-pg]gemini-3.1-flash-lite",
+    "rawGroup": "珊瑚柚",
+    "group": "珊瑚柚（倍率1，备用分组，没有特殊情况勿选）"
+   },
+   {
+    "mode": "call",
+    "perCall": 0.01,
+    "creditRates": {
+     "perCall": 0.01
+    },
+    "rawModel": "[as-pg]gemini-3.1-flash-lite",
+    "rawGroup": "雪椰芯",
+    "group": "雪椰芯（官方正向哈基米，稳定好吃）"
+   }
+  ],
+  "claude-opus-5-5": [
+   {
+    "mode": "token",
+    "input": 6.4,
+    "output": 32,
+    "cacheRead": 0.32,
+    "creditRates": {
+     "input": 6.4,
+     "output": 32,
+     "cacheRead": 0.32
+    },
+    "rawModel": "claude-opus-5-5",
+    "rawGroup": "claude code专用",
+    "group": "claude code专用（claude code专用 其他客户端不可用）"
+   },
+   {
+    "mode": "token",
+    "input": 6.4,
+    "output": 32,
+    "cacheRead": 0.32,
+    "creditRates": {
+     "input": 6.4,
+     "output": 32,
+     "cacheRead": 0.32
+    },
+    "rawModel": "claude-opus-5-5",
+    "rawGroup": "胭脂莓",
+    "group": "胭脂莓（备用高价小克渠道）"
+   },
+   {
+    "mode": "token",
+    "input": 9.6,
+    "output": 48,
+    "cacheRead": 0.48,
+    "creditRates": {
+     "input": 9.6,
+     "output": 48,
+     "cacheRead": 0.48
+    },
+    "rawModel": "claude-opus-5-5",
+    "rawGroup": "龙晴荔",
+    "group": "龙晴荔（超级贵的小克,寒冬给需要的老师）"
+   },
+   {
+    "mode": "call",
+    "perCall": 0.1,
+    "creditRates": {
+     "perCall": 0.1
+    },
+    "rawModel": "[k-逆向按次-8k]claude-opus-5-5",
+    "rawGroup": "default",
+    "group": "default（默认分组，所有模型都在这里）"
+   },
+   {
+    "mode": "call",
+    "perCall": 0.1,
+    "creditRates": {
+     "perCall": 0.1
+    },
+    "rawModel": "[k-逆向按次-8k]claude-opus-5-5",
+    "rawGroup": "珊瑚柚",
+    "group": "珊瑚柚（倍率1，备用分组，没有特殊情况勿选）"
+   },
+   {
+    "mode": "call",
+    "perCall": 0.1,
+    "creditRates": {
+     "perCall": 0.1
+    },
+    "rawModel": "[k-逆向按次-8k]claude-opus-5-5",
+    "rawGroup": "雪椰芯",
+    "group": "雪椰芯（官方正向哈基米，稳定好吃）"
+   }
+  ],
+  "gpt-5-6-terra": [
+   {
+    "mode": "token",
+    "input": 1.5,
+    "output": 9,
+    "cacheRead": 0.15,
+    "creditRates": {
+     "input": 1.5,
+     "output": 9,
+     "cacheRead": 0.15
+    },
+    "rawModel": "gpt-5.6-terra",
+    "rawGroup": "default",
+    "group": "default（默认分组，所有模型都在这里）"
+   },
+   {
+    "mode": "token",
+    "input": 1.5,
+    "output": 9,
+    "cacheRead": 0.15,
+    "creditRates": {
+     "input": 1.5,
+     "output": 9,
+     "cacheRead": 0.15
+    },
+    "rawModel": "gpt-5.6-terra",
+    "rawGroup": "codex专用",
+    "group": "codex专用（codex专用）"
+   },
+   {
+    "mode": "token",
+    "input": 1.5,
+    "output": 9,
+    "cacheRead": 0.15,
+    "creditRates": {
+     "input": 1.5,
+     "output": 9,
+     "cacheRead": 0.15
+    },
+    "rawModel": "gpt-5.6-terra",
+    "rawGroup": "雪椰芯",
+    "group": "雪椰芯（官方正向哈基米，稳定好吃）"
+   },
+   {
+    "mode": "token",
+    "input": 15,
+    "output": 90,
+    "cacheRead": 1.5,
+    "creditRates": {
+     "input": 15,
+     "output": 90,
+     "cacheRead": 1.5
+    },
+    "rawModel": "gpt-5.6-terra",
+    "rawGroup": "蜜露柑",
+    "group": "蜜露柑（测试分组，勿选）"
+   }
+  ],
+  "claude-fable-5": [
+   {
+    "mode": "token",
+    "input": 16,
+    "output": 80,
+    "cacheRead": 1.6,
+    "creditRates": {
+     "input": 16,
+     "output": 80,
+     "cacheRead": 1.6
+    },
+    "rawModel": "claude-fable-5",
+    "rawGroup": "claude code专用",
+    "group": "claude code专用（claude code专用 其他客户端不可用）"
+   },
+   {
+    "mode": "token",
+    "input": 16,
+    "output": 80,
+    "cacheRead": 1.6,
+    "creditRates": {
+     "input": 16,
+     "output": 80,
+     "cacheRead": 1.6
+    },
+    "rawModel": "claude-fable-5",
+    "rawGroup": "胭脂莓",
+    "group": "胭脂莓（备用高价小克渠道）"
+   },
+   {
+    "mode": "token",
+    "input": 24,
+    "output": 120,
+    "cacheRead": 2.4,
+    "creditRates": {
+     "input": 24,
+     "output": 120,
+     "cacheRead": 2.4
+    },
+    "rawModel": "claude-fable-5",
+    "rawGroup": "龙晴荔",
+    "group": "龙晴荔（超级贵的小克,寒冬给需要的老师）"
    }
   ],
   "claude-opus-4-6-thinking": [
@@ -1354,46 +2568,46 @@
     "group": "蜜露柑（测试分组，勿选）"
    }
   ],
-  "claude-opus-4-8-thinking": [
+  "claude-sonnet-5-thinking": [
    {
     "mode": "token",
-    "input": 8,
-    "output": 40,
-    "cacheRead": 0.8,
+    "input": 4.8,
+    "output": 24,
+    "cacheRead": 0.48,
     "creditRates": {
-     "input": 8,
-     "output": 40,
-     "cacheRead": 0.8
+     "input": 4.8,
+     "output": 24,
+     "cacheRead": 0.48
     },
-    "rawModel": "claude-opus-4-8-thinking",
+    "rawModel": "claude-sonnet-5-thinking",
     "rawGroup": "claude code专用",
     "group": "claude code专用（claude code专用 其他客户端不可用）"
    },
    {
     "mode": "token",
-    "input": 8,
-    "output": 40,
-    "cacheRead": 0.8,
+    "input": 4.8,
+    "output": 24,
+    "cacheRead": 0.48,
     "creditRates": {
-     "input": 8,
-     "output": 40,
-     "cacheRead": 0.8
+     "input": 4.8,
+     "output": 24,
+     "cacheRead": 0.48
     },
-    "rawModel": "claude-opus-4-8-thinking",
+    "rawModel": "claude-sonnet-5-thinking",
     "rawGroup": "胭脂莓",
     "group": "胭脂莓（备用高价小克渠道）"
    },
    {
     "mode": "token",
-    "input": 12,
-    "output": 60,
-    "cacheRead": 1.2,
+    "input": 7.2,
+    "output": 36,
+    "cacheRead": 0.72,
     "creditRates": {
-     "input": 12,
-     "output": 60,
-     "cacheRead": 1.2
+     "input": 7.2,
+     "output": 36,
+     "cacheRead": 0.72
     },
-    "rawModel": "claude-opus-4-8-thinking",
+    "rawModel": "claude-sonnet-5-thinking",
     "rawGroup": "龙晴荔",
     "group": "龙晴荔（超级贵的小克,寒冬给需要的老师）"
    }
@@ -1490,106 +2704,14 @@
     "group": "雪椰芯（官方正向哈基米，稳定好吃）"
    }
   ],
-  "gemini-4-hydrogen": [
-   {
-    "mode": "call",
-    "perCall": 0.05,
-    "creditRates": {
-     "perCall": 0.05
-    },
-    "rawModel": "[as-pg-抗截断]gemini-4-hydrogen",
-    "rawGroup": "default",
-    "group": "default（默认分组，所有模型都在这里）"
-   },
-   {
-    "mode": "call",
-    "perCall": 0.05,
-    "creditRates": {
-     "perCall": 0.05
-    },
-    "rawModel": "[as-pg-抗截断]gemini-4-hydrogen",
-    "rawGroup": "珊瑚柚",
-    "group": "珊瑚柚（倍率1，备用分组，没有特殊情况勿选）"
-   },
-   {
-    "mode": "call",
-    "perCall": 0.05,
-    "creditRates": {
-     "perCall": 0.05
-    },
-    "rawModel": "[as-pg-抗截断]gemini-4-hydrogen",
-    "rawGroup": "雪椰芯",
-    "group": "雪椰芯（官方正向哈基米，稳定好吃）"
-   },
-   {
-    "mode": "call",
-    "perCall": 0.06,
-    "creditRates": {
-     "perCall": 0.06
-    },
-    "rawModel": "[as-pg]gemini-4-hydrogen",
-    "rawGroup": "default",
-    "group": "default（默认分组，所有模型都在这里）"
-   },
-   {
-    "mode": "call",
-    "perCall": 0.06,
-    "creditRates": {
-     "perCall": 0.06
-    },
-    "rawModel": "[as-pg]gemini-4-hydrogen",
-    "rawGroup": "珊瑚柚",
-    "group": "珊瑚柚（倍率1，备用分组，没有特殊情况勿选）"
-   },
-   {
-    "mode": "call",
-    "perCall": 0.06,
-    "creditRates": {
-     "perCall": 0.06
-    },
-    "rawModel": "[as-pg]gemini-4-hydrogen",
-    "rawGroup": "雪椰芯",
-    "group": "雪椰芯（官方正向哈基米，稳定好吃）"
-   },
-   {
-    "mode": "call",
-    "perCall": 0.08,
-    "creditRates": {
-     "perCall": 0.08
-    },
-    "rawModel": "[1000k按次计费]gemini-4-hydrogen",
-    "rawGroup": "default",
-    "group": "default（默认分组，所有模型都在这里）"
-   },
-   {
-    "mode": "call",
-    "perCall": 0.08,
-    "creditRates": {
-     "perCall": 0.08
-    },
-    "rawModel": "[1000k按次计费]gemini-4-hydrogen",
-    "rawGroup": "珊瑚柚",
-    "group": "珊瑚柚（倍率1，备用分组，没有特殊情况勿选）"
-   },
-   {
-    "mode": "call",
-    "perCall": 0.08,
-    "creditRates": {
-     "perCall": 0.08
-    },
-    "rawModel": "[1000k按次计费]gemini-4-hydrogen",
-    "rawGroup": "雪椰芯",
-    "group": "雪椰芯（官方正向哈基米，稳定好吃）"
-   }
-  ],
-  "gemini-3-6-flash": [
+  "gemini-3-flash-preview": [
    {
     "mode": "call",
     "perCall": 0.015,
     "creditRates": {
      "perCall": 0.015
     },
-    "rawModel": "[as-pg]gemini-3.6-flash",
+    "rawModel": "[as-pg]gemini-3-flash-preview",
     "rawGroup": "default",
     "group": "default（默认分组，所有模型都在这里）"
    },
@@ -1599,7 +2721,7 @@
     "creditRates": {
      "perCall": 0.015
     },
-    "rawModel": "[as-pg]gemini-3.6-flash",
+    "rawModel": "[as-pg]gemini-3-flash-preview",
     "rawGroup": "珊瑚柚",
     "group": "珊瑚柚（倍率1，备用分组，没有特殊情况勿选）"
    },
@@ -1609,277 +2731,97 @@
     "creditRates": {
      "perCall": 0.015
     },
-    "rawModel": "[as-pg]gemini-3.6-flash",
+    "rawModel": "[as-pg]gemini-3-flash-preview",
     "rawGroup": "雪椰芯",
     "group": "雪椰芯（官方正向哈基米，稳定好吃）"
    }
   ],
-  "gemini-4-neon": [
+  "claude-fable-5-2": [
    {
-    "mode": "call",
-    "perCall": 0.14,
+    "mode": "token",
+    "input": 12.8,
+    "output": 64,
+    "cacheRead": 0.32,
     "creditRates": {
-     "perCall": 0.14
+     "input": 12.8,
+     "output": 64,
+     "cacheRead": 0.32
     },
-    "rawModel": "[as-pg-抗截断]gemini-4-neon",
-    "rawGroup": "default",
-    "group": "default（默认分组，所有模型都在这里）"
+    "rawModel": "claude-fable-5-2",
+    "rawGroup": "claude code专用",
+    "group": "claude code专用（claude code专用 其他客户端不可用）"
    },
    {
-    "mode": "call",
-    "perCall": 0.14,
+    "mode": "token",
+    "input": 12.8,
+    "output": 64,
+    "cacheRead": 0.32,
     "creditRates": {
-     "perCall": 0.14
+     "input": 12.8,
+     "output": 64,
+     "cacheRead": 0.32
     },
-    "rawModel": "[as-pg]gemini-4-neon",
-    "rawGroup": "default",
-    "group": "default（默认分组，所有模型都在这里）"
+    "rawModel": "claude-fable-5-2",
+    "rawGroup": "胭脂莓",
+    "group": "胭脂莓（备用高价小克渠道）"
    },
    {
-    "mode": "call",
-    "perCall": 0.14,
+    "mode": "token",
+    "input": 19.2,
+    "output": 96,
+    "cacheRead": 0.48,
     "creditRates": {
-     "perCall": 0.14
+     "input": 19.2,
+     "output": 96,
+     "cacheRead": 0.48
     },
-    "rawModel": "[as-pg-抗截断]gemini-4-neon",
-    "rawGroup": "珊瑚柚",
-    "group": "珊瑚柚（倍率1，备用分组，没有特殊情况勿选）"
-   },
-   {
-    "mode": "call",
-    "perCall": 0.14,
-    "creditRates": {
-     "perCall": 0.14
-    },
-    "rawModel": "[as-pg-抗截断]gemini-4-neon",
-    "rawGroup": "雪椰芯",
-    "group": "雪椰芯（官方正向哈基米，稳定好吃）"
-   },
-   {
-    "mode": "call",
-    "perCall": 0.14,
-    "creditRates": {
-     "perCall": 0.14
-    },
-    "rawModel": "[as-pg]gemini-4-neon",
-    "rawGroup": "珊瑚柚",
-    "group": "珊瑚柚（倍率1，备用分组，没有特殊情况勿选）"
-   },
-   {
-    "mode": "call",
-    "perCall": 0.14,
-    "creditRates": {
-     "perCall": 0.14
-    },
-    "rawModel": "[as-pg]gemini-4-neon",
-    "rawGroup": "雪椰芯",
-    "group": "雪椰芯（官方正向哈基米，稳定好吃）"
+    "rawModel": "claude-fable-5-2",
+    "rawGroup": "龙晴荔",
+    "group": "龙晴荔（超级贵的小克,寒冬给需要的老师）"
    }
   ],
-  "grok-4-5": [
-   {
-    "mode": "call",
-    "perCall": 0.06,
-    "creditRates": {
-     "perCall": 0.06
-    },
-    "rawModel": "grok-4.5",
-    "rawGroup": "default",
-    "group": "default（默认分组，所有模型都在这里）"
-   },
-   {
-    "mode": "call",
-    "perCall": 0.06,
-    "creditRates": {
-     "perCall": 0.06
-    },
-    "rawModel": "grok-4.5",
-    "rawGroup": "雪椰芯",
-    "group": "雪椰芯（官方正向哈基米，稳定好吃）"
-   }
-  ],
-  "deepseek-v4-flash": [
-   {
-    "mode": "call",
-    "perCall": 0.03,
-    "creditRates": {
-     "perCall": 0.03
-    },
-    "rawModel": "[次]deepseek-v4-flash",
-    "rawGroup": "default",
-    "group": "default（默认分组，所有模型都在这里）"
-   },
-   {
-    "mode": "call",
-    "perCall": 0.03,
-    "creditRates": {
-     "perCall": 0.03
-    },
-    "rawModel": "[次]deepseek-v4-flash",
-    "rawGroup": "珊瑚柚",
-    "group": "珊瑚柚（倍率1，备用分组，没有特殊情况勿选）"
-   },
-   {
-    "mode": "call",
-    "perCall": 0.03,
-    "creditRates": {
-     "perCall": 0.03
-    },
-    "rawModel": "[次]deepseek-v4-flash",
-    "rawGroup": "雪椰芯",
-    "group": "雪椰芯（官方正向哈基米，稳定好吃）"
-   }
-  ],
-  "grok-4-3": [
+  "claude-sonnet-5-5": [
    {
     "mode": "token",
-    "input": 75,
-    "output": 75,
-    "cacheRead": null,
+    "input": 3.2,
+    "output": 16,
+    "cacheRead": 0.32,
     "creditRates": {
-     "input": 75,
-     "output": 75,
-     "cacheRead": null
+     "input": 3.2,
+     "output": 16,
+     "cacheRead": 0.32
     },
-    "rawModel": "grok-4.3",
-    "rawGroup": "default",
-    "group": "default（默认分组，所有模型都在这里）"
+    "rawModel": "claude-sonnet-5-5",
+    "rawGroup": "claude code专用",
+    "group": "claude code专用（claude code专用 其他客户端不可用）"
    },
    {
     "mode": "token",
-    "input": 75,
-    "output": 75,
-    "cacheRead": null,
+    "input": 3.2,
+    "output": 16,
+    "cacheRead": 0.32,
     "creditRates": {
-     "input": 75,
-     "output": 75,
-     "cacheRead": null
+     "input": 3.2,
+     "output": 16,
+     "cacheRead": 0.32
     },
-    "rawModel": "grok-4.3",
-    "rawGroup": "雪椰芯",
-    "group": "雪椰芯（官方正向哈基米，稳定好吃）"
-   }
-  ],
-  "claude-opus-4-5-thinking": [
-   {
-    "mode": "token",
-    "input": 750,
-    "output": 3750,
-    "cacheRead": null,
-    "creditRates": {
-     "input": 750,
-     "output": 3750,
-     "cacheRead": null
-    },
-    "rawModel": "claude-opus-4.5-thinking",
-    "rawGroup": "蜜露柑",
-    "group": "蜜露柑（测试分组，勿选）"
-   }
-  ],
-  "claude-sonnet-4-5-thinking": [
-   {
-    "mode": "token",
-    "input": 750,
-    "output": 3750,
-    "cacheRead": null,
-    "creditRates": {
-     "input": 750,
-     "output": 3750,
-     "cacheRead": null
-    },
-    "rawModel": "claude-sonnet-4.5-thinking",
-    "rawGroup": "蜜露柑",
-    "group": "蜜露柑（测试分组，勿选）"
-   }
-  ],
-  "gpt-5-6-sol": [
-   {
-    "mode": "token",
-    "input": 3,
-    "output": 18,
-    "cacheRead": 0.3,
-    "creditRates": {
-     "input": 3,
-     "output": 18,
-     "cacheRead": 0.3
-    },
-    "rawModel": "gpt-5.6-sol",
-    "rawGroup": "default",
-    "group": "default（默认分组，所有模型都在这里）"
+    "rawModel": "claude-sonnet-5-5",
+    "rawGroup": "胭脂莓",
+    "group": "胭脂莓（备用高价小克渠道）"
    },
    {
     "mode": "token",
-    "input": 3,
-    "output": 18,
-    "cacheRead": 0.3,
+    "input": 4.8,
+    "output": 24,
+    "cacheRead": 0.48,
     "creditRates": {
-     "input": 3,
-     "output": 18,
-     "cacheRead": 0.3
+     "input": 4.8,
+     "output": 24,
+     "cacheRead": 0.48
     },
-    "rawModel": "gpt-5.6-sol",
-    "rawGroup": "codex专用",
-    "group": "codex专用（codex专用）"
-   },
-   {
-    "mode": "token",
-    "input": 3,
-    "output": 18,
-    "cacheRead": 0.3,
-    "creditRates": {
-     "input": 3,
-     "output": 18,
-     "cacheRead": 0.3
-    },
-    "rawModel": "gpt-5.6-sol",
-    "rawGroup": "雪椰芯",
-    "group": "雪椰芯（官方正向哈基米，稳定好吃）"
-   },
-   {
-    "mode": "token",
-    "input": 30,
-    "output": 180,
-    "cacheRead": 3,
-    "creditRates": {
-     "input": 30,
-     "output": 180,
-     "cacheRead": 3
-    },
-    "rawModel": "gpt-5.6-sol",
-    "rawGroup": "蜜露柑",
-    "group": "蜜露柑（测试分组，勿选）"
-   }
-  ],
-  "glm-5-2": [
-   {
-    "mode": "call",
-    "perCall": 0.06,
-    "creditRates": {
-     "perCall": 0.06
-    },
-    "rawModel": "[次]glm-5.2",
-    "rawGroup": "default",
-    "group": "default（默认分组，所有模型都在这里）"
-   },
-   {
-    "mode": "call",
-    "perCall": 0.06,
-    "creditRates": {
-     "perCall": 0.06
-    },
-    "rawModel": "[次]glm-5.2",
-    "rawGroup": "珊瑚柚",
-    "group": "珊瑚柚（倍率1，备用分组，没有特殊情况勿选）"
-   },
-   {
-    "mode": "call",
-    "perCall": 0.06,
-    "creditRates": {
-     "perCall": 0.06
-    },
-    "rawModel": "[次]glm-5.2",
-    "rawGroup": "雪椰芯",
-    "group": "雪椰芯（官方正向哈基米，稳定好吃）"
+    "rawModel": "claude-sonnet-5-5",
+    "rawGroup": "龙晴荔",
+    "group": "龙晴荔（超级贵的小克,寒冬给需要的老师）"
    }
   ],
   "claude-opus-4-6": [
@@ -1986,109 +2928,55 @@
     "group": "雪椰芯（官方正向哈基米，稳定好吃）"
    }
   ],
-  "gpt-6-astra": [
+  "deepseek-v4-flash": [
    {
-    "mode": "token",
-    "input": 6,
-    "output": 30,
-    "cacheRead": 0.6,
+    "mode": "call",
+    "perCall": 0.03,
     "creditRates": {
-     "input": 6,
-     "output": 30,
-     "cacheRead": 0.6
+     "perCall": 0.03
     },
-    "rawModel": "gpt-6-astra",
+    "rawModel": "[次]deepseek-v4-flash",
     "rawGroup": "default",
     "group": "default（默认分组，所有模型都在这里）"
    },
    {
-    "mode": "token",
-    "input": 6,
-    "output": 30,
-    "cacheRead": 0.6,
+    "mode": "call",
+    "perCall": 0.03,
     "creditRates": {
-     "input": 6,
-     "output": 30,
-     "cacheRead": 0.6
+     "perCall": 0.03
     },
-    "rawModel": "gpt-6-astra",
-    "rawGroup": "codex专用",
-    "group": "codex专用（codex专用）"
+    "rawModel": "[次]deepseek-v4-flash",
+    "rawGroup": "珊瑚柚",
+    "group": "珊瑚柚（倍率1，备用分组，没有特殊情况勿选）"
    },
    {
-    "mode": "token",
-    "input": 6,
-    "output": 30,
-    "cacheRead": 0.6,
+    "mode": "call",
+    "perCall": 0.03,
     "creditRates": {
-     "input": 6,
-     "output": 30,
-     "cacheRead": 0.6
+     "perCall": 0.03
     },
-    "rawModel": "gpt-6-astra",
+    "rawModel": "[次]deepseek-v4-flash",
     "rawGroup": "雪椰芯",
     "group": "雪椰芯（官方正向哈基米，稳定好吃）"
-   },
+   }
+  ],
+  "claude-sonnet-4-5-thinking": [
    {
     "mode": "token",
-    "input": 60,
-    "output": 300,
-    "cacheRead": 6,
+    "input": 750,
+    "output": 3750,
+    "cacheRead": null,
     "creditRates": {
-     "input": 60,
-     "output": 300,
-     "cacheRead": 6
+     "input": 750,
+     "output": 3750,
+     "cacheRead": null
     },
-    "rawModel": "gpt-6-astra",
+    "rawModel": "claude-sonnet-4.5-thinking",
     "rawGroup": "蜜露柑",
     "group": "蜜露柑（测试分组，勿选）"
    }
   ],
-  "claude-haiku-4-5-20251001-thinking": [
-   {
-    "mode": "token",
-    "input": 1.6,
-    "output": 8,
-    "cacheRead": 0.16,
-    "creditRates": {
-     "input": 1.6,
-     "output": 8,
-     "cacheRead": 0.16
-    },
-    "rawModel": "claude-haiku-4-5-20251001-thinking",
-    "rawGroup": "claude code专用",
-    "group": "claude code专用（claude code专用 其他客户端不可用）"
-   },
-   {
-    "mode": "token",
-    "input": 1.6,
-    "output": 8,
-    "cacheRead": 0.16,
-    "creditRates": {
-     "input": 1.6,
-     "output": 8,
-     "cacheRead": 0.16
-    },
-    "rawModel": "claude-haiku-4-5-20251001-thinking",
-    "rawGroup": "胭脂莓",
-    "group": "胭脂莓（备用高价小克渠道）"
-   },
-   {
-    "mode": "token",
-    "input": 2.4,
-    "output": 12,
-    "cacheRead": 0.24,
-    "creditRates": {
-     "input": 2.4,
-     "output": 12,
-     "cacheRead": 0.24
-    },
-    "rawModel": "claude-haiku-4-5-20251001-thinking",
-    "rawGroup": "龙晴荔",
-    "group": "龙晴荔（超级贵的小克,寒冬给需要的老师）"
-   }
-  ],
-  "claude-sonnet-4-6-thinking": [
+  "claude-sonnet-4-6": [
    {
     "mode": "token",
     "input": 4.8,
@@ -2099,7 +2987,7 @@
      "output": 24,
      "cacheRead": 0.48
     },
-    "rawModel": "claude-sonnet-4-6-thinking",
+    "rawModel": "claude-sonnet-4-6",
     "rawGroup": "claude code专用",
     "group": "claude code专用（claude code专用 其他客户端不可用）"
    },
@@ -2113,7 +3001,7 @@
      "output": 24,
      "cacheRead": 0.48
     },
-    "rawModel": "claude-sonnet-4-6-thinking",
+    "rawModel": "claude-sonnet-4-6",
     "rawGroup": "胭脂莓",
     "group": "胭脂莓（备用高价小克渠道）"
    },
@@ -2127,7 +3015,7 @@
      "output": 36,
      "cacheRead": 0.72
     },
-    "rawModel": "claude-sonnet-4-6-thinking",
+    "rawModel": "claude-sonnet-4-6",
     "rawGroup": "龙晴荔",
     "group": "龙晴荔（超级贵的小克,寒冬给需要的老师）"
    },
@@ -2141,815 +3029,7 @@
      "output": 3750,
      "cacheRead": null
     },
-    "rawModel": "claude-sonnet-4.6-thinking",
-    "rawGroup": "蜜露柑",
-    "group": "蜜露柑（测试分组，勿选）"
-   }
-  ],
-  "claude-haiku-4-5": [
-   {
-    "mode": "token",
-    "input": 1.6,
-    "output": 8,
-    "cacheRead": 0.16,
-    "creditRates": {
-     "input": 1.6,
-     "output": 8,
-     "cacheRead": 0.16
-    },
-    "rawModel": "claude-haiku-4-5-20251001",
-    "rawGroup": "claude code专用",
-    "group": "claude code专用（claude code专用 其他客户端不可用）"
-   },
-   {
-    "mode": "token",
-    "input": 1.6,
-    "output": 8,
-    "cacheRead": 0.16,
-    "creditRates": {
-     "input": 1.6,
-     "output": 8,
-     "cacheRead": 0.16
-    },
-    "rawModel": "claude-haiku-4-5-20251001",
-    "rawGroup": "胭脂莓",
-    "group": "胭脂莓（备用高价小克渠道）"
-   },
-   {
-    "mode": "token",
-    "input": 2.4,
-    "output": 12,
-    "cacheRead": 0.24,
-    "creditRates": {
-     "input": 2.4,
-     "output": 12,
-     "cacheRead": 0.24
-    },
-    "rawModel": "claude-haiku-4-5-20251001",
-    "rawGroup": "龙晴荔",
-    "group": "龙晴荔（超级贵的小克,寒冬给需要的老师）"
-   },
-   {
-    "mode": "token",
-    "input": 750,
-    "output": 3750,
-    "cacheRead": null,
-    "creditRates": {
-     "input": 750,
-     "output": 3750,
-     "cacheRead": null
-    },
-    "rawModel": "claude-haiku-4.5",
-    "rawGroup": "蜜露柑",
-    "group": "蜜露柑（测试分组，勿选）"
-   }
-  ],
-  "claude-haiku-4-5-thinking": [
-   {
-    "mode": "token",
-    "input": 750,
-    "output": 3750,
-    "cacheRead": null,
-    "creditRates": {
-     "input": 750,
-     "output": 3750,
-     "cacheRead": null
-    },
-    "rawModel": "claude-haiku-4.5-thinking",
-    "rawGroup": "蜜露柑",
-    "group": "蜜露柑（测试分组，勿选）"
-   }
-  ],
-  "claude-fable-5-thinking": [
-   {
-    "mode": "token",
-    "input": 16,
-    "output": 80,
-    "cacheRead": 1.6,
-    "creditRates": {
-     "input": 16,
-     "output": 80,
-     "cacheRead": 1.6
-    },
-    "rawModel": "claude-fable-5-thinking",
-    "rawGroup": "claude code专用",
-    "group": "claude code专用（claude code专用 其他客户端不可用）"
-   },
-   {
-    "mode": "token",
-    "input": 16,
-    "output": 80,
-    "cacheRead": 1.6,
-    "creditRates": {
-     "input": 16,
-     "output": 80,
-     "cacheRead": 1.6
-    },
-    "rawModel": "claude-fable-5-thinking",
-    "rawGroup": "胭脂莓",
-    "group": "胭脂莓（备用高价小克渠道）"
-   },
-   {
-    "mode": "token",
-    "input": 24,
-    "output": 120,
-    "cacheRead": 2.4,
-    "creditRates": {
-     "input": 24,
-     "output": 120,
-     "cacheRead": 2.4
-    },
-    "rawModel": "claude-fable-5-thinking",
-    "rawGroup": "龙晴荔",
-    "group": "龙晴荔（超级贵的小克,寒冬给需要的老师）"
-   }
-  ],
-  "claude-sonnet-5": [
-   {
-    "mode": "token",
-    "input": 4.8,
-    "output": 24,
-    "cacheRead": 0.48,
-    "creditRates": {
-     "input": 4.8,
-     "output": 24,
-     "cacheRead": 0.48
-    },
-    "rawModel": "claude-sonnet-5",
-    "rawGroup": "claude code专用",
-    "group": "claude code专用（claude code专用 其他客户端不可用）"
-   },
-   {
-    "mode": "token",
-    "input": 4.8,
-    "output": 24,
-    "cacheRead": 0.48,
-    "creditRates": {
-     "input": 4.8,
-     "output": 24,
-     "cacheRead": 0.48
-    },
-    "rawModel": "claude-sonnet-5",
-    "rawGroup": "胭脂莓",
-    "group": "胭脂莓（备用高价小克渠道）"
-   },
-   {
-    "mode": "token",
-    "input": 7.2,
-    "output": 36,
-    "cacheRead": 0.72,
-    "creditRates": {
-     "input": 7.2,
-     "output": 36,
-     "cacheRead": 0.72
-    },
-    "rawModel": "claude-sonnet-5",
-    "rawGroup": "龙晴荔",
-    "group": "龙晴荔（超级贵的小克,寒冬给需要的老师）"
-   }
-  ],
-  "claude-sonnet-5-thinking": [
-   {
-    "mode": "token",
-    "input": 4.8,
-    "output": 24,
-    "cacheRead": 0.48,
-    "creditRates": {
-     "input": 4.8,
-     "output": 24,
-     "cacheRead": 0.48
-    },
-    "rawModel": "claude-sonnet-5-thinking",
-    "rawGroup": "claude code专用",
-    "group": "claude code专用（claude code专用 其他客户端不可用）"
-   },
-   {
-    "mode": "token",
-    "input": 4.8,
-    "output": 24,
-    "cacheRead": 0.48,
-    "creditRates": {
-     "input": 4.8,
-     "output": 24,
-     "cacheRead": 0.48
-    },
-    "rawModel": "claude-sonnet-5-thinking",
-    "rawGroup": "胭脂莓",
-    "group": "胭脂莓（备用高价小克渠道）"
-   },
-   {
-    "mode": "token",
-    "input": 7.2,
-    "output": 36,
-    "cacheRead": 0.72,
-    "creditRates": {
-     "input": 7.2,
-     "output": 36,
-     "cacheRead": 0.72
-    },
-    "rawModel": "claude-sonnet-5-thinking",
-    "rawGroup": "龙晴荔",
-    "group": "龙晴荔（超级贵的小克,寒冬给需要的老师）"
-   }
-  ],
-  "grok-4-6": [
-   {
-    "mode": "call",
-    "perCall": 0.06,
-    "creditRates": {
-     "perCall": 0.06
-    },
-    "rawModel": "grok-4.6",
-    "rawGroup": "default",
-    "group": "default（默认分组，所有模型都在这里）"
-   },
-   {
-    "mode": "call",
-    "perCall": 0.06,
-    "creditRates": {
-     "perCall": 0.06
-    },
-    "rawModel": "grok-4.6",
-    "rawGroup": "雪椰芯",
-    "group": "雪椰芯（官方正向哈基米，稳定好吃）"
-   }
-  ],
-  "gpt-6-2-sol": [
-   {
-    "mode": "token",
-    "input": 1.2,
-    "output": 6,
-    "cacheRead": 0.06,
-    "creditRates": {
-     "input": 1.2,
-     "output": 6,
-     "cacheRead": 0.06
-    },
-    "rawModel": "gpt-6.2-sol",
-    "rawGroup": "default",
-    "group": "default（默认分组，所有模型都在这里）"
-   },
-   {
-    "mode": "token",
-    "input": 1.2,
-    "output": 6,
-    "cacheRead": 0.06,
-    "creditRates": {
-     "input": 1.2,
-     "output": 6,
-     "cacheRead": 0.06
-    },
-    "rawModel": "gpt-6.2-sol",
-    "rawGroup": "codex专用",
-    "group": "codex专用（codex专用）"
-   },
-   {
-    "mode": "token",
-    "input": 1.2,
-    "output": 6,
-    "cacheRead": 0.06,
-    "creditRates": {
-     "input": 1.2,
-     "output": 6,
-     "cacheRead": 0.06
-    },
-    "rawModel": "gpt-6.2-sol",
-    "rawGroup": "雪椰芯",
-    "group": "雪椰芯（官方正向哈基米，稳定好吃）"
-   },
-   {
-    "mode": "token",
-    "input": 12,
-    "output": 60,
-    "cacheRead": 0.6,
-    "creditRates": {
-     "input": 12,
-     "output": 60,
-     "cacheRead": 0.6
-    },
-    "rawModel": "gpt-6.2-sol",
-    "rawGroup": "蜜露柑",
-    "group": "蜜露柑（测试分组，勿选）"
-   }
-  ],
-  "claude-fable-5-1": [
-   {
-    "mode": "token",
-    "input": 16,
-    "output": 80,
-    "cacheRead": 1.6,
-    "creditRates": {
-     "input": 16,
-     "output": 80,
-     "cacheRead": 1.6
-    },
-    "rawModel": "claude-fable-5-1",
-    "rawGroup": "claude code专用",
-    "group": "claude code专用（claude code专用 其他客户端不可用）"
-   },
-   {
-    "mode": "token",
-    "input": 16,
-    "output": 80,
-    "cacheRead": 1.6,
-    "creditRates": {
-     "input": 16,
-     "output": 80,
-     "cacheRead": 1.6
-    },
-    "rawModel": "claude-fable-5-1",
-    "rawGroup": "胭脂莓",
-    "group": "胭脂莓（备用高价小克渠道）"
-   },
-   {
-    "mode": "token",
-    "input": 24,
-    "output": 120,
-    "cacheRead": 2.4,
-    "creditRates": {
-     "input": 24,
-     "output": 120,
-     "cacheRead": 2.4
-    },
-    "rawModel": "claude-fable-5-1",
-    "rawGroup": "龙晴荔",
-    "group": "龙晴荔（超级贵的小克,寒冬给需要的老师）"
-   }
-  ],
-  "claude-opus-4-7": [
-   {
-    "mode": "token",
-    "input": 8,
-    "output": 40,
-    "cacheRead": 0.8,
-    "creditRates": {
-     "input": 8,
-     "output": 40,
-     "cacheRead": 0.8
-    },
-    "rawModel": "claude-opus-4-7",
-    "rawGroup": "claude code专用",
-    "group": "claude code专用（claude code专用 其他客户端不可用）"
-   },
-   {
-    "mode": "token",
-    "input": 8,
-    "output": 40,
-    "cacheRead": 0.8,
-    "creditRates": {
-     "input": 8,
-     "output": 40,
-     "cacheRead": 0.8
-    },
-    "rawModel": "claude-opus-4-7",
-    "rawGroup": "胭脂莓",
-    "group": "胭脂莓（备用高价小克渠道）"
-   },
-   {
-    "mode": "token",
-    "input": 12,
-    "output": 60,
-    "cacheRead": 1.2,
-    "creditRates": {
-     "input": 12,
-     "output": 60,
-     "cacheRead": 1.2
-    },
-    "rawModel": "claude-opus-4-7",
-    "rawGroup": "龙晴荔",
-    "group": "龙晴荔（超级贵的小克,寒冬给需要的老师）"
-   },
-   {
-    "mode": "call",
-    "perCall": 0.1,
-    "creditRates": {
-     "perCall": 0.1
-    },
-    "rawModel": "[k-逆向按次-8k]claude-opus-4-7",
-    "rawGroup": "default",
-    "group": "default（默认分组，所有模型都在这里）"
-   },
-   {
-    "mode": "call",
-    "perCall": 0.1,
-    "creditRates": {
-     "perCall": 0.1
-    },
-    "rawModel": "[k-逆向按次-8k]claude-opus-4-7",
-    "rawGroup": "珊瑚柚",
-    "group": "珊瑚柚（倍率1，备用分组，没有特殊情况勿选）"
-   },
-   {
-    "mode": "call",
-    "perCall": 0.1,
-    "creditRates": {
-     "perCall": 0.1
-    },
-    "rawModel": "[k-逆向按次-8k]claude-opus-4-7",
-    "rawGroup": "雪椰芯",
-    "group": "雪椰芯（官方正向哈基米，稳定好吃）"
-   }
-  ],
-  "gemini-helium": [
-   {
-    "mode": "call",
-    "perCall": 0.03,
-    "creditRates": {
-     "perCall": 0.03
-    },
-    "rawModel": "[as-pg]gemini-helium",
-    "rawGroup": "default",
-    "group": "default（默认分组，所有模型都在这里）"
-   },
-   {
-    "mode": "call",
-    "perCall": 0.03,
-    "creditRates": {
-     "perCall": 0.03
-    },
-    "rawModel": "[as-pg]gemini-helium",
-    "rawGroup": "珊瑚柚",
-    "group": "珊瑚柚（倍率1，备用分组，没有特殊情况勿选）"
-   },
-   {
-    "mode": "call",
-    "perCall": 0.03,
-    "creditRates": {
-     "perCall": 0.03
-    },
-    "rawModel": "[as-pg]gemini-helium",
-    "rawGroup": "雪椰芯",
-    "group": "雪椰芯（官方正向哈基米，稳定好吃）"
-   }
-  ],
-  "gemini-4-carbon": [
-   {
-    "mode": "token",
-    "input": 12.8,
-    "output": 64,
-    "cacheRead": 12.8,
-    "creditRates": {
-     "input": 12.8,
-     "output": 64,
-     "cacheRead": 12.8
-    },
-    "rawModel": "gemini-4-carbon",
-    "rawGroup": "紫晶萄",
-    "group": "紫晶萄（纯正vertex渠道，价高且易风控，但是保真）"
-   },
-   {
-    "mode": "call",
-    "perCall": 0.24,
-    "creditRates": {
-     "perCall": 0.24
-    },
-    "rawModel": "[as-pg-抗截断]gemini-4-carbon",
-    "rawGroup": "default",
-    "group": "default（默认分组，所有模型都在这里）"
-   },
-   {
-    "mode": "call",
-    "perCall": 0.24,
-    "creditRates": {
-     "perCall": 0.24
-    },
-    "rawModel": "[as-pg]gemini-4-carbon",
-    "rawGroup": "default",
-    "group": "default（默认分组，所有模型都在这里）"
-   },
-   {
-    "mode": "call",
-    "perCall": 0.24,
-    "creditRates": {
-     "perCall": 0.24
-    },
-    "rawModel": "[as-pg-抗截断]gemini-4-carbon",
-    "rawGroup": "珊瑚柚",
-    "group": "珊瑚柚（倍率1，备用分组，没有特殊情况勿选）"
-   },
-   {
-    "mode": "call",
-    "perCall": 0.24,
-    "creditRates": {
-     "perCall": 0.24
-    },
-    "rawModel": "[as-pg-抗截断]gemini-4-carbon",
-    "rawGroup": "雪椰芯",
-    "group": "雪椰芯（官方正向哈基米，稳定好吃）"
-   },
-   {
-    "mode": "call",
-    "perCall": 0.24,
-    "creditRates": {
-     "perCall": 0.24
-    },
-    "rawModel": "[as-pg]gemini-4-carbon",
-    "rawGroup": "珊瑚柚",
-    "group": "珊瑚柚（倍率1，备用分组，没有特殊情况勿选）"
-   },
-   {
-    "mode": "call",
-    "perCall": 0.24,
-    "creditRates": {
-     "perCall": 0.24
-    },
-    "rawModel": "[as-pg]gemini-4-carbon",
-    "rawGroup": "雪椰芯",
-    "group": "雪椰芯（官方正向哈基米，稳定好吃）"
-   }
-  ],
-  "gpt-6-2-astra": [
-   {
-    "mode": "token",
-    "input": 4.8,
-    "output": 24,
-    "cacheRead": 0.24,
-    "creditRates": {
-     "input": 4.8,
-     "output": 24,
-     "cacheRead": 0.24
-    },
-    "rawModel": "gpt-6.2-astra",
-    "rawGroup": "default",
-    "group": "default（默认分组，所有模型都在这里）"
-   },
-   {
-    "mode": "token",
-    "input": 4.8,
-    "output": 24,
-    "cacheRead": 0.24,
-    "creditRates": {
-     "input": 4.8,
-     "output": 24,
-     "cacheRead": 0.24
-    },
-    "rawModel": "gpt-6.2-astra",
-    "rawGroup": "codex专用",
-    "group": "codex专用（codex专用）"
-   },
-   {
-    "mode": "token",
-    "input": 4.8,
-    "output": 24,
-    "cacheRead": 0.24,
-    "creditRates": {
-     "input": 4.8,
-     "output": 24,
-     "cacheRead": 0.24
-    },
-    "rawModel": "gpt-6.2-astra",
-    "rawGroup": "雪椰芯",
-    "group": "雪椰芯（官方正向哈基米，稳定好吃）"
-   },
-   {
-    "mode": "token",
-    "input": 48,
-    "output": 240,
-    "cacheRead": 2.4,
-    "creditRates": {
-     "input": 48,
-     "output": 240,
-     "cacheRead": 2.4
-    },
-    "rawModel": "gpt-6.2-astra",
-    "rawGroup": "蜜露柑",
-    "group": "蜜露柑（测试分组，勿选）"
-   }
-  ],
-  "gemini-3-1-flash-lite": [
-   {
-    "mode": "call",
-    "perCall": 0.01,
-    "creditRates": {
-     "perCall": 0.01
-    },
-    "rawModel": "[as-pg]gemini-3.1-flash-lite",
-    "rawGroup": "default",
-    "group": "default（默认分组，所有模型都在这里）"
-   },
-   {
-    "mode": "call",
-    "perCall": 0.01,
-    "creditRates": {
-     "perCall": 0.01
-    },
-    "rawModel": "[as-pg]gemini-3.1-flash-lite",
-    "rawGroup": "珊瑚柚",
-    "group": "珊瑚柚（倍率1，备用分组，没有特殊情况勿选）"
-   },
-   {
-    "mode": "call",
-    "perCall": 0.01,
-    "creditRates": {
-     "perCall": 0.01
-    },
-    "rawModel": "[as-pg]gemini-3.1-flash-lite",
-    "rawGroup": "雪椰芯",
-    "group": "雪椰芯（官方正向哈基米，稳定好吃）"
-   }
-  ],
-  "glm-5-3": [
-   {
-    "mode": "token",
-    "input": 3.2,
-    "output": 11.2,
-    "cacheRead": 2,
-    "creditRates": {
-     "input": 3.2,
-     "output": 11.2,
-     "cacheRead": 2
-    },
-    "rawModel": "glm-5.3",
-    "rawGroup": "default",
-    "group": "default（默认分组，所有模型都在这里）"
-   },
-   {
-    "mode": "token",
-    "input": 3.2,
-    "output": 11.2,
-    "cacheRead": 2,
-    "creditRates": {
-     "input": 3.2,
-     "output": 11.2,
-     "cacheRead": 2
-    },
-    "rawModel": "glm-5.3",
-    "rawGroup": "珊瑚柚",
-    "group": "珊瑚柚（倍率1，备用分组，没有特殊情况勿选）"
-   },
-   {
-    "mode": "token",
-    "input": 3.2,
-    "output": 11.2,
-    "cacheRead": 2,
-    "creditRates": {
-     "input": 3.2,
-     "output": 11.2,
-     "cacheRead": 2
-    },
-    "rawModel": "glm-5.3",
-    "rawGroup": "雪椰芯",
-    "group": "雪椰芯（官方正向哈基米，稳定好吃）"
-   },
-   {
-    "mode": "call",
-    "perCall": 0.06,
-    "creditRates": {
-     "perCall": 0.06
-    },
-    "rawModel": "[次]glm-5.3",
-    "rawGroup": "default",
-    "group": "default（默认分组，所有模型都在这里）"
-   },
-   {
-    "mode": "call",
-    "perCall": 0.06,
-    "creditRates": {
-     "perCall": 0.06
-    },
-    "rawModel": "[次]glm-5.3",
-    "rawGroup": "珊瑚柚",
-    "group": "珊瑚柚（倍率1，备用分组，没有特殊情况勿选）"
-   },
-   {
-    "mode": "call",
-    "perCall": 0.06,
-    "creditRates": {
-     "perCall": 0.06
-    },
-    "rawModel": "[次]glm-5.3",
-    "rawGroup": "雪椰芯",
-    "group": "雪椰芯（官方正向哈基米，稳定好吃）"
-   }
-  ],
-  "claude-opus-4-8": [
-   {
-    "mode": "token",
-    "input": 8,
-    "output": 40,
-    "cacheRead": 0.8,
-    "creditRates": {
-     "input": 8,
-     "output": 40,
-     "cacheRead": 0.8
-    },
-    "rawModel": "claude-opus-4-8",
-    "rawGroup": "claude code专用",
-    "group": "claude code专用（claude code专用 其他客户端不可用）"
-   },
-   {
-    "mode": "token",
-    "input": 8,
-    "output": 40,
-    "cacheRead": 0.8,
-    "creditRates": {
-     "input": 8,
-     "output": 40,
-     "cacheRead": 0.8
-    },
-    "rawModel": "claude-opus-4-8",
-    "rawGroup": "胭脂莓",
-    "group": "胭脂莓（备用高价小克渠道）"
-   },
-   {
-    "mode": "token",
-    "input": 12,
-    "output": 60,
-    "cacheRead": 1.2,
-    "creditRates": {
-     "input": 12,
-     "output": 60,
-     "cacheRead": 1.2
-    },
-    "rawModel": "claude-opus-4-8",
-    "rawGroup": "龙晴荔",
-    "group": "龙晴荔（超级贵的小克,寒冬给需要的老师）"
-   },
-   {
-    "mode": "call",
-    "perCall": 0.1,
-    "creditRates": {
-     "perCall": 0.1
-    },
-    "rawModel": "[k-逆向按次-8k]claude-opus-4-8",
-    "rawGroup": "default",
-    "group": "default（默认分组，所有模型都在这里）"
-   },
-   {
-    "mode": "call",
-    "perCall": 0.1,
-    "creditRates": {
-     "perCall": 0.1
-    },
-    "rawModel": "[k-逆向按次-8k]claude-opus-4-8",
-    "rawGroup": "珊瑚柚",
-    "group": "珊瑚柚（倍率1，备用分组，没有特殊情况勿选）"
-   },
-   {
-    "mode": "call",
-    "perCall": 0.1,
-    "creditRates": {
-     "perCall": 0.1
-    },
-    "rawModel": "[k-逆向按次-8k]claude-opus-4-8",
-    "rawGroup": "雪椰芯",
-    "group": "雪椰芯（官方正向哈基米，稳定好吃）"
-   }
-  ],
-  "gpt-5-6-terra": [
-   {
-    "mode": "token",
-    "input": 1.5,
-    "output": 9,
-    "cacheRead": 0.15,
-    "creditRates": {
-     "input": 1.5,
-     "output": 9,
-     "cacheRead": 0.15
-    },
-    "rawModel": "gpt-5.6-terra",
-    "rawGroup": "default",
-    "group": "default（默认分组，所有模型都在这里）"
-   },
-   {
-    "mode": "token",
-    "input": 1.5,
-    "output": 9,
-    "cacheRead": 0.15,
-    "creditRates": {
-     "input": 1.5,
-     "output": 9,
-     "cacheRead": 0.15
-    },
-    "rawModel": "gpt-5.6-terra",
-    "rawGroup": "codex专用",
-    "group": "codex专用（codex专用）"
-   },
-   {
-    "mode": "token",
-    "input": 1.5,
-    "output": 9,
-    "cacheRead": 0.15,
-    "creditRates": {
-     "input": 1.5,
-     "output": 9,
-     "cacheRead": 0.15
-    },
-    "rawModel": "gpt-5.6-terra",
-    "rawGroup": "雪椰芯",
-    "group": "雪椰芯（官方正向哈基米，稳定好吃）"
-   },
-   {
-    "mode": "token",
-    "input": 15,
-    "output": 90,
-    "cacheRead": 1.5,
-    "creditRates": {
-     "input": 15,
-     "output": 90,
-     "cacheRead": 1.5
-    },
-    "rawModel": "gpt-5.6-terra",
+    "rawModel": "claude-sonnet-4.6",
     "rawGroup": "蜜露柑",
     "group": "蜜露柑（测试分组，勿选）"
    }
@@ -3012,232 +3092,78 @@
     "group": "蜜露柑（测试分组，勿选）"
    }
   ],
-  "glm-5-1": [
-   {
-    "mode": "call",
-    "perCall": 0.04,
-    "creditRates": {
-     "perCall": 0.04
-    },
-    "rawModel": "[次]glm-5.1",
-    "rawGroup": "default",
-    "group": "default（默认分组，所有模型都在这里）"
-   },
-   {
-    "mode": "call",
-    "perCall": 0.04,
-    "creditRates": {
-     "perCall": 0.04
-    },
-    "rawModel": "[次]glm-5.1",
-    "rawGroup": "珊瑚柚",
-    "group": "珊瑚柚（倍率1，备用分组，没有特殊情况勿选）"
-   },
-   {
-    "mode": "call",
-    "perCall": 0.04,
-    "creditRates": {
-     "perCall": 0.04
-    },
-    "rawModel": "[次]glm-5.1",
-    "rawGroup": "雪椰芯",
-    "group": "雪椰芯（官方正向哈基米，稳定好吃）"
-   }
-  ],
-  "gemini-3-flash-preview": [
-   {
-    "mode": "call",
-    "perCall": 0.015,
-    "creditRates": {
-     "perCall": 0.015
-    },
-    "rawModel": "[as-pg]gemini-3-flash-preview",
-    "rawGroup": "default",
-    "group": "default（默认分组，所有模型都在这里）"
-   },
-   {
-    "mode": "call",
-    "perCall": 0.015,
-    "creditRates": {
-     "perCall": 0.015
-    },
-    "rawModel": "[as-pg]gemini-3-flash-preview",
-    "rawGroup": "珊瑚柚",
-    "group": "珊瑚柚（倍率1，备用分组，没有特殊情况勿选）"
-   },
-   {
-    "mode": "call",
-    "perCall": 0.015,
-    "creditRates": {
-     "perCall": 0.015
-    },
-    "rawModel": "[as-pg]gemini-3-flash-preview",
-    "rawGroup": "雪椰芯",
-    "group": "雪椰芯（官方正向哈基米，稳定好吃）"
-   }
-  ],
-  "claude-opus-5-thinking": [
+  "gpt-5-6-sol": [
    {
     "mode": "token",
-    "input": 8,
-    "output": 40,
-    "cacheRead": 0.8,
+    "input": 3,
+    "output": 18,
+    "cacheRead": 0.3,
     "creditRates": {
-     "input": 8,
-     "output": 40,
-     "cacheRead": 0.8
+     "input": 3,
+     "output": 18,
+     "cacheRead": 0.3
     },
-    "rawModel": "claude-opus-5-thinking",
-    "rawGroup": "claude code专用",
-    "group": "claude code专用（claude code专用 其他客户端不可用）"
-   },
-   {
-    "mode": "token",
-    "input": 8,
-    "output": 40,
-    "cacheRead": 0.8,
-    "creditRates": {
-     "input": 8,
-     "output": 40,
-     "cacheRead": 0.8
-    },
-    "rawModel": "claude-opus-5-thinking",
-    "rawGroup": "胭脂莓",
-    "group": "胭脂莓（备用高价小克渠道）"
-   },
-   {
-    "mode": "token",
-    "input": 12,
-    "output": 60,
-    "cacheRead": 1.2,
-    "creditRates": {
-     "input": 12,
-     "output": 60,
-     "cacheRead": 1.2
-    },
-    "rawModel": "claude-opus-5-thinking",
-    "rawGroup": "龙晴荔",
-    "group": "龙晴荔（超级贵的小克,寒冬给需要的老师）"
-   }
-  ],
-  "gpt-6-sol": [
-   {
-    "mode": "token",
-    "input": 1.2,
-    "output": 6,
-    "cacheRead": 0.12,
-    "creditRates": {
-     "input": 1.2,
-     "output": 6,
-     "cacheRead": 0.12
-    },
-    "rawModel": "gpt-6-sol",
+    "rawModel": "gpt-5.6-sol",
     "rawGroup": "default",
     "group": "default（默认分组，所有模型都在这里）"
    },
    {
     "mode": "token",
-    "input": 1.2,
-    "output": 6,
-    "cacheRead": 0.12,
+    "input": 3,
+    "output": 18,
+    "cacheRead": 0.3,
     "creditRates": {
-     "input": 1.2,
-     "output": 6,
-     "cacheRead": 0.12
+     "input": 3,
+     "output": 18,
+     "cacheRead": 0.3
     },
-    "rawModel": "gpt-6-sol",
+    "rawModel": "gpt-5.6-sol",
     "rawGroup": "codex专用",
     "group": "codex专用（codex专用）"
    },
    {
     "mode": "token",
-    "input": 1.2,
-    "output": 6,
-    "cacheRead": 0.12,
+    "input": 3,
+    "output": 18,
+    "cacheRead": 0.3,
     "creditRates": {
-     "input": 1.2,
-     "output": 6,
-     "cacheRead": 0.12
+     "input": 3,
+     "output": 18,
+     "cacheRead": 0.3
     },
-    "rawModel": "gpt-6-sol",
+    "rawModel": "gpt-5.6-sol",
     "rawGroup": "雪椰芯",
     "group": "雪椰芯（官方正向哈基米，稳定好吃）"
    },
    {
     "mode": "token",
-    "input": 12,
-    "output": 60,
-    "cacheRead": 1.2,
+    "input": 30,
+    "output": 180,
+    "cacheRead": 3,
     "creditRates": {
-     "input": 12,
-     "output": 60,
-     "cacheRead": 1.2
+     "input": 30,
+     "output": 180,
+     "cacheRead": 3
     },
-    "rawModel": "gpt-6-sol",
+    "rawModel": "gpt-5.6-sol",
     "rawGroup": "蜜露柑",
     "group": "蜜露柑（测试分组，勿选）"
    }
   ],
-  "gemini-3-5-flash-lite": [
-   {
-    "mode": "call",
-    "perCall": 0.01,
-    "creditRates": {
-     "perCall": 0.01
-    },
-    "rawModel": "[as-pg]gemini-3.5-flash-lite",
-    "rawGroup": "default",
-    "group": "default（默认分组，所有模型都在这里）"
-   },
-   {
-    "mode": "call",
-    "perCall": 0.01,
-    "creditRates": {
-     "perCall": 0.01
-    },
-    "rawModel": "[as-pg]gemini-3.5-flash-lite",
-    "rawGroup": "珊瑚柚",
-    "group": "珊瑚柚（倍率1，备用分组，没有特殊情况勿选）"
-   },
-   {
-    "mode": "call",
-    "perCall": 0.01,
-    "creditRates": {
-     "perCall": 0.01
-    },
-    "rawModel": "[as-pg]gemini-3.5-flash-lite",
-    "rawGroup": "雪椰芯",
-    "group": "雪椰芯（官方正向哈基米，稳定好吃）"
-   }
-  ],
-  "claude-sonnet-5-5": [
+  "claude-sonnet-5": [
    {
     "mode": "token",
-    "input": 3.2,
-    "output": 16,
-    "cacheRead": 0.32,
+    "input": 4.8,
+    "output": 24,
+    "cacheRead": 0.48,
     "creditRates": {
-     "input": 3.2,
-     "output": 16,
-     "cacheRead": 0.32
+     "input": 4.8,
+     "output": 24,
+     "cacheRead": 0.48
     },
-    "rawModel": "claude-sonnet-5-5",
+    "rawModel": "claude-sonnet-5",
     "rawGroup": "claude code专用",
     "group": "claude code专用（claude code专用 其他客户端不可用）"
-   },
-   {
-    "mode": "token",
-    "input": 3.2,
-    "output": 16,
-    "cacheRead": 0.32,
-    "creditRates": {
-     "input": 3.2,
-     "output": 16,
-     "cacheRead": 0.32
-    },
-    "rawModel": "claude-sonnet-5-5",
-    "rawGroup": "胭脂莓",
-    "group": "胭脂莓（备用高价小克渠道）"
    },
    {
     "mode": "token",
@@ -3249,41 +3175,235 @@
      "output": 24,
      "cacheRead": 0.48
     },
-    "rawModel": "claude-sonnet-5-5",
+    "rawModel": "claude-sonnet-5",
+    "rawGroup": "胭脂莓",
+    "group": "胭脂莓（备用高价小克渠道）"
+   },
+   {
+    "mode": "token",
+    "input": 7.2,
+    "output": 36,
+    "cacheRead": 0.72,
+    "creditRates": {
+     "input": 7.2,
+     "output": 36,
+     "cacheRead": 0.72
+    },
+    "rawModel": "claude-sonnet-5",
     "rawGroup": "龙晴荔",
     "group": "龙晴荔（超级贵的小克,寒冬给需要的老师）"
    }
   ],
-  "gemini-4-carbon-low": [
+  "gemini-3-6-flash": [
    {
     "mode": "call",
-    "perCall": 0.24,
+    "perCall": 0.015,
     "creditRates": {
-     "perCall": 0.24
+     "perCall": 0.015
     },
-    "rawModel": "[as-pg]gemini-4-carbon-low",
+    "rawModel": "[as-pg]gemini-3.6-flash",
     "rawGroup": "default",
     "group": "default（默认分组，所有模型都在这里）"
    },
    {
     "mode": "call",
-    "perCall": 0.24,
+    "perCall": 0.015,
     "creditRates": {
-     "perCall": 0.24
+     "perCall": 0.015
     },
-    "rawModel": "[as-pg]gemini-4-carbon-low",
+    "rawModel": "[as-pg]gemini-3.6-flash",
     "rawGroup": "珊瑚柚",
     "group": "珊瑚柚（倍率1，备用分组，没有特殊情况勿选）"
    },
    {
     "mode": "call",
-    "perCall": 0.24,
+    "perCall": 0.015,
     "creditRates": {
-     "perCall": 0.24
+     "perCall": 0.015
     },
-    "rawModel": "[as-pg]gemini-4-carbon-low",
+    "rawModel": "[as-pg]gemini-3.6-flash",
     "rawGroup": "雪椰芯",
     "group": "雪椰芯（官方正向哈基米，稳定好吃）"
+   }
+  ],
+  "claude-haiku-4-5-thinking": [
+   {
+    "mode": "token",
+    "input": 750,
+    "output": 3750,
+    "cacheRead": null,
+    "creditRates": {
+     "input": 750,
+     "output": 3750,
+     "cacheRead": null
+    },
+    "rawModel": "claude-haiku-4.5-thinking",
+    "rawGroup": "蜜露柑",
+    "group": "蜜露柑（测试分组，勿选）"
+   }
+  ],
+  "claude-sonnet-4-6-thinking": [
+   {
+    "mode": "token",
+    "input": 4.8,
+    "output": 24,
+    "cacheRead": 0.48,
+    "creditRates": {
+     "input": 4.8,
+     "output": 24,
+     "cacheRead": 0.48
+    },
+    "rawModel": "claude-sonnet-4-6-thinking",
+    "rawGroup": "claude code专用",
+    "group": "claude code专用（claude code专用 其他客户端不可用）"
+   },
+   {
+    "mode": "token",
+    "input": 4.8,
+    "output": 24,
+    "cacheRead": 0.48,
+    "creditRates": {
+     "input": 4.8,
+     "output": 24,
+     "cacheRead": 0.48
+    },
+    "rawModel": "claude-sonnet-4-6-thinking",
+    "rawGroup": "胭脂莓",
+    "group": "胭脂莓（备用高价小克渠道）"
+   },
+   {
+    "mode": "token",
+    "input": 7.2,
+    "output": 36,
+    "cacheRead": 0.72,
+    "creditRates": {
+     "input": 7.2,
+     "output": 36,
+     "cacheRead": 0.72
+    },
+    "rawModel": "claude-sonnet-4-6-thinking",
+    "rawGroup": "龙晴荔",
+    "group": "龙晴荔（超级贵的小克,寒冬给需要的老师）"
+   },
+   {
+    "mode": "token",
+    "input": 750,
+    "output": 3750,
+    "cacheRead": null,
+    "creditRates": {
+     "input": 750,
+     "output": 3750,
+     "cacheRead": null
+    },
+    "rawModel": "claude-sonnet-4.6-thinking",
+    "rawGroup": "蜜露柑",
+    "group": "蜜露柑（测试分组，勿选）"
+   }
+  ],
+  "gpt-6-3-astra": [
+   {
+    "mode": "token",
+    "input": 4.8,
+    "output": 24,
+    "cacheRead": 0.24,
+    "creditRates": {
+     "input": 4.8,
+     "output": 24,
+     "cacheRead": 0.24
+    },
+    "rawModel": "gpt-6.3-astra",
+    "rawGroup": "default",
+    "group": "default（默认分组，所有模型都在这里）"
+   },
+   {
+    "mode": "token",
+    "input": 4.8,
+    "output": 24,
+    "cacheRead": 0.24,
+    "creditRates": {
+     "input": 4.8,
+     "output": 24,
+     "cacheRead": 0.24
+    },
+    "rawModel": "gpt-6.3-astra",
+    "rawGroup": "codex专用",
+    "group": "codex专用（codex专用）"
+   },
+   {
+    "mode": "token",
+    "input": 4.8,
+    "output": 24,
+    "cacheRead": 0.24,
+    "creditRates": {
+     "input": 4.8,
+     "output": 24,
+     "cacheRead": 0.24
+    },
+    "rawModel": "gpt-6.3-astra",
+    "rawGroup": "雪椰芯",
+    "group": "雪椰芯（官方正向哈基米，稳定好吃）"
+   },
+   {
+    "mode": "token",
+    "input": 48,
+    "output": 240,
+    "cacheRead": 2.4,
+    "creditRates": {
+     "input": 48,
+     "output": 240,
+     "cacheRead": 2.4
+    },
+    "rawModel": "gpt-6.3-astra",
+    "rawGroup": "蜜露柑",
+    "group": "蜜露柑（测试分组，勿选）"
+   }
+  ],
+  "gemini-helium": [
+   {
+    "mode": "call",
+    "perCall": 0.03,
+    "creditRates": {
+     "perCall": 0.03
+    },
+    "rawModel": "[as-pg]gemini-helium",
+    "rawGroup": "default",
+    "group": "default（默认分组，所有模型都在这里）"
+   },
+   {
+    "mode": "call",
+    "perCall": 0.03,
+    "creditRates": {
+     "perCall": 0.03
+    },
+    "rawModel": "[as-pg]gemini-helium",
+    "rawGroup": "珊瑚柚",
+    "group": "珊瑚柚（倍率1，备用分组，没有特殊情况勿选）"
+   },
+   {
+    "mode": "call",
+    "perCall": 0.03,
+    "creditRates": {
+     "perCall": 0.03
+    },
+    "rawModel": "[as-pg]gemini-helium",
+    "rawGroup": "雪椰芯",
+    "group": "雪椰芯（官方正向哈基米，稳定好吃）"
+   }
+  ],
+  "gemini-4-argon": [
+   {
+    "mode": "token",
+    "input": 12.8,
+    "output": 64,
+    "cacheRead": 12.8,
+    "creditRates": {
+     "input": 12.8,
+     "output": 64,
+     "cacheRead": 12.8
+    },
+    "rawModel": "gemini-4-argon",
+    "rawGroup": "紫晶萄",
+    "group": "紫晶萄（纯正vertex渠道，价高且易风控，但是保真）"
    }
   ],
   "gemini-2-5-pro": [
@@ -3314,156 +3434,6 @@
      "perCall": 0.1
     },
     "rawModel": "[ep-按次计费]gemini-2.5-pro",
-    "rawGroup": "雪椰芯",
-    "group": "雪椰芯（官方正向哈基米，稳定好吃）"
-   }
-  ],
-  "claude-opus-4-5": [
-   {
-    "mode": "token",
-    "input": 750,
-    "output": 3750,
-    "cacheRead": null,
-    "creditRates": {
-     "input": 750,
-     "output": 3750,
-     "cacheRead": null
-    },
-    "rawModel": "claude-opus-4.5",
-    "rawGroup": "蜜露柑",
-    "group": "蜜露柑（测试分组，勿选）"
-   }
-  ],
-  "claude-sonnet-4-5": [
-   {
-    "mode": "token",
-    "input": 750,
-    "output": 3750,
-    "cacheRead": null,
-    "creditRates": {
-     "input": 750,
-     "output": 3750,
-     "cacheRead": null
-    },
-    "rawModel": "claude-sonnet-4.5",
-    "rawGroup": "蜜露柑",
-    "group": "蜜露柑（测试分组，勿选）"
-   }
-  ],
-  "claude-fable-5-2": [
-   {
-    "mode": "token",
-    "input": 12.8,
-    "output": 64,
-    "cacheRead": 0.32,
-    "creditRates": {
-     "input": 12.8,
-     "output": 64,
-     "cacheRead": 0.32
-    },
-    "rawModel": "claude-fable-5-2",
-    "rawGroup": "claude code专用",
-    "group": "claude code专用（claude code专用 其他客户端不可用）"
-   },
-   {
-    "mode": "token",
-    "input": 12.8,
-    "output": 64,
-    "cacheRead": 0.32,
-    "creditRates": {
-     "input": 12.8,
-     "output": 64,
-     "cacheRead": 0.32
-    },
-    "rawModel": "claude-fable-5-2",
-    "rawGroup": "胭脂莓",
-    "group": "胭脂莓（备用高价小克渠道）"
-   },
-   {
-    "mode": "token",
-    "input": 19.2,
-    "output": 96,
-    "cacheRead": 0.48,
-    "creditRates": {
-     "input": 19.2,
-     "output": 96,
-     "cacheRead": 0.48
-    },
-    "rawModel": "claude-fable-5-2",
-    "rawGroup": "龙晴荔",
-    "group": "龙晴荔（超级贵的小克,寒冬给需要的老师）"
-   }
-  ],
-  "claude-opus-5-5": [
-   {
-    "mode": "token",
-    "input": 6.4,
-    "output": 32,
-    "cacheRead": 0.32,
-    "creditRates": {
-     "input": 6.4,
-     "output": 32,
-     "cacheRead": 0.32
-    },
-    "rawModel": "claude-opus-5-5",
-    "rawGroup": "claude code专用",
-    "group": "claude code专用（claude code专用 其他客户端不可用）"
-   },
-   {
-    "mode": "token",
-    "input": 6.4,
-    "output": 32,
-    "cacheRead": 0.32,
-    "creditRates": {
-     "input": 6.4,
-     "output": 32,
-     "cacheRead": 0.32
-    },
-    "rawModel": "claude-opus-5-5",
-    "rawGroup": "胭脂莓",
-    "group": "胭脂莓（备用高价小克渠道）"
-   },
-   {
-    "mode": "token",
-    "input": 9.6,
-    "output": 48,
-    "cacheRead": 0.48,
-    "creditRates": {
-     "input": 9.6,
-     "output": 48,
-     "cacheRead": 0.48
-    },
-    "rawModel": "claude-opus-5-5",
-    "rawGroup": "龙晴荔",
-    "group": "龙晴荔（超级贵的小克,寒冬给需要的老师）"
-   },
-   {
-    "mode": "call",
-    "perCall": 0.1,
-    "creditRates": {
-     "perCall": 0.1
-    },
-    "rawModel": "[k-逆向按次-8k]claude-opus-5-5",
-    "rawGroup": "default",
-    "group": "default（默认分组，所有模型都在这里）"
-   },
-   {
-    "mode": "call",
-    "perCall": 0.1,
-    "creditRates": {
-     "perCall": 0.1
-    },
-    "rawModel": "[k-逆向按次-8k]claude-opus-5-5",
-    "rawGroup": "珊瑚柚",
-    "group": "珊瑚柚（倍率1，备用分组，没有特殊情况勿选）"
-   },
-   {
-    "mode": "call",
-    "perCall": 0.1,
-    "creditRates": {
-     "perCall": 0.1
-    },
-    "rawModel": "[k-逆向按次-8k]claude-opus-5-5",
     "rawGroup": "雪椰芯",
     "group": "雪椰芯（官方正向哈基米，稳定好吃）"
    }
