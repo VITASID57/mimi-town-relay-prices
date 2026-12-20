@@ -1,6 +1,6 @@
 {
  "pricingVersion": 2,
- "checkedAt": "2026-12-20",
+ "checkedAt": "2026-12-21",
  "recharge": {
   "rate": 0.2,
   "known": true
@@ -19,20 +19,6 @@
    "rawModel": "claude-opus-4-6",
    "rawGroup": "cursor",
    "group": "cursor（cursorClaude）"
-  },
-  "claude-opus-4-6-thinking": {
-   "mode": "token",
-   "input": 6,
-   "output": 30,
-   "cacheRead": 0.199999999998,
-   "creditRates": {
-    "input": 30,
-    "output": 150,
-    "cacheRead": 0.99999999999
-   },
-   "rawModel": "claude-opus-4-6-thinking",
-   "rawGroup": "cc_stable",
-   "group": "cc_stable（claudecode稳定分组，2倍计价）"
   },
   "claude-opus-5-5": {
    "mode": "token",
@@ -104,22 +90,6 @@
      "cacheRead": 1
     },
     "rawModel": "claude-opus-4-6",
-    "rawGroup": "cc_stable",
-    "group": "cc_stable（claudecode稳定分组，2倍计价）"
-   }
-  ],
-  "claude-opus-4-6-thinking": [
-   {
-    "mode": "token",
-    "input": 6,
-    "output": 30,
-    "cacheRead": 0.199999999998,
-    "creditRates": {
-     "input": 30,
-     "output": 150,
-     "cacheRead": 0.99999999999
-    },
-    "rawModel": "claude-opus-4-6-thinking",
     "rawGroup": "cc_stable",
     "group": "cc_stable（claudecode稳定分组，2倍计价）"
    }
