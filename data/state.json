@@ -1,142 +1,144 @@
 {
- "updatedAt": "2026-12-22",
+ "updatedAt": "2026-12-23",
  "sites": {
   "ckff": {
-   "lastOkAt": "2026-12-22",
+   "lastOkAt": "2026-12-23",
    "failStreak": 0
   },
   "dzzi": {
-   "lastOkAt": "2026-12-22",
+   "lastOkAt": "2026-12-23",
    "failStreak": 0
   },
   "gemai": {
-   "lastOkAt": "2026-12-22",
+   "lastOkAt": "2026-12-23",
    "failStreak": 0
   },
   "ekan8": {
-   "lastOkAt": "2026-12-22",
+   "lastOkAt": "2026-12-23",
    "failStreak": 0
   },
   "qiyiguo": {
-   "lastOkAt": "2026-12-22",
+   "lastOkAt": "2026-12-23",
    "failStreak": 0
   },
   "msuicode": {
-   "lastOkAt": "2026-12-22",
+   "lastOkAt": "2026-12-23",
    "failStreak": 0
   },
   "camel": {
-   "lastOkAt": "2026-12-22",
+   "lastOkAt": "2026-12-23",
    "failStreak": 0
   },
   "jiushi": {
    "lastOkAt": "2026-12-22",
-   "failStreak": 0
+   "lastFailureAt": "2026-12-23",
+   "failStreak": 1,
+   "lastError": "UND_ERR_CONNECT_TIMEOUT"
   },
   "cc-coding": {
    "lastOkAt": "2026-11-18",
-   "lastFailureAt": "2026-12-22",
-   "failStreak": 34,
+   "lastFailureAt": "2026-12-23",
+   "failStreak": 35,
    "lastError": "ERR_TLS_CERT_ALTNAME_INVALID"
   },
   "chintao": {
    "lastOkAt": null,
-   "lastFailureAt": "2026-12-22",
-   "failStreak": 87,
+   "lastFailureAt": "2026-12-23",
+   "failStreak": 88,
    "lastError": "ENOTFOUND"
   },
   "dawclaude": {
-   "lastOkAt": "2026-12-22",
+   "lastOkAt": "2026-12-23",
    "failStreak": 0
   },
   "fate86": {
-   "lastOkAt": "2026-12-22",
+   "lastOkAt": "2026-12-23",
    "failStreak": 0
   },
   "fuka": {
    "lastOkAt": "2026-11-05",
-   "lastFailureAt": "2026-12-22",
-   "failStreak": 46,
+   "lastFailureAt": "2026-12-23",
+   "failStreak": 47,
    "lastError": "HTTP 401"
   },
   "goodream": {
    "lastOkAt": "2026-10-31",
-   "lastFailureAt": "2026-12-22",
-   "failStreak": 51,
+   "lastFailureAt": "2026-12-23",
+   "failStreak": 52,
    "lastError": "HTTP 401"
   },
   "jixiang": {
-   "lastOkAt": "2026-12-22",
+   "lastOkAt": "2026-12-23",
    "failStreak": 0
   },
   "juziqishui": {
-   "lastOkAt": "2026-12-22",
+   "lastOkAt": "2026-12-23",
    "failStreak": 0
   },
   "kbq": {
-   "lastOkAt": "2026-12-22",
+   "lastOkAt": "2026-12-23",
    "failStreak": 0
   },
   "luckylunch": {
-   "lastOkAt": "2026-12-22",
+   "lastOkAt": "2026-12-23",
    "failStreak": 0
   },
   "qwqtao": {
-   "lastOkAt": "2026-12-22",
+   "lastOkAt": "2026-12-23",
    "failStreak": 0
   },
   "rua": {
-   "lastOkAt": "2026-12-22",
+   "lastOkAt": "2026-12-23",
    "failStreak": 0
   },
   "shufulei": {
-   "lastOkAt": "2026-12-22",
+   "lastOkAt": "2026-12-23",
    "failStreak": 0
   },
   "spritnest": {
-   "lastOkAt": "2026-12-22",
+   "lastOkAt": "2026-12-23",
    "failStreak": 0
   },
   "tghan": {
-   "lastOkAt": "2026-12-22",
+   "lastOkAt": "2026-12-23",
    "failStreak": 0
   },
   "uu6": {
-   "lastOkAt": "2026-12-22",
+   "lastOkAt": "2026-12-23",
    "failStreak": 0
   },
   "vapi": {
    "lastOkAt": "2026-11-15",
-   "lastFailureAt": "2026-12-22",
-   "failStreak": 36,
+   "lastFailureAt": "2026-12-23",
+   "failStreak": 37,
    "lastError": "HTTP 404"
   },
   "xfx": {
-   "lastOkAt": "2026-12-22",
+   "lastOkAt": "2026-12-23",
    "failStreak": 0
   },
   "zhailian": {
-   "lastOkAt": "2026-12-22",
+   "lastOkAt": "2026-12-23",
    "failStreak": 0
   },
   "zhiyun": {
-   "lastOkAt": "2026-12-22",
+   "lastOkAt": "2026-12-23",
    "failStreak": 0
   },
   "lantian": {
    "lastOkAt": "2026-11-27",
-   "lastFailureAt": "2026-12-22",
-   "failStreak": 25,
+   "lastFailureAt": "2026-12-23",
+   "failStreak": 26,
    "lastError": "UND_ERR_CONNECT_TIMEOUT"
   },
   "alading": {
    "lastOkAt": null,
-   "lastFailureAt": "2026-12-22",
-   "failStreak": 87,
+   "lastFailureAt": "2026-12-23",
+   "failStreak": 88,
    "lastError": "UND_ERR_CONNECT_TIMEOUT"
   },
   "ebutterfly": {
-   "lastOkAt": "2026-12-22",
+   "lastOkAt": "2026-12-23",
    "failStreak": 0
   }
  }
