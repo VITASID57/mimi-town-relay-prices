@@ -1,58 +1,18 @@
 {
  "pricingVersion": 2,
- "checkedAt": "2026-12-21",
+ "checkedAt": "2026-12-22",
  "recharge": {
   "rate": 1,
   "known": true
  },
  "offers": {
-  "gemini-3-8-flash": {
+  "deepseek-v4-pro": {
    "mode": "call",
-   "perCall": 0.03,
+   "perCall": 0.04,
    "creditRates": {
-    "perCall": 0.03
+    "perCall": 0.04
    },
-   "rawModel": "[ais逆]gemini-3.8-flash",
-   "rawGroup": "default",
-   "group": "default（默认分组）"
-  },
-  "gemini-3-1-pro-preview-search": {
-   "mode": "call",
-   "perCall": 0.065,
-   "creditRates": {
-    "perCall": 0.065
-   },
-   "rawModel": "[满血C]-gemini-3.1-pro-preview-search",
-   "rawGroup": "default",
-   "group": "default（默认分组）"
-  },
-  "gemini-3-5-flash": {
-   "mode": "call",
-   "perCall": 0.03,
-   "creditRates": {
-    "perCall": 0.03
-   },
-   "rawModel": "[ais逆]gemini-3.5-flash",
-   "rawGroup": "default",
-   "group": "default（默认分组）"
-  },
-  "gpt-6-3-astra": {
-   "mode": "call",
-   "perCall": 0.25,
-   "creditRates": {
-    "perCall": 0.25
-   },
-   "rawModel": "gpt-6.3-astra",
-   "rawGroup": "default",
-   "group": "default（默认分组）"
-  },
-  "gemini-3-1-pro-preview": {
-   "mode": "call",
-   "perCall": 0.065,
-   "creditRates": {
-    "perCall": 0.065
-   },
-   "rawModel": "[满血C]gemini-3.1-pro-preview",
+   "rawModel": "deepseek-v4-pro",
    "rawGroup": "default",
    "group": "default（默认分组）"
   },
@@ -66,73 +26,23 @@
    "rawGroup": "default",
    "group": "default（默认分组）"
   },
-  "gpt-6-luna": {
+  "gemini-3-5-flash": {
    "mode": "call",
-   "perCall": 0.05,
+   "perCall": 0.03,
    "creditRates": {
-    "perCall": 0.05
+    "perCall": 0.03
    },
-   "rawModel": "gpt-6-luna",
+   "rawModel": "[ais逆]gemini-3.5-flash",
    "rawGroup": "default",
    "group": "default（默认分组）"
   },
-  "gemini-4-neon": {
+  "gemini-3-8-flash": {
    "mode": "call",
-   "perCall": 0.1,
+   "perCall": 0.03,
    "creditRates": {
-    "perCall": 0.1
+    "perCall": 0.03
    },
-   "rawModel": "[ais逆]gemini-4-neon",
-   "rawGroup": "default",
-   "group": "default（默认分组）"
-  },
-  "deepseek-v4-pro": {
-   "mode": "call",
-   "perCall": 0.04,
-   "creditRates": {
-    "perCall": 0.04
-   },
-   "rawModel": "deepseek-v4-pro",
-   "rawGroup": "default",
-   "group": "default（默认分组）"
-  },
-  "gemini-4-hydrogen-xhigh": {
-   "mode": "call",
-   "perCall": 0.06,
-   "creditRates": {
-    "perCall": 0.06
-   },
-   "rawModel": "gemini-4-hydrogen-xhigh",
-   "rawGroup": "default",
-   "group": "default（默认分组）"
-  },
-  "gpt-5-6-sol": {
-   "mode": "call",
-   "perCall": 0.09,
-   "creditRates": {
-    "perCall": 0.09
-   },
-   "rawModel": "gpt-5.6-sol",
-   "rawGroup": "default",
-   "group": "default（默认分组）"
-  },
-  "gpt-6-2-sol": {
-   "mode": "call",
-   "perCall": 0.08,
-   "creditRates": {
-    "perCall": 0.08
-   },
-   "rawModel": "gpt-6.2-sol",
-   "rawGroup": "default",
-   "group": "default（默认分组）"
-  },
-  "deepseek-v4-1-flash": {
-   "mode": "call",
-   "perCall": 0.05,
-   "creditRates": {
-    "perCall": 0.05
-   },
-   "rawModel": "deepseek-v4.1-flash",
+   "rawModel": "[ais逆]gemini-3.8-flash",
    "rawGroup": "default",
    "group": "default（默认分组）"
   },
@@ -156,13 +66,13 @@
    "rawGroup": "default",
    "group": "default（默认分组）"
   },
-  "gemini-4-carbon": {
+  "gemini-3-1-pro-preview": {
    "mode": "call",
-   "perCall": 0.16,
+   "perCall": 0.065,
    "creditRates": {
-    "perCall": 0.16
+    "perCall": 0.065
    },
-   "rawModel": "[ais逆]gemini-4-carbon",
+   "rawModel": "[满血C]gemini-3.1-pro-preview",
    "rawGroup": "default",
    "group": "default（默认分组）"
   },
@@ -176,13 +86,23 @@
    "rawGroup": "default",
    "group": "default（默认分组）"
   },
-  "grok-4-7": {
+  "gpt-6-luna": {
    "mode": "call",
-   "perCall": 0.04,
+   "perCall": 0.05,
    "creditRates": {
-    "perCall": 0.04
+    "perCall": 0.05
    },
-   "rawModel": "grok-4.7",
+   "rawModel": "gpt-6-luna",
+   "rawGroup": "default",
+   "group": "default（默认分组）"
+  },
+  "gemini-4-carbon": {
+   "mode": "call",
+   "perCall": 0.16,
+   "creditRates": {
+    "perCall": 0.16
+   },
+   "rawModel": "[ais逆]gemini-4-carbon",
    "rawGroup": "default",
    "group": "default（默认分组）"
   },
@@ -195,9 +115,135 @@
    "rawModel": "[ais逆]gemini-helium",
    "rawGroup": "default",
    "group": "default（默认分组）"
+  },
+  "gpt-5-6-sol": {
+   "mode": "call",
+   "perCall": 0.09,
+   "creditRates": {
+    "perCall": 0.09
+   },
+   "rawModel": "gpt-5.6-sol",
+   "rawGroup": "default",
+   "group": "default（默认分组）"
+  },
+  "gpt-6-2-sol": {
+   "mode": "call",
+   "perCall": 0.08,
+   "creditRates": {
+    "perCall": 0.08
+   },
+   "rawModel": "gpt-6.2-sol",
+   "rawGroup": "default",
+   "group": "default（默认分组）"
+  },
+  "gpt-6-3-astra": {
+   "mode": "call",
+   "perCall": 0.25,
+   "creditRates": {
+    "perCall": 0.25
+   },
+   "rawModel": "gpt-6.3-astra",
+   "rawGroup": "default",
+   "group": "default（默认分组）"
+  },
+  "grok-4-7": {
+   "mode": "call",
+   "perCall": 0.04,
+   "creditRates": {
+    "perCall": 0.04
+   },
+   "rawModel": "grok-4.7",
+   "rawGroup": "default",
+   "group": "default（默认分组）"
+  },
+  "gemini-4-neon": {
+   "mode": "call",
+   "perCall": 0.1,
+   "creditRates": {
+    "perCall": 0.1
+   },
+   "rawModel": "[ais逆]gemini-4-neon",
+   "rawGroup": "default",
+   "group": "default（默认分组）"
+  },
+  "gemini-4-hydrogen-xhigh": {
+   "mode": "call",
+   "perCall": 0.06,
+   "creditRates": {
+    "perCall": 0.06
+   },
+   "rawModel": "gemini-4-hydrogen-xhigh",
+   "rawGroup": "default",
+   "group": "default（默认分组）"
+  },
+  "deepseek-v4-1-flash": {
+   "mode": "call",
+   "perCall": 0.05,
+   "creditRates": {
+    "perCall": 0.05
+   },
+   "rawModel": "deepseek-v4.1-flash",
+   "rawGroup": "default",
+   "group": "default（默认分组）"
+  },
+  "gemini-3-1-pro-preview-search": {
+   "mode": "call",
+   "perCall": 0.065,
+   "creditRates": {
+    "perCall": 0.065
+   },
+   "rawModel": "[满血C]-gemini-3.1-pro-preview-search",
+   "rawGroup": "default",
+   "group": "default（默认分组）"
   }
  },
  "offerTiers": {
+  "deepseek-v4-pro": [
+   {
+    "mode": "call",
+    "perCall": 0.04,
+    "creditRates": {
+     "perCall": 0.04
+    },
+    "rawModel": "deepseek-v4-pro",
+    "rawGroup": "default",
+    "group": "default（默认分组）"
+   }
+  ],
+  "gemini-3-8-flash-high": [
+   {
+    "mode": "call",
+    "perCall": 0.035,
+    "creditRates": {
+     "perCall": 0.035
+    },
+    "rawModel": "gemini-3.8-flash-high",
+    "rawGroup": "default",
+    "group": "default（默认分组）"
+   }
+  ],
+  "gemini-3-5-flash": [
+   {
+    "mode": "call",
+    "perCall": 0.03,
+    "creditRates": {
+     "perCall": 0.03
+    },
+    "rawModel": "[ais逆]gemini-3.5-flash",
+    "rawGroup": "default",
+    "group": "default（默认分组）"
+   },
+   {
+    "mode": "call",
+    "perCall": 0.035,
+    "creditRates": {
+     "perCall": 0.035
+    },
+    "rawModel": "[满血C]-gemini-3.5-flash",
+    "rawGroup": "default",
+    "group": "default（默认分组）"
+   }
+  ],
   "gemini-3-8-flash": [
    {
     "mode": "call",
@@ -230,48 +276,26 @@
     "group": "default（默认分组）"
    }
   ],
-  "gemini-3-1-pro-preview-search": [
+  "gemini-4-hydrogen": [
    {
     "mode": "call",
-    "perCall": 0.065,
+    "perCall": 0.08,
     "creditRates": {
-     "perCall": 0.065
+     "perCall": 0.08
     },
-    "rawModel": "[满血C]-gemini-3.1-pro-preview-search",
+    "rawModel": "[ais逆]gemini-4-hydrogen",
     "rawGroup": "default",
     "group": "default（默认分组）"
    }
   ],
-  "gemini-3-5-flash": [
+  "gemini-3-flash-preview": [
    {
     "mode": "call",
-    "perCall": 0.03,
+    "perCall": 0.012,
     "creditRates": {
-     "perCall": 0.03
+     "perCall": 0.012
     },
-    "rawModel": "[ais逆]gemini-3.5-flash",
-    "rawGroup": "default",
-    "group": "default（默认分组）"
-   },
-   {
-    "mode": "call",
-    "perCall": 0.035,
-    "creditRates": {
-     "perCall": 0.035
-    },
-    "rawModel": "[满血C]-gemini-3.5-flash",
-    "rawGroup": "default",
-    "group": "default（默认分组）"
-   }
-  ],
-  "gpt-6-3-astra": [
-   {
-    "mode": "call",
-    "perCall": 0.25,
-    "creditRates": {
-     "perCall": 0.25
-    },
-    "rawModel": "gpt-6.3-astra",
+    "rawModel": "[Y]gemini-3-flash-preview",
     "rawGroup": "default",
     "group": "default（默认分组）"
    }
@@ -298,14 +322,14 @@
     "group": "default（默认分组）"
    }
   ],
-  "gemini-3-8-flash-high": [
+  "gpt-6-1-sol": [
    {
     "mode": "call",
-    "perCall": 0.035,
+    "perCall": 0.08,
     "creditRates": {
-     "perCall": 0.035
+     "perCall": 0.08
     },
-    "rawModel": "gemini-3.8-flash-high",
+    "rawModel": "gpt-6.1-sol",
     "rawGroup": "default",
     "group": "default（默认分组）"
    }
@@ -322,38 +346,26 @@
     "group": "default（默认分组）"
    }
   ],
-  "gemini-4-neon": [
+  "gemini-4-carbon": [
    {
     "mode": "call",
-    "perCall": 0.1,
+    "perCall": 0.16,
     "creditRates": {
-     "perCall": 0.1
+     "perCall": 0.16
     },
-    "rawModel": "[ais逆]gemini-4-neon",
+    "rawModel": "[ais逆]gemini-4-carbon",
     "rawGroup": "default",
     "group": "default（默认分组）"
    }
   ],
-  "deepseek-v4-pro": [
+  "gemini-helium": [
    {
     "mode": "call",
-    "perCall": 0.04,
+    "perCall": 0.035,
     "creditRates": {
-     "perCall": 0.04
+     "perCall": 0.035
     },
-    "rawModel": "deepseek-v4-pro",
-    "rawGroup": "default",
-    "group": "default（默认分组）"
-   }
-  ],
-  "gemini-4-hydrogen-xhigh": [
-   {
-    "mode": "call",
-    "perCall": 0.06,
-    "creditRates": {
-     "perCall": 0.06
-    },
-    "rawModel": "gemini-4-hydrogen-xhigh",
+    "rawModel": "[ais逆]gemini-helium",
     "rawGroup": "default",
     "group": "default（默认分组）"
    }
@@ -382,62 +394,14 @@
     "group": "default（默认分组）"
    }
   ],
-  "deepseek-v4-1-flash": [
+  "gpt-6-3-astra": [
    {
     "mode": "call",
-    "perCall": 0.05,
+    "perCall": 0.25,
     "creditRates": {
-     "perCall": 0.05
+     "perCall": 0.25
     },
-    "rawModel": "deepseek-v4.1-flash",
-    "rawGroup": "default",
-    "group": "default（默认分组）"
-   }
-  ],
-  "gemini-4-hydrogen": [
-   {
-    "mode": "call",
-    "perCall": 0.08,
-    "creditRates": {
-     "perCall": 0.08
-    },
-    "rawModel": "[ais逆]gemini-4-hydrogen",
-    "rawGroup": "default",
-    "group": "default（默认分组）"
-   }
-  ],
-  "gemini-3-flash-preview": [
-   {
-    "mode": "call",
-    "perCall": 0.012,
-    "creditRates": {
-     "perCall": 0.012
-    },
-    "rawModel": "[Y]gemini-3-flash-preview",
-    "rawGroup": "default",
-    "group": "default（默认分组）"
-   }
-  ],
-  "gemini-4-carbon": [
-   {
-    "mode": "call",
-    "perCall": 0.16,
-    "creditRates": {
-     "perCall": 0.16
-    },
-    "rawModel": "[ais逆]gemini-4-carbon",
-    "rawGroup": "default",
-    "group": "default（默认分组）"
-   }
-  ],
-  "gpt-6-1-sol": [
-   {
-    "mode": "call",
-    "perCall": 0.08,
-    "creditRates": {
-     "perCall": 0.08
-    },
-    "rawModel": "gpt-6.1-sol",
+    "rawModel": "gpt-6.3-astra",
     "rawGroup": "default",
     "group": "default（默认分组）"
    }
@@ -454,14 +418,50 @@
     "group": "default（默认分组）"
    }
   ],
-  "gemini-helium": [
+  "gemini-4-neon": [
    {
     "mode": "call",
-    "perCall": 0.035,
+    "perCall": 0.1,
     "creditRates": {
-     "perCall": 0.035
+     "perCall": 0.1
     },
-    "rawModel": "[ais逆]gemini-helium",
+    "rawModel": "[ais逆]gemini-4-neon",
+    "rawGroup": "default",
+    "group": "default（默认分组）"
+   }
+  ],
+  "gemini-4-hydrogen-xhigh": [
+   {
+    "mode": "call",
+    "perCall": 0.06,
+    "creditRates": {
+     "perCall": 0.06
+    },
+    "rawModel": "gemini-4-hydrogen-xhigh",
+    "rawGroup": "default",
+    "group": "default（默认分组）"
+   }
+  ],
+  "deepseek-v4-1-flash": [
+   {
+    "mode": "call",
+    "perCall": 0.05,
+    "creditRates": {
+     "perCall": 0.05
+    },
+    "rawModel": "deepseek-v4.1-flash",
+    "rawGroup": "default",
+    "group": "default（默认分组）"
+   }
+  ],
+  "gemini-3-1-pro-preview-search": [
+   {
+    "mode": "call",
+    "perCall": 0.065,
+    "creditRates": {
+     "perCall": 0.065
+    },
+    "rawModel": "[满血C]-gemini-3.1-pro-preview-search",
     "rawGroup": "default",
     "group": "default（默认分组）"
    }
