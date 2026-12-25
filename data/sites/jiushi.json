@@ -1,11 +1,21 @@
 {
  "pricingVersion": 2,
- "checkedAt": "2026-12-25",
+ "checkedAt": "2026-12-26",
  "recharge": {
   "rate": 1,
   "known": true
  },
  "offers": {
+  "claude-opus-4-7": {
+   "mode": "call",
+   "perCall": 0.198,
+   "creditRates": {
+    "perCall": 0.198
+   },
+   "rawModel": "[k-个人]claude-opus-4-7",
+   "rawGroup": "default",
+   "group": "default"
+  },
   "claude-opus-4-8-thinking": {
    "mode": "call",
    "perCall": 0.198,
@@ -16,31 +26,87 @@
    "rawGroup": "default",
    "group": "default"
   },
-  "gpt-6-3-astra": {
-   "mode": "token",
-   "input": 2,
-   "output": 10,
-   "cacheRead": 0.1,
+  "grok-4-7": {
+   "mode": "call",
+   "perCall": 0.06,
    "creditRates": {
-    "input": 2,
-    "output": 10,
-    "cacheRead": 0.1
+    "perCall": 0.06
    },
-   "rawModel": "[Pro按量]gpt-6.3-astra",
+   "rawModel": "[kiro]grok-4.7",
    "rawGroup": "default",
    "group": "default"
   },
-  "gemini-3-8-flash": {
+  "gpt-6-astra": {
    "mode": "token",
-   "input": 0.45,
-   "output": 2.25,
-   "cacheRead": 0.045,
+   "input": 2.5,
+   "output": 12.5,
+   "cacheRead": 0.25,
    "creditRates": {
-    "input": 0.45,
-    "output": 2.25,
-    "cacheRead": 0.045
+    "input": 2.5,
+    "output": 12.5,
+    "cacheRead": 0.25
    },
-   "rawModel": "[满血AG按量]gemini-3.8-flash",
+   "rawModel": "[Pro按量]gpt-6-astra",
+   "rawGroup": "default",
+   "group": "default"
+  },
+  "gemini-4-neon": {
+   "mode": "call",
+   "perCall": 0.05,
+   "creditRates": {
+    "perCall": 0.05
+   },
+   "rawModel": "[Vertex AI Express]gemini-4-neon",
+   "rawGroup": "default",
+   "group": "default"
+  },
+  "claude-opus-4-7-thinking": {
+   "mode": "call",
+   "perCall": 0.198,
+   "creditRates": {
+    "perCall": 0.198
+   },
+   "rawModel": "[k-个人]claude-opus-4-7-thinking",
+   "rawGroup": "default",
+   "group": "default"
+  },
+  "gemini-3-1-pro-preview": {
+   "mode": "call",
+   "perCall": 0.055,
+   "creditRates": {
+    "perCall": 0.055
+   },
+   "rawModel": "[满血]gemini-3.1-pro-preview",
+   "rawGroup": "default",
+   "group": "default"
+  },
+  "gemini-4-carbon": {
+   "mode": "call",
+   "perCall": 0.09,
+   "creditRates": {
+    "perCall": 0.09
+   },
+   "rawModel": "[Vertex AI Express]gemini-4-carbon",
+   "rawGroup": "default",
+   "group": "default"
+  },
+  "gemini-4-hydrogen": {
+   "mode": "call",
+   "perCall": 0.025,
+   "creditRates": {
+    "perCall": 0.025
+   },
+   "rawModel": "[PG2逆]gemini-4-hydrogen",
+   "rawGroup": "default",
+   "group": "default"
+  },
+  "deepseek-v4-pro": {
+   "mode": "call",
+   "perCall": 0.045,
+   "creditRates": {
+    "perCall": 0.045
+   },
+   "rawModel": "[正向]deepseek-v4-pro",
    "rawGroup": "default",
    "group": "default"
   },
@@ -58,53 +124,37 @@
    "rawGroup": "default",
    "group": "default"
   },
-  "claude-opus-5-thinking": {
+  "claude-opus-4-6-thinking": {
    "mode": "call",
    "perCall": 0.198,
    "creditRates": {
     "perCall": 0.198
    },
-   "rawModel": "[k-个人]claude-opus-5-thinking",
+   "rawModel": "[k-个人]claude-opus-4-6-thinking",
    "rawGroup": "default",
    "group": "default"
   },
-  "claude-sonnet-4-6": {
-   "mode": "call",
-   "perCall": 0.15,
+  "gemini-4-helium": {
+   "mode": "token",
+   "input": 0.45,
+   "output": 2.25,
+   "cacheRead": 0.045,
    "creditRates": {
-    "perCall": 0.15
+    "input": 0.45,
+    "output": 2.25,
+    "cacheRead": 0.045
    },
-   "rawModel": "[k-个人]claude-sonnet-4-6",
+   "rawModel": "[满血按量]gemini-4-helium",
    "rawGroup": "default",
    "group": "default"
   },
-  "kimi-k3": {
+  "gemini-2-5-pro": {
    "mode": "call",
-   "perCall": 0.06,
+   "perCall": 0.055,
    "creditRates": {
-    "perCall": 0.06
+    "perCall": 0.055
    },
-   "rawModel": "[kiro]kimi-k3",
-   "rawGroup": "default",
-   "group": "default"
-  },
-  "claude-opus-4-5": {
-   "mode": "call",
-   "perCall": 0.198,
-   "creditRates": {
-    "perCall": 0.198
-   },
-   "rawModel": "[k-个人]claude-opus-4-5",
-   "rawGroup": "default",
-   "group": "default"
-  },
-  "claude-opus-4-7-thinking": {
-   "mode": "call",
-   "perCall": 0.198,
-   "creditRates": {
-    "perCall": 0.198
-   },
-   "rawModel": "[k-个人]claude-opus-4-7-thinking",
+   "rawModel": "[满血]gemini-2.5-pro",
    "rawGroup": "default",
    "group": "default"
   },
@@ -128,37 +178,13 @@
    "rawGroup": "default",
    "group": "default"
   },
-  "glm-5-3": {
-   "mode": "call",
-   "perCall": 0.08,
-   "creditRates": {
-    "perCall": 0.08
-   },
-   "rawModel": "[正向]glm-5.3",
-   "rawGroup": "default",
-   "group": "default"
-  },
-  "claude-opus-4-7": {
+  "claude-opus-4-5": {
    "mode": "call",
    "perCall": 0.198,
    "creditRates": {
     "perCall": 0.198
    },
-   "rawModel": "[k-个人]claude-opus-4-7",
-   "rawGroup": "default",
-   "group": "default"
-  },
-  "gemini-4-helium": {
-   "mode": "token",
-   "input": 0.45,
-   "output": 2.25,
-   "cacheRead": 0.045,
-   "creditRates": {
-    "input": 0.45,
-    "output": 2.25,
-    "cacheRead": 0.045
-   },
-   "rawModel": "[满血按量]gemini-4-helium",
+   "rawModel": "[k-个人]claude-opus-4-5",
    "rawGroup": "default",
    "group": "default"
   },
@@ -172,40 +198,6 @@
    "rawGroup": "default",
    "group": "default"
   },
-  "claude-opus-5": {
-   "mode": "call",
-   "perCall": 0.198,
-   "creditRates": {
-    "perCall": 0.198
-   },
-   "rawModel": "[k-个人]claude-opus-5",
-   "rawGroup": "default",
-   "group": "default"
-  },
-  "gpt-5-6-sol": {
-   "mode": "token",
-   "input": 1.25,
-   "output": 7.5,
-   "cacheRead": 0.125,
-   "creditRates": {
-    "input": 1.25,
-    "output": 7.5,
-    "cacheRead": 0.125
-   },
-   "rawModel": "[Pro按量]gpt-5.6-sol",
-   "rawGroup": "default",
-   "group": "default"
-  },
-  "gemini-4-argon": {
-   "mode": "call",
-   "perCall": 0.09,
-   "creditRates": {
-    "perCall": 0.09
-   },
-   "rawModel": "[Vertex AI Express]gemini-4-argon",
-   "rawGroup": "default",
-   "group": "default"
-  },
   "claude-opus-4-8": {
    "mode": "call",
    "perCall": 0.198,
@@ -213,6 +205,26 @@
     "perCall": 0.198
    },
    "rawModel": "[k-个人]claude-opus-4-8",
+   "rawGroup": "default",
+   "group": "default"
+  },
+  "deepseek-v4-1-flash-1214": {
+   "mode": "call",
+   "perCall": 0.045,
+   "creditRates": {
+    "perCall": 0.045
+   },
+   "rawModel": "[正向]deepseek-v4.1-flash-1214",
+   "rawGroup": "default",
+   "group": "default"
+  },
+  "gpt-5-4": {
+   "mode": "call",
+   "perCall": 0.04,
+   "creditRates": {
+    "perCall": 0.04
+   },
+   "rawModel": "gpt-5.4",
    "rawGroup": "default",
    "group": "default"
   },
@@ -230,93 +242,27 @@
    "rawGroup": "default",
    "group": "default"
   },
-  "gpt-5-5": {
-   "mode": "call",
-   "perCall": 0.045,
+  "claude-opus-5-5-thinking": {
+   "mode": "token",
+   "input": 3.2,
+   "output": 16,
+   "cacheRead": 0.16,
    "creditRates": {
-    "perCall": 0.045
+    "input": 3.2,
+    "output": 16,
+    "cacheRead": 0.16
    },
-   "rawModel": "gpt-5.5",
+   "rawModel": "[k-高缓按量]claude-opus-5.5-thinking",
    "rawGroup": "default",
    "group": "default"
   },
-  "gemini-4-carbon": {
+  "claude-sonnet-4-5-thinking": {
    "mode": "call",
-   "perCall": 0.09,
+   "perCall": 0.04,
    "creditRates": {
-    "perCall": 0.09
+    "perCall": 0.04
    },
-   "rawModel": "[Vertex AI Express]gemini-4-carbon",
-   "rawGroup": "default",
-   "group": "default"
-  },
-  "gemini-3-1-pro-preview-search": {
-   "mode": "call",
-   "perCall": 0.085,
-   "creditRates": {
-    "perCall": 0.085
-   },
-   "rawModel": "[E]gemini-3.1-pro-preview-search",
-   "rawGroup": "default",
-   "group": "default"
-  },
-  "claude-opus-4-5-thinking": {
-   "mode": "call",
-   "perCall": 0.198,
-   "creditRates": {
-    "perCall": 0.198
-   },
-   "rawModel": "[k-个人]claude-opus-4-5-thinking",
-   "rawGroup": "default",
-   "group": "default"
-  },
-  "grok-4-7": {
-   "mode": "call",
-   "perCall": 0.06,
-   "creditRates": {
-    "perCall": 0.06
-   },
-   "rawModel": "[kiro]grok-4.7",
-   "rawGroup": "default",
-   "group": "default"
-  },
-  "deepseek-v4-1-flash-1214": {
-   "mode": "call",
-   "perCall": 0.045,
-   "creditRates": {
-    "perCall": 0.045
-   },
-   "rawModel": "[正向]deepseek-v4.1-flash-1214",
-   "rawGroup": "default",
-   "group": "default"
-  },
-  "glm-5-3-flash": {
-   "mode": "call",
-   "perCall": 0.045,
-   "creditRates": {
-    "perCall": 0.045
-   },
-   "rawModel": "[正向]glm-5.3-flash",
-   "rawGroup": "default",
-   "group": "default"
-  },
-  "claude-opus-4-1": {
-   "mode": "call",
-   "perCall": 0.63,
-   "creditRates": {
-    "perCall": 0.63
-   },
-   "rawModel": "[满血官key]claude-opus-4-1",
-   "rawGroup": "default",
-   "group": "default"
-  },
-  "gemini-4-hydrogen": {
-   "mode": "call",
-   "perCall": 0.025,
-   "creditRates": {
-    "perCall": 0.025
-   },
-   "rawModel": "[PG2逆]gemini-4-hydrogen",
+   "rawModel": "[k]claude-sonnet-4-5-thinking",
    "rawGroup": "default",
    "group": "default"
   },
@@ -334,61 +280,67 @@
    "rawGroup": "default",
    "group": "default"
   },
-  "deepseek-v4-pro": {
+  "gemini-3-8-flash": {
+   "mode": "token",
+   "input": 0.45,
+   "output": 2.25,
+   "cacheRead": 0.045,
+   "creditRates": {
+    "input": 0.45,
+    "output": 2.25,
+    "cacheRead": 0.045
+   },
+   "rawModel": "[满血AG按量]gemini-3.8-flash",
+   "rawGroup": "default",
+   "group": "default"
+  },
+  "claude-sonnet-4-6": {
+   "mode": "call",
+   "perCall": 0.15,
+   "creditRates": {
+    "perCall": 0.15
+   },
+   "rawModel": "[k-个人]claude-sonnet-4-6",
+   "rawGroup": "default",
+   "group": "default"
+  },
+  "claude-opus-5": {
+   "mode": "call",
+   "perCall": 0.198,
+   "creditRates": {
+    "perCall": 0.198
+   },
+   "rawModel": "[k-个人]claude-opus-5",
+   "rawGroup": "default",
+   "group": "default"
+  },
+  "claude-sonnet-5": {
+   "mode": "call",
+   "perCall": 0.15,
+   "creditRates": {
+    "perCall": 0.15
+   },
+   "rawModel": "[k-个人]claude-sonnet-5",
+   "rawGroup": "default",
+   "group": "default"
+  },
+  "claude-sonnet-5-thinking": {
+   "mode": "call",
+   "perCall": 0.15,
+   "creditRates": {
+    "perCall": 0.15
+   },
+   "rawModel": "[k-个人]claude-sonnet-5-thinking",
+   "rawGroup": "default",
+   "group": "default"
+  },
+  "gpt-5-5": {
    "mode": "call",
    "perCall": 0.045,
    "creditRates": {
     "perCall": 0.045
    },
-   "rawModel": "[正向]deepseek-v4-pro",
-   "rawGroup": "default",
-   "group": "default"
-  },
-  "gemini-4-neon": {
-   "mode": "call",
-   "perCall": 0.05,
-   "creditRates": {
-    "perCall": 0.05
-   },
-   "rawModel": "[Vertex AI Express]gemini-4-neon",
-   "rawGroup": "default",
-   "group": "default"
-  },
-  "gpt-6-2-astra": {
-   "mode": "token",
-   "input": 2,
-   "output": 10,
-   "cacheRead": 0.1,
-   "creditRates": {
-    "input": 2,
-    "output": 10,
-    "cacheRead": 0.1
-   },
-   "rawModel": "[Pro按量]gpt-6.2-astra",
-   "rawGroup": "default",
-   "group": "default"
-  },
-  "gemini-3-1-pro-preview": {
-   "mode": "call",
-   "perCall": 0.055,
-   "creditRates": {
-    "perCall": 0.055
-   },
-   "rawModel": "[满血]gemini-3.1-pro-preview",
-   "rawGroup": "default",
-   "group": "default"
-  },
-  "claude-opus-5-5-thinking": {
-   "mode": "token",
-   "input": 3.2,
-   "output": 16,
-   "cacheRead": 0.16,
-   "creditRates": {
-    "input": 3.2,
-    "output": 16,
-    "cacheRead": 0.16
-   },
-   "rawModel": "[k-高缓按量]claude-opus-5.5-thinking",
+   "rawModel": "gpt-5.5",
    "rawGroup": "default",
    "group": "default"
   },
@@ -406,43 +358,115 @@
    "rawGroup": "default",
    "group": "default"
   },
-  "gemini-2-5-pro": {
+  "claude-opus-4-1": {
    "mode": "call",
-   "perCall": 0.055,
+   "perCall": 0.63,
    "creditRates": {
-    "perCall": 0.055
+    "perCall": 0.63
    },
-   "rawModel": "[满血]gemini-2.5-pro",
+   "rawModel": "[满血官key]claude-opus-4-1",
    "rawGroup": "default",
    "group": "default"
   },
-  "claude-opus-4-6-thinking": {
+  "kimi-k3": {
+   "mode": "call",
+   "perCall": 0.06,
+   "creditRates": {
+    "perCall": 0.06
+   },
+   "rawModel": "[kiro]kimi-k3",
+   "rawGroup": "default",
+   "group": "default"
+  },
+  "gemini-4-argon": {
+   "mode": "call",
+   "perCall": 0.09,
+   "creditRates": {
+    "perCall": 0.09
+   },
+   "rawModel": "[Vertex AI Express]gemini-4-argon",
+   "rawGroup": "default",
+   "group": "default"
+  },
+  "gpt-5-6-sol": {
+   "mode": "token",
+   "input": 1.25,
+   "output": 7.5,
+   "cacheRead": 0.125,
+   "creditRates": {
+    "input": 1.25,
+    "output": 7.5,
+    "cacheRead": 0.125
+   },
+   "rawModel": "[Pro按量]gpt-5.6-sol",
+   "rawGroup": "default",
+   "group": "default"
+  },
+  "gpt-6-2-astra": {
+   "mode": "token",
+   "input": 2,
+   "output": 10,
+   "cacheRead": 0.1,
+   "creditRates": {
+    "input": 2,
+    "output": 10,
+    "cacheRead": 0.1
+   },
+   "rawModel": "[Pro按量]gpt-6.2-astra",
+   "rawGroup": "default",
+   "group": "default"
+  },
+  "gemini-3-1-pro-preview-search": {
+   "mode": "call",
+   "perCall": 0.085,
+   "creditRates": {
+    "perCall": 0.085
+   },
+   "rawModel": "[E]gemini-3.1-pro-preview-search",
+   "rawGroup": "default",
+   "group": "default"
+  },
+  "claude-opus-5-thinking": {
    "mode": "call",
    "perCall": 0.198,
    "creditRates": {
     "perCall": 0.198
    },
-   "rawModel": "[k-个人]claude-opus-4-6-thinking",
+   "rawModel": "[k-个人]claude-opus-5-thinking",
    "rawGroup": "default",
    "group": "default"
   },
-  "claude-sonnet-4-5-thinking": {
-   "mode": "call",
-   "perCall": 0.04,
+  "gpt-6-3-astra": {
+   "mode": "token",
+   "input": 2,
+   "output": 10,
+   "cacheRead": 0.1,
    "creditRates": {
-    "perCall": 0.04
+    "input": 2,
+    "output": 10,
+    "cacheRead": 0.1
    },
-   "rawModel": "[k]claude-sonnet-4-5-thinking",
+   "rawModel": "[Pro按量]gpt-6.3-astra",
    "rawGroup": "default",
    "group": "default"
   },
-  "claude-sonnet-5": {
+  "glm-5-3": {
    "mode": "call",
-   "perCall": 0.15,
+   "perCall": 0.08,
    "creditRates": {
-    "perCall": 0.15
+    "perCall": 0.08
    },
-   "rawModel": "[k-个人]claude-sonnet-5",
+   "rawModel": "[正向]glm-5.3",
+   "rawGroup": "default",
+   "group": "default"
+  },
+  "glm-5-3-flash": {
+   "mode": "call",
+   "perCall": 0.045,
+   "creditRates": {
+    "perCall": 0.045
+   },
+   "rawModel": "[正向]glm-5.3-flash",
    "rawGroup": "default",
    "group": "default"
   },
@@ -456,42 +480,50 @@
    "rawGroup": "default",
    "group": "default"
   },
-  "gpt-5-4": {
+  "claude-opus-4-5-thinking": {
    "mode": "call",
-   "perCall": 0.04,
+   "perCall": 0.198,
    "creditRates": {
-    "perCall": 0.04
+    "perCall": 0.198
    },
-   "rawModel": "gpt-5.4",
-   "rawGroup": "default",
-   "group": "default"
-  },
-  "claude-sonnet-5-thinking": {
-   "mode": "call",
-   "perCall": 0.15,
-   "creditRates": {
-    "perCall": 0.15
-   },
-   "rawModel": "[k-个人]claude-sonnet-5-thinking",
-   "rawGroup": "default",
-   "group": "default"
-  },
-  "gpt-6-astra": {
-   "mode": "token",
-   "input": 2.5,
-   "output": 12.5,
-   "cacheRead": 0.25,
-   "creditRates": {
-    "input": 2.5,
-    "output": 12.5,
-    "cacheRead": 0.25
-   },
-   "rawModel": "[Pro按量]gpt-6-astra",
+   "rawModel": "[k-个人]claude-opus-4-5-thinking",
    "rawGroup": "default",
    "group": "default"
   }
  },
  "offerTiers": {
+  "claude-opus-4-7": [
+   {
+    "mode": "call",
+    "perCall": 0.198,
+    "creditRates": {
+     "perCall": 0.198
+    },
+    "rawModel": "[k-个人]claude-opus-4-7",
+    "rawGroup": "default",
+    "group": "default"
+   },
+   {
+    "mode": "call",
+    "perCall": 0.53,
+    "creditRates": {
+     "perCall": 0.53
+    },
+    "rawModel": "[福利满血官key]claude-opus-4.7",
+    "rawGroup": "default",
+    "group": "default"
+   },
+   {
+    "mode": "call",
+    "perCall": 0.63,
+    "creditRates": {
+     "perCall": 0.63
+    },
+    "rawModel": "[满血官key]claude-opus-4-7",
+    "rawGroup": "default",
+    "group": "default"
+   }
+  ],
   "claude-opus-4-8-thinking": [
    {
     "mode": "call",
@@ -504,64 +536,126 @@
     "group": "default"
    }
   ],
-  "gpt-6-3-astra": [
+  "grok-4-7": [
    {
-    "mode": "token",
-    "input": 2,
-    "output": 10,
-    "cacheRead": 0.1,
+    "mode": "call",
+    "perCall": 0.06,
     "creditRates": {
-     "input": 2,
-     "output": 10,
-     "cacheRead": 0.1
+     "perCall": 0.06
     },
-    "rawModel": "[Pro按量]gpt-6.3-astra",
+    "rawModel": "[kiro]grok-4.7",
     "rawGroup": "default",
     "group": "default"
    }
   ],
-  "gemini-3-8-flash": [
+  "gpt-6-astra": [
    {
     "mode": "token",
-    "input": 0.45,
-    "output": 2.25,
-    "cacheRead": 0.045,
+    "input": 2.5,
+    "output": 12.5,
+    "cacheRead": 0.25,
     "creditRates": {
-     "input": 0.45,
-     "output": 2.25,
-     "cacheRead": 0.045
+     "input": 2.5,
+     "output": 12.5,
+     "cacheRead": 0.25
     },
-    "rawModel": "[满血AG按量]gemini-3.8-flash",
+    "rawModel": "[Pro按量]gpt-6-astra",
+    "rawGroup": "default",
+    "group": "default"
+   }
+  ],
+  "gemini-4-neon": [
+   {
+    "mode": "call",
+    "perCall": 0.05,
+    "creditRates": {
+     "perCall": 0.05
+    },
+    "rawModel": "[Vertex AI Express]gemini-4-neon",
     "rawGroup": "default",
     "group": "default"
    },
    {
     "mode": "call",
-    "perCall": 0.025,
+    "perCall": 0.095,
     "creditRates": {
-     "perCall": 0.025
+     "perCall": 0.095
     },
-    "rawModel": "[PG2逆]gemini-3.8-flash",
+    "rawModel": "[ais逆]gemini-4-neon",
     "rawGroup": "default",
     "group": "default"
    },
    {
     "mode": "call",
-    "perCall": 0.028,
+    "perCall": 0.095,
     "creditRates": {
-     "perCall": 0.028
+     "perCall": 0.095
     },
-    "rawModel": "[PG逆]gemini-3.8-flash",
+    "rawModel": "[pg逆]gemini-4-neon",
     "rawGroup": "default",
     "group": "default"
    },
    {
     "mode": "call",
-    "perCall": 0.032,
+    "perCall": 0.095,
     "creditRates": {
-     "perCall": 0.032
+     "perCall": 0.095
     },
-    "rawModel": "[满血]gemini-3.8-flash",
+    "rawModel": "[满血]gemini-4-neon",
+    "rawGroup": "default",
+    "group": "default"
+   },
+   {
+    "mode": "call",
+    "perCall": 0.11,
+    "creditRates": {
+     "perCall": 0.11
+    },
+    "rawModel": "[AG]gemini-4-neon",
+    "rawGroup": "default",
+    "group": "default"
+   },
+   {
+    "mode": "call",
+    "perCall": 0.18,
+    "creditRates": {
+     "perCall": 0.18
+    },
+    "rawModel": "[网逆]gemini-4-neon",
+    "rawGroup": "default",
+    "group": "default"
+   }
+  ],
+  "claude-opus-4-7-thinking": [
+   {
+    "mode": "call",
+    "perCall": 0.198,
+    "creditRates": {
+     "perCall": 0.198
+    },
+    "rawModel": "[k-个人]claude-opus-4-7-thinking",
+    "rawGroup": "default",
+    "group": "default"
+   }
+  ],
+  "gemini-3-1-pro-preview": [
+   {
+    "mode": "call",
+    "perCall": 0.055,
+    "creditRates": {
+     "perCall": 0.055
+    },
+    "rawModel": "[满血]gemini-3.1-pro-preview",
+    "rawGroup": "default",
+    "group": "default"
+   },
+   {
+    "mode": "call",
+    "perCall": 0.065,
+    "creditRates": {
+     "perCall": 0.065
+    },
+    "rawModel": "[ais逆]gemini-3.1-pro-preview",
     "rawGroup": "default",
     "group": "default"
    },
@@ -571,7 +665,143 @@
     "creditRates": {
      "perCall": 0.085
     },
-    "rawModel": "[E]gemini-3.8-flash",
+    "rawModel": "[E]gemini-3.1-pro-preview",
+    "rawGroup": "default",
+    "group": "default"
+   },
+   {
+    "mode": "call",
+    "perCall": 0.09,
+    "creditRates": {
+     "perCall": 0.09
+    },
+    "rawModel": "[Vertex AI Express]gemini-3.1-pro-preview",
+    "rawGroup": "default",
+    "group": "default"
+   }
+  ],
+  "gemini-4-carbon": [
+   {
+    "mode": "call",
+    "perCall": 0.09,
+    "creditRates": {
+     "perCall": 0.09
+    },
+    "rawModel": "[Vertex AI Express]gemini-4-carbon",
+    "rawGroup": "default",
+    "group": "default"
+   },
+   {
+    "mode": "call",
+    "perCall": 0.095,
+    "creditRates": {
+     "perCall": 0.095
+    },
+    "rawModel": "[满血]gemini-4-carbon",
+    "rawGroup": "default",
+    "group": "default"
+   },
+   {
+    "mode": "call",
+    "perCall": 0.125,
+    "creditRates": {
+     "perCall": 0.125
+    },
+    "rawModel": "[ais逆-抗截断]gemini-4-carbon",
+    "rawGroup": "default",
+    "group": "default"
+   },
+   {
+    "mode": "call",
+    "perCall": 0.125,
+    "creditRates": {
+     "perCall": 0.125
+    },
+    "rawModel": "[ais逆]gemini-4-carbon",
+    "rawGroup": "default",
+    "group": "default"
+   },
+   {
+    "mode": "call",
+    "perCall": 0.155,
+    "creditRates": {
+     "perCall": 0.155
+    },
+    "rawModel": "[ais逆1]gemini-4-carbon",
+    "rawGroup": "default",
+    "group": "default"
+   },
+   {
+    "mode": "call",
+    "perCall": 0.2,
+    "creditRates": {
+     "perCall": 0.2
+    },
+    "rawModel": "[网逆]gemini-4-carbon",
+    "rawGroup": "default",
+    "group": "default"
+   },
+   {
+    "mode": "call",
+    "perCall": 0.35,
+    "creditRates": {
+     "perCall": 0.35
+    },
+    "rawModel": "[混合]gemini-4-carbon",
+    "rawGroup": "default",
+    "group": "default"
+   }
+  ],
+  "gemini-4-hydrogen": [
+   {
+    "mode": "call",
+    "perCall": 0.025,
+    "creditRates": {
+     "perCall": 0.025
+    },
+    "rawModel": "[PG2逆]gemini-4-hydrogen",
+    "rawGroup": "default",
+    "group": "default"
+   },
+   {
+    "mode": "call",
+    "perCall": 0.038,
+    "creditRates": {
+     "perCall": 0.038
+    },
+    "rawModel": "[满血]gemini-4-hydrogen",
+    "rawGroup": "default",
+    "group": "default"
+   },
+   {
+    "mode": "call",
+    "perCall": 0.04,
+    "creditRates": {
+     "perCall": 0.04
+    },
+    "rawModel": "[PG逆]gemini-4-hydrogen",
+    "rawGroup": "default",
+    "group": "default"
+   },
+   {
+    "mode": "call",
+    "perCall": 0.045,
+    "creditRates": {
+     "perCall": 0.045
+    },
+    "rawModel": "[Vertex AI Express]gemini-4-hydrogen",
+    "rawGroup": "default",
+    "group": "default"
+   }
+  ],
+  "deepseek-v4-pro": [
+   {
+    "mode": "call",
+    "perCall": 0.045,
+    "creditRates": {
+     "perCall": 0.045
+    },
+    "rawModel": "[正向]deepseek-v4-pro",
     "rawGroup": "default",
     "group": "default"
    }
@@ -652,38 +882,116 @@
     "group": "default"
    }
   ],
-  "claude-opus-5-thinking": [
+  "claude-opus-4-6-thinking": [
    {
     "mode": "call",
     "perCall": 0.198,
     "creditRates": {
      "perCall": 0.198
     },
-    "rawModel": "[k-个人]claude-opus-5-thinking",
+    "rawModel": "[k-个人]claude-opus-4-6-thinking",
+    "rawGroup": "default",
+    "group": "default"
+   },
+   {
+    "mode": "call",
+    "perCall": 0.23,
+    "creditRates": {
+     "perCall": 0.23
+    },
+    "rawModel": "[AG2]claude-opus-4-6-thinking",
     "rawGroup": "default",
     "group": "default"
    }
   ],
-  "claude-sonnet-4-6": [
+  "gemini-4-helium": [
+   {
+    "mode": "token",
+    "input": 0.45,
+    "output": 2.25,
+    "cacheRead": 0.045,
+    "creditRates": {
+     "input": 0.45,
+     "output": 2.25,
+     "cacheRead": 0.045
+    },
+    "rawModel": "[满血按量]gemini-4-helium",
+    "rawGroup": "default",
+    "group": "default"
+   },
    {
     "mode": "call",
-    "perCall": 0.15,
+    "perCall": 0.03,
     "creditRates": {
-     "perCall": 0.15
+     "perCall": 0.03
     },
-    "rawModel": "[k-个人]claude-sonnet-4-6",
+    "rawModel": "[ais逆]gemini-4-helium",
+    "rawGroup": "default",
+    "group": "default"
+   },
+   {
+    "mode": "call",
+    "perCall": 0.032,
+    "creditRates": {
+     "perCall": 0.032
+    },
+    "rawModel": "[满血]gemini-4-helium",
     "rawGroup": "default",
     "group": "default"
    }
   ],
-  "kimi-k3": [
+  "gemini-2-5-pro": [
    {
     "mode": "call",
-    "perCall": 0.06,
+    "perCall": 0.055,
     "creditRates": {
-     "perCall": 0.06
+     "perCall": 0.055
     },
-    "rawModel": "[kiro]kimi-k3",
+    "rawModel": "[满血]gemini-2.5-pro",
+    "rawGroup": "default",
+    "group": "default"
+   },
+   {
+    "mode": "call",
+    "perCall": 0.085,
+    "creditRates": {
+     "perCall": 0.085
+    },
+    "rawModel": "[E]gemini-2.5-pro",
+    "rawGroup": "default",
+    "group": "default"
+   }
+  ],
+  "gemini-3-8-flash-search": [
+   {
+    "mode": "call",
+    "perCall": 0.035,
+    "creditRates": {
+     "perCall": 0.035
+    },
+    "rawModel": "[PG逆]gemini-3.8-flash-search",
+    "rawGroup": "default",
+    "group": "default"
+   },
+   {
+    "mode": "call",
+    "perCall": 0.085,
+    "creditRates": {
+     "perCall": 0.085
+    },
+    "rawModel": "[E]gemini-3.8-flash-search",
+    "rawGroup": "default",
+    "group": "default"
+   }
+  ],
+  "glm-5-2": [
+   {
+    "mode": "call",
+    "perCall": 0.08,
+    "creditRates": {
+     "perCall": 0.08
+    },
+    "rawModel": "[正向]glm-5.2",
     "rawGroup": "default",
     "group": "default"
    }
@@ -730,72 +1038,26 @@
     "group": "default"
    }
   ],
-  "claude-opus-4-7-thinking": [
-   {
-    "mode": "call",
-    "perCall": 0.198,
-    "creditRates": {
-     "perCall": 0.198
-    },
-    "rawModel": "[k-个人]claude-opus-4-7-thinking",
-    "rawGroup": "default",
-    "group": "default"
-   }
-  ],
-  "gemini-3-8-flash-search": [
-   {
-    "mode": "call",
-    "perCall": 0.035,
-    "creditRates": {
-     "perCall": 0.035
-    },
-    "rawModel": "[PG逆]gemini-3.8-flash-search",
-    "rawGroup": "default",
-    "group": "default"
-   },
+  "gemini-2-5-pro-search": [
    {
     "mode": "call",
     "perCall": 0.085,
     "creditRates": {
      "perCall": 0.085
     },
-    "rawModel": "[E]gemini-3.8-flash-search",
+    "rawModel": "[E]gemini-2.5-pro-search",
     "rawGroup": "default",
     "group": "default"
    }
   ],
-  "glm-5-2": [
-   {
-    "mode": "call",
-    "perCall": 0.08,
-    "creditRates": {
-     "perCall": 0.08
-    },
-    "rawModel": "[正向]glm-5.2",
-    "rawGroup": "default",
-    "group": "default"
-   }
-  ],
-  "glm-5-3": [
-   {
-    "mode": "call",
-    "perCall": 0.08,
-    "creditRates": {
-     "perCall": 0.08
-    },
-    "rawModel": "[正向]glm-5.3",
-    "rawGroup": "default",
-    "group": "default"
-   }
-  ],
-  "claude-opus-4-7": [
+  "claude-opus-4-8": [
    {
     "mode": "call",
     "perCall": 0.198,
     "creditRates": {
      "perCall": 0.198
     },
-    "rawModel": "[k-个人]claude-opus-4-7",
+    "rawModel": "[k-个人]claude-opus-4-8",
     "rawGroup": "default",
     "group": "default"
    },
@@ -805,7 +1067,7 @@
     "creditRates": {
      "perCall": 0.53
     },
-    "rawModel": "[福利满血官key]claude-opus-4.7",
+    "rawModel": "[福利满血官key]claude-opus-4.8",
     "rawGroup": "default",
     "group": "default"
    },
@@ -815,12 +1077,126 @@
     "creditRates": {
      "perCall": 0.63
     },
-    "rawModel": "[满血官key]claude-opus-4-7",
+    "rawModel": "[满血官key]claude-opus-4-8",
     "rawGroup": "default",
     "group": "default"
    }
   ],
-  "gemini-4-helium": [
+  "deepseek-v4-1-flash-1214": [
+   {
+    "mode": "call",
+    "perCall": 0.045,
+    "creditRates": {
+     "perCall": 0.045
+    },
+    "rawModel": "[正向]deepseek-v4.1-flash-1214",
+    "rawGroup": "default",
+    "group": "default"
+   }
+  ],
+  "gpt-5-4": [
+   {
+    "mode": "call",
+    "perCall": 0.04,
+    "creditRates": {
+     "perCall": 0.04
+    },
+    "rawModel": "gpt-5.4",
+    "rawGroup": "default",
+    "group": "default"
+   }
+  ],
+  "claude-opus-5-5": [
+   {
+    "mode": "token",
+    "input": 3.2,
+    "output": 16,
+    "cacheRead": 0.16,
+    "creditRates": {
+     "input": 3.2,
+     "output": 16,
+     "cacheRead": 0.16
+    },
+    "rawModel": "[k-高缓按量]claude-opus-5.5",
+    "rawGroup": "default",
+    "group": "default"
+   },
+   {
+    "mode": "call",
+    "perCall": 0.198,
+    "creditRates": {
+     "perCall": 0.198
+    },
+    "rawModel": "[k-个人]claude-opus-5-5",
+    "rawGroup": "default",
+    "group": "default"
+   },
+   {
+    "mode": "call",
+    "perCall": 0.53,
+    "creditRates": {
+     "perCall": 0.53
+    },
+    "rawModel": "[福利满血官key]claude-opus-5-5",
+    "rawGroup": "default",
+    "group": "default"
+   }
+  ],
+  "claude-opus-5-5-thinking": [
+   {
+    "mode": "token",
+    "input": 3.2,
+    "output": 16,
+    "cacheRead": 0.16,
+    "creditRates": {
+     "input": 3.2,
+     "output": 16,
+     "cacheRead": 0.16
+    },
+    "rawModel": "[k-高缓按量]claude-opus-5.5-thinking",
+    "rawGroup": "default",
+    "group": "default"
+   },
+   {
+    "mode": "call",
+    "perCall": 0.198,
+    "creditRates": {
+     "perCall": 0.198
+    },
+    "rawModel": "[k-个人]claude-opus-5-5-thinking",
+    "rawGroup": "default",
+    "group": "default"
+   }
+  ],
+  "claude-sonnet-4-5-thinking": [
+   {
+    "mode": "call",
+    "perCall": 0.04,
+    "creditRates": {
+     "perCall": 0.04
+    },
+    "rawModel": "[k]claude-sonnet-4-5-thinking",
+    "rawGroup": "default",
+    "group": "default"
+   }
+  ],
+  "gpt-6-sol": [
+   {
+    "mode": "token",
+    "input": 0.5,
+    "output": 2.5,
+    "cacheRead": 0.05,
+    "creditRates": {
+     "input": 0.5,
+     "output": 2.5,
+     "cacheRead": 0.05
+    },
+    "rawModel": "[Pro按量]gpt-6-sol",
+    "rawGroup": "default",
+    "group": "default"
+   }
+  ],
+  "gemini-3-8-flash": [
    {
     "mode": "token",
     "input": 0.45,
@@ -831,17 +1207,27 @@
      "output": 2.25,
      "cacheRead": 0.045
     },
-    "rawModel": "[满血按量]gemini-4-helium",
+    "rawModel": "[满血AG按量]gemini-3.8-flash",
     "rawGroup": "default",
     "group": "default"
    },
    {
     "mode": "call",
-    "perCall": 0.03,
+    "perCall": 0.025,
     "creditRates": {
-     "perCall": 0.03
+     "perCall": 0.025
     },
-    "rawModel": "[ais逆]gemini-4-helium",
+    "rawModel": "[PG2逆]gemini-3.8-flash",
+    "rawGroup": "default",
+    "group": "default"
+   },
+   {
+    "mode": "call",
+    "perCall": 0.028,
+    "creditRates": {
+     "perCall": 0.028
+    },
+    "rawModel": "[PG逆]gemini-3.8-flash",
     "rawGroup": "default",
     "group": "default"
    },
@@ -851,19 +1237,29 @@
     "creditRates": {
      "perCall": 0.032
     },
-    "rawModel": "[满血]gemini-4-helium",
+    "rawModel": "[满血]gemini-3.8-flash",
     "rawGroup": "default",
     "group": "default"
-   }
-  ],
-  "gemini-2-5-pro-search": [
+   },
    {
     "mode": "call",
     "perCall": 0.085,
     "creditRates": {
      "perCall": 0.085
     },
-    "rawModel": "[E]gemini-2.5-pro-search",
+    "rawModel": "[E]gemini-3.8-flash",
+    "rawGroup": "default",
+    "group": "default"
+   }
+  ],
+  "claude-sonnet-4-6": [
+   {
+    "mode": "call",
+    "perCall": 0.15,
+    "creditRates": {
+     "perCall": 0.15
+    },
+    "rawModel": "[k-个人]claude-sonnet-4-6",
     "rawGroup": "default",
     "group": "default"
    }
@@ -910,18 +1306,78 @@
     "group": "default"
    }
   ],
-  "gpt-5-6-sol": [
+  "claude-sonnet-5": [
+   {
+    "mode": "call",
+    "perCall": 0.15,
+    "creditRates": {
+     "perCall": 0.15
+    },
+    "rawModel": "[k-个人]claude-sonnet-5",
+    "rawGroup": "default",
+    "group": "default"
+   }
+  ],
+  "claude-sonnet-5-thinking": [
+   {
+    "mode": "call",
+    "perCall": 0.15,
+    "creditRates": {
+     "perCall": 0.15
+    },
+    "rawModel": "[k-个人]claude-sonnet-5-thinking",
+    "rawGroup": "default",
+    "group": "default"
+   }
+  ],
+  "gpt-5-5": [
+   {
+    "mode": "call",
+    "perCall": 0.045,
+    "creditRates": {
+     "perCall": 0.045
+    },
+    "rawModel": "gpt-5.5",
+    "rawGroup": "default",
+    "group": "default"
+   }
+  ],
+  "gpt-6-1-sol": [
    {
     "mode": "token",
-    "input": 1.25,
-    "output": 7.5,
-    "cacheRead": 0.125,
+    "input": 0.5,
+    "output": 2.5,
+    "cacheRead": 0.025,
     "creditRates": {
-     "input": 1.25,
-     "output": 7.5,
-     "cacheRead": 0.125
+     "input": 0.5,
+     "output": 2.5,
+     "cacheRead": 0.025
     },
-    "rawModel": "[Pro按量]gpt-5.6-sol",
+    "rawModel": "[Pro按量]gpt-6.1-sol",
+    "rawGroup": "default",
+    "group": "default"
+   }
+  ],
+  "claude-opus-4-1": [
+   {
+    "mode": "call",
+    "perCall": 0.63,
+    "creditRates": {
+     "perCall": 0.63
+    },
+    "rawModel": "[满血官key]claude-opus-4-1",
+    "rawGroup": "default",
+    "group": "default"
+   }
+  ],
+  "kimi-k3": [
+   {
+    "mode": "call",
+    "perCall": 0.06,
+    "creditRates": {
+     "perCall": 0.06
+    },
+    "rawModel": "[kiro]kimi-k3",
     "rawGroup": "default",
     "group": "default"
    }
@@ -948,348 +1404,18 @@
     "group": "default"
    }
   ],
-  "claude-opus-4-8": [
-   {
-    "mode": "call",
-    "perCall": 0.198,
-    "creditRates": {
-     "perCall": 0.198
-    },
-    "rawModel": "[k-个人]claude-opus-4-8",
-    "rawGroup": "default",
-    "group": "default"
-   },
-   {
-    "mode": "call",
-    "perCall": 0.53,
-    "creditRates": {
-     "perCall": 0.53
-    },
-    "rawModel": "[福利满血官key]claude-opus-4.8",
-    "rawGroup": "default",
-    "group": "default"
-   },
-   {
-    "mode": "call",
-    "perCall": 0.63,
-    "creditRates": {
-     "perCall": 0.63
-    },
-    "rawModel": "[满血官key]claude-opus-4-8",
-    "rawGroup": "default",
-    "group": "default"
-   }
-  ],
-  "claude-opus-5-5": [
+  "gpt-5-6-sol": [
    {
     "mode": "token",
-    "input": 3.2,
-    "output": 16,
-    "cacheRead": 0.16,
+    "input": 1.25,
+    "output": 7.5,
+    "cacheRead": 0.125,
     "creditRates": {
-     "input": 3.2,
-     "output": 16,
-     "cacheRead": 0.16
+     "input": 1.25,
+     "output": 7.5,
+     "cacheRead": 0.125
     },
-    "rawModel": "[k-高缓按量]claude-opus-5.5",
-    "rawGroup": "default",
-    "group": "default"
-   },
-   {
-    "mode": "call",
-    "perCall": 0.198,
-    "creditRates": {
-     "perCall": 0.198
-    },
-    "rawModel": "[k-个人]claude-opus-5-5",
-    "rawGroup": "default",
-    "group": "default"
-   },
-   {
-    "mode": "call",
-    "perCall": 0.53,
-    "creditRates": {
-     "perCall": 0.53
-    },
-    "rawModel": "[福利满血官key]claude-opus-5-5",
-    "rawGroup": "default",
-    "group": "default"
-   }
-  ],
-  "gpt-5-5": [
-   {
-    "mode": "call",
-    "perCall": 0.045,
-    "creditRates": {
-     "perCall": 0.045
-    },
-    "rawModel": "gpt-5.5",
-    "rawGroup": "default",
-    "group": "default"
-   }
-  ],
-  "gemini-4-carbon": [
-   {
-    "mode": "call",
-    "perCall": 0.09,
-    "creditRates": {
-     "perCall": 0.09
-    },
-    "rawModel": "[Vertex AI Express]gemini-4-carbon",
-    "rawGroup": "default",
-    "group": "default"
-   },
-   {
-    "mode": "call",
-    "perCall": 0.095,
-    "creditRates": {
-     "perCall": 0.095
-    },
-    "rawModel": "[满血]gemini-4-carbon",
-    "rawGroup": "default",
-    "group": "default"
-   },
-   {
-    "mode": "call",
-    "perCall": 0.125,
-    "creditRates": {
-     "perCall": 0.125
-    },
-    "rawModel": "[ais逆-抗截断]gemini-4-carbon",
-    "rawGroup": "default",
-    "group": "default"
-   },
-   {
-    "mode": "call",
-    "perCall": 0.125,
-    "creditRates": {
-     "perCall": 0.125
-    },
-    "rawModel": "[ais逆]gemini-4-carbon",
-    "rawGroup": "default",
-    "group": "default"
-   },
-   {
-    "mode": "call",
-    "perCall": 0.2,
-    "creditRates": {
-     "perCall": 0.2
-    },
-    "rawModel": "[网逆]gemini-4-carbon",
-    "rawGroup": "default",
-    "group": "default"
-   },
-   {
-    "mode": "call",
-    "perCall": 0.35,
-    "creditRates": {
-     "perCall": 0.35
-    },
-    "rawModel": "[混合]gemini-4-carbon",
-    "rawGroup": "default",
-    "group": "default"
-   }
-  ],
-  "gemini-3-1-pro-preview-search": [
-   {
-    "mode": "call",
-    "perCall": 0.085,
-    "creditRates": {
-     "perCall": 0.085
-    },
-    "rawModel": "[E]gemini-3.1-pro-preview-search",
-    "rawGroup": "default",
-    "group": "default"
-   }
-  ],
-  "claude-opus-4-5-thinking": [
-   {
-    "mode": "call",
-    "perCall": 0.198,
-    "creditRates": {
-     "perCall": 0.198
-    },
-    "rawModel": "[k-个人]claude-opus-4-5-thinking",
-    "rawGroup": "default",
-    "group": "default"
-   }
-  ],
-  "grok-4-7": [
-   {
-    "mode": "call",
-    "perCall": 0.06,
-    "creditRates": {
-     "perCall": 0.06
-    },
-    "rawModel": "[kiro]grok-4.7",
-    "rawGroup": "default",
-    "group": "default"
-   }
-  ],
-  "deepseek-v4-1-flash-1214": [
-   {
-    "mode": "call",
-    "perCall": 0.045,
-    "creditRates": {
-     "perCall": 0.045
-    },
-    "rawModel": "[正向]deepseek-v4.1-flash-1214",
-    "rawGroup": "default",
-    "group": "default"
-   }
-  ],
-  "glm-5-3-flash": [
-   {
-    "mode": "call",
-    "perCall": 0.045,
-    "creditRates": {
-     "perCall": 0.045
-    },
-    "rawModel": "[正向]glm-5.3-flash",
-    "rawGroup": "default",
-    "group": "default"
-   }
-  ],
-  "claude-opus-4-1": [
-   {
-    "mode": "call",
-    "perCall": 0.63,
-    "creditRates": {
-     "perCall": 0.63
-    },
-    "rawModel": "[满血官key]claude-opus-4-1",
-    "rawGroup": "default",
-    "group": "default"
-   }
-  ],
-  "gemini-4-hydrogen": [
-   {
-    "mode": "call",
-    "perCall": 0.025,
-    "creditRates": {
-     "perCall": 0.025
-    },
-    "rawModel": "[PG2逆]gemini-4-hydrogen",
-    "rawGroup": "default",
-    "group": "default"
-   },
-   {
-    "mode": "call",
-    "perCall": 0.038,
-    "creditRates": {
-     "perCall": 0.038
-    },
-    "rawModel": "[满血]gemini-4-hydrogen",
-    "rawGroup": "default",
-    "group": "default"
-   },
-   {
-    "mode": "call",
-    "perCall": 0.04,
-    "creditRates": {
-     "perCall": 0.04
-    },
-    "rawModel": "[PG逆]gemini-4-hydrogen",
-    "rawGroup": "default",
-    "group": "default"
-   },
-   {
-    "mode": "call",
-    "perCall": 0.045,
-    "creditRates": {
-     "perCall": 0.045
-    },
-    "rawModel": "[Vertex AI Express]gemini-4-hydrogen",
-    "rawGroup": "default",
-    "group": "default"
-   }
-  ],
-  "gpt-6-sol": [
-   {
-    "mode": "token",
-    "input": 0.5,
-    "output": 2.5,
-    "cacheRead": 0.05,
-    "creditRates": {
-     "input": 0.5,
-     "output": 2.5,
-     "cacheRead": 0.05
-    },
-    "rawModel": "[Pro按量]gpt-6-sol",
-    "rawGroup": "default",
-    "group": "default"
-   }
-  ],
-  "deepseek-v4-pro": [
-   {
-    "mode": "call",
-    "perCall": 0.045,
-    "creditRates": {
-     "perCall": 0.045
-    },
-    "rawModel": "[正向]deepseek-v4-pro",
-    "rawGroup": "default",
-    "group": "default"
-   }
-  ],
-  "gemini-4-neon": [
-   {
-    "mode": "call",
-    "perCall": 0.05,
-    "creditRates": {
-     "perCall": 0.05
-    },
-    "rawModel": "[Vertex AI Express]gemini-4-neon",
-    "rawGroup": "default",
-    "group": "default"
-   },
-   {
-    "mode": "call",
-    "perCall": 0.095,
-    "creditRates": {
-     "perCall": 0.095
-    },
-    "rawModel": "[ais逆]gemini-4-neon",
-    "rawGroup": "default",
-    "group": "default"
-   },
-   {
-    "mode": "call",
-    "perCall": 0.095,
-    "creditRates": {
-     "perCall": 0.095
-    },
-    "rawModel": "[pg逆]gemini-4-neon",
-    "rawGroup": "default",
-    "group": "default"
-   },
-   {
-    "mode": "call",
-    "perCall": 0.095,
-    "creditRates": {
-     "perCall": 0.095
-    },
-    "rawModel": "[满血]gemini-4-neon",
-    "rawGroup": "default",
-    "group": "default"
-   },
-   {
-    "mode": "call",
-    "perCall": 0.11,
-    "creditRates": {
-     "perCall": 0.11
-    },
-    "rawModel": "[AG]gemini-4-neon",
-    "rawGroup": "default",
-    "group": "default"
-   },
-   {
-    "mode": "call",
-    "perCall": 0.18,
-    "creditRates": {
-     "perCall": 0.18
-    },
-    "rawModel": "[网逆]gemini-4-neon",
+    "rawModel": "[Pro按量]gpt-5.6-sol",
     "rawGroup": "default",
     "group": "default"
    }
@@ -1310,154 +1436,66 @@
     "group": "default"
    }
   ],
-  "gemini-3-1-pro-preview": [
-   {
-    "mode": "call",
-    "perCall": 0.055,
-    "creditRates": {
-     "perCall": 0.055
-    },
-    "rawModel": "[满血]gemini-3.1-pro-preview",
-    "rawGroup": "default",
-    "group": "default"
-   },
-   {
-    "mode": "call",
-    "perCall": 0.065,
-    "creditRates": {
-     "perCall": 0.065
-    },
-    "rawModel": "[ais逆]gemini-3.1-pro-preview",
-    "rawGroup": "default",
-    "group": "default"
-   },
+  "gemini-3-1-pro-preview-search": [
    {
     "mode": "call",
     "perCall": 0.085,
     "creditRates": {
      "perCall": 0.085
     },
-    "rawModel": "[E]gemini-3.1-pro-preview",
-    "rawGroup": "default",
-    "group": "default"
-   },
-   {
-    "mode": "call",
-    "perCall": 0.09,
-    "creditRates": {
-     "perCall": 0.09
-    },
-    "rawModel": "[Vertex AI Express]gemini-3.1-pro-preview",
+    "rawModel": "[E]gemini-3.1-pro-preview-search",
     "rawGroup": "default",
     "group": "default"
    }
   ],
-  "claude-opus-5-5-thinking": [
-   {
-    "mode": "token",
-    "input": 3.2,
-    "output": 16,
-    "cacheRead": 0.16,
-    "creditRates": {
-     "input": 3.2,
-     "output": 16,
-     "cacheRead": 0.16
-    },
-    "rawModel": "[k-高缓按量]claude-opus-5.5-thinking",
-    "rawGroup": "default",
-    "group": "default"
-   },
+  "claude-opus-5-thinking": [
    {
     "mode": "call",
     "perCall": 0.198,
     "creditRates": {
      "perCall": 0.198
     },
-    "rawModel": "[k-个人]claude-opus-5-5-thinking",
+    "rawModel": "[k-个人]claude-opus-5-thinking",
     "rawGroup": "default",
     "group": "default"
    }
   ],
-  "gpt-6-1-sol": [
+  "gpt-6-3-astra": [
    {
     "mode": "token",
-    "input": 0.5,
-    "output": 2.5,
-    "cacheRead": 0.025,
+    "input": 2,
+    "output": 10,
+    "cacheRead": 0.1,
     "creditRates": {
-     "input": 0.5,
-     "output": 2.5,
-     "cacheRead": 0.025
+     "input": 2,
+     "output": 10,
+     "cacheRead": 0.1
     },
-    "rawModel": "[Pro按量]gpt-6.1-sol",
+    "rawModel": "[Pro按量]gpt-6.3-astra",
     "rawGroup": "default",
     "group": "default"
    }
   ],
-  "gemini-2-5-pro": [
+  "glm-5-3": [
    {
     "mode": "call",
-    "perCall": 0.055,
+    "perCall": 0.08,
     "creditRates": {
-     "perCall": 0.055
+     "perCall": 0.08
     },
-    "rawModel": "[满血]gemini-2.5-pro",
-    "rawGroup": "default",
-    "group": "default"
-   },
-   {
-    "mode": "call",
-    "perCall": 0.085,
-    "creditRates": {
-     "perCall": 0.085
-    },
-    "rawModel": "[E]gemini-2.5-pro",
+    "rawModel": "[正向]glm-5.3",
     "rawGroup": "default",
     "group": "default"
    }
   ],
-  "claude-opus-4-6-thinking": [
+  "glm-5-3-flash": [
    {
     "mode": "call",
-    "perCall": 0.198,
+    "perCall": 0.045,
     "creditRates": {
-     "perCall": 0.198
+     "perCall": 0.045
     },
-    "rawModel": "[k-个人]claude-opus-4-6-thinking",
-    "rawGroup": "default",
-    "group": "default"
-   },
-   {
-    "mode": "call",
-    "perCall": 0.23,
-    "creditRates": {
-     "perCall": 0.23
-    },
-    "rawModel": "[AG2]claude-opus-4-6-thinking",
-    "rawGroup": "default",
-    "group": "default"
-   }
-  ],
-  "claude-sonnet-4-5-thinking": [
-   {
-    "mode": "call",
-    "perCall": 0.04,
-    "creditRates": {
-     "perCall": 0.04
-    },
-    "rawModel": "[k]claude-sonnet-4-5-thinking",
-    "rawGroup": "default",
-    "group": "default"
-   }
-  ],
-  "claude-sonnet-5": [
-   {
-    "mode": "call",
-    "perCall": 0.15,
-    "creditRates": {
-     "perCall": 0.15
-    },
-    "rawModel": "[k-个人]claude-sonnet-5",
+    "rawModel": "[正向]glm-5.3-flash",
     "rawGroup": "default",
     "group": "default"
    }
@@ -1474,42 +1512,14 @@
     "group": "default"
    }
   ],
-  "gpt-5-4": [
+  "claude-opus-4-5-thinking": [
    {
     "mode": "call",
-    "perCall": 0.04,
+    "perCall": 0.198,
     "creditRates": {
-     "perCall": 0.04
+     "perCall": 0.198
     },
-    "rawModel": "gpt-5.4",
-    "rawGroup": "default",
-    "group": "default"
-   }
-  ],
-  "claude-sonnet-5-thinking": [
-   {
-    "mode": "call",
-    "perCall": 0.15,
-    "creditRates": {
-     "perCall": 0.15
-    },
-    "rawModel": "[k-个人]claude-sonnet-5-thinking",
-    "rawGroup": "default",
-    "group": "default"
-   }
-  ],
-  "gpt-6-astra": [
-   {
-    "mode": "token",
-    "input": 2.5,
-    "output": 12.5,
-    "cacheRead": 0.25,
-    "creditRates": {
-     "input": 2.5,
-     "output": 12.5,
-     "cacheRead": 0.25
-    },
-    "rawModel": "[Pro按量]gpt-6-astra",
+    "rawModel": "[k-个人]claude-opus-4-5-thinking",
     "rawGroup": "default",
     "group": "default"
    }

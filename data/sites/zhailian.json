@@ -1,64 +1,72 @@
 {
  "pricingVersion": 2,
- "checkedAt": "2026-12-25",
+ "checkedAt": "2026-12-26",
  "recharge": {
   "rate": 1,
   "known": true
  },
  "offers": {
-  "gemini-3-flash-preview": {
-   "mode": "call",
-   "perCall": 0.02,
-   "creditRates": {
-    "perCall": 0.02
-   },
-   "rawModel": "[0.02]s叶/gemini-3-flash-preview",
-   "rawGroup": "default",
-   "group": "default（二藤宏嵩分组[所有按次模型]）"
-  },
-  "kimi-k2-6": {
-   "mode": "call",
-   "perCall": 0.02,
-   "creditRates": {
-    "perCall": 0.02
-   },
-   "rawModel": "[0.02]怪/Kimi-K2.6",
-   "rawGroup": "default",
-   "group": "default（二藤宏嵩分组[所有按次模型]）"
-  },
-  "gemini-4-hydrogen-search": {
-   "mode": "call",
-   "perCall": 0.02,
-   "creditRates": {
-    "perCall": 0.02
-   },
-   "rawModel": "[0.02]自营/gemini-4-hydrogen-search",
-   "rawGroup": "default",
-   "group": "default（二藤宏嵩分组[所有按次模型]）"
-  },
-  "gemini-3-8-flash-high": {
-   "mode": "call",
-   "perCall": 0.02,
-   "creditRates": {
-    "perCall": 0.02
-   },
-   "rawModel": "[0.02]a哆/gemini-3.8-flash-high",
-   "rawGroup": "default",
-   "group": "default（二藤宏嵩分组[所有按次模型]）"
-  },
-  "gemini-3-7-flash": {
+  "claude-opus-5-5": {
    "mode": "token",
-   "input": 2.625,
-   "output": 13.125,
-   "cacheRead": 0.2625,
+   "input": 1.2,
+   "output": 6,
+   "cacheRead": 0.06,
    "creditRates": {
-    "input": 2.625,
-    "output": 13.125,
-    "cacheRead": 0.2625
+    "input": 1.2,
+    "output": 6,
+    "cacheRead": 0.06
    },
-   "rawModel": "[琳]v按量/gemini-3.7-flash",
-   "rawGroup": "琳vertex正向按量分组",
-   "group": "琳vertex正向按量分组（vertex正向满血按量分组）"
+   "rawModel": "[潜溪]k按量/claude-opus-5-5",
+   "rawGroup": "潜溪kiro按量",
+   "group": "潜溪kiro按量（kiro渠道claude）"
+  },
+  "gemini-3-8-flash": {
+   "mode": "token",
+   "input": 0.225,
+   "output": 1.125,
+   "cacheRead": 0.0225,
+   "creditRates": {
+    "input": 0.225,
+    "output": 1.125,
+    "cacheRead": 0.0225
+   },
+   "rawModel": "[潜溪]a按量/gemini-3.8-flash",
+   "rawGroup": "潜溪gemini anti按量",
+   "group": "潜溪gemini anti按量（反重力哈基米按量分组）"
+  },
+  "claude-opus-4-7": {
+   "mode": "token",
+   "input": 1.35,
+   "output": 12.21,
+   "cacheRead": 0.210000000001,
+   "creditRates": {
+    "input": 1.35,
+    "output": 12.21,
+    "cacheRead": 0.210000000001
+   },
+   "rawModel": "[君离-按量]k/claude-opus-4-7",
+   "rawGroup": "claude按量",
+   "group": "claude按量（小克[按量]）"
+  },
+  "gemini-3-5-flash-lite-search": {
+   "mode": "call",
+   "perCall": 0.005,
+   "creditRates": {
+    "perCall": 0.005
+   },
+   "rawModel": "[0.005]自营/gemini-3.5-flash-lite-search",
+   "rawGroup": "default",
+   "group": "default（二藤宏嵩分组[所有按次模型]）"
+  },
+  "gemini-helium": {
+   "mode": "call",
+   "perCall": 0.02,
+   "creditRates": {
+    "perCall": 0.02
+   },
+   "rawModel": "[0.02]自营/gemini-helium",
+   "rawGroup": "default",
+   "group": "default（二藤宏嵩分组[所有按次模型]）"
   },
   "gemini-3-1-pro-preview": {
    "mode": "token",
@@ -98,33 +106,19 @@
    "rawGroup": "琳vertex正向按量分组",
    "group": "琳vertex正向按量分组（vertex正向满血按量分组）"
   },
-  "claude-opus-5": {
+  "claude-fable-5": {
    "mode": "token",
-   "input": 1.5,
-   "output": 7.5,
-   "cacheRead": 0.15,
+   "input": 3,
+   "output": 15,
+   "cacheRead": 0.3,
    "creditRates": {
-    "input": 1.5,
-    "output": 7.5,
-    "cacheRead": 0.15
+    "input": 3,
+    "output": 15,
+    "cacheRead": 0.3
    },
-   "rawModel": "[潜溪]k按量/claude-opus-5",
+   "rawModel": "[潜溪]k按量/claude-fable-5",
    "rawGroup": "潜溪kiro按量",
    "group": "潜溪kiro按量（kiro渠道claude）"
-  },
-  "claude-opus-4-6": {
-   "mode": "token",
-   "input": 1.123,
-   "output": 10.124,
-   "cacheRead": 0.15,
-   "creditRates": {
-    "input": 1.123,
-    "output": 10.124,
-    "cacheRead": 0.15
-   },
-   "rawModel": "[君离-按量]k/claude-opus-4-6",
-   "rawGroup": "claude按量",
-   "group": "claude按量（小克[按量]）"
   },
   "claude-sonnet-4-5": {
    "mode": "token",
@@ -140,6 +134,238 @@
    "rawGroup": "claude按量",
    "group": "claude按量（小克[按量]）"
   },
+  "claude-opus-4-6": {
+   "mode": "token",
+   "input": 1.123,
+   "output": 10.124,
+   "cacheRead": 0.15,
+   "creditRates": {
+    "input": 1.123,
+    "output": 10.124,
+    "cacheRead": 0.15
+   },
+   "rawModel": "[君离-按量]k/claude-opus-4-6",
+   "rawGroup": "claude按量",
+   "group": "claude按量（小克[按量]）"
+  },
+  "gemini-4-carbon": {
+   "mode": "call",
+   "perCall": 0.08,
+   "creditRates": {
+    "perCall": 0.08
+   },
+   "rawModel": "[0.08]s叶/gemini-4-carbon",
+   "rawGroup": "default",
+   "group": "default（二藤宏嵩分组[所有按次模型]）"
+  },
+  "claude-sonnet-5-5": {
+   "mode": "token",
+   "input": 0.6,
+   "output": 3,
+   "cacheRead": 0.06,
+   "creditRates": {
+    "input": 0.6,
+    "output": 3,
+    "cacheRead": 0.06
+   },
+   "rawModel": "[潜溪]k按量/claude-sonnet-5-5",
+   "rawGroup": "潜溪kiro按量",
+   "group": "潜溪kiro按量（kiro渠道claude）"
+  },
+  "gemini-3-6-flash": {
+   "mode": "token",
+   "input": 2.625,
+   "output": 13.125,
+   "cacheRead": 0.2625,
+   "creditRates": {
+    "input": 2.625,
+    "output": 13.125,
+    "cacheRead": 0.2625
+   },
+   "rawModel": "[琳]v按量/gemini-3.6-flash",
+   "rawGroup": "琳vertex正向按量分组",
+   "group": "琳vertex正向按量分组（vertex正向满血按量分组）"
+  },
+  "claude-opus-4-8": {
+   "mode": "token",
+   "input": 1.5,
+   "output": 7.5,
+   "cacheRead": 0.15,
+   "creditRates": {
+    "input": 1.5,
+    "output": 7.5,
+    "cacheRead": 0.15
+   },
+   "rawModel": "[潜溪]k按量/claude-opus-4-8",
+   "rawGroup": "潜溪kiro按量",
+   "group": "潜溪kiro按量（kiro渠道claude）"
+  },
+  "deepseek-v3-2": {
+   "mode": "call",
+   "perCall": 0.01,
+   "creditRates": {
+    "perCall": 0.01
+   },
+   "rawModel": "[0.01]L/deepseek-v3-2",
+   "rawGroup": "default",
+   "group": "default（二藤宏嵩分组[所有按次模型]）"
+  },
+  "gemini-3-8-flash-high": {
+   "mode": "call",
+   "perCall": 0.02,
+   "creditRates": {
+    "perCall": 0.02
+   },
+   "rawModel": "[0.02]a哆/gemini-3.8-flash-high",
+   "rawGroup": "default",
+   "group": "default（二藤宏嵩分组[所有按次模型]）"
+  },
+  "gemini-2-5-pro-search": {
+   "mode": "call",
+   "perCall": 0.1,
+   "creditRates": {
+    "perCall": 0.1
+   },
+   "rawModel": "[0.1]企杨/gemini-2.5-pro-search",
+   "rawGroup": "default",
+   "group": "default（二藤宏嵩分组[所有按次模型]）"
+  },
+  "gemini-3-7-flash": {
+   "mode": "token",
+   "input": 2.625,
+   "output": 13.125,
+   "cacheRead": 0.2625,
+   "creditRates": {
+    "input": 2.625,
+    "output": 13.125,
+    "cacheRead": 0.2625
+   },
+   "rawModel": "[琳]v按量/gemini-3.7-flash",
+   "rawGroup": "琳vertex正向按量分组",
+   "group": "琳vertex正向按量分组（vertex正向满血按量分组）"
+  },
+  "gemini-3-1-pro-preview-search": {
+   "mode": "call",
+   "perCall": 0.04,
+   "creditRates": {
+    "perCall": 0.04
+   },
+   "rawModel": "[0.04]自营/gemini-3.1-pro-preview-search",
+   "rawGroup": "default",
+   "group": "default（二藤宏嵩分组[所有按次模型]）"
+  },
+  "gemini-4-carbon-search": {
+   "mode": "call",
+   "perCall": 0.15,
+   "creditRates": {
+    "perCall": 0.15
+   },
+   "rawModel": "[0.15]自营/gemini-4-carbon-search",
+   "rawGroup": "default",
+   "group": "default（二藤宏嵩分组[所有按次模型]）"
+  },
+  "claude-opus-5-5-thinking": {
+   "mode": "call",
+   "perCall": 0.3,
+   "creditRates": {
+    "perCall": 0.3
+   },
+   "rawModel": "[0.3]k月/claude-opus-5-5-thinking",
+   "rawGroup": "default",
+   "group": "default（二藤宏嵩分组[所有按次模型]）"
+  },
+  "gemini-4-neon-low": {
+   "mode": "call",
+   "perCall": 0.03,
+   "creditRates": {
+    "perCall": 0.03
+   },
+   "rawModel": "[0.03]逆哆/gemini-4-neon-low",
+   "rawGroup": "default",
+   "group": "default（二藤宏嵩分组[所有按次模型]）"
+  },
+  "claude-opus-4-6-thinking": {
+   "mode": "call",
+   "perCall": 0.3,
+   "creditRates": {
+    "perCall": 0.3
+   },
+   "rawModel": "[0.3]k月/claude-opus-4.6-thinking",
+   "rawGroup": "default",
+   "group": "default（二藤宏嵩分组[所有按次模型]）"
+  },
+  "claude-opus-4-7-thinking": {
+   "mode": "call",
+   "perCall": 0.3,
+   "creditRates": {
+    "perCall": 0.3
+   },
+   "rawModel": "[0.3]k月/claude-opus-4.7-thinking",
+   "rawGroup": "default",
+   "group": "default（二藤宏嵩分组[所有按次模型]）"
+  },
+  "gemini-4-argon": {
+   "mode": "token",
+   "input": 7,
+   "output": 35,
+   "cacheRead": 0.35,
+   "creditRates": {
+    "input": 7,
+    "output": 35,
+    "cacheRead": 0.35
+   },
+   "rawModel": "[琳]v按量/gemini-4-argon",
+   "rawGroup": "琳vertex正向按量分组",
+   "group": "琳vertex正向按量分组（vertex正向满血按量分组）"
+  },
+  "claude-opus-4-5-thinking": {
+   "mode": "call",
+   "perCall": 0.3,
+   "creditRates": {
+    "perCall": 0.3
+   },
+   "rawModel": "[0.3]k月/claude-opus-4.5-thinking",
+   "rawGroup": "default",
+   "group": "default（二藤宏嵩分组[所有按次模型]）"
+  },
+  "qwen3-8-max": {
+   "mode": "call",
+   "perCall": 0.06,
+   "creditRates": {
+    "perCall": 0.06
+   },
+   "rawModel": "[0.02]怪/Qwen3.8-Max",
+   "rawGroup": "default",
+   "group": "default（二藤宏嵩分组[所有按次模型]）"
+  },
+  "claude-opus-4-5": {
+   "mode": "token",
+   "input": 1.5,
+   "output": 7.5,
+   "cacheRead": 0.15,
+   "creditRates": {
+    "input": 1.5,
+    "output": 7.5,
+    "cacheRead": 0.15
+   },
+   "rawModel": "[潜溪]k按量/claude-opus-4-5-20251101",
+   "rawGroup": "潜溪kiro按量",
+   "group": "潜溪kiro按量（kiro渠道claude）"
+  },
+  "claude-sonnet-5": {
+   "mode": "token",
+   "input": 0.6,
+   "output": 3,
+   "cacheRead": 0.06,
+   "creditRates": {
+    "input": 0.6,
+    "output": 3,
+    "cacheRead": 0.06
+   },
+   "rawModel": "[潜溪]k按量/claude-sonnet-5",
+   "rawGroup": "潜溪kiro按量",
+   "group": "潜溪kiro按量（kiro渠道claude）"
+  },
   "glm-5-3-flash": {
    "mode": "call",
    "perCall": 0.02,
@@ -150,6 +376,228 @@
    "rawGroup": "default",
    "group": "default（二藤宏嵩分组[所有按次模型]）"
   },
+  "deepseek-v4-pro": {
+   "mode": "call",
+   "perCall": 0.02,
+   "creditRates": {
+    "perCall": 0.02
+   },
+   "rawModel": "[0.02]L/deepseek-v4-pro",
+   "rawGroup": "default",
+   "group": "default（二藤宏嵩分组[所有按次模型]）"
+  },
+  "kimi-k3": {
+   "mode": "call",
+   "perCall": 0.02,
+   "creditRates": {
+    "perCall": 0.02
+   },
+   "rawModel": "[0.02]怪/Kimi-K3",
+   "rawGroup": "default",
+   "group": "default（二藤宏嵩分组[所有按次模型]）"
+  },
+  "gemini-3-8-flash-search": {
+   "mode": "call",
+   "perCall": 0.02,
+   "creditRates": {
+    "perCall": 0.02
+   },
+   "rawModel": "[0.02]自营/gemini-3.8-flash-search",
+   "rawGroup": "default",
+   "group": "default（二藤宏嵩分组[所有按次模型]）"
+  },
+  "glm-5-2": {
+   "mode": "call",
+   "perCall": 0.02,
+   "creditRates": {
+    "perCall": 0.02
+   },
+   "rawModel": "[0.02]怪/GLM-5.2",
+   "rawGroup": "default",
+   "group": "default（二藤宏嵩分组[所有按次模型]）"
+  },
+  "deepseek-v4-1-flash": {
+   "mode": "call",
+   "perCall": 0.02,
+   "creditRates": {
+    "perCall": 0.02
+   },
+   "rawModel": "[0.02]L/deepseek-v4.1-flash",
+   "rawGroup": "default",
+   "group": "default（二藤宏嵩分组[所有按次模型]）"
+  },
+  "glm-5-1": {
+   "mode": "call",
+   "perCall": 0.02,
+   "creditRates": {
+    "perCall": 0.02
+   },
+   "rawModel": "[0.02]怪/GLM-5.1",
+   "rawGroup": "default",
+   "group": "default（二藤宏嵩分组[所有按次模型]）"
+  },
+  "kimi-k2-6": {
+   "mode": "call",
+   "perCall": 0.02,
+   "creditRates": {
+    "perCall": 0.02
+   },
+   "rawModel": "[0.02]怪/Kimi-K2.6",
+   "rawGroup": "default",
+   "group": "default（二藤宏嵩分组[所有按次模型]）"
+  },
+  "claude-sonnet-4-5-thinking": {
+   "mode": "call",
+   "perCall": 0.2,
+   "creditRates": {
+    "perCall": 0.2
+   },
+   "rawModel": "[0.2]k月/claude-sonnet-4-5-thinking",
+   "rawGroup": "default",
+   "group": "default（二藤宏嵩分组[所有按次模型]）"
+  },
+  "deepseek-v4-flash": {
+   "mode": "call",
+   "perCall": 0.02,
+   "creditRates": {
+    "perCall": 0.02
+   },
+   "rawModel": "[0.02]L/deepseek-v4-flash",
+   "rawGroup": "default",
+   "group": "default（二藤宏嵩分组[所有按次模型]）"
+  },
+  "qwen3-7-max": {
+   "mode": "call",
+   "perCall": 0.06,
+   "creditRates": {
+    "perCall": 0.06
+   },
+   "rawModel": "[0.02]怪/Qwen3.7-Max",
+   "rawGroup": "default",
+   "group": "default（二藤宏嵩分组[所有按次模型]）"
+  },
+  "gemini-4-hydrogen": {
+   "mode": "call",
+   "perCall": 0.02,
+   "creditRates": {
+    "perCall": 0.02
+   },
+   "rawModel": "[0.02]s非/gemini-4-hydrogen",
+   "rawGroup": "default",
+   "group": "default（二藤宏嵩分组[所有按次模型]）"
+  },
+  "gemini-4-argon-low": {
+   "mode": "call",
+   "perCall": 0.04,
+   "creditRates": {
+    "perCall": 0.04
+   },
+   "rawModel": "[0.04]逆哆/gemini-4-argon-low",
+   "rawGroup": "default",
+   "group": "default（二藤宏嵩分组[所有按次模型]）"
+  },
+  "grok-4-2": {
+   "mode": "call",
+   "perCall": 0.04,
+   "creditRates": {
+    "perCall": 0.04
+   },
+   "rawModel": "[0.04]米/grok-4.2",
+   "rawGroup": "default",
+   "group": "default（二藤宏嵩分组[所有按次模型]）"
+  },
+  "gemini-4-neon": {
+   "mode": "call",
+   "perCall": 0.08,
+   "creditRates": {
+    "perCall": 0.08
+   },
+   "rawModel": "[0.08]s叶/gemini-4-neon",
+   "rawGroup": "default",
+   "group": "default（二藤宏嵩分组[所有按次模型]）"
+  },
+  "gemini-3-1-pro-preview-high": {
+   "mode": "call",
+   "perCall": 0.03,
+   "creditRates": {
+    "perCall": 0.03
+   },
+   "rawModel": "[0.03]逆哆/gemini-3.1-pro-preview-high",
+   "rawGroup": "default",
+   "group": "default（二藤宏嵩分组[所有按次模型]）"
+  },
+  "gemini-4-hydrogen-search": {
+   "mode": "call",
+   "perCall": 0.02,
+   "creditRates": {
+    "perCall": 0.02
+   },
+   "rawModel": "[0.02]自营/gemini-4-hydrogen-search",
+   "rawGroup": "default",
+   "group": "default（二藤宏嵩分组[所有按次模型]）"
+  },
+  "claude-opus-5": {
+   "mode": "token",
+   "input": 1.5,
+   "output": 7.5,
+   "cacheRead": 0.15,
+   "creditRates": {
+    "input": 1.5,
+    "output": 7.5,
+    "cacheRead": 0.15
+   },
+   "rawModel": "[潜溪]k按量/claude-opus-5",
+   "rawGroup": "潜溪kiro按量",
+   "group": "潜溪kiro按量（kiro渠道claude）"
+  },
+  "claude-fable-5-1": {
+   "mode": "token",
+   "input": 3,
+   "output": 15,
+   "cacheRead": 0.3,
+   "creditRates": {
+    "input": 3,
+    "output": 15,
+    "cacheRead": 0.3
+   },
+   "rawModel": "[潜溪]k按量/claude-fable-5-1",
+   "rawGroup": "潜溪kiro按量",
+   "group": "潜溪kiro按量（kiro渠道claude）"
+  },
+  "claude-sonnet-4-6": {
+   "mode": "token",
+   "input": 0.7,
+   "output": 4,
+   "cacheRead": 0.8,
+   "creditRates": {
+    "input": 0.7,
+    "output": 4,
+    "cacheRead": 0.8
+   },
+   "rawModel": "[君离-按量]k/claude-sonnet-4-6",
+   "rawGroup": "claude按量",
+   "group": "claude按量（小克[按量]）"
+  },
+  "kimi-k2-7-code": {
+   "mode": "call",
+   "perCall": 0.02,
+   "creditRates": {
+    "perCall": 0.02
+   },
+   "rawModel": "[0.02]怪/Kimi-K2.7-Code",
+   "rawGroup": "default",
+   "group": "default（二藤宏嵩分组[所有按次模型]）"
+  },
+  "gpt-5-6-sol": {
+   "mode": "call",
+   "perCall": 0.04,
+   "creditRates": {
+    "perCall": 0.04
+   },
+   "rawModel": "[0.04]k月/gpt-5.6-sol",
+   "rawGroup": "default",
+   "group": "default（二藤宏嵩分组[所有按次模型]）"
+  },
   "gemini-3-5-flash": {
    "mode": "call",
    "perCall": 0.03,
@@ -157,6 +605,70 @@
     "perCall": 0.03
    },
    "rawModel": "[0.03]a米/gemini-3.5-flash",
+   "rawGroup": "default",
+   "group": "default（二藤宏嵩分组[所有按次模型]）"
+  },
+  "claude-haiku-4-5": {
+   "mode": "token",
+   "input": 0.31,
+   "output": 2,
+   "cacheRead": 0.0249999999999,
+   "creditRates": {
+    "input": 0.31,
+    "output": 2,
+    "cacheRead": 0.0249999999999
+   },
+   "rawModel": "[君离-按量]a/claude-haiku-4-5-20251001",
+   "rawGroup": "claude按量",
+   "group": "claude按量（小克[按量]）"
+  },
+  "claude-opus-4-8-thinking": {
+   "mode": "call",
+   "perCall": 0.3,
+   "creditRates": {
+    "perCall": 0.3
+   },
+   "rawModel": "[0.3]k月/claude-opus-4.8-thinking",
+   "rawGroup": "default",
+   "group": "default（二藤宏嵩分组[所有按次模型]）"
+  },
+  "gpt-5-5": {
+   "mode": "call",
+   "perCall": 0.03,
+   "creditRates": {
+    "perCall": 0.03
+   },
+   "rawModel": "[0.03]米/gpt-5.5",
+   "rawGroup": "default",
+   "group": "default（二藤宏嵩分组[所有按次模型]）"
+  },
+  "gemini-3-flash-preview": {
+   "mode": "call",
+   "perCall": 0.02,
+   "creditRates": {
+    "perCall": 0.02
+   },
+   "rawModel": "[0.02]s叶/gemini-3-flash-preview",
+   "rawGroup": "default",
+   "group": "default（二藤宏嵩分组[所有按次模型]）"
+  },
+  "gemini-3-8-flash-low": {
+   "mode": "call",
+   "perCall": 0.02,
+   "creditRates": {
+    "perCall": 0.02
+   },
+   "rawModel": "[0.02]a哆/gemini-3.8-flash-low",
+   "rawGroup": "default",
+   "group": "default（二藤宏嵩分组[所有按次模型]）"
+  },
+  "qwen3-7-plus": {
+   "mode": "call",
+   "perCall": 0.06,
+   "creditRates": {
+    "perCall": 0.06
+   },
+   "rawModel": "[0.02]怪/Qwen3.7-Plus",
    "rawGroup": "default",
    "group": "default（二藤宏嵩分组[所有按次模型]）"
   },
@@ -198,420 +710,6 @@
    "rawGroup": "琳vertex正向按量分组",
    "group": "琳vertex正向按量分组（vertex正向满血按量分组）"
   },
-  "gemini-3-5-flash-lite-search": {
-   "mode": "call",
-   "perCall": 0.005,
-   "creditRates": {
-    "perCall": 0.005
-   },
-   "rawModel": "[0.005]自营/gemini-3.5-flash-lite-search",
-   "rawGroup": "default",
-   "group": "default（二藤宏嵩分组[所有按次模型]）"
-  },
-  "gemini-3-1-pro-preview-search": {
-   "mode": "call",
-   "perCall": 0.04,
-   "creditRates": {
-    "perCall": 0.04
-   },
-   "rawModel": "[0.04]自营/gemini-3.1-pro-preview-search",
-   "rawGroup": "default",
-   "group": "default（二藤宏嵩分组[所有按次模型]）"
-  },
-  "gemini-4-neon": {
-   "mode": "call",
-   "perCall": 0.08,
-   "creditRates": {
-    "perCall": 0.08
-   },
-   "rawModel": "[0.08]s叶/gemini-4-neon",
-   "rawGroup": "default",
-   "group": "default（二藤宏嵩分组[所有按次模型]）"
-  },
-  "gemini-4-argon": {
-   "mode": "token",
-   "input": 7,
-   "output": 35,
-   "cacheRead": 0.35,
-   "creditRates": {
-    "input": 7,
-    "output": 35,
-    "cacheRead": 0.35
-   },
-   "rawModel": "[琳]v按量/gemini-4-argon",
-   "rawGroup": "琳vertex正向按量分组",
-   "group": "琳vertex正向按量分组（vertex正向满血按量分组）"
-  },
-  "claude-fable-5-1": {
-   "mode": "token",
-   "input": 3,
-   "output": 15,
-   "cacheRead": 0.3,
-   "creditRates": {
-    "input": 3,
-    "output": 15,
-    "cacheRead": 0.3
-   },
-   "rawModel": "[潜溪]k按量/claude-fable-5-1",
-   "rawGroup": "潜溪kiro按量",
-   "group": "潜溪kiro按量（kiro渠道claude）"
-  },
-  "claude-sonnet-4-6": {
-   "mode": "token",
-   "input": 0.7,
-   "output": 4,
-   "cacheRead": 0.8,
-   "creditRates": {
-    "input": 0.7,
-    "output": 4,
-    "cacheRead": 0.8
-   },
-   "rawModel": "[君离-按量]k/claude-sonnet-4-6",
-   "rawGroup": "claude按量",
-   "group": "claude按量（小克[按量]）"
-  },
-  "claude-sonnet-4-5-thinking": {
-   "mode": "call",
-   "perCall": 0.2,
-   "creditRates": {
-    "perCall": 0.2
-   },
-   "rawModel": "[0.2]k月/claude-sonnet-4-5-thinking",
-   "rawGroup": "default",
-   "group": "default（二藤宏嵩分组[所有按次模型]）"
-  },
-  "claude-opus-5-thinking": {
-   "mode": "call",
-   "perCall": 0.3,
-   "creditRates": {
-    "perCall": 0.3
-   },
-   "rawModel": "[0.3]k月/claude-opus-5-thinking",
-   "rawGroup": "default",
-   "group": "default（二藤宏嵩分组[所有按次模型]）"
-  },
-  "gemini-3-8-flash": {
-   "mode": "token",
-   "input": 0.225,
-   "output": 1.125,
-   "cacheRead": 0.0225,
-   "creditRates": {
-    "input": 0.225,
-    "output": 1.125,
-    "cacheRead": 0.0225
-   },
-   "rawModel": "[潜溪]a按量/gemini-3.8-flash",
-   "rawGroup": "潜溪gemini anti按量",
-   "group": "潜溪gemini anti按量（反重力哈基米按量分组）"
-  },
-  "glm-5-2": {
-   "mode": "call",
-   "perCall": 0.02,
-   "creditRates": {
-    "perCall": 0.02
-   },
-   "rawModel": "[0.02]怪/GLM-5.2",
-   "rawGroup": "default",
-   "group": "default（二藤宏嵩分组[所有按次模型]）"
-  },
-  "claude-opus-4-7": {
-   "mode": "token",
-   "input": 1.35,
-   "output": 12.21,
-   "cacheRead": 0.210000000001,
-   "creditRates": {
-    "input": 1.35,
-    "output": 12.21,
-    "cacheRead": 0.210000000001
-   },
-   "rawModel": "[君离-按量]k/claude-opus-4-7",
-   "rawGroup": "claude按量",
-   "group": "claude按量（小克[按量]）"
-  },
-  "claude-opus-4-8": {
-   "mode": "token",
-   "input": 1.5,
-   "output": 7.5,
-   "cacheRead": 0.15,
-   "creditRates": {
-    "input": 1.5,
-    "output": 7.5,
-    "cacheRead": 0.15
-   },
-   "rawModel": "[潜溪]k按量/claude-opus-4-8",
-   "rawGroup": "潜溪kiro按量",
-   "group": "潜溪kiro按量（kiro渠道claude）"
-  },
-  "gemini-4-carbon-search": {
-   "mode": "call",
-   "perCall": 0.15,
-   "creditRates": {
-    "perCall": 0.15
-   },
-   "rawModel": "[0.15]自营/gemini-4-carbon-search",
-   "rawGroup": "default",
-   "group": "default（二藤宏嵩分组[所有按次模型]）"
-  },
-  "claude-opus-4-5": {
-   "mode": "token",
-   "input": 1.5,
-   "output": 7.5,
-   "cacheRead": 0.15,
-   "creditRates": {
-    "input": 1.5,
-    "output": 7.5,
-    "cacheRead": 0.15
-   },
-   "rawModel": "[潜溪]k按量/claude-opus-4-5-20251101",
-   "rawGroup": "潜溪kiro按量",
-   "group": "潜溪kiro按量（kiro渠道claude）"
-  },
-  "gemini-3-6-flash": {
-   "mode": "token",
-   "input": 2.625,
-   "output": 13.125,
-   "cacheRead": 0.2625,
-   "creditRates": {
-    "input": 2.625,
-    "output": 13.125,
-    "cacheRead": 0.2625
-   },
-   "rawModel": "[琳]v按量/gemini-3.6-flash",
-   "rawGroup": "琳vertex正向按量分组",
-   "group": "琳vertex正向按量分组（vertex正向满血按量分组）"
-  },
-  "claude-sonnet-5": {
-   "mode": "token",
-   "input": 0.6,
-   "output": 3,
-   "cacheRead": 0.06,
-   "creditRates": {
-    "input": 0.6,
-    "output": 3,
-    "cacheRead": 0.06
-   },
-   "rawModel": "[潜溪]k按量/claude-sonnet-5",
-   "rawGroup": "潜溪kiro按量",
-   "group": "潜溪kiro按量（kiro渠道claude）"
-  },
-  "claude-opus-4-7-thinking": {
-   "mode": "call",
-   "perCall": 0.3,
-   "creditRates": {
-    "perCall": 0.3
-   },
-   "rawModel": "[0.3]k月/claude-opus-4.7-thinking",
-   "rawGroup": "default",
-   "group": "default（二藤宏嵩分组[所有按次模型]）"
-  },
-  "claude-opus-5-5-thinking": {
-   "mode": "call",
-   "perCall": 0.3,
-   "creditRates": {
-    "perCall": 0.3
-   },
-   "rawModel": "[0.3]k月/claude-opus-5-5-thinking",
-   "rawGroup": "default",
-   "group": "default（二藤宏嵩分组[所有按次模型]）"
-  },
-  "gemini-4-hydrogen": {
-   "mode": "call",
-   "perCall": 0.02,
-   "creditRates": {
-    "perCall": 0.02
-   },
-   "rawModel": "[0.02]s非/gemini-4-hydrogen",
-   "rawGroup": "default",
-   "group": "default（二藤宏嵩分组[所有按次模型]）"
-  },
-  "grok-4-5": {
-   "mode": "call",
-   "perCall": 0.02,
-   "creditRates": {
-    "perCall": 0.02
-   },
-   "rawModel": "[0.02]哆/grok-4.5",
-   "rawGroup": "default",
-   "group": "default（二藤宏嵩分组[所有按次模型]）"
-  },
-  "gemini-4-carbon": {
-   "mode": "call",
-   "perCall": 0.08,
-   "creditRates": {
-    "perCall": 0.08
-   },
-   "rawModel": "[0.08]s叶/gemini-4-carbon",
-   "rawGroup": "default",
-   "group": "default（二藤宏嵩分组[所有按次模型]）"
-  },
-  "gemini-2-5-pro-search": {
-   "mode": "call",
-   "perCall": 0.1,
-   "creditRates": {
-    "perCall": 0.1
-   },
-   "rawModel": "[0.1]企杨/gemini-2.5-pro-search",
-   "rawGroup": "default",
-   "group": "default（二藤宏嵩分组[所有按次模型]）"
-  },
-  "kimi-k3": {
-   "mode": "call",
-   "perCall": 0.02,
-   "creditRates": {
-    "perCall": 0.02
-   },
-   "rawModel": "[0.02]怪/Kimi-K3",
-   "rawGroup": "default",
-   "group": "default（二藤宏嵩分组[所有按次模型]）"
-  },
-  "grok-4-2": {
-   "mode": "call",
-   "perCall": 0.04,
-   "creditRates": {
-    "perCall": 0.04
-   },
-   "rawModel": "[0.04]米/grok-4.2",
-   "rawGroup": "default",
-   "group": "default（二藤宏嵩分组[所有按次模型]）"
-  },
-  "gemini-3-1-pro-preview-high": {
-   "mode": "call",
-   "perCall": 0.03,
-   "creditRates": {
-    "perCall": 0.03
-   },
-   "rawModel": "[0.03]逆哆/gemini-3.1-pro-preview-high",
-   "rawGroup": "default",
-   "group": "default（二藤宏嵩分组[所有按次模型]）"
-  },
-  "claude-haiku-4-5": {
-   "mode": "token",
-   "input": 0.31,
-   "output": 2,
-   "cacheRead": 0.0249999999999,
-   "creditRates": {
-    "input": 0.31,
-    "output": 2,
-    "cacheRead": 0.0249999999999
-   },
-   "rawModel": "[君离-按量]a/claude-haiku-4-5-20251001",
-   "rawGroup": "claude按量",
-   "group": "claude按量（小克[按量]）"
-  },
-  "qwen3-8-max": {
-   "mode": "call",
-   "perCall": 0.06,
-   "creditRates": {
-    "perCall": 0.06
-   },
-   "rawModel": "[0.02]怪/Qwen3.8-Max",
-   "rawGroup": "default",
-   "group": "default（二藤宏嵩分组[所有按次模型]）"
-  },
-  "deepseek-v3-2": {
-   "mode": "call",
-   "perCall": 0.01,
-   "creditRates": {
-    "perCall": 0.01
-   },
-   "rawModel": "[0.01]L/deepseek-v3-2",
-   "rawGroup": "default",
-   "group": "default（二藤宏嵩分组[所有按次模型]）"
-  },
-  "gpt-5-6-sol": {
-   "mode": "call",
-   "perCall": 0.04,
-   "creditRates": {
-    "perCall": 0.04
-   },
-   "rawModel": "[0.04]k月/gpt-5.6-sol",
-   "rawGroup": "default",
-   "group": "default（二藤宏嵩分组[所有按次模型]）"
-  },
-  "claude-sonnet-5-5": {
-   "mode": "token",
-   "input": 0.6,
-   "output": 3,
-   "cacheRead": 0.06,
-   "creditRates": {
-    "input": 0.6,
-    "output": 3,
-    "cacheRead": 0.06
-   },
-   "rawModel": "[潜溪]k按量/claude-sonnet-5-5",
-   "rawGroup": "潜溪kiro按量",
-   "group": "潜溪kiro按量（kiro渠道claude）"
-  },
-  "glm-5-1": {
-   "mode": "call",
-   "perCall": 0.02,
-   "creditRates": {
-    "perCall": 0.02
-   },
-   "rawModel": "[0.02]怪/GLM-5.1",
-   "rawGroup": "default",
-   "group": "default（二藤宏嵩分组[所有按次模型]）"
-  },
-  "glm-5-3": {
-   "mode": "call",
-   "perCall": 0.02,
-   "creditRates": {
-    "perCall": 0.02
-   },
-   "rawModel": "[0.02]怪/GLM-5.3",
-   "rawGroup": "default",
-   "group": "default（二藤宏嵩分组[所有按次模型]）"
-  },
-  "claude-opus-4-6-thinking": {
-   "mode": "call",
-   "perCall": 0.3,
-   "creditRates": {
-    "perCall": 0.3
-   },
-   "rawModel": "[0.3]k月/claude-opus-4.6-thinking",
-   "rawGroup": "default",
-   "group": "default（二藤宏嵩分组[所有按次模型]）"
-  },
-  "claude-opus-4-8-thinking": {
-   "mode": "call",
-   "perCall": 0.3,
-   "creditRates": {
-    "perCall": 0.3
-   },
-   "rawModel": "[0.3]k月/claude-opus-4.8-thinking",
-   "rawGroup": "default",
-   "group": "default（二藤宏嵩分组[所有按次模型]）"
-  },
-  "gemini-3-8-flash-low": {
-   "mode": "call",
-   "perCall": 0.02,
-   "creditRates": {
-    "perCall": 0.02
-   },
-   "rawModel": "[0.02]a哆/gemini-3.8-flash-low",
-   "rawGroup": "default",
-   "group": "default（二藤宏嵩分组[所有按次模型]）"
-  },
-  "gemini-3-8-flash-search": {
-   "mode": "call",
-   "perCall": 0.02,
-   "creditRates": {
-    "perCall": 0.02
-   },
-   "rawModel": "[0.02]自营/gemini-3.8-flash-search",
-   "rawGroup": "default",
-   "group": "default（二藤宏嵩分组[所有按次模型]）"
-  },
-  "gemini-3-1-pro-preview-low": {
-   "mode": "call",
-   "perCall": 0.03,
-   "creditRates": {
-    "perCall": 0.03
-   },
-   "rawModel": "[0.03]逆哆/gemini-3.1-pro-preview-low",
-   "rawGroup": "default",
-   "group": "default（二藤宏嵩分组[所有按次模型]）"
-  },
   "gemini-4-neon-search": {
    "mode": "call",
    "perCall": 0.1,
@@ -619,80 +717,6 @@
     "perCall": 0.1
    },
    "rawModel": "[0.1]自营/gemini-4-neon-search",
-   "rawGroup": "default",
-   "group": "default（二藤宏嵩分组[所有按次模型]）"
-  },
-  "claude-opus-4-5-thinking": {
-   "mode": "call",
-   "perCall": 0.3,
-   "creditRates": {
-    "perCall": 0.3
-   },
-   "rawModel": "[0.3]k月/claude-opus-4.5-thinking",
-   "rawGroup": "default",
-   "group": "default（二藤宏嵩分组[所有按次模型]）"
-  },
-  "claude-opus-5-5": {
-   "mode": "token",
-   "input": 1.2,
-   "output": 6,
-   "cacheRead": 0.06,
-   "creditRates": {
-    "input": 1.2,
-    "output": 6,
-    "cacheRead": 0.06
-   },
-   "rawModel": "[潜溪]k按量/claude-opus-5-5",
-   "rawGroup": "潜溪kiro按量",
-   "group": "潜溪kiro按量（kiro渠道claude）"
-  },
-  "deepseek-v4-pro": {
-   "mode": "call",
-   "perCall": 0.02,
-   "creditRates": {
-    "perCall": 0.02
-   },
-   "rawModel": "[0.02]L/deepseek-v4-pro",
-   "rawGroup": "default",
-   "group": "default（二藤宏嵩分组[所有按次模型]）"
-  },
-  "claude-sonnet-5-thinking": {
-   "mode": "call",
-   "perCall": 0.2,
-   "creditRates": {
-    "perCall": 0.2
-   },
-   "rawModel": "[0.2]k月/claude-sonnet-5-thinking",
-   "rawGroup": "default",
-   "group": "default（二藤宏嵩分组[所有按次模型]）"
-  },
-  "deepseek-v4-1-flash": {
-   "mode": "call",
-   "perCall": 0.02,
-   "creditRates": {
-    "perCall": 0.02
-   },
-   "rawModel": "[0.02]L/deepseek-v4.1-flash",
-   "rawGroup": "default",
-   "group": "default（二藤宏嵩分组[所有按次模型]）"
-  },
-  "qwen3-7-max": {
-   "mode": "call",
-   "perCall": 0.06,
-   "creditRates": {
-    "perCall": 0.06
-   },
-   "rawModel": "[0.02]怪/Qwen3.7-Max",
-   "rawGroup": "default",
-   "group": "default（二藤宏嵩分组[所有按次模型]）"
-  },
-  "gemini-4-neon-low": {
-   "mode": "call",
-   "perCall": 0.03,
-   "creditRates": {
-    "perCall": 0.03
-   },
-   "rawModel": "[0.03]逆哆/gemini-4-neon-low",
    "rawGroup": "default",
    "group": "default（二藤宏嵩分组[所有按次模型]）"
   },
@@ -706,87 +730,13 @@
    "rawGroup": "default",
    "group": "default（二藤宏嵩分组[所有按次模型]）"
   },
-  "gpt-5-5": {
+  "claude-opus-5-thinking": {
    "mode": "call",
-   "perCall": 0.03,
+   "perCall": 0.3,
    "creditRates": {
-    "perCall": 0.03
+    "perCall": 0.3
    },
-   "rawModel": "[0.03]米/gpt-5.5",
-   "rawGroup": "default",
-   "group": "default（二藤宏嵩分组[所有按次模型]）"
-  },
-  "deepseek-v4-flash": {
-   "mode": "call",
-   "perCall": 0.02,
-   "creditRates": {
-    "perCall": 0.02
-   },
-   "rawModel": "[0.02]L/deepseek-v4-flash",
-   "rawGroup": "default",
-   "group": "default（二藤宏嵩分组[所有按次模型]）"
-  },
-  "claude-haiku-5-5": {
-   "mode": "call",
-   "perCall": 0.06,
-   "creditRates": {
-    "perCall": 0.06
-   },
-   "rawModel": "[0.02]k怪/claude-haiku-5-5",
-   "rawGroup": "default",
-   "group": "default（二藤宏嵩分组[所有按次模型]）"
-  },
-  "gemini-4-carbon-high": {
-   "mode": "call",
-   "perCall": 0.06,
-   "creditRates": {
-    "perCall": 0.06
-   },
-   "rawModel": "[0.06]逆冰/gemini-4-carbon-high",
-   "rawGroup": "default",
-   "group": "default（二藤宏嵩分组[所有按次模型]）"
-  },
-  "claude-fable-5": {
-   "mode": "token",
-   "input": 3,
-   "output": 15,
-   "cacheRead": 0.3,
-   "creditRates": {
-    "input": 3,
-    "output": 15,
-    "cacheRead": 0.3
-   },
-   "rawModel": "[潜溪]k按量/claude-fable-5",
-   "rawGroup": "潜溪kiro按量",
-   "group": "潜溪kiro按量（kiro渠道claude）"
-  },
-  "qwen3-7-plus": {
-   "mode": "call",
-   "perCall": 0.06,
-   "creditRates": {
-    "perCall": 0.06
-   },
-   "rawModel": "[0.02]怪/Qwen3.7-Plus",
-   "rawGroup": "default",
-   "group": "default（二藤宏嵩分组[所有按次模型]）"
-  },
-  "gemini-helium": {
-   "mode": "call",
-   "perCall": 0.02,
-   "creditRates": {
-    "perCall": 0.02
-   },
-   "rawModel": "[0.02]自营/gemini-helium",
-   "rawGroup": "default",
-   "group": "default（二藤宏嵩分组[所有按次模型]）"
-  },
-  "gemini-3-1-pro": {
-   "mode": "call",
-   "perCall": 0.1,
-   "creditRates": {
-    "perCall": 0.1
-   },
-   "rawModel": "[0.1]s怪/gemini-3.1-pro",
+   "rawModel": "[0.3]k月/claude-opus-5-thinking",
    "rawGroup": "default",
    "group": "default（二藤宏嵩分组[所有按次模型]）"
   },
@@ -800,13 +750,63 @@
    "rawGroup": "default",
    "group": "default（二藤宏嵩分组[所有按次模型]）"
   },
-  "kimi-k2-7-code": {
+  "claude-sonnet-5-thinking": {
+   "mode": "call",
+   "perCall": 0.2,
+   "creditRates": {
+    "perCall": 0.2
+   },
+   "rawModel": "[0.2]k月/claude-sonnet-5-thinking",
+   "rawGroup": "default",
+   "group": "default（二藤宏嵩分组[所有按次模型]）"
+  },
+  "grok-4-5": {
    "mode": "call",
    "perCall": 0.02,
    "creditRates": {
     "perCall": 0.02
    },
-   "rawModel": "[0.02]怪/Kimi-K2.7-Code",
+   "rawModel": "[0.02]哆/grok-4.5",
+   "rawGroup": "default",
+   "group": "default（二藤宏嵩分组[所有按次模型]）"
+  },
+  "claude-haiku-5-5": {
+   "mode": "call",
+   "perCall": 0.06,
+   "creditRates": {
+    "perCall": 0.06
+   },
+   "rawModel": "[0.02]k怪/claude-haiku-5-5",
+   "rawGroup": "default",
+   "group": "default（二藤宏嵩分组[所有按次模型]）"
+  },
+  "gemini-3-5-flash-lite": {
+   "mode": "call",
+   "perCall": 0.005,
+   "creditRates": {
+    "perCall": 0.005
+   },
+   "rawModel": "[0.005]自营/gemini-3.5-flash-lite",
+   "rawGroup": "default",
+   "group": "default（二藤宏嵩分组[所有按次模型]）"
+  },
+  "glm-5-3": {
+   "mode": "call",
+   "perCall": 0.02,
+   "creditRates": {
+    "perCall": 0.02
+   },
+   "rawModel": "[0.02]怪/GLM-5.3",
+   "rawGroup": "default",
+   "group": "default（二藤宏嵩分组[所有按次模型]）"
+  },
+  "gemini-3-1-pro-preview-low": {
+   "mode": "call",
+   "perCall": 0.03,
+   "creditRates": {
+    "perCall": 0.03
+   },
+   "rawModel": "[0.03]逆哆/gemini-3.1-pro-preview-low",
    "rawGroup": "default",
    "group": "default（二藤宏嵩分组[所有按次模型]）"
   },
@@ -820,6 +820,16 @@
    "rawGroup": "default",
    "group": "default（二藤宏嵩分组[所有按次模型]）"
   },
+  "gemini-3-1-pro": {
+   "mode": "call",
+   "perCall": 0.1,
+   "creditRates": {
+    "perCall": 0.1
+   },
+   "rawModel": "[0.1]s怪/gemini-3.1-pro",
+   "rawGroup": "default",
+   "group": "default（二藤宏嵩分组[所有按次模型]）"
+  },
   "qwen3-8-flash": {
    "mode": "call",
    "perCall": 0.06,
@@ -830,184 +840,153 @@
    "rawGroup": "default",
    "group": "default（二藤宏嵩分组[所有按次模型]）"
   },
-  "gemini-4-argon-low": {
+  "gemini-4-carbon-high": {
    "mode": "call",
-   "perCall": 0.04,
+   "perCall": 0.06,
    "creditRates": {
-    "perCall": 0.04
+    "perCall": 0.06
    },
-   "rawModel": "[0.04]逆哆/gemini-4-argon-low",
-   "rawGroup": "default",
-   "group": "default（二藤宏嵩分组[所有按次模型]）"
-  },
-  "gemini-3-5-flash-lite": {
-   "mode": "call",
-   "perCall": 0.005,
-   "creditRates": {
-    "perCall": 0.005
-   },
-   "rawModel": "[0.005]自营/gemini-3.5-flash-lite",
+   "rawModel": "[0.06]逆冰/gemini-4-carbon-high",
    "rawGroup": "default",
    "group": "default（二藤宏嵩分组[所有按次模型]）"
   }
  },
  "offerTiers": {
-  "gemini-3-flash-preview": [
+  "claude-opus-5-5": [
+   {
+    "mode": "token",
+    "input": 1.2,
+    "output": 6,
+    "cacheRead": 0.06,
+    "creditRates": {
+     "input": 1.2,
+     "output": 6,
+     "cacheRead": 0.06
+    },
+    "rawModel": "[潜溪]k按量/claude-opus-5-5",
+    "rawGroup": "潜溪kiro按量",
+    "group": "潜溪kiro按量（kiro渠道claude）"
+   },
+   {
+    "mode": "token",
+    "input": 3.6,
+    "output": 18,
+    "cacheRead": 0.18,
+    "creditRates": {
+     "input": 3.6,
+     "output": 18,
+     "cacheRead": 0.18
+    },
+    "rawModel": "[潜溪]k按量/claude-opus-5-5",
+    "rawGroup": "潜溪正价kiro",
+    "group": "潜溪正价kiro（正价kiro(智商在线可过鹈鹕测试糖果题)）"
+   },
    {
     "mode": "call",
-    "perCall": 0.02,
+    "perCall": 0.09,
     "creditRates": {
-     "perCall": 0.02
+     "perCall": 0.09
     },
-    "rawModel": "[0.02]s叶/gemini-3-flash-preview",
+    "rawModel": "[0.09]k怪/claude-opus-5-5",
     "rawGroup": "default",
     "group": "default（二藤宏嵩分组[所有按次模型]）"
    },
    {
     "mode": "call",
-    "perCall": 0.02,
+    "perCall": 0.09,
     "creditRates": {
-     "perCall": 0.02
+     "perCall": 0.09
     },
-    "rawModel": "[0.02]s米/gemini-3-flash-preview",
+    "rawModel": "[0.09]k怪/claude-opus-5-5",
+    "rawGroup": "claude",
+    "group": "claude（小克[按次]）"
+   },
+   {
+    "mode": "call",
+    "perCall": 0.1,
+    "creditRates": {
+     "perCall": 0.1
+    },
+    "rawModel": "[0.1]报用鹿/claude-opus-5-5",
     "rawGroup": "default",
     "group": "default（二藤宏嵩分组[所有按次模型]）"
    },
    {
     "mode": "call",
-    "perCall": 0.02,
+    "perCall": 0.1,
     "creditRates": {
-     "perCall": 0.02
+     "perCall": 0.1
     },
-    "rawModel": "[0.02]s叶/gemini-3-flash-preview",
-    "rawGroup": "gemini",
-    "group": "gemini（哈基米[按次]）"
+    "rawModel": "[0.1]报用鹿/claude-opus-5-5",
+    "rawGroup": "claude",
+    "group": "claude（小克[按次]）"
    },
    {
     "mode": "call",
-    "perCall": 0.02,
+    "perCall": 0.12,
     "creditRates": {
-     "perCall": 0.02
+     "perCall": 0.12
     },
-    "rawModel": "[0.02]s米/gemini-3-flash-preview",
-    "rawGroup": "gemini",
-    "group": "gemini（哈基米[按次]）"
-   },
-   {
-    "mode": "call",
-    "perCall": 0.03,
-    "creditRates": {
-     "perCall": 0.03
-    },
-    "rawModel": "[0.03]s米/gemini-3-flash-preview",
+    "rawModel": "[0.12]k玊/claude-opus-5-5",
     "rawGroup": "default",
     "group": "default（二藤宏嵩分组[所有按次模型]）"
    },
    {
     "mode": "call",
-    "perCall": 0.03,
+    "perCall": 0.12,
     "creditRates": {
-     "perCall": 0.03
+     "perCall": 0.12
     },
-    "rawModel": "[0.03]s米/gemini-3-flash-preview",
-    "rawGroup": "gemini",
-    "group": "gemini（哈基米[按次]）"
+    "rawModel": "[0.12]k玊/claude-opus-5-5",
+    "rawGroup": "claude",
+    "group": "claude（小克[按次]）"
+   },
+   {
+    "mode": "call",
+    "perCall": 0.3,
+    "creditRates": {
+     "perCall": 0.3
+    },
+    "rawModel": "[0.3]k月/claude-opus-5-5",
+    "rawGroup": "default",
+    "group": "default（二藤宏嵩分组[所有按次模型]）"
+   },
+   {
+    "mode": "call",
+    "perCall": 0.3,
+    "creditRates": {
+     "perCall": 0.3
+    },
+    "rawModel": "[0.3]k顾/claude-opus-5-5",
+    "rawGroup": "default",
+    "group": "default（二藤宏嵩分组[所有按次模型]）"
+   },
+   {
+    "mode": "call",
+    "perCall": 0.3,
+    "creditRates": {
+     "perCall": 0.3
+    },
+    "rawModel": "[0.3]k月/claude-opus-5-5",
+    "rawGroup": "claude",
+    "group": "claude（小克[按次]）"
    }
   ],
-  "kimi-k2-6": [
+  "gemini-3-8-flash": [
    {
-    "mode": "call",
-    "perCall": 0.02,
+    "mode": "token",
+    "input": 0.225,
+    "output": 1.125,
+    "cacheRead": 0.0225,
     "creditRates": {
-     "perCall": 0.02
+     "input": 0.225,
+     "output": 1.125,
+     "cacheRead": 0.0225
     },
-    "rawModel": "[0.02]怪/Kimi-K2.6",
-    "rawGroup": "default",
-    "group": "default（二藤宏嵩分组[所有按次模型]）"
+    "rawModel": "[潜溪]a按量/gemini-3.8-flash",
+    "rawGroup": "潜溪gemini anti按量",
+    "group": "潜溪gemini anti按量（反重力哈基米按量分组）"
    },
-   {
-    "mode": "call",
-    "perCall": 0.02,
-    "creditRates": {
-     "perCall": 0.02
-    },
-    "rawModel": "[0.02]怪/Kimi-K2.6",
-    "rawGroup": "国模按次分组",
-    "group": "国模按次分组（国产模型所有按次分组）"
-   }
-  ],
-  "gemini-4-hydrogen-search": [
-   {
-    "mode": "call",
-    "perCall": 0.02,
-    "creditRates": {
-     "perCall": 0.02
-    },
-    "rawModel": "[0.02]自营/gemini-4-hydrogen-search",
-    "rawGroup": "default",
-    "group": "default（二藤宏嵩分组[所有按次模型]）"
-   },
-   {
-    "mode": "call",
-    "perCall": 0.02,
-    "creditRates": {
-     "perCall": 0.02
-    },
-    "rawModel": "[0.02]自营/gemini-4-hydrogen-search",
-    "rawGroup": "gemini",
-    "group": "gemini（哈基米[按次]）"
-   },
-   {
-    "mode": "unpriced",
-    "reason": "站方注明免费时段 13:30-15:30，其他时段待核",
-    "rawModel": "[公益]gemini-4-hydrogen-search",
-    "rawGroup": "Free",
-    "group": "Free（福利模型[免费时间13:30-15:30]）"
-   }
-  ],
-  "gemini-3-8-flash-high": [
-   {
-    "mode": "call",
-    "perCall": 0.02,
-    "creditRates": {
-     "perCall": 0.02
-    },
-    "rawModel": "[0.02]a哆/gemini-3.8-flash-high",
-    "rawGroup": "default",
-    "group": "default（二藤宏嵩分组[所有按次模型]）"
-   },
-   {
-    "mode": "call",
-    "perCall": 0.02,
-    "creditRates": {
-     "perCall": 0.02
-    },
-    "rawModel": "[0.02]逆冰/gemini-3.8-flash-high",
-    "rawGroup": "default",
-    "group": "default（二藤宏嵩分组[所有按次模型]）"
-   },
-   {
-    "mode": "call",
-    "perCall": 0.02,
-    "creditRates": {
-     "perCall": 0.02
-    },
-    "rawModel": "[0.02]a哆/gemini-3.8-flash-high",
-    "rawGroup": "gemini",
-    "group": "gemini（哈基米[按次]）"
-   },
-   {
-    "mode": "call",
-    "perCall": 0.02,
-    "creditRates": {
-     "perCall": 0.02
-    },
-    "rawModel": "[0.02]逆冰/gemini-3.8-flash-high",
-    "rawGroup": "gemini",
-    "group": "gemini（哈基米[按次]）"
-   }
-  ],
-  "gemini-3-7-flash": [
    {
     "mode": "token",
     "input": 2.625,
@@ -1018,37 +997,57 @@
      "output": 13.125,
      "cacheRead": 0.2625
     },
-    "rawModel": "[琳]v按量/gemini-3.7-flash",
+    "rawModel": "[琳]v按量/gemini-3.8-flash",
     "rawGroup": "琳vertex正向按量分组",
     "group": "琳vertex正向按量分组（vertex正向满血按量分组）"
    },
    {
     "mode": "call",
-    "perCall": 0.03,
+    "perCall": 0.02,
     "creditRates": {
-     "perCall": 0.03
+     "perCall": 0.02
     },
-    "rawModel": "[0.03]a米/gemini-3.7-flash",
+    "rawModel": "[0.02]s非/gemini-3.8-flash",
     "rawGroup": "default",
     "group": "default（二藤宏嵩分组[所有按次模型]）"
    },
    {
     "mode": "call",
-    "perCall": 0.03,
+    "perCall": 0.02,
     "creditRates": {
-     "perCall": 0.03
+     "perCall": 0.02
     },
-    "rawModel": "[0.03]s米/gemini-3.7-flash",
+    "rawModel": "[0.02]自营/gemini-3.8-flash",
     "rawGroup": "default",
     "group": "default（二藤宏嵩分组[所有按次模型]）"
    },
    {
     "mode": "call",
-    "perCall": 0.03,
+    "perCall": 0.02,
     "creditRates": {
-     "perCall": 0.03
+     "perCall": 0.02
     },
-    "rawModel": "[0.03]a米/gemini-3.7-flash",
+    "rawModel": "[0.02]逆哆/gemini-3.8-flash",
+    "rawGroup": "default",
+    "group": "default（二藤宏嵩分组[所有按次模型]）"
+   },
+   {
+    "mode": "call",
+    "perCall": 0.02,
+    "creditRates": {
+     "perCall": 0.02
+    },
+    "rawModel": "[0.02]自营/gemini-3.8-flash",
+    "rawGroup": "gemini",
+    "group": "gemini（哈基米[按次]）"
+   },
+   {
+    "mode": "call",
+    "perCall": 0.02,
+    "creditRates": {
+     "perCall": 0.02
+    },
+    "rawModel": "[0.02]逆哆/gemini-3.8-flash",
     "rawGroup": "gemini",
     "group": "gemini（哈基米[按次]）"
    },
@@ -1058,7 +1057,295 @@
     "creditRates": {
      "perCall": 0.03
     },
-    "rawModel": "[0.03]s米/gemini-3.7-flash",
+    "rawModel": "[0.03]a米/gemini-3.8-flash",
+    "rawGroup": "default",
+    "group": "default（二藤宏嵩分组[所有按次模型]）"
+   },
+   {
+    "mode": "call",
+    "perCall": 0.03,
+    "creditRates": {
+     "perCall": 0.03
+    },
+    "rawModel": "[0.03]s叶/gemini-3.8-flash",
+    "rawGroup": "default",
+    "group": "default（二藤宏嵩分组[所有按次模型]）"
+   },
+   {
+    "mode": "call",
+    "perCall": 0.03,
+    "creditRates": {
+     "perCall": 0.03
+    },
+    "rawModel": "[0.03]s怪/gemini-3.8-flash",
+    "rawGroup": "default",
+    "group": "default（二藤宏嵩分组[所有按次模型]）"
+   },
+   {
+    "mode": "call",
+    "perCall": 0.03,
+    "creditRates": {
+     "perCall": 0.03
+    },
+    "rawModel": "[0.03]s新/gemini-3.8-flash",
+    "rawGroup": "default",
+    "group": "default（二藤宏嵩分组[所有按次模型]）"
+   },
+   {
+    "mode": "call",
+    "perCall": 0.03,
+    "creditRates": {
+     "perCall": 0.03
+    },
+    "rawModel": "[0.03]s米/gemini-3.8-flash",
+    "rawGroup": "default",
+    "group": "default（二藤宏嵩分组[所有按次模型]）"
+   },
+   {
+    "mode": "call",
+    "perCall": 0.03,
+    "creditRates": {
+     "perCall": 0.03
+    },
+    "rawModel": "[0.03]a米/gemini-3.8-flash",
+    "rawGroup": "gemini",
+    "group": "gemini（哈基米[按次]）"
+   },
+   {
+    "mode": "call",
+    "perCall": 0.03,
+    "creditRates": {
+     "perCall": 0.03
+    },
+    "rawModel": "[0.03]s叶/gemini-3.8-flash",
+    "rawGroup": "gemini",
+    "group": "gemini（哈基米[按次]）"
+   },
+   {
+    "mode": "call",
+    "perCall": 0.03,
+    "creditRates": {
+     "perCall": 0.03
+    },
+    "rawModel": "[0.03]s怪/gemini-3.8-flash",
+    "rawGroup": "gemini",
+    "group": "gemini（哈基米[按次]）"
+   },
+   {
+    "mode": "call",
+    "perCall": 0.03,
+    "creditRates": {
+     "perCall": 0.03
+    },
+    "rawModel": "[0.03]s新/gemini-3.8-flash",
+    "rawGroup": "gemini",
+    "group": "gemini（哈基米[按次]）"
+   },
+   {
+    "mode": "call",
+    "perCall": 0.03,
+    "creditRates": {
+     "perCall": 0.03
+    },
+    "rawModel": "[0.03]s米/gemini-3.8-flash",
+    "rawGroup": "gemini",
+    "group": "gemini（哈基米[按次]）"
+   }
+  ],
+  "claude-opus-4-7": [
+   {
+    "mode": "token",
+    "input": 1.35,
+    "output": 12.21,
+    "cacheRead": 0.210000000001,
+    "creditRates": {
+     "input": 1.35,
+     "output": 12.21,
+     "cacheRead": 0.210000000001
+    },
+    "rawModel": "[君离-按量]k/claude-opus-4-7",
+    "rawGroup": "claude按量",
+    "group": "claude按量（小克[按量]）"
+   },
+   {
+    "mode": "token",
+    "input": 1.5,
+    "output": 7.5,
+    "cacheRead": 0.15,
+    "creditRates": {
+     "input": 1.5,
+     "output": 7.5,
+     "cacheRead": 0.15
+    },
+    "rawModel": "[潜溪]k按量/claude-opus-4-7",
+    "rawGroup": "潜溪kiro按量",
+    "group": "潜溪kiro按量（kiro渠道claude）"
+   },
+   {
+    "mode": "token",
+    "input": 4.5,
+    "output": 22.5,
+    "cacheRead": 0.45,
+    "creditRates": {
+     "input": 4.5,
+     "output": 22.5,
+     "cacheRead": 0.45
+    },
+    "rawModel": "[潜溪]k按量/claude-opus-4-7",
+    "rawGroup": "潜溪正价kiro",
+    "group": "潜溪正价kiro（正价kiro(智商在线可过鹈鹕测试糖果题)）"
+   },
+   {
+    "mode": "call",
+    "perCall": 0.07,
+    "creditRates": {
+     "perCall": 0.07
+    },
+    "rawModel": "[0.07]报用鹿/claude-opus-4.7",
+    "rawGroup": "default",
+    "group": "default（二藤宏嵩分组[所有按次模型]）"
+   },
+   {
+    "mode": "call",
+    "perCall": 0.07,
+    "creditRates": {
+     "perCall": 0.07
+    },
+    "rawModel": "[0.07]报用鹿/claude-opus-4.7",
+    "rawGroup": "claude",
+    "group": "claude（小克[按次]）"
+   },
+   {
+    "mode": "call",
+    "perCall": 0.09,
+    "creditRates": {
+     "perCall": 0.09
+    },
+    "rawModel": "[0.09]k怪/claude-opus-4-7",
+    "rawGroup": "default",
+    "group": "default（二藤宏嵩分组[所有按次模型]）"
+   },
+   {
+    "mode": "call",
+    "perCall": 0.09,
+    "creditRates": {
+     "perCall": 0.09
+    },
+    "rawModel": "[0.09]k怪/claude-opus-4-7",
+    "rawGroup": "claude",
+    "group": "claude（小克[按次]）"
+   },
+   {
+    "mode": "call",
+    "perCall": 0.12,
+    "creditRates": {
+     "perCall": 0.12
+    },
+    "rawModel": "[0.12]k玊/claude-opus-4-7",
+    "rawGroup": "default",
+    "group": "default（二藤宏嵩分组[所有按次模型]）"
+   },
+   {
+    "mode": "call",
+    "perCall": 0.12,
+    "creditRates": {
+     "perCall": 0.12
+    },
+    "rawModel": "[0.12]k玊/claude-opus-4-7",
+    "rawGroup": "claude",
+    "group": "claude（小克[按次]）"
+   },
+   {
+    "mode": "call",
+    "perCall": 0.15,
+    "creditRates": {
+     "perCall": 0.15
+    },
+    "rawModel": "[0.15]s平/claude-opus-4-7",
+    "rawGroup": "default",
+    "group": "default（二藤宏嵩分组[所有按次模型]）"
+   },
+   {
+    "mode": "call",
+    "perCall": 0.15,
+    "creditRates": {
+     "perCall": 0.15
+    },
+    "rawModel": "[0.15]s平/claude-opus-4-7",
+    "rawGroup": "claude",
+    "group": "claude（小克[按次]）"
+   },
+   {
+    "mode": "call",
+    "perCall": 0.3,
+    "creditRates": {
+     "perCall": 0.3
+    },
+    "rawModel": "[0.3]k月/claude-opus-4.7",
+    "rawGroup": "default",
+    "group": "default（二藤宏嵩分组[所有按次模型]）"
+   },
+   {
+    "mode": "call",
+    "perCall": 0.3,
+    "creditRates": {
+     "perCall": 0.3
+    },
+    "rawModel": "[0.3]k顾/claude-opus-4-7",
+    "rawGroup": "default",
+    "group": "default（二藤宏嵩分组[所有按次模型]）"
+   },
+   {
+    "mode": "call",
+    "perCall": 0.3,
+    "creditRates": {
+     "perCall": 0.3
+    },
+    "rawModel": "[0.3]k月/claude-opus-4.7",
+    "rawGroup": "claude",
+    "group": "claude（小克[按次]）"
+   }
+  ],
+  "gemini-3-5-flash-lite-search": [
+   {
+    "mode": "call",
+    "perCall": 0.005,
+    "creditRates": {
+     "perCall": 0.005
+    },
+    "rawModel": "[0.005]自营/gemini-3.5-flash-lite-search",
+    "rawGroup": "default",
+    "group": "default（二藤宏嵩分组[所有按次模型]）"
+   },
+   {
+    "mode": "call",
+    "perCall": 0.005,
+    "creditRates": {
+     "perCall": 0.005
+    },
+    "rawModel": "[0.005]自营/gemini-3.5-flash-lite-search",
+    "rawGroup": "gemini",
+    "group": "gemini（哈基米[按次]）"
+   }
+  ],
+  "gemini-helium": [
+   {
+    "mode": "call",
+    "perCall": 0.02,
+    "creditRates": {
+     "perCall": 0.02
+    },
+    "rawModel": "[0.02]自营/gemini-helium",
+    "rawGroup": "default",
+    "group": "default（二藤宏嵩分组[所有按次模型]）"
+   },
+   {
+    "mode": "call",
+    "perCall": 0.02,
+    "creditRates": {
+     "perCall": 0.02
+    },
+    "rawModel": "[0.02]自营/gemini-helium",
     "rawGroup": "gemini",
     "group": "gemini（哈基米[按次]）"
    }
@@ -1223,32 +1510,32 @@
     "group": "gemini（哈基米[按次]）"
    }
   ],
-  "claude-opus-5": [
+  "claude-fable-5": [
    {
     "mode": "token",
-    "input": 1.5,
-    "output": 7.5,
-    "cacheRead": 0.15,
+    "input": 3,
+    "output": 15,
+    "cacheRead": 0.3,
     "creditRates": {
-     "input": 1.5,
-     "output": 7.5,
-     "cacheRead": 0.15
+     "input": 3,
+     "output": 15,
+     "cacheRead": 0.3
     },
-    "rawModel": "[潜溪]k按量/claude-opus-5",
+    "rawModel": "[潜溪]k按量/claude-fable-5",
     "rawGroup": "潜溪kiro按量",
     "group": "潜溪kiro按量（kiro渠道claude）"
    },
    {
     "mode": "token",
-    "input": 4.5,
-    "output": 22.5,
-    "cacheRead": 0.45,
+    "input": 9,
+    "output": 45,
+    "cacheRead": 0.9,
     "creditRates": {
-     "input": 4.5,
-     "output": 22.5,
-     "cacheRead": 0.45
+     "input": 9,
+     "output": 45,
+     "cacheRead": 0.9
     },
-    "rawModel": "[潜溪]k按量/claude-opus-5",
+    "rawModel": "[潜溪]k按量/claude-fable-5",
     "rawGroup": "潜溪正价kiro",
     "group": "潜溪正价kiro（正价kiro(智商在线可过鹈鹕测试糖果题)）"
    },
@@ -1258,7 +1545,7 @@
     "creditRates": {
      "perCall": 0.09
     },
-    "rawModel": "[0.09]k怪/claude-opus-5",
+    "rawModel": "[0.09]k怪/claude-fable-5",
     "rawGroup": "default",
     "group": "default（二藤宏嵩分组[所有按次模型]）"
    },
@@ -1268,77 +1555,111 @@
     "creditRates": {
      "perCall": 0.09
     },
-    "rawModel": "[0.09]k怪/claude-opus-5",
+    "rawModel": "[0.09]k怪/claude-fable-5",
+    "rawGroup": "claude",
+    "group": "claude（小克[按次]）"
+   }
+  ],
+  "claude-sonnet-4-5": [
+   {
+    "mode": "token",
+    "input": 0.7,
+    "output": 4,
+    "cacheRead": 0.753,
+    "creditRates": {
+     "input": 0.7,
+     "output": 4,
+     "cacheRead": 0.753
+    },
+    "rawModel": "[君离-按量]k/claude-sonnet-4-5-20250929",
+    "rawGroup": "claude按量",
+    "group": "claude按量（小克[按量]）"
+   },
+   {
+    "mode": "token",
+    "input": 0.9,
+    "output": 4.5,
+    "cacheRead": 0.09,
+    "creditRates": {
+     "input": 0.9,
+     "output": 4.5,
+     "cacheRead": 0.09
+    },
+    "rawModel": "[潜溪]k按量/claude-sonnet-4-5-20250929",
+    "rawGroup": "潜溪kiro按量",
+    "group": "潜溪kiro按量（kiro渠道claude）"
+   },
+   {
+    "mode": "token",
+    "input": 2.7,
+    "output": 13.5,
+    "cacheRead": 0.27,
+    "creditRates": {
+     "input": 2.7,
+     "output": 13.5,
+     "cacheRead": 0.27
+    },
+    "rawModel": "[潜溪]k按量/claude-sonnet-4-5-20250929",
+    "rawGroup": "潜溪正价kiro",
+    "group": "潜溪正价kiro（正价kiro(智商在线可过鹈鹕测试糖果题)）"
+   },
+   {
+    "mode": "call",
+    "perCall": 0.06,
+    "creditRates": {
+     "perCall": 0.06
+    },
+    "rawModel": "[0.06]k怪/claude-sonnet-4-5",
+    "rawGroup": "default",
+    "group": "default（二藤宏嵩分组[所有按次模型]）"
+   },
+   {
+    "mode": "call",
+    "perCall": 0.06,
+    "creditRates": {
+     "perCall": 0.06
+    },
+    "rawModel": "[0.06]k怪/claude-sonnet-4-5",
     "rawGroup": "claude",
     "group": "claude（小克[按次]）"
    },
    {
     "mode": "call",
-    "perCall": 0.12,
+    "perCall": 0.08,
     "creditRates": {
-     "perCall": 0.12
+     "perCall": 0.08
     },
-    "rawModel": "[0.12]k玊/claude-opus-5",
+    "rawModel": "[0.08]k玊/claude-sonnet-4-5",
     "rawGroup": "default",
     "group": "default（二藤宏嵩分组[所有按次模型]）"
    },
    {
     "mode": "call",
-    "perCall": 0.12,
+    "perCall": 0.08,
     "creditRates": {
-     "perCall": 0.12
+     "perCall": 0.08
     },
-    "rawModel": "[0.12]k玊/claude-opus-5",
+    "rawModel": "[0.08]k玊/claude-sonnet-4-5",
     "rawGroup": "claude",
     "group": "claude（小克[按次]）"
    },
    {
     "mode": "call",
-    "perCall": 0.15,
+    "perCall": 0.2,
     "creditRates": {
-     "perCall": 0.15
+     "perCall": 0.2
     },
-    "rawModel": "[0.15]s平/claude-opus-5",
+    "rawModel": "[0.2]k月/claude-sonnet-4-5",
     "rawGroup": "default",
     "group": "default（二藤宏嵩分组[所有按次模型]）"
    },
    {
     "mode": "call",
-    "perCall": 0.15,
+    "perCall": 0.2,
     "creditRates": {
-     "perCall": 0.15
+     "perCall": 0.2
     },
-    "rawModel": "[0.15]s平/claude-opus-5",
-    "rawGroup": "claude",
-    "group": "claude（小克[按次]）"
-   },
-   {
-    "mode": "call",
-    "perCall": 0.3,
-    "creditRates": {
-     "perCall": 0.3
-    },
-    "rawModel": "[0.3]k月/claude-opus-5",
-    "rawGroup": "default",
-    "group": "default（二藤宏嵩分组[所有按次模型]）"
-   },
-   {
-    "mode": "call",
-    "perCall": 0.3,
-    "creditRates": {
-     "perCall": 0.3
-    },
-    "rawModel": "[0.3]k顾/claude-opus-5",
-    "rawGroup": "default",
-    "group": "default（二藤宏嵩分组[所有按次模型]）"
-   },
-   {
-    "mode": "call",
-    "perCall": 0.3,
-    "creditRates": {
-     "perCall": 0.3
-    },
-    "rawModel": "[0.3]k月/claude-opus-5",
+    "rawModel": "[0.2]k月/claude-sonnet-4-5",
     "rawGroup": "claude",
     "group": "claude（小克[按次]）"
    }
@@ -1511,46 +1832,114 @@
     "group": "claude（小克[按次]）"
    }
   ],
-  "claude-sonnet-4-5": [
+  "gemini-4-carbon": [
    {
-    "mode": "token",
-    "input": 0.7,
-    "output": 4,
-    "cacheRead": 0.753,
+    "mode": "call",
+    "perCall": 0.08,
     "creditRates": {
-     "input": 0.7,
-     "output": 4,
-     "cacheRead": 0.753
+     "perCall": 0.08
     },
-    "rawModel": "[君离-按量]k/claude-sonnet-4-5-20250929",
-    "rawGroup": "claude按量",
-    "group": "claude按量（小克[按量]）"
+    "rawModel": "[0.08]s叶/gemini-4-carbon",
+    "rawGroup": "default",
+    "group": "default（二藤宏嵩分组[所有按次模型]）"
    },
    {
-    "mode": "token",
-    "input": 0.9,
-    "output": 4.5,
-    "cacheRead": 0.09,
+    "mode": "call",
+    "perCall": 0.08,
     "creditRates": {
-     "input": 0.9,
-     "output": 4.5,
-     "cacheRead": 0.09
+     "perCall": 0.08
     },
-    "rawModel": "[潜溪]k按量/claude-sonnet-4-5-20250929",
+    "rawModel": "[0.08]s叶/gemini-4-carbon",
+    "rawGroup": "gemini",
+    "group": "gemini（哈基米[按次]）"
+   },
+   {
+    "mode": "call",
+    "perCall": 0.12,
+    "creditRates": {
+     "perCall": 0.12
+    },
+    "rawModel": "[0.12]v新/gemini-4-carbon",
+    "rawGroup": "default",
+    "group": "default（二藤宏嵩分组[所有按次模型]）"
+   },
+   {
+    "mode": "call",
+    "perCall": 0.12,
+    "creditRates": {
+     "perCall": 0.12
+    },
+    "rawModel": "[0.12]v新/gemini-4-carbon",
+    "rawGroup": "gemini",
+    "group": "gemini（哈基米[按次]）"
+   },
+   {
+    "mode": "call",
+    "perCall": 0.15,
+    "creditRates": {
+     "perCall": 0.15
+    },
+    "rawModel": "[0.15]自营/gemini-4-carbon",
+    "rawGroup": "default",
+    "group": "default（二藤宏嵩分组[所有按次模型]）"
+   },
+   {
+    "mode": "call",
+    "perCall": 0.15,
+    "creditRates": {
+     "perCall": 0.15
+    },
+    "rawModel": "[0.15]自营/gemini-4-carbon",
+    "rawGroup": "gemini",
+    "group": "gemini（哈基米[按次]）"
+   },
+   {
+    "mode": "call",
+    "perCall": 0.2,
+    "creditRates": {
+     "perCall": 0.2
+    },
+    "rawModel": "[0.2]企新/gemini-4-carbon",
+    "rawGroup": "default",
+    "group": "default（二藤宏嵩分组[所有按次模型]）"
+   },
+   {
+    "mode": "call",
+    "perCall": 0.2,
+    "creditRates": {
+     "perCall": 0.2
+    },
+    "rawModel": "[0.2]企新/gemini-4-carbon",
+    "rawGroup": "gemini",
+    "group": "gemini（哈基米[按次]）"
+   }
+  ],
+  "claude-sonnet-5-5": [
+   {
+    "mode": "token",
+    "input": 0.6,
+    "output": 3,
+    "cacheRead": 0.06,
+    "creditRates": {
+     "input": 0.6,
+     "output": 3,
+     "cacheRead": 0.06
+    },
+    "rawModel": "[潜溪]k按量/claude-sonnet-5-5",
     "rawGroup": "潜溪kiro按量",
     "group": "潜溪kiro按量（kiro渠道claude）"
    },
    {
     "mode": "token",
-    "input": 2.7,
-    "output": 13.5,
-    "cacheRead": 0.27,
+    "input": 1.8,
+    "output": 9,
+    "cacheRead": 0.18,
     "creditRates": {
-     "input": 2.7,
-     "output": 13.5,
-     "cacheRead": 0.27
+     "input": 1.8,
+     "output": 9,
+     "cacheRead": 0.18
     },
-    "rawModel": "[潜溪]k按量/claude-sonnet-4-5-20250929",
+    "rawModel": "[潜溪]k按量/claude-sonnet-5-5",
     "rawGroup": "潜溪正价kiro",
     "group": "潜溪正价kiro（正价kiro(智商在线可过鹈鹕测试糖果题)）"
    },
@@ -1560,7 +1949,7 @@
     "creditRates": {
      "perCall": 0.06
     },
-    "rawModel": "[0.06]k怪/claude-sonnet-4-5",
+    "rawModel": "[0.06]k怪/claude-sonnet-5-5",
     "rawGroup": "default",
     "group": "default（二藤宏嵩分组[所有按次模型]）"
    },
@@ -1570,7 +1959,7 @@
     "creditRates": {
      "perCall": 0.06
     },
-    "rawModel": "[0.06]k怪/claude-sonnet-4-5",
+    "rawModel": "[0.06]k怪/claude-sonnet-5-5",
     "rawGroup": "claude",
     "group": "claude（小克[按次]）"
    },
@@ -1580,7 +1969,7 @@
     "creditRates": {
      "perCall": 0.08
     },
-    "rawModel": "[0.08]k玊/claude-sonnet-4-5",
+    "rawModel": "[0.08]k玊/claude-sonnet-5-5",
     "rawGroup": "default",
     "group": "default（二藤宏嵩分组[所有按次模型]）"
    },
@@ -1590,213 +1979,345 @@
     "creditRates": {
      "perCall": 0.08
     },
-    "rawModel": "[0.08]k玊/claude-sonnet-4-5",
-    "rawGroup": "claude",
-    "group": "claude（小克[按次]）"
-   },
-   {
-    "mode": "call",
-    "perCall": 0.2,
-    "creditRates": {
-     "perCall": 0.2
-    },
-    "rawModel": "[0.2]k月/claude-sonnet-4-5",
-    "rawGroup": "default",
-    "group": "default（二藤宏嵩分组[所有按次模型]）"
-   },
-   {
-    "mode": "call",
-    "perCall": 0.2,
-    "creditRates": {
-     "perCall": 0.2
-    },
-    "rawModel": "[0.2]k月/claude-sonnet-4-5",
+    "rawModel": "[0.08]k玊/claude-sonnet-5-5",
     "rawGroup": "claude",
     "group": "claude（小克[按次]）"
    }
   ],
-  "glm-5-3-flash": [
-   {
-    "mode": "call",
-    "perCall": 0.02,
-    "creditRates": {
-     "perCall": 0.02
-    },
-    "rawModel": "[0.02]L/glm-5.3-flash",
-    "rawGroup": "default",
-    "group": "default（二藤宏嵩分组[所有按次模型]）"
-   },
-   {
-    "mode": "call",
-    "perCall": 0.02,
-    "creditRates": {
-     "perCall": 0.02
-    },
-    "rawModel": "[0.02]怪/GLM-5.3-flash",
-    "rawGroup": "default",
-    "group": "default（二藤宏嵩分组[所有按次模型]）"
-   },
-   {
-    "mode": "call",
-    "perCall": 0.02,
-    "creditRates": {
-     "perCall": 0.02
-    },
-    "rawModel": "[0.02]L/glm-5.3-flash",
-    "rawGroup": "国模按次分组",
-    "group": "国模按次分组（国产模型所有按次分组）"
-   },
-   {
-    "mode": "call",
-    "perCall": 0.02,
-    "creditRates": {
-     "perCall": 0.02
-    },
-    "rawModel": "[0.02]怪/GLM-5.3-flash",
-    "rawGroup": "国模按次分组",
-    "group": "国模按次分组（国产模型所有按次分组）"
-   }
-  ],
-  "gemini-3-5-flash": [
-   {
-    "mode": "call",
-    "perCall": 0.03,
-    "creditRates": {
-     "perCall": 0.03
-    },
-    "rawModel": "[0.03]a米/gemini-3.5-flash",
-    "rawGroup": "default",
-    "group": "default（二藤宏嵩分组[所有按次模型]）"
-   },
-   {
-    "mode": "call",
-    "perCall": 0.03,
-    "creditRates": {
-     "perCall": 0.03
-    },
-    "rawModel": "[0.03]s米/gemini-3.5-flash",
-    "rawGroup": "default",
-    "group": "default（二藤宏嵩分组[所有按次模型]）"
-   },
-   {
-    "mode": "call",
-    "perCall": 0.03,
-    "creditRates": {
-     "perCall": 0.03
-    },
-    "rawModel": "[0.03]a米/gemini-3.5-flash",
-    "rawGroup": "gemini",
-    "group": "gemini（哈基米[按次]）"
-   },
-   {
-    "mode": "call",
-    "perCall": 0.03,
-    "creditRates": {
-     "perCall": 0.03
-    },
-    "rawModel": "[0.03]s米/gemini-3.5-flash",
-    "rawGroup": "gemini",
-    "group": "gemini（哈基米[按次]）"
-   }
-  ],
-  "gemini-2-5-pro": [
+  "gemini-3-6-flash": [
    {
     "mode": "token",
-    "input": 4.375,
-    "output": 35,
-    "cacheRead": 0.4375,
+    "input": 2.625,
+    "output": 13.125,
+    "cacheRead": 0.2625,
     "creditRates": {
-     "input": 4.375,
-     "output": 35,
-     "cacheRead": 0.4375
+     "input": 2.625,
+     "output": 13.125,
+     "cacheRead": 0.2625
     },
-    "tiers": [
-     {
-      "maxTokens": 199999,
-      "input": 4.375,
-      "output": 35,
-      "cacheRead": 0.4375,
-      "creditRates": {
-       "input": 4.375,
-       "output": 35,
-       "cacheRead": 0.4375
-      }
-     },
-     {
-      "maxTokens": null,
-      "input": 8.75,
-      "output": 52.5,
-      "cacheRead": 0.875,
-      "creditRates": {
-       "input": 8.75,
-       "output": 52.5,
-       "cacheRead": 0.875
-      }
-     }
-    ],
-    "rawModel": "[琳]v按量/gemini-2.5-pro",
+    "rawModel": "[琳]v按量/gemini-3.6-flash",
     "rawGroup": "琳vertex正向按量分组",
     "group": "琳vertex正向按量分组（vertex正向满血按量分组）"
    },
    {
     "mode": "call",
-    "perCall": 0.1,
+    "perCall": 0.03,
     "creditRates": {
-     "perCall": 0.1
+     "perCall": 0.03
     },
-    "rawModel": "[0.1]企杨/gemini-2.5-pro",
+    "rawModel": "[0.03]a米/gemini-3.6-flash",
     "rawGroup": "default",
     "group": "default（二藤宏嵩分组[所有按次模型]）"
    },
    {
     "mode": "call",
-    "perCall": 0.1,
+    "perCall": 0.03,
     "creditRates": {
-     "perCall": 0.1
+     "perCall": 0.03
     },
-    "rawModel": "[0.1]企杨/gemini-2.5-pro",
+    "rawModel": "[0.03]s米/gemini-3.6-flash",
+    "rawGroup": "default",
+    "group": "default（二藤宏嵩分组[所有按次模型]）"
+   },
+   {
+    "mode": "call",
+    "perCall": 0.03,
+    "creditRates": {
+     "perCall": 0.03
+    },
+    "rawModel": "[0.03]a米/gemini-3.6-flash",
     "rawGroup": "gemini",
     "group": "gemini（哈基米[按次]）"
    },
    {
     "mode": "call",
-    "perCall": 0.12,
+    "perCall": 0.03,
     "creditRates": {
-     "perCall": 0.12
+     "perCall": 0.03
     },
-    "rawModel": "[0.12]v新/gemini-2.5-pro",
-    "rawGroup": "default",
-    "group": "default（二藤宏嵩分组[所有按次模型]）"
-   },
-   {
-    "mode": "call",
-    "perCall": 0.12,
-    "creditRates": {
-     "perCall": 0.12
-    },
-    "rawModel": "[0.12]v新/gemini-2.5-pro",
+    "rawModel": "[0.03]s米/gemini-3.6-flash",
     "rawGroup": "gemini",
     "group": "gemini（哈基米[按次]）"
    }
   ],
-  "gemini-3-5-flash-lite-search": [
+  "claude-opus-4-8": [
+   {
+    "mode": "token",
+    "input": 1.5,
+    "output": 7.5,
+    "cacheRead": 0.15,
+    "creditRates": {
+     "input": 1.5,
+     "output": 7.5,
+     "cacheRead": 0.15
+    },
+    "rawModel": "[潜溪]k按量/claude-opus-4-8",
+    "rawGroup": "潜溪kiro按量",
+    "group": "潜溪kiro按量（kiro渠道claude）"
+   },
+   {
+    "mode": "token",
+    "input": 4.5,
+    "output": 22.5,
+    "cacheRead": 0.45,
+    "creditRates": {
+     "input": 4.5,
+     "output": 22.5,
+     "cacheRead": 0.45
+    },
+    "rawModel": "[潜溪]k按量/claude-opus-4-8",
+    "rawGroup": "潜溪正价kiro",
+    "group": "潜溪正价kiro（正价kiro(智商在线可过鹈鹕测试糖果题)）"
+   },
    {
     "mode": "call",
-    "perCall": 0.005,
+    "perCall": 0.07,
     "creditRates": {
-     "perCall": 0.005
+     "perCall": 0.07
     },
-    "rawModel": "[0.005]自营/gemini-3.5-flash-lite-search",
+    "rawModel": "[0.07]报用鹿/claude-opus-4.8",
     "rawGroup": "default",
     "group": "default（二藤宏嵩分组[所有按次模型]）"
    },
    {
     "mode": "call",
-    "perCall": 0.005,
+    "perCall": 0.07,
     "creditRates": {
-     "perCall": 0.005
+     "perCall": 0.07
     },
-    "rawModel": "[0.005]自营/gemini-3.5-flash-lite-search",
+    "rawModel": "[0.07]报用鹿/claude-opus-4.8",
+    "rawGroup": "claude",
+    "group": "claude（小克[按次]）"
+   },
+   {
+    "mode": "call",
+    "perCall": 0.09,
+    "creditRates": {
+     "perCall": 0.09
+    },
+    "rawModel": "[0.09]k怪/claude-opus-4-8",
+    "rawGroup": "default",
+    "group": "default（二藤宏嵩分组[所有按次模型]）"
+   },
+   {
+    "mode": "call",
+    "perCall": 0.09,
+    "creditRates": {
+     "perCall": 0.09
+    },
+    "rawModel": "[0.09]k怪/claude-opus-4-8",
+    "rawGroup": "claude",
+    "group": "claude（小克[按次]）"
+   },
+   {
+    "mode": "call",
+    "perCall": 0.12,
+    "creditRates": {
+     "perCall": 0.12
+    },
+    "rawModel": "[0.12]k玊/claude-opus-4-8",
+    "rawGroup": "default",
+    "group": "default（二藤宏嵩分组[所有按次模型]）"
+   },
+   {
+    "mode": "call",
+    "perCall": 0.12,
+    "creditRates": {
+     "perCall": 0.12
+    },
+    "rawModel": "[0.12]k玊/claude-opus-4-8",
+    "rawGroup": "claude",
+    "group": "claude（小克[按次]）"
+   },
+   {
+    "mode": "call",
+    "perCall": 0.15,
+    "creditRates": {
+     "perCall": 0.15
+    },
+    "rawModel": "[0.15]s平/claude-opus-4-8",
+    "rawGroup": "default",
+    "group": "default（二藤宏嵩分组[所有按次模型]）"
+   },
+   {
+    "mode": "call",
+    "perCall": 0.15,
+    "creditRates": {
+     "perCall": 0.15
+    },
+    "rawModel": "[0.15]s平/claude-opus-4-8",
+    "rawGroup": "claude",
+    "group": "claude（小克[按次]）"
+   },
+   {
+    "mode": "call",
+    "perCall": 0.3,
+    "creditRates": {
+     "perCall": 0.3
+    },
+    "rawModel": "[0.3]k月/claude-opus-4.8",
+    "rawGroup": "default",
+    "group": "default（二藤宏嵩分组[所有按次模型]）"
+   },
+   {
+    "mode": "call",
+    "perCall": 0.3,
+    "creditRates": {
+     "perCall": 0.3
+    },
+    "rawModel": "[0.3]k顾/claude-opus-4-8",
+    "rawGroup": "default",
+    "group": "default（二藤宏嵩分组[所有按次模型]）"
+   },
+   {
+    "mode": "call",
+    "perCall": 0.3,
+    "creditRates": {
+     "perCall": 0.3
+    },
+    "rawModel": "[0.3]k月/claude-opus-4.8",
+    "rawGroup": "claude",
+    "group": "claude（小克[按次]）"
+   }
+  ],
+  "deepseek-v3-2": [
+   {
+    "mode": "call",
+    "perCall": 0.01,
+    "creditRates": {
+     "perCall": 0.01
+    },
+    "rawModel": "[0.01]L/deepseek-v3-2",
+    "rawGroup": "default",
+    "group": "default（二藤宏嵩分组[所有按次模型]）"
+   },
+   {
+    "mode": "call",
+    "perCall": 0.01,
+    "creditRates": {
+     "perCall": 0.01
+    },
+    "rawModel": "[0.01]L/deepseek-v3-2",
+    "rawGroup": "国模按次分组",
+    "group": "国模按次分组（国产模型所有按次分组）"
+   }
+  ],
+  "gemini-3-8-flash-high": [
+   {
+    "mode": "call",
+    "perCall": 0.02,
+    "creditRates": {
+     "perCall": 0.02
+    },
+    "rawModel": "[0.02]a哆/gemini-3.8-flash-high",
+    "rawGroup": "default",
+    "group": "default（二藤宏嵩分组[所有按次模型]）"
+   },
+   {
+    "mode": "call",
+    "perCall": 0.02,
+    "creditRates": {
+     "perCall": 0.02
+    },
+    "rawModel": "[0.02]逆冰/gemini-3.8-flash-high",
+    "rawGroup": "default",
+    "group": "default（二藤宏嵩分组[所有按次模型]）"
+   },
+   {
+    "mode": "call",
+    "perCall": 0.02,
+    "creditRates": {
+     "perCall": 0.02
+    },
+    "rawModel": "[0.02]a哆/gemini-3.8-flash-high",
+    "rawGroup": "gemini",
+    "group": "gemini（哈基米[按次]）"
+   },
+   {
+    "mode": "call",
+    "perCall": 0.02,
+    "creditRates": {
+     "perCall": 0.02
+    },
+    "rawModel": "[0.02]逆冰/gemini-3.8-flash-high",
+    "rawGroup": "gemini",
+    "group": "gemini（哈基米[按次]）"
+   }
+  ],
+  "gemini-2-5-pro-search": [
+   {
+    "mode": "call",
+    "perCall": 0.1,
+    "creditRates": {
+     "perCall": 0.1
+    },
+    "rawModel": "[0.1]企杨/gemini-2.5-pro-search",
+    "rawGroup": "default",
+    "group": "default（二藤宏嵩分组[所有按次模型]）"
+   },
+   {
+    "mode": "call",
+    "perCall": 0.1,
+    "creditRates": {
+     "perCall": 0.1
+    },
+    "rawModel": "[0.1]企杨/gemini-2.5-pro-search",
+    "rawGroup": "gemini",
+    "group": "gemini（哈基米[按次]）"
+   }
+  ],
+  "gemini-3-7-flash": [
+   {
+    "mode": "token",
+    "input": 2.625,
+    "output": 13.125,
+    "cacheRead": 0.2625,
+    "creditRates": {
+     "input": 2.625,
+     "output": 13.125,
+     "cacheRead": 0.2625
+    },
+    "rawModel": "[琳]v按量/gemini-3.7-flash",
+    "rawGroup": "琳vertex正向按量分组",
+    "group": "琳vertex正向按量分组（vertex正向满血按量分组）"
+   },
+   {
+    "mode": "call",
+    "perCall": 0.03,
+    "creditRates": {
+     "perCall": 0.03
+    },
+    "rawModel": "[0.03]a米/gemini-3.7-flash",
+    "rawGroup": "default",
+    "group": "default（二藤宏嵩分组[所有按次模型]）"
+   },
+   {
+    "mode": "call",
+    "perCall": 0.03,
+    "creditRates": {
+     "perCall": 0.03
+    },
+    "rawModel": "[0.03]s米/gemini-3.7-flash",
+    "rawGroup": "default",
+    "group": "default（二藤宏嵩分组[所有按次模型]）"
+   },
+   {
+    "mode": "call",
+    "perCall": 0.03,
+    "creditRates": {
+     "perCall": 0.03
+    },
+    "rawModel": "[0.03]a米/gemini-3.7-flash",
+    "rawGroup": "gemini",
+    "group": "gemini（哈基米[按次]）"
+   },
+   {
+    "mode": "call",
+    "perCall": 0.03,
+    "creditRates": {
+     "perCall": 0.03
+    },
+    "rawModel": "[0.03]s米/gemini-3.7-flash",
     "rawGroup": "gemini",
     "group": "gemini（哈基米[按次]）"
    }
@@ -1843,116 +2364,114 @@
     "group": "gemini（哈基米[按次]）"
    }
   ],
-  "gemini-4-neon": [
+  "gemini-4-carbon-search": [
    {
     "mode": "call",
-    "perCall": 0.08,
+    "perCall": 0.15,
     "creditRates": {
-     "perCall": 0.08
+     "perCall": 0.15
     },
-    "rawModel": "[0.08]s叶/gemini-4-neon",
+    "rawModel": "[0.15]自营/gemini-4-carbon-search",
     "rawGroup": "default",
     "group": "default（二藤宏嵩分组[所有按次模型]）"
    },
    {
     "mode": "call",
-    "perCall": 0.08,
+    "perCall": 0.15,
     "creditRates": {
-     "perCall": 0.08
+     "perCall": 0.15
     },
-    "rawModel": "[0.08]s叶/gemini-4-neon",
+    "rawModel": "[0.15]自营/gemini-4-carbon-search",
     "rawGroup": "gemini",
     "group": "gemini（哈基米[按次]）"
-   },
+   }
+  ],
+  "claude-opus-5-5-thinking": [
    {
     "mode": "call",
-    "perCall": 0.1,
+    "perCall": 0.3,
     "creditRates": {
-     "perCall": 0.1
+     "perCall": 0.3
     },
-    "rawModel": "[0.1]自营/gemini-4-neon",
+    "rawModel": "[0.3]k月/claude-opus-5-5-thinking",
     "rawGroup": "default",
     "group": "default（二藤宏嵩分组[所有按次模型]）"
    },
    {
     "mode": "call",
-    "perCall": 0.1,
+    "perCall": 0.3,
     "creditRates": {
-     "perCall": 0.1
+     "perCall": 0.3
     },
-    "rawModel": "[0.1]自营/gemini-4-neon",
+    "rawModel": "[0.3]k月/claude-opus-5-5-thinking",
+    "rawGroup": "claude",
+    "group": "claude（小克[按次]）"
+   }
+  ],
+  "gemini-4-neon-low": [
+   {
+    "mode": "call",
+    "perCall": 0.03,
+    "creditRates": {
+     "perCall": 0.03
+    },
+    "rawModel": "[0.03]逆哆/gemini-4-neon-low",
+    "rawGroup": "default",
+    "group": "default（二藤宏嵩分组[所有按次模型]）"
+   },
+   {
+    "mode": "call",
+    "perCall": 0.03,
+    "creditRates": {
+     "perCall": 0.03
+    },
+    "rawModel": "[0.03]逆哆/gemini-4-neon-low",
     "rawGroup": "gemini",
     "group": "gemini（哈基米[按次]）"
-   },
+   }
+  ],
+  "claude-opus-4-6-thinking": [
    {
     "mode": "call",
-    "perCall": 0.12,
+    "perCall": 0.3,
     "creditRates": {
-     "perCall": 0.12
+     "perCall": 0.3
     },
-    "rawModel": "[0.12]s怪/gemini-4-neon",
+    "rawModel": "[0.3]k月/claude-opus-4.6-thinking",
     "rawGroup": "default",
     "group": "default（二藤宏嵩分组[所有按次模型]）"
    },
    {
     "mode": "call",
-    "perCall": 0.12,
+    "perCall": 0.3,
     "creditRates": {
-     "perCall": 0.12
+     "perCall": 0.3
     },
-    "rawModel": "[0.12]s非/gemini-4-neon",
+    "rawModel": "[0.3]k月/claude-opus-4.6-thinking",
+    "rawGroup": "claude",
+    "group": "claude（小克[按次]）"
+   }
+  ],
+  "claude-opus-4-7-thinking": [
+   {
+    "mode": "call",
+    "perCall": 0.3,
+    "creditRates": {
+     "perCall": 0.3
+    },
+    "rawModel": "[0.3]k月/claude-opus-4.7-thinking",
     "rawGroup": "default",
     "group": "default（二藤宏嵩分组[所有按次模型]）"
    },
    {
     "mode": "call",
-    "perCall": 0.12,
+    "perCall": 0.3,
     "creditRates": {
-     "perCall": 0.12
+     "perCall": 0.3
     },
-    "rawModel": "[0.12]v新/gemini-4-neon",
-    "rawGroup": "default",
-    "group": "default（二藤宏嵩分组[所有按次模型]）"
-   },
-   {
-    "mode": "call",
-    "perCall": 0.12,
-    "creditRates": {
-     "perCall": 0.12
-    },
-    "rawModel": "[0.12]s怪/gemini-4-neon",
-    "rawGroup": "gemini",
-    "group": "gemini（哈基米[按次]）"
-   },
-   {
-    "mode": "call",
-    "perCall": 0.12,
-    "creditRates": {
-     "perCall": 0.12
-    },
-    "rawModel": "[0.12]v新/gemini-4-neon",
-    "rawGroup": "gemini",
-    "group": "gemini（哈基米[按次]）"
-   },
-   {
-    "mode": "call",
-    "perCall": 0.13,
-    "creditRates": {
-     "perCall": 0.13
-    },
-    "rawModel": "[0.13]v米/gemini-4-neon",
-    "rawGroup": "default",
-    "group": "default（二藤宏嵩分组[所有按次模型]）"
-   },
-   {
-    "mode": "call",
-    "perCall": 0.13,
-    "creditRates": {
-     "perCall": 0.13
-    },
-    "rawModel": "[0.13]v米/gemini-4-neon",
-    "rawGroup": "gemini",
-    "group": "gemini（哈基米[按次]）"
+    "rawModel": "[0.3]k月/claude-opus-4.7-thinking",
+    "rawGroup": "claude",
+    "group": "claude（小克[按次]）"
    }
   ],
   "gemini-4-argon": [
@@ -2089,6 +2608,1018 @@
     "rawModel": "[0.24]v冰/gemini-4-argon",
     "rawGroup": "gemini",
     "group": "gemini（哈基米[按次]）"
+   }
+  ],
+  "claude-opus-4-5-thinking": [
+   {
+    "mode": "call",
+    "perCall": 0.3,
+    "creditRates": {
+     "perCall": 0.3
+    },
+    "rawModel": "[0.3]k月/claude-opus-4.5-thinking",
+    "rawGroup": "default",
+    "group": "default（二藤宏嵩分组[所有按次模型]）"
+   },
+   {
+    "mode": "call",
+    "perCall": 0.3,
+    "creditRates": {
+     "perCall": 0.3
+    },
+    "rawModel": "[0.3]k月/claude-opus-4.5-thinking",
+    "rawGroup": "claude",
+    "group": "claude（小克[按次]）"
+   }
+  ],
+  "qwen3-8-max": [
+   {
+    "mode": "call",
+    "perCall": 0.06,
+    "creditRates": {
+     "perCall": 0.06
+    },
+    "rawModel": "[0.02]怪/Qwen3.8-Max",
+    "rawGroup": "default",
+    "group": "default（二藤宏嵩分组[所有按次模型]）"
+   },
+   {
+    "mode": "call",
+    "perCall": 0.06,
+    "creditRates": {
+     "perCall": 0.06
+    },
+    "rawModel": "[0.02]怪/Qwen3.8-Max",
+    "rawGroup": "国模按次分组",
+    "group": "国模按次分组（国产模型所有按次分组）"
+   }
+  ],
+  "claude-opus-4-5": [
+   {
+    "mode": "token",
+    "input": 1.5,
+    "output": 7.5,
+    "cacheRead": 0.15,
+    "creditRates": {
+     "input": 1.5,
+     "output": 7.5,
+     "cacheRead": 0.15
+    },
+    "rawModel": "[潜溪]k按量/claude-opus-4-5-20251101",
+    "rawGroup": "潜溪kiro按量",
+    "group": "潜溪kiro按量（kiro渠道claude）"
+   },
+   {
+    "mode": "token",
+    "input": 4.5,
+    "output": 22.5,
+    "cacheRead": 0.45,
+    "creditRates": {
+     "input": 4.5,
+     "output": 22.5,
+     "cacheRead": 0.45
+    },
+    "rawModel": "[潜溪]k按量/claude-opus-4-5-20251101",
+    "rawGroup": "潜溪正价kiro",
+    "group": "潜溪正价kiro（正价kiro(智商在线可过鹈鹕测试糖果题)）"
+   },
+   {
+    "mode": "call",
+    "perCall": 0.07,
+    "creditRates": {
+     "perCall": 0.07
+    },
+    "rawModel": "[0.07]报用鹿/claude-opus-4.5",
+    "rawGroup": "default",
+    "group": "default（二藤宏嵩分组[所有按次模型]）"
+   },
+   {
+    "mode": "call",
+    "perCall": 0.07,
+    "creditRates": {
+     "perCall": 0.07
+    },
+    "rawModel": "[0.07]报用鹿/claude-opus-4.5",
+    "rawGroup": "claude",
+    "group": "claude（小克[按次]）"
+   },
+   {
+    "mode": "call",
+    "perCall": 0.09,
+    "creditRates": {
+     "perCall": 0.09
+    },
+    "rawModel": "[0.09]k怪/claude-opus-4-5",
+    "rawGroup": "default",
+    "group": "default（二藤宏嵩分组[所有按次模型]）"
+   },
+   {
+    "mode": "call",
+    "perCall": 0.09,
+    "creditRates": {
+     "perCall": 0.09
+    },
+    "rawModel": "[0.09]k怪/claude-opus-4-5",
+    "rawGroup": "claude",
+    "group": "claude（小克[按次]）"
+   },
+   {
+    "mode": "call",
+    "perCall": 0.3,
+    "creditRates": {
+     "perCall": 0.3
+    },
+    "rawModel": "[0.3]k月/claude-opus-4.5",
+    "rawGroup": "default",
+    "group": "default（二藤宏嵩分组[所有按次模型]）"
+   },
+   {
+    "mode": "call",
+    "perCall": 0.3,
+    "creditRates": {
+     "perCall": 0.3
+    },
+    "rawModel": "[0.3]k顾/claude-opus-4-5",
+    "rawGroup": "default",
+    "group": "default（二藤宏嵩分组[所有按次模型]）"
+   },
+   {
+    "mode": "call",
+    "perCall": 0.3,
+    "creditRates": {
+     "perCall": 0.3
+    },
+    "rawModel": "[0.3]k月/claude-opus-4.5",
+    "rawGroup": "claude",
+    "group": "claude（小克[按次]）"
+   }
+  ],
+  "claude-sonnet-5": [
+   {
+    "mode": "token",
+    "input": 0.6,
+    "output": 3,
+    "cacheRead": 0.06,
+    "creditRates": {
+     "input": 0.6,
+     "output": 3,
+     "cacheRead": 0.06
+    },
+    "rawModel": "[潜溪]k按量/claude-sonnet-5",
+    "rawGroup": "潜溪kiro按量",
+    "group": "潜溪kiro按量（kiro渠道claude）"
+   },
+   {
+    "mode": "token",
+    "input": 1.8,
+    "output": 9,
+    "cacheRead": 0.18,
+    "creditRates": {
+     "input": 1.8,
+     "output": 9,
+     "cacheRead": 0.18
+    },
+    "rawModel": "[潜溪]k按量/claude-sonnet-5",
+    "rawGroup": "潜溪正价kiro",
+    "group": "潜溪正价kiro（正价kiro(智商在线可过鹈鹕测试糖果题)）"
+   },
+   {
+    "mode": "call",
+    "perCall": 0.06,
+    "creditRates": {
+     "perCall": 0.06
+    },
+    "rawModel": "[0.06]k怪/claude-sonnet-5",
+    "rawGroup": "default",
+    "group": "default（二藤宏嵩分组[所有按次模型]）"
+   },
+   {
+    "mode": "call",
+    "perCall": 0.06,
+    "creditRates": {
+     "perCall": 0.06
+    },
+    "rawModel": "[0.06]k怪/claude-sonnet-5",
+    "rawGroup": "claude",
+    "group": "claude（小克[按次]）"
+   },
+   {
+    "mode": "call",
+    "perCall": 0.08,
+    "creditRates": {
+     "perCall": 0.08
+    },
+    "rawModel": "[0.08]k玊/claude-sonnet-5",
+    "rawGroup": "default",
+    "group": "default（二藤宏嵩分组[所有按次模型]）"
+   },
+   {
+    "mode": "call",
+    "perCall": 0.08,
+    "creditRates": {
+     "perCall": 0.08
+    },
+    "rawModel": "[0.08]k玊/claude-sonnet-5",
+    "rawGroup": "claude",
+    "group": "claude（小克[按次]）"
+   },
+   {
+    "mode": "call",
+    "perCall": 0.2,
+    "creditRates": {
+     "perCall": 0.2
+    },
+    "rawModel": "[0.2]k月/claude-sonnet-5",
+    "rawGroup": "default",
+    "group": "default（二藤宏嵩分组[所有按次模型]）"
+   },
+   {
+    "mode": "call",
+    "perCall": 0.2,
+    "creditRates": {
+     "perCall": 0.2
+    },
+    "rawModel": "[0.2]k月/claude-sonnet-5",
+    "rawGroup": "claude",
+    "group": "claude（小克[按次]）"
+   }
+  ],
+  "glm-5-3-flash": [
+   {
+    "mode": "call",
+    "perCall": 0.02,
+    "creditRates": {
+     "perCall": 0.02
+    },
+    "rawModel": "[0.02]L/glm-5.3-flash",
+    "rawGroup": "default",
+    "group": "default（二藤宏嵩分组[所有按次模型]）"
+   },
+   {
+    "mode": "call",
+    "perCall": 0.02,
+    "creditRates": {
+     "perCall": 0.02
+    },
+    "rawModel": "[0.02]怪/GLM-5.3-flash",
+    "rawGroup": "default",
+    "group": "default（二藤宏嵩分组[所有按次模型]）"
+   },
+   {
+    "mode": "call",
+    "perCall": 0.02,
+    "creditRates": {
+     "perCall": 0.02
+    },
+    "rawModel": "[0.02]L/glm-5.3-flash",
+    "rawGroup": "国模按次分组",
+    "group": "国模按次分组（国产模型所有按次分组）"
+   },
+   {
+    "mode": "call",
+    "perCall": 0.02,
+    "creditRates": {
+     "perCall": 0.02
+    },
+    "rawModel": "[0.02]怪/GLM-5.3-flash",
+    "rawGroup": "国模按次分组",
+    "group": "国模按次分组（国产模型所有按次分组）"
+   }
+  ],
+  "deepseek-v4-pro": [
+   {
+    "mode": "call",
+    "perCall": 0.02,
+    "creditRates": {
+     "perCall": 0.02
+    },
+    "rawModel": "[0.02]L/deepseek-v4-pro",
+    "rawGroup": "default",
+    "group": "default（二藤宏嵩分组[所有按次模型]）"
+   },
+   {
+    "mode": "call",
+    "perCall": 0.02,
+    "creditRates": {
+     "perCall": 0.02
+    },
+    "rawModel": "[0.02]怪/deepseek-v4-pro",
+    "rawGroup": "default",
+    "group": "default（二藤宏嵩分组[所有按次模型]）"
+   },
+   {
+    "mode": "call",
+    "perCall": 0.02,
+    "creditRates": {
+     "perCall": 0.02
+    },
+    "rawModel": "[0.02]L/deepseek-v4-pro",
+    "rawGroup": "国模按次分组",
+    "group": "国模按次分组（国产模型所有按次分组）"
+   },
+   {
+    "mode": "call",
+    "perCall": 0.02,
+    "creditRates": {
+     "perCall": 0.02
+    },
+    "rawModel": "[0.02]怪/deepseek-v4-pro",
+    "rawGroup": "国模按次分组",
+    "group": "国模按次分组（国产模型所有按次分组）"
+   }
+  ],
+  "kimi-k3": [
+   {
+    "mode": "call",
+    "perCall": 0.02,
+    "creditRates": {
+     "perCall": 0.02
+    },
+    "rawModel": "[0.02]怪/Kimi-K3",
+    "rawGroup": "default",
+    "group": "default（二藤宏嵩分组[所有按次模型]）"
+   },
+   {
+    "mode": "call",
+    "perCall": 0.02,
+    "creditRates": {
+     "perCall": 0.02
+    },
+    "rawModel": "[0.02]怪/Kimi-K3",
+    "rawGroup": "国模按次分组",
+    "group": "国模按次分组（国产模型所有按次分组）"
+   }
+  ],
+  "gemini-3-8-flash-search": [
+   {
+    "mode": "call",
+    "perCall": 0.02,
+    "creditRates": {
+     "perCall": 0.02
+    },
+    "rawModel": "[0.02]自营/gemini-3.8-flash-search",
+    "rawGroup": "default",
+    "group": "default（二藤宏嵩分组[所有按次模型]）"
+   },
+   {
+    "mode": "call",
+    "perCall": 0.02,
+    "creditRates": {
+     "perCall": 0.02
+    },
+    "rawModel": "[0.02]自营/gemini-3.8-flash-search",
+    "rawGroup": "gemini",
+    "group": "gemini（哈基米[按次]）"
+   }
+  ],
+  "glm-5-2": [
+   {
+    "mode": "call",
+    "perCall": 0.02,
+    "creditRates": {
+     "perCall": 0.02
+    },
+    "rawModel": "[0.02]怪/GLM-5.2",
+    "rawGroup": "default",
+    "group": "default（二藤宏嵩分组[所有按次模型]）"
+   },
+   {
+    "mode": "call",
+    "perCall": 0.02,
+    "creditRates": {
+     "perCall": 0.02
+    },
+    "rawModel": "[0.02]怪/GLM-5.2",
+    "rawGroup": "国模按次分组",
+    "group": "国模按次分组（国产模型所有按次分组）"
+   },
+   {
+    "mode": "call",
+    "perCall": 0.04,
+    "creditRates": {
+     "perCall": 0.04
+    },
+    "rawModel": "[0.04]L/glm-5.2",
+    "rawGroup": "default",
+    "group": "default（二藤宏嵩分组[所有按次模型]）"
+   },
+   {
+    "mode": "call",
+    "perCall": 0.04,
+    "creditRates": {
+     "perCall": 0.04
+    },
+    "rawModel": "[0.04]L/glm-5.2",
+    "rawGroup": "国模按次分组",
+    "group": "国模按次分组（国产模型所有按次分组）"
+   },
+   {
+    "mode": "call",
+    "perCall": 0.05,
+    "creditRates": {
+     "perCall": 0.05
+    },
+    "rawModel": "[0.05]米/glm-5.2",
+    "rawGroup": "default",
+    "group": "default（二藤宏嵩分组[所有按次模型]）"
+   }
+  ],
+  "deepseek-v4-1-flash": [
+   {
+    "mode": "call",
+    "perCall": 0.02,
+    "creditRates": {
+     "perCall": 0.02
+    },
+    "rawModel": "[0.02]L/deepseek-v4.1-flash",
+    "rawGroup": "default",
+    "group": "default（二藤宏嵩分组[所有按次模型]）"
+   },
+   {
+    "mode": "call",
+    "perCall": 0.02,
+    "creditRates": {
+     "perCall": 0.02
+    },
+    "rawModel": "[0.02]怪/deepseek-v4.1-flash",
+    "rawGroup": "default",
+    "group": "default（二藤宏嵩分组[所有按次模型]）"
+   },
+   {
+    "mode": "call",
+    "perCall": 0.02,
+    "creditRates": {
+     "perCall": 0.02
+    },
+    "rawModel": "[0.02]L/deepseek-v4.1-flash",
+    "rawGroup": "国模按次分组",
+    "group": "国模按次分组（国产模型所有按次分组）"
+   },
+   {
+    "mode": "call",
+    "perCall": 0.02,
+    "creditRates": {
+     "perCall": 0.02
+    },
+    "rawModel": "[0.02]怪/deepseek-v4.1-flash",
+    "rawGroup": "国模按次分组",
+    "group": "国模按次分组（国产模型所有按次分组）"
+   }
+  ],
+  "glm-5-1": [
+   {
+    "mode": "call",
+    "perCall": 0.02,
+    "creditRates": {
+     "perCall": 0.02
+    },
+    "rawModel": "[0.02]怪/GLM-5.1",
+    "rawGroup": "default",
+    "group": "default（二藤宏嵩分组[所有按次模型]）"
+   },
+   {
+    "mode": "call",
+    "perCall": 0.02,
+    "creditRates": {
+     "perCall": 0.02
+    },
+    "rawModel": "[0.02]怪/GLM-5.1",
+    "rawGroup": "国模按次分组",
+    "group": "国模按次分组（国产模型所有按次分组）"
+   },
+   {
+    "mode": "call",
+    "perCall": 0.04,
+    "creditRates": {
+     "perCall": 0.04
+    },
+    "rawModel": "[0.04]米/glm-5.1",
+    "rawGroup": "default",
+    "group": "default（二藤宏嵩分组[所有按次模型]）"
+   }
+  ],
+  "kimi-k2-6": [
+   {
+    "mode": "call",
+    "perCall": 0.02,
+    "creditRates": {
+     "perCall": 0.02
+    },
+    "rawModel": "[0.02]怪/Kimi-K2.6",
+    "rawGroup": "default",
+    "group": "default（二藤宏嵩分组[所有按次模型]）"
+   },
+   {
+    "mode": "call",
+    "perCall": 0.02,
+    "creditRates": {
+     "perCall": 0.02
+    },
+    "rawModel": "[0.02]怪/Kimi-K2.6",
+    "rawGroup": "国模按次分组",
+    "group": "国模按次分组（国产模型所有按次分组）"
+   }
+  ],
+  "claude-sonnet-4-5-thinking": [
+   {
+    "mode": "call",
+    "perCall": 0.2,
+    "creditRates": {
+     "perCall": 0.2
+    },
+    "rawModel": "[0.2]k月/claude-sonnet-4-5-thinking",
+    "rawGroup": "default",
+    "group": "default（二藤宏嵩分组[所有按次模型]）"
+   },
+   {
+    "mode": "call",
+    "perCall": 0.2,
+    "creditRates": {
+     "perCall": 0.2
+    },
+    "rawModel": "[0.2]k月/claude-sonnet-4-5-thinking",
+    "rawGroup": "claude",
+    "group": "claude（小克[按次]）"
+   }
+  ],
+  "deepseek-v4-flash": [
+   {
+    "mode": "call",
+    "perCall": 0.02,
+    "creditRates": {
+     "perCall": 0.02
+    },
+    "rawModel": "[0.02]L/deepseek-v4-flash",
+    "rawGroup": "default",
+    "group": "default（二藤宏嵩分组[所有按次模型]）"
+   },
+   {
+    "mode": "call",
+    "perCall": 0.02,
+    "creditRates": {
+     "perCall": 0.02
+    },
+    "rawModel": "[0.02]怪/deepseek-v4-flash",
+    "rawGroup": "default",
+    "group": "default（二藤宏嵩分组[所有按次模型]）"
+   },
+   {
+    "mode": "call",
+    "perCall": 0.02,
+    "creditRates": {
+     "perCall": 0.02
+    },
+    "rawModel": "[0.02]L/deepseek-v4-flash",
+    "rawGroup": "国模按次分组",
+    "group": "国模按次分组（国产模型所有按次分组）"
+   },
+   {
+    "mode": "call",
+    "perCall": 0.02,
+    "creditRates": {
+     "perCall": 0.02
+    },
+    "rawModel": "[0.02]怪/deepseek-v4-flash",
+    "rawGroup": "国模按次分组",
+    "group": "国模按次分组（国产模型所有按次分组）"
+   }
+  ],
+  "qwen3-7-max": [
+   {
+    "mode": "call",
+    "perCall": 0.06,
+    "creditRates": {
+     "perCall": 0.06
+    },
+    "rawModel": "[0.02]怪/Qwen3.7-Max",
+    "rawGroup": "default",
+    "group": "default（二藤宏嵩分组[所有按次模型]）"
+   },
+   {
+    "mode": "call",
+    "perCall": 0.06,
+    "creditRates": {
+     "perCall": 0.06
+    },
+    "rawModel": "[0.02]怪/Qwen3.7-Max",
+    "rawGroup": "国模按次分组",
+    "group": "国模按次分组（国产模型所有按次分组）"
+   }
+  ],
+  "gemini-4-hydrogen": [
+   {
+    "mode": "call",
+    "perCall": 0.02,
+    "creditRates": {
+     "perCall": 0.02
+    },
+    "rawModel": "[0.02]s非/gemini-4-hydrogen",
+    "rawGroup": "default",
+    "group": "default（二藤宏嵩分组[所有按次模型]）"
+   },
+   {
+    "mode": "call",
+    "perCall": 0.02,
+    "creditRates": {
+     "perCall": 0.02
+    },
+    "rawModel": "[0.02]自营/gemini-4-hydrogen",
+    "rawGroup": "default",
+    "group": "default（二藤宏嵩分组[所有按次模型]）"
+   },
+   {
+    "mode": "call",
+    "perCall": 0.02,
+    "creditRates": {
+     "perCall": 0.02
+    },
+    "rawModel": "[0.02]自营/gemini-4-hydrogen",
+    "rawGroup": "gemini",
+    "group": "gemini（哈基米[按次]）"
+   },
+   {
+    "mode": "call",
+    "perCall": 0.03,
+    "creditRates": {
+     "perCall": 0.03
+    },
+    "rawModel": "[0.03]s叶/gemini-4-hydrogen",
+    "rawGroup": "default",
+    "group": "default（二藤宏嵩分组[所有按次模型]）"
+   },
+   {
+    "mode": "call",
+    "perCall": 0.03,
+    "creditRates": {
+     "perCall": 0.03
+    },
+    "rawModel": "[0.03]s怪/gemini-4-hydrogen",
+    "rawGroup": "default",
+    "group": "default（二藤宏嵩分组[所有按次模型]）"
+   },
+   {
+    "mode": "call",
+    "perCall": 0.03,
+    "creditRates": {
+     "perCall": 0.03
+    },
+    "rawModel": "[0.03]s叶/gemini-4-hydrogen",
+    "rawGroup": "gemini",
+    "group": "gemini（哈基米[按次]）"
+   },
+   {
+    "mode": "call",
+    "perCall": 0.03,
+    "creditRates": {
+     "perCall": 0.03
+    },
+    "rawModel": "[0.03]s怪/gemini-4-hydrogen",
+    "rawGroup": "gemini",
+    "group": "gemini（哈基米[按次]）"
+   },
+   {
+    "mode": "unpriced",
+    "reason": "站方注明免费时段 13:30-15:30，其他时段待核",
+    "rawModel": "[公益]gemini-4-hydrogen",
+    "rawGroup": "Free",
+    "group": "Free（福利模型[免费时间13:30-15:30]）"
+   }
+  ],
+  "gemini-4-argon-low": [
+   {
+    "mode": "call",
+    "perCall": 0.04,
+    "creditRates": {
+     "perCall": 0.04
+    },
+    "rawModel": "[0.04]逆哆/gemini-4-argon-low",
+    "rawGroup": "default",
+    "group": "default（二藤宏嵩分组[所有按次模型]）"
+   },
+   {
+    "mode": "call",
+    "perCall": 0.04,
+    "creditRates": {
+     "perCall": 0.04
+    },
+    "rawModel": "[0.04]逆哆/gemini-4-argon-low",
+    "rawGroup": "gemini",
+    "group": "gemini（哈基米[按次]）"
+   }
+  ],
+  "grok-4-2": [
+   {
+    "mode": "call",
+    "perCall": 0.04,
+    "creditRates": {
+     "perCall": 0.04
+    },
+    "rawModel": "[0.04]米/grok-4.2",
+    "rawGroup": "default",
+    "group": "default（二藤宏嵩分组[所有按次模型]）"
+   }
+  ],
+  "gemini-4-neon": [
+   {
+    "mode": "call",
+    "perCall": 0.08,
+    "creditRates": {
+     "perCall": 0.08
+    },
+    "rawModel": "[0.08]s叶/gemini-4-neon",
+    "rawGroup": "default",
+    "group": "default（二藤宏嵩分组[所有按次模型]）"
+   },
+   {
+    "mode": "call",
+    "perCall": 0.08,
+    "creditRates": {
+     "perCall": 0.08
+    },
+    "rawModel": "[0.08]s叶/gemini-4-neon",
+    "rawGroup": "gemini",
+    "group": "gemini（哈基米[按次]）"
+   },
+   {
+    "mode": "call",
+    "perCall": 0.1,
+    "creditRates": {
+     "perCall": 0.1
+    },
+    "rawModel": "[0.1]自营/gemini-4-neon",
+    "rawGroup": "default",
+    "group": "default（二藤宏嵩分组[所有按次模型]）"
+   },
+   {
+    "mode": "call",
+    "perCall": 0.1,
+    "creditRates": {
+     "perCall": 0.1
+    },
+    "rawModel": "[0.1]自营/gemini-4-neon",
+    "rawGroup": "gemini",
+    "group": "gemini（哈基米[按次]）"
+   },
+   {
+    "mode": "call",
+    "perCall": 0.12,
+    "creditRates": {
+     "perCall": 0.12
+    },
+    "rawModel": "[0.12]s怪/gemini-4-neon",
+    "rawGroup": "default",
+    "group": "default（二藤宏嵩分组[所有按次模型]）"
+   },
+   {
+    "mode": "call",
+    "perCall": 0.12,
+    "creditRates": {
+     "perCall": 0.12
+    },
+    "rawModel": "[0.12]s非/gemini-4-neon",
+    "rawGroup": "default",
+    "group": "default（二藤宏嵩分组[所有按次模型]）"
+   },
+   {
+    "mode": "call",
+    "perCall": 0.12,
+    "creditRates": {
+     "perCall": 0.12
+    },
+    "rawModel": "[0.12]v新/gemini-4-neon",
+    "rawGroup": "default",
+    "group": "default（二藤宏嵩分组[所有按次模型]）"
+   },
+   {
+    "mode": "call",
+    "perCall": 0.12,
+    "creditRates": {
+     "perCall": 0.12
+    },
+    "rawModel": "[0.12]s怪/gemini-4-neon",
+    "rawGroup": "gemini",
+    "group": "gemini（哈基米[按次]）"
+   },
+   {
+    "mode": "call",
+    "perCall": 0.12,
+    "creditRates": {
+     "perCall": 0.12
+    },
+    "rawModel": "[0.12]v新/gemini-4-neon",
+    "rawGroup": "gemini",
+    "group": "gemini（哈基米[按次]）"
+   },
+   {
+    "mode": "call",
+    "perCall": 0.13,
+    "creditRates": {
+     "perCall": 0.13
+    },
+    "rawModel": "[0.13]v米/gemini-4-neon",
+    "rawGroup": "default",
+    "group": "default（二藤宏嵩分组[所有按次模型]）"
+   },
+   {
+    "mode": "call",
+    "perCall": 0.13,
+    "creditRates": {
+     "perCall": 0.13
+    },
+    "rawModel": "[0.13]v米/gemini-4-neon",
+    "rawGroup": "gemini",
+    "group": "gemini（哈基米[按次]）"
+   }
+  ],
+  "gemini-3-1-pro-preview-high": [
+   {
+    "mode": "call",
+    "perCall": 0.03,
+    "creditRates": {
+     "perCall": 0.03
+    },
+    "rawModel": "[0.03]逆哆/gemini-3.1-pro-preview-high",
+    "rawGroup": "default",
+    "group": "default（二藤宏嵩分组[所有按次模型]）"
+   },
+   {
+    "mode": "call",
+    "perCall": 0.03,
+    "creditRates": {
+     "perCall": 0.03
+    },
+    "rawModel": "[0.03]逆哆/gemini-3.1-pro-preview-high",
+    "rawGroup": "gemini",
+    "group": "gemini（哈基米[按次]）"
+   },
+   {
+    "mode": "call",
+    "perCall": 0.05,
+    "creditRates": {
+     "perCall": 0.05
+    },
+    "rawModel": "[0.05]逆冰/gemini-3.1-pro-preview-high",
+    "rawGroup": "default",
+    "group": "default（二藤宏嵩分组[所有按次模型]）"
+   },
+   {
+    "mode": "call",
+    "perCall": 0.05,
+    "creditRates": {
+     "perCall": 0.05
+    },
+    "rawModel": "[0.05]逆冰/gemini-3.1-pro-preview-high",
+    "rawGroup": "gemini",
+    "group": "gemini（哈基米[按次]）"
+   }
+  ],
+  "gemini-4-hydrogen-search": [
+   {
+    "mode": "call",
+    "perCall": 0.02,
+    "creditRates": {
+     "perCall": 0.02
+    },
+    "rawModel": "[0.02]自营/gemini-4-hydrogen-search",
+    "rawGroup": "default",
+    "group": "default（二藤宏嵩分组[所有按次模型]）"
+   },
+   {
+    "mode": "call",
+    "perCall": 0.02,
+    "creditRates": {
+     "perCall": 0.02
+    },
+    "rawModel": "[0.02]自营/gemini-4-hydrogen-search",
+    "rawGroup": "gemini",
+    "group": "gemini（哈基米[按次]）"
+   },
+   {
+    "mode": "unpriced",
+    "reason": "站方注明免费时段 13:30-15:30，其他时段待核",
+    "rawModel": "[公益]gemini-4-hydrogen-search",
+    "rawGroup": "Free",
+    "group": "Free（福利模型[免费时间13:30-15:30]）"
+   }
+  ],
+  "claude-opus-5": [
+   {
+    "mode": "token",
+    "input": 1.5,
+    "output": 7.5,
+    "cacheRead": 0.15,
+    "creditRates": {
+     "input": 1.5,
+     "output": 7.5,
+     "cacheRead": 0.15
+    },
+    "rawModel": "[潜溪]k按量/claude-opus-5",
+    "rawGroup": "潜溪kiro按量",
+    "group": "潜溪kiro按量（kiro渠道claude）"
+   },
+   {
+    "mode": "token",
+    "input": 4.5,
+    "output": 22.5,
+    "cacheRead": 0.45,
+    "creditRates": {
+     "input": 4.5,
+     "output": 22.5,
+     "cacheRead": 0.45
+    },
+    "rawModel": "[潜溪]k按量/claude-opus-5",
+    "rawGroup": "潜溪正价kiro",
+    "group": "潜溪正价kiro（正价kiro(智商在线可过鹈鹕测试糖果题)）"
+   },
+   {
+    "mode": "call",
+    "perCall": 0.09,
+    "creditRates": {
+     "perCall": 0.09
+    },
+    "rawModel": "[0.09]k怪/claude-opus-5",
+    "rawGroup": "default",
+    "group": "default（二藤宏嵩分组[所有按次模型]）"
+   },
+   {
+    "mode": "call",
+    "perCall": 0.09,
+    "creditRates": {
+     "perCall": 0.09
+    },
+    "rawModel": "[0.09]k怪/claude-opus-5",
+    "rawGroup": "claude",
+    "group": "claude（小克[按次]）"
+   },
+   {
+    "mode": "call",
+    "perCall": 0.12,
+    "creditRates": {
+     "perCall": 0.12
+    },
+    "rawModel": "[0.12]k玊/claude-opus-5",
+    "rawGroup": "default",
+    "group": "default（二藤宏嵩分组[所有按次模型]）"
+   },
+   {
+    "mode": "call",
+    "perCall": 0.12,
+    "creditRates": {
+     "perCall": 0.12
+    },
+    "rawModel": "[0.12]k玊/claude-opus-5",
+    "rawGroup": "claude",
+    "group": "claude（小克[按次]）"
+   },
+   {
+    "mode": "call",
+    "perCall": 0.15,
+    "creditRates": {
+     "perCall": 0.15
+    },
+    "rawModel": "[0.15]s平/claude-opus-5",
+    "rawGroup": "default",
+    "group": "default（二藤宏嵩分组[所有按次模型]）"
+   },
+   {
+    "mode": "call",
+    "perCall": 0.15,
+    "creditRates": {
+     "perCall": 0.15
+    },
+    "rawModel": "[0.15]s平/claude-opus-5",
+    "rawGroup": "claude",
+    "group": "claude（小克[按次]）"
+   },
+   {
+    "mode": "call",
+    "perCall": 0.3,
+    "creditRates": {
+     "perCall": 0.3
+    },
+    "rawModel": "[0.3]k月/claude-opus-5",
+    "rawGroup": "default",
+    "group": "default（二藤宏嵩分组[所有按次模型]）"
+   },
+   {
+    "mode": "call",
+    "perCall": 0.3,
+    "creditRates": {
+     "perCall": 0.3
+    },
+    "rawModel": "[0.3]k顾/claude-opus-5",
+    "rawGroup": "default",
+    "group": "default（二藤宏嵩分组[所有按次模型]）"
+   },
+   {
+    "mode": "call",
+    "perCall": 0.3,
+    "creditRates": {
+     "perCall": 0.3
+    },
+    "rawModel": "[0.3]k月/claude-opus-5",
+    "rawGroup": "claude",
+    "group": "claude（小克[按次]）"
    }
   ],
   "claude-fable-5-1": [
@@ -2279,86 +3810,14 @@
     "group": "claude（小克[按次]）"
    }
   ],
-  "claude-sonnet-4-5-thinking": [
-   {
-    "mode": "call",
-    "perCall": 0.2,
-    "creditRates": {
-     "perCall": 0.2
-    },
-    "rawModel": "[0.2]k月/claude-sonnet-4-5-thinking",
-    "rawGroup": "default",
-    "group": "default（二藤宏嵩分组[所有按次模型]）"
-   },
-   {
-    "mode": "call",
-    "perCall": 0.2,
-    "creditRates": {
-     "perCall": 0.2
-    },
-    "rawModel": "[0.2]k月/claude-sonnet-4-5-thinking",
-    "rawGroup": "claude",
-    "group": "claude（小克[按次]）"
-   }
-  ],
-  "claude-opus-5-thinking": [
-   {
-    "mode": "call",
-    "perCall": 0.3,
-    "creditRates": {
-     "perCall": 0.3
-    },
-    "rawModel": "[0.3]k月/claude-opus-5-thinking",
-    "rawGroup": "default",
-    "group": "default（二藤宏嵩分组[所有按次模型]）"
-   },
-   {
-    "mode": "call",
-    "perCall": 0.3,
-    "creditRates": {
-     "perCall": 0.3
-    },
-    "rawModel": "[0.3]k月/claude-opus-5-thinking",
-    "rawGroup": "claude",
-    "group": "claude（小克[按次]）"
-   }
-  ],
-  "gemini-3-8-flash": [
-   {
-    "mode": "token",
-    "input": 0.225,
-    "output": 1.125,
-    "cacheRead": 0.0225,
-    "creditRates": {
-     "input": 0.225,
-     "output": 1.125,
-     "cacheRead": 0.0225
-    },
-    "rawModel": "[潜溪]a按量/gemini-3.8-flash",
-    "rawGroup": "潜溪gemini anti按量",
-    "group": "潜溪gemini anti按量（反重力哈基米按量分组）"
-   },
-   {
-    "mode": "token",
-    "input": 2.625,
-    "output": 13.125,
-    "cacheRead": 0.2625,
-    "creditRates": {
-     "input": 2.625,
-     "output": 13.125,
-     "cacheRead": 0.2625
-    },
-    "rawModel": "[琳]v按量/gemini-3.8-flash",
-    "rawGroup": "琳vertex正向按量分组",
-    "group": "琳vertex正向按量分组（vertex正向满血按量分组）"
-   },
+  "kimi-k2-7-code": [
    {
     "mode": "call",
     "perCall": 0.02,
     "creditRates": {
      "perCall": 0.02
     },
-    "rawModel": "[0.02]s非/gemini-3.8-flash",
+    "rawModel": "[0.02]怪/Kimi-K2.7-Code",
     "rawGroup": "default",
     "group": "default（二藤宏嵩分组[所有按次模型]）"
    },
@@ -2368,169 +3827,19 @@
     "creditRates": {
      "perCall": 0.02
     },
-    "rawModel": "[0.02]自营/gemini-3.8-flash",
-    "rawGroup": "default",
-    "group": "default（二藤宏嵩分组[所有按次模型]）"
-   },
-   {
-    "mode": "call",
-    "perCall": 0.02,
-    "creditRates": {
-     "perCall": 0.02
-    },
-    "rawModel": "[0.02]逆哆/gemini-3.8-flash",
-    "rawGroup": "default",
-    "group": "default（二藤宏嵩分组[所有按次模型]）"
-   },
-   {
-    "mode": "call",
-    "perCall": 0.02,
-    "creditRates": {
-     "perCall": 0.02
-    },
-    "rawModel": "[0.02]自营/gemini-3.8-flash",
-    "rawGroup": "gemini",
-    "group": "gemini（哈基米[按次]）"
-   },
-   {
-    "mode": "call",
-    "perCall": 0.02,
-    "creditRates": {
-     "perCall": 0.02
-    },
-    "rawModel": "[0.02]逆哆/gemini-3.8-flash",
-    "rawGroup": "gemini",
-    "group": "gemini（哈基米[按次]）"
-   },
-   {
-    "mode": "call",
-    "perCall": 0.03,
-    "creditRates": {
-     "perCall": 0.03
-    },
-    "rawModel": "[0.03]a米/gemini-3.8-flash",
-    "rawGroup": "default",
-    "group": "default（二藤宏嵩分组[所有按次模型]）"
-   },
-   {
-    "mode": "call",
-    "perCall": 0.03,
-    "creditRates": {
-     "perCall": 0.03
-    },
-    "rawModel": "[0.03]s叶/gemini-3.8-flash",
-    "rawGroup": "default",
-    "group": "default（二藤宏嵩分组[所有按次模型]）"
-   },
-   {
-    "mode": "call",
-    "perCall": 0.03,
-    "creditRates": {
-     "perCall": 0.03
-    },
-    "rawModel": "[0.03]s怪/gemini-3.8-flash",
-    "rawGroup": "default",
-    "group": "default（二藤宏嵩分组[所有按次模型]）"
-   },
-   {
-    "mode": "call",
-    "perCall": 0.03,
-    "creditRates": {
-     "perCall": 0.03
-    },
-    "rawModel": "[0.03]s新/gemini-3.8-flash",
-    "rawGroup": "default",
-    "group": "default（二藤宏嵩分组[所有按次模型]）"
-   },
-   {
-    "mode": "call",
-    "perCall": 0.03,
-    "creditRates": {
-     "perCall": 0.03
-    },
-    "rawModel": "[0.03]s米/gemini-3.8-flash",
-    "rawGroup": "default",
-    "group": "default（二藤宏嵩分组[所有按次模型]）"
-   },
-   {
-    "mode": "call",
-    "perCall": 0.03,
-    "creditRates": {
-     "perCall": 0.03
-    },
-    "rawModel": "[0.03]a米/gemini-3.8-flash",
-    "rawGroup": "gemini",
-    "group": "gemini（哈基米[按次]）"
-   },
-   {
-    "mode": "call",
-    "perCall": 0.03,
-    "creditRates": {
-     "perCall": 0.03
-    },
-    "rawModel": "[0.03]s叶/gemini-3.8-flash",
-    "rawGroup": "gemini",
-    "group": "gemini（哈基米[按次]）"
-   },
-   {
-    "mode": "call",
-    "perCall": 0.03,
-    "creditRates": {
-     "perCall": 0.03
-    },
-    "rawModel": "[0.03]s怪/gemini-3.8-flash",
-    "rawGroup": "gemini",
-    "group": "gemini（哈基米[按次]）"
-   },
-   {
-    "mode": "call",
-    "perCall": 0.03,
-    "creditRates": {
-     "perCall": 0.03
-    },
-    "rawModel": "[0.03]s新/gemini-3.8-flash",
-    "rawGroup": "gemini",
-    "group": "gemini（哈基米[按次]）"
-   },
-   {
-    "mode": "call",
-    "perCall": 0.03,
-    "creditRates": {
-     "perCall": 0.03
-    },
-    "rawModel": "[0.03]s米/gemini-3.8-flash",
-    "rawGroup": "gemini",
-    "group": "gemini（哈基米[按次]）"
-   }
-  ],
-  "glm-5-2": [
-   {
-    "mode": "call",
-    "perCall": 0.02,
-    "creditRates": {
-     "perCall": 0.02
-    },
-    "rawModel": "[0.02]怪/GLM-5.2",
-    "rawGroup": "default",
-    "group": "default（二藤宏嵩分组[所有按次模型]）"
-   },
-   {
-    "mode": "call",
-    "perCall": 0.02,
-    "creditRates": {
-     "perCall": 0.02
-    },
-    "rawModel": "[0.02]怪/GLM-5.2",
+    "rawModel": "[0.02]怪/Kimi-K2.7-Code",
     "rawGroup": "国模按次分组",
     "group": "国模按次分组（国产模型所有按次分组）"
-   },
+   }
+  ],
+  "gpt-5-6-sol": [
    {
     "mode": "call",
     "perCall": 0.04,
     "creditRates": {
      "perCall": 0.04
     },
-    "rawModel": "[0.04]L/glm-5.2",
+    "rawModel": "[0.04]k月/gpt-5.6-sol",
     "rawGroup": "default",
     "group": "default（二藤宏嵩分组[所有按次模型]）"
    },
@@ -2540,459 +3849,19 @@
     "creditRates": {
      "perCall": 0.04
     },
-    "rawModel": "[0.04]L/glm-5.2",
-    "rawGroup": "国模按次分组",
-    "group": "国模按次分组（国产模型所有按次分组）"
-   },
-   {
-    "mode": "call",
-    "perCall": 0.05,
-    "creditRates": {
-     "perCall": 0.05
-    },
-    "rawModel": "[0.05]米/glm-5.2",
-    "rawGroup": "default",
-    "group": "default（二藤宏嵩分组[所有按次模型]）"
-   }
-  ],
-  "claude-opus-4-7": [
-   {
-    "mode": "token",
-    "input": 1.35,
-    "output": 12.21,
-    "cacheRead": 0.210000000001,
-    "creditRates": {
-     "input": 1.35,
-     "output": 12.21,
-     "cacheRead": 0.210000000001
-    },
-    "rawModel": "[君离-按量]k/claude-opus-4-7",
-    "rawGroup": "claude按量",
-    "group": "claude按量（小克[按量]）"
-   },
-   {
-    "mode": "token",
-    "input": 1.5,
-    "output": 7.5,
-    "cacheRead": 0.15,
-    "creditRates": {
-     "input": 1.5,
-     "output": 7.5,
-     "cacheRead": 0.15
-    },
-    "rawModel": "[潜溪]k按量/claude-opus-4-7",
-    "rawGroup": "潜溪kiro按量",
-    "group": "潜溪kiro按量（kiro渠道claude）"
-   },
-   {
-    "mode": "token",
-    "input": 4.5,
-    "output": 22.5,
-    "cacheRead": 0.45,
-    "creditRates": {
-     "input": 4.5,
-     "output": 22.5,
-     "cacheRead": 0.45
-    },
-    "rawModel": "[潜溪]k按量/claude-opus-4-7",
-    "rawGroup": "潜溪正价kiro",
-    "group": "潜溪正价kiro（正价kiro(智商在线可过鹈鹕测试糖果题)）"
-   },
-   {
-    "mode": "call",
-    "perCall": 0.07,
-    "creditRates": {
-     "perCall": 0.07
-    },
-    "rawModel": "[0.07]报用鹿/claude-opus-4.7",
-    "rawGroup": "default",
-    "group": "default（二藤宏嵩分组[所有按次模型]）"
-   },
-   {
-    "mode": "call",
-    "perCall": 0.07,
-    "creditRates": {
-     "perCall": 0.07
-    },
-    "rawModel": "[0.07]报用鹿/claude-opus-4.7",
-    "rawGroup": "claude",
-    "group": "claude（小克[按次]）"
-   },
-   {
-    "mode": "call",
-    "perCall": 0.09,
-    "creditRates": {
-     "perCall": 0.09
-    },
-    "rawModel": "[0.09]k怪/claude-opus-4-7",
-    "rawGroup": "default",
-    "group": "default（二藤宏嵩分组[所有按次模型]）"
-   },
-   {
-    "mode": "call",
-    "perCall": 0.09,
-    "creditRates": {
-     "perCall": 0.09
-    },
-    "rawModel": "[0.09]k怪/claude-opus-4-7",
-    "rawGroup": "claude",
-    "group": "claude（小克[按次]）"
-   },
-   {
-    "mode": "call",
-    "perCall": 0.12,
-    "creditRates": {
-     "perCall": 0.12
-    },
-    "rawModel": "[0.12]k玊/claude-opus-4-7",
-    "rawGroup": "default",
-    "group": "default（二藤宏嵩分组[所有按次模型]）"
-   },
-   {
-    "mode": "call",
-    "perCall": 0.12,
-    "creditRates": {
-     "perCall": 0.12
-    },
-    "rawModel": "[0.12]k玊/claude-opus-4-7",
-    "rawGroup": "claude",
-    "group": "claude（小克[按次]）"
-   },
-   {
-    "mode": "call",
-    "perCall": 0.15,
-    "creditRates": {
-     "perCall": 0.15
-    },
-    "rawModel": "[0.15]s平/claude-opus-4-7",
-    "rawGroup": "default",
-    "group": "default（二藤宏嵩分组[所有按次模型]）"
-   },
-   {
-    "mode": "call",
-    "perCall": 0.15,
-    "creditRates": {
-     "perCall": 0.15
-    },
-    "rawModel": "[0.15]s平/claude-opus-4-7",
-    "rawGroup": "claude",
-    "group": "claude（小克[按次]）"
-   },
-   {
-    "mode": "call",
-    "perCall": 0.3,
-    "creditRates": {
-     "perCall": 0.3
-    },
-    "rawModel": "[0.3]k月/claude-opus-4.7",
-    "rawGroup": "default",
-    "group": "default（二藤宏嵩分组[所有按次模型]）"
-   },
-   {
-    "mode": "call",
-    "perCall": 0.3,
-    "creditRates": {
-     "perCall": 0.3
-    },
-    "rawModel": "[0.3]k顾/claude-opus-4-7",
-    "rawGroup": "default",
-    "group": "default（二藤宏嵩分组[所有按次模型]）"
-   },
-   {
-    "mode": "call",
-    "perCall": 0.3,
-    "creditRates": {
-     "perCall": 0.3
-    },
-    "rawModel": "[0.3]k月/claude-opus-4.7",
+    "rawModel": "[0.04]k月/gpt-5.6-sol",
     "rawGroup": "claude",
     "group": "claude（小克[按次]）"
    }
   ],
-  "claude-opus-4-8": [
-   {
-    "mode": "token",
-    "input": 1.5,
-    "output": 7.5,
-    "cacheRead": 0.15,
-    "creditRates": {
-     "input": 1.5,
-     "output": 7.5,
-     "cacheRead": 0.15
-    },
-    "rawModel": "[潜溪]k按量/claude-opus-4-8",
-    "rawGroup": "潜溪kiro按量",
-    "group": "潜溪kiro按量（kiro渠道claude）"
-   },
-   {
-    "mode": "token",
-    "input": 4.5,
-    "output": 22.5,
-    "cacheRead": 0.45,
-    "creditRates": {
-     "input": 4.5,
-     "output": 22.5,
-     "cacheRead": 0.45
-    },
-    "rawModel": "[潜溪]k按量/claude-opus-4-8",
-    "rawGroup": "潜溪正价kiro",
-    "group": "潜溪正价kiro（正价kiro(智商在线可过鹈鹕测试糖果题)）"
-   },
-   {
-    "mode": "call",
-    "perCall": 0.07,
-    "creditRates": {
-     "perCall": 0.07
-    },
-    "rawModel": "[0.07]报用鹿/claude-opus-4.8",
-    "rawGroup": "default",
-    "group": "default（二藤宏嵩分组[所有按次模型]）"
-   },
-   {
-    "mode": "call",
-    "perCall": 0.07,
-    "creditRates": {
-     "perCall": 0.07
-    },
-    "rawModel": "[0.07]报用鹿/claude-opus-4.8",
-    "rawGroup": "claude",
-    "group": "claude（小克[按次]）"
-   },
-   {
-    "mode": "call",
-    "perCall": 0.09,
-    "creditRates": {
-     "perCall": 0.09
-    },
-    "rawModel": "[0.09]k怪/claude-opus-4-8",
-    "rawGroup": "default",
-    "group": "default（二藤宏嵩分组[所有按次模型]）"
-   },
-   {
-    "mode": "call",
-    "perCall": 0.09,
-    "creditRates": {
-     "perCall": 0.09
-    },
-    "rawModel": "[0.09]k怪/claude-opus-4-8",
-    "rawGroup": "claude",
-    "group": "claude（小克[按次]）"
-   },
-   {
-    "mode": "call",
-    "perCall": 0.12,
-    "creditRates": {
-     "perCall": 0.12
-    },
-    "rawModel": "[0.12]k玊/claude-opus-4-8",
-    "rawGroup": "default",
-    "group": "default（二藤宏嵩分组[所有按次模型]）"
-   },
-   {
-    "mode": "call",
-    "perCall": 0.12,
-    "creditRates": {
-     "perCall": 0.12
-    },
-    "rawModel": "[0.12]k玊/claude-opus-4-8",
-    "rawGroup": "claude",
-    "group": "claude（小克[按次]）"
-   },
-   {
-    "mode": "call",
-    "perCall": 0.15,
-    "creditRates": {
-     "perCall": 0.15
-    },
-    "rawModel": "[0.15]s平/claude-opus-4-8",
-    "rawGroup": "default",
-    "group": "default（二藤宏嵩分组[所有按次模型]）"
-   },
-   {
-    "mode": "call",
-    "perCall": 0.15,
-    "creditRates": {
-     "perCall": 0.15
-    },
-    "rawModel": "[0.15]s平/claude-opus-4-8",
-    "rawGroup": "claude",
-    "group": "claude（小克[按次]）"
-   },
-   {
-    "mode": "call",
-    "perCall": 0.3,
-    "creditRates": {
-     "perCall": 0.3
-    },
-    "rawModel": "[0.3]k月/claude-opus-4.8",
-    "rawGroup": "default",
-    "group": "default（二藤宏嵩分组[所有按次模型]）"
-   },
-   {
-    "mode": "call",
-    "perCall": 0.3,
-    "creditRates": {
-     "perCall": 0.3
-    },
-    "rawModel": "[0.3]k顾/claude-opus-4-8",
-    "rawGroup": "default",
-    "group": "default（二藤宏嵩分组[所有按次模型]）"
-   },
-   {
-    "mode": "call",
-    "perCall": 0.3,
-    "creditRates": {
-     "perCall": 0.3
-    },
-    "rawModel": "[0.3]k月/claude-opus-4.8",
-    "rawGroup": "claude",
-    "group": "claude（小克[按次]）"
-   }
-  ],
-  "gemini-4-carbon-search": [
-   {
-    "mode": "call",
-    "perCall": 0.15,
-    "creditRates": {
-     "perCall": 0.15
-    },
-    "rawModel": "[0.15]自营/gemini-4-carbon-search",
-    "rawGroup": "default",
-    "group": "default（二藤宏嵩分组[所有按次模型]）"
-   },
-   {
-    "mode": "call",
-    "perCall": 0.15,
-    "creditRates": {
-     "perCall": 0.15
-    },
-    "rawModel": "[0.15]自营/gemini-4-carbon-search",
-    "rawGroup": "gemini",
-    "group": "gemini（哈基米[按次]）"
-   }
-  ],
-  "claude-opus-4-5": [
-   {
-    "mode": "token",
-    "input": 1.5,
-    "output": 7.5,
-    "cacheRead": 0.15,
-    "creditRates": {
-     "input": 1.5,
-     "output": 7.5,
-     "cacheRead": 0.15
-    },
-    "rawModel": "[潜溪]k按量/claude-opus-4-5-20251101",
-    "rawGroup": "潜溪kiro按量",
-    "group": "潜溪kiro按量（kiro渠道claude）"
-   },
-   {
-    "mode": "token",
-    "input": 4.5,
-    "output": 22.5,
-    "cacheRead": 0.45,
-    "creditRates": {
-     "input": 4.5,
-     "output": 22.5,
-     "cacheRead": 0.45
-    },
-    "rawModel": "[潜溪]k按量/claude-opus-4-5-20251101",
-    "rawGroup": "潜溪正价kiro",
-    "group": "潜溪正价kiro（正价kiro(智商在线可过鹈鹕测试糖果题)）"
-   },
-   {
-    "mode": "call",
-    "perCall": 0.07,
-    "creditRates": {
-     "perCall": 0.07
-    },
-    "rawModel": "[0.07]报用鹿/claude-opus-4.5",
-    "rawGroup": "default",
-    "group": "default（二藤宏嵩分组[所有按次模型]）"
-   },
-   {
-    "mode": "call",
-    "perCall": 0.07,
-    "creditRates": {
-     "perCall": 0.07
-    },
-    "rawModel": "[0.07]报用鹿/claude-opus-4.5",
-    "rawGroup": "claude",
-    "group": "claude（小克[按次]）"
-   },
-   {
-    "mode": "call",
-    "perCall": 0.09,
-    "creditRates": {
-     "perCall": 0.09
-    },
-    "rawModel": "[0.09]k怪/claude-opus-4-5",
-    "rawGroup": "default",
-    "group": "default（二藤宏嵩分组[所有按次模型]）"
-   },
-   {
-    "mode": "call",
-    "perCall": 0.09,
-    "creditRates": {
-     "perCall": 0.09
-    },
-    "rawModel": "[0.09]k怪/claude-opus-4-5",
-    "rawGroup": "claude",
-    "group": "claude（小克[按次]）"
-   },
-   {
-    "mode": "call",
-    "perCall": 0.3,
-    "creditRates": {
-     "perCall": 0.3
-    },
-    "rawModel": "[0.3]k月/claude-opus-4.5",
-    "rawGroup": "default",
-    "group": "default（二藤宏嵩分组[所有按次模型]）"
-   },
-   {
-    "mode": "call",
-    "perCall": 0.3,
-    "creditRates": {
-     "perCall": 0.3
-    },
-    "rawModel": "[0.3]k顾/claude-opus-4-5",
-    "rawGroup": "default",
-    "group": "default（二藤宏嵩分组[所有按次模型]）"
-   },
-   {
-    "mode": "call",
-    "perCall": 0.3,
-    "creditRates": {
-     "perCall": 0.3
-    },
-    "rawModel": "[0.3]k月/claude-opus-4.5",
-    "rawGroup": "claude",
-    "group": "claude（小克[按次]）"
-   }
-  ],
-  "gemini-3-6-flash": [
-   {
-    "mode": "token",
-    "input": 2.625,
-    "output": 13.125,
-    "cacheRead": 0.2625,
-    "creditRates": {
-     "input": 2.625,
-     "output": 13.125,
-     "cacheRead": 0.2625
-    },
-    "rawModel": "[琳]v按量/gemini-3.6-flash",
-    "rawGroup": "琳vertex正向按量分组",
-    "group": "琳vertex正向按量分组（vertex正向满血按量分组）"
-   },
+  "gemini-3-5-flash": [
    {
     "mode": "call",
     "perCall": 0.03,
     "creditRates": {
      "perCall": 0.03
     },
-    "rawModel": "[0.03]a米/gemini-3.6-flash",
+    "rawModel": "[0.03]a米/gemini-3.5-flash",
     "rawGroup": "default",
     "group": "default（二藤宏嵩分组[所有按次模型]）"
    },
@@ -3002,7 +3871,7 @@
     "creditRates": {
      "perCall": 0.03
     },
-    "rawModel": "[0.03]s米/gemini-3.6-flash",
+    "rawModel": "[0.03]s米/gemini-3.5-flash",
     "rawGroup": "default",
     "group": "default（二藤宏嵩分组[所有按次模型]）"
    },
@@ -3012,7 +3881,7 @@
     "creditRates": {
      "perCall": 0.03
     },
-    "rawModel": "[0.03]a米/gemini-3.6-flash",
+    "rawModel": "[0.03]a米/gemini-3.5-flash",
     "rawGroup": "gemini",
     "group": "gemini（哈基米[按次]）"
    },
@@ -3022,422 +3891,7 @@
     "creditRates": {
      "perCall": 0.03
     },
-    "rawModel": "[0.03]s米/gemini-3.6-flash",
-    "rawGroup": "gemini",
-    "group": "gemini（哈基米[按次]）"
-   }
-  ],
-  "claude-sonnet-5": [
-   {
-    "mode": "token",
-    "input": 0.6,
-    "output": 3,
-    "cacheRead": 0.06,
-    "creditRates": {
-     "input": 0.6,
-     "output": 3,
-     "cacheRead": 0.06
-    },
-    "rawModel": "[潜溪]k按量/claude-sonnet-5",
-    "rawGroup": "潜溪kiro按量",
-    "group": "潜溪kiro按量（kiro渠道claude）"
-   },
-   {
-    "mode": "token",
-    "input": 1.8,
-    "output": 9,
-    "cacheRead": 0.18,
-    "creditRates": {
-     "input": 1.8,
-     "output": 9,
-     "cacheRead": 0.18
-    },
-    "rawModel": "[潜溪]k按量/claude-sonnet-5",
-    "rawGroup": "潜溪正价kiro",
-    "group": "潜溪正价kiro（正价kiro(智商在线可过鹈鹕测试糖果题)）"
-   },
-   {
-    "mode": "call",
-    "perCall": 0.06,
-    "creditRates": {
-     "perCall": 0.06
-    },
-    "rawModel": "[0.06]k怪/claude-sonnet-5",
-    "rawGroup": "default",
-    "group": "default（二藤宏嵩分组[所有按次模型]）"
-   },
-   {
-    "mode": "call",
-    "perCall": 0.06,
-    "creditRates": {
-     "perCall": 0.06
-    },
-    "rawModel": "[0.06]k怪/claude-sonnet-5",
-    "rawGroup": "claude",
-    "group": "claude（小克[按次]）"
-   },
-   {
-    "mode": "call",
-    "perCall": 0.08,
-    "creditRates": {
-     "perCall": 0.08
-    },
-    "rawModel": "[0.08]k玊/claude-sonnet-5",
-    "rawGroup": "default",
-    "group": "default（二藤宏嵩分组[所有按次模型]）"
-   },
-   {
-    "mode": "call",
-    "perCall": 0.08,
-    "creditRates": {
-     "perCall": 0.08
-    },
-    "rawModel": "[0.08]k玊/claude-sonnet-5",
-    "rawGroup": "claude",
-    "group": "claude（小克[按次]）"
-   },
-   {
-    "mode": "call",
-    "perCall": 0.2,
-    "creditRates": {
-     "perCall": 0.2
-    },
-    "rawModel": "[0.2]k月/claude-sonnet-5",
-    "rawGroup": "default",
-    "group": "default（二藤宏嵩分组[所有按次模型]）"
-   },
-   {
-    "mode": "call",
-    "perCall": 0.2,
-    "creditRates": {
-     "perCall": 0.2
-    },
-    "rawModel": "[0.2]k月/claude-sonnet-5",
-    "rawGroup": "claude",
-    "group": "claude（小克[按次]）"
-   }
-  ],
-  "claude-opus-4-7-thinking": [
-   {
-    "mode": "call",
-    "perCall": 0.3,
-    "creditRates": {
-     "perCall": 0.3
-    },
-    "rawModel": "[0.3]k月/claude-opus-4.7-thinking",
-    "rawGroup": "default",
-    "group": "default（二藤宏嵩分组[所有按次模型]）"
-   },
-   {
-    "mode": "call",
-    "perCall": 0.3,
-    "creditRates": {
-     "perCall": 0.3
-    },
-    "rawModel": "[0.3]k月/claude-opus-4.7-thinking",
-    "rawGroup": "claude",
-    "group": "claude（小克[按次]）"
-   }
-  ],
-  "claude-opus-5-5-thinking": [
-   {
-    "mode": "call",
-    "perCall": 0.3,
-    "creditRates": {
-     "perCall": 0.3
-    },
-    "rawModel": "[0.3]k月/claude-opus-5-5-thinking",
-    "rawGroup": "default",
-    "group": "default（二藤宏嵩分组[所有按次模型]）"
-   },
-   {
-    "mode": "call",
-    "perCall": 0.3,
-    "creditRates": {
-     "perCall": 0.3
-    },
-    "rawModel": "[0.3]k月/claude-opus-5-5-thinking",
-    "rawGroup": "claude",
-    "group": "claude（小克[按次]）"
-   }
-  ],
-  "gemini-4-hydrogen": [
-   {
-    "mode": "call",
-    "perCall": 0.02,
-    "creditRates": {
-     "perCall": 0.02
-    },
-    "rawModel": "[0.02]s非/gemini-4-hydrogen",
-    "rawGroup": "default",
-    "group": "default（二藤宏嵩分组[所有按次模型]）"
-   },
-   {
-    "mode": "call",
-    "perCall": 0.02,
-    "creditRates": {
-     "perCall": 0.02
-    },
-    "rawModel": "[0.02]自营/gemini-4-hydrogen",
-    "rawGroup": "default",
-    "group": "default（二藤宏嵩分组[所有按次模型]）"
-   },
-   {
-    "mode": "call",
-    "perCall": 0.02,
-    "creditRates": {
-     "perCall": 0.02
-    },
-    "rawModel": "[0.02]自营/gemini-4-hydrogen",
-    "rawGroup": "gemini",
-    "group": "gemini（哈基米[按次]）"
-   },
-   {
-    "mode": "call",
-    "perCall": 0.03,
-    "creditRates": {
-     "perCall": 0.03
-    },
-    "rawModel": "[0.03]s叶/gemini-4-hydrogen",
-    "rawGroup": "default",
-    "group": "default（二藤宏嵩分组[所有按次模型]）"
-   },
-   {
-    "mode": "call",
-    "perCall": 0.03,
-    "creditRates": {
-     "perCall": 0.03
-    },
-    "rawModel": "[0.03]s怪/gemini-4-hydrogen",
-    "rawGroup": "default",
-    "group": "default（二藤宏嵩分组[所有按次模型]）"
-   },
-   {
-    "mode": "call",
-    "perCall": 0.03,
-    "creditRates": {
-     "perCall": 0.03
-    },
-    "rawModel": "[0.03]s叶/gemini-4-hydrogen",
-    "rawGroup": "gemini",
-    "group": "gemini（哈基米[按次]）"
-   },
-   {
-    "mode": "call",
-    "perCall": 0.03,
-    "creditRates": {
-     "perCall": 0.03
-    },
-    "rawModel": "[0.03]s怪/gemini-4-hydrogen",
-    "rawGroup": "gemini",
-    "group": "gemini（哈基米[按次]）"
-   },
-   {
-    "mode": "unpriced",
-    "reason": "站方注明免费时段 13:30-15:30，其他时段待核",
-    "rawModel": "[公益]gemini-4-hydrogen",
-    "rawGroup": "Free",
-    "group": "Free（福利模型[免费时间13:30-15:30]）"
-   }
-  ],
-  "grok-4-5": [
-   {
-    "mode": "call",
-    "perCall": 0.02,
-    "creditRates": {
-     "perCall": 0.02
-    },
-    "rawModel": "[0.02]哆/grok-4.5",
-    "rawGroup": "default",
-    "group": "default（二藤宏嵩分组[所有按次模型]）"
-   },
-   {
-    "mode": "call",
-    "perCall": 0.03,
-    "creditRates": {
-     "perCall": 0.03
-    },
-    "rawModel": "[0.03]米/grok-4.5",
-    "rawGroup": "default",
-    "group": "default（二藤宏嵩分组[所有按次模型]）"
-   }
-  ],
-  "gemini-4-carbon": [
-   {
-    "mode": "call",
-    "perCall": 0.08,
-    "creditRates": {
-     "perCall": 0.08
-    },
-    "rawModel": "[0.08]s叶/gemini-4-carbon",
-    "rawGroup": "default",
-    "group": "default（二藤宏嵩分组[所有按次模型]）"
-   },
-   {
-    "mode": "call",
-    "perCall": 0.08,
-    "creditRates": {
-     "perCall": 0.08
-    },
-    "rawModel": "[0.08]s叶/gemini-4-carbon",
-    "rawGroup": "gemini",
-    "group": "gemini（哈基米[按次]）"
-   },
-   {
-    "mode": "call",
-    "perCall": 0.12,
-    "creditRates": {
-     "perCall": 0.12
-    },
-    "rawModel": "[0.12]v新/gemini-4-carbon",
-    "rawGroup": "default",
-    "group": "default（二藤宏嵩分组[所有按次模型]）"
-   },
-   {
-    "mode": "call",
-    "perCall": 0.12,
-    "creditRates": {
-     "perCall": 0.12
-    },
-    "rawModel": "[0.12]v新/gemini-4-carbon",
-    "rawGroup": "gemini",
-    "group": "gemini（哈基米[按次]）"
-   },
-   {
-    "mode": "call",
-    "perCall": 0.15,
-    "creditRates": {
-     "perCall": 0.15
-    },
-    "rawModel": "[0.15]自营/gemini-4-carbon",
-    "rawGroup": "default",
-    "group": "default（二藤宏嵩分组[所有按次模型]）"
-   },
-   {
-    "mode": "call",
-    "perCall": 0.15,
-    "creditRates": {
-     "perCall": 0.15
-    },
-    "rawModel": "[0.15]自营/gemini-4-carbon",
-    "rawGroup": "gemini",
-    "group": "gemini（哈基米[按次]）"
-   },
-   {
-    "mode": "call",
-    "perCall": 0.2,
-    "creditRates": {
-     "perCall": 0.2
-    },
-    "rawModel": "[0.2]企新/gemini-4-carbon",
-    "rawGroup": "default",
-    "group": "default（二藤宏嵩分组[所有按次模型]）"
-   },
-   {
-    "mode": "call",
-    "perCall": 0.2,
-    "creditRates": {
-     "perCall": 0.2
-    },
-    "rawModel": "[0.2]企新/gemini-4-carbon",
-    "rawGroup": "gemini",
-    "group": "gemini（哈基米[按次]）"
-   }
-  ],
-  "gemini-2-5-pro-search": [
-   {
-    "mode": "call",
-    "perCall": 0.1,
-    "creditRates": {
-     "perCall": 0.1
-    },
-    "rawModel": "[0.1]企杨/gemini-2.5-pro-search",
-    "rawGroup": "default",
-    "group": "default（二藤宏嵩分组[所有按次模型]）"
-   },
-   {
-    "mode": "call",
-    "perCall": 0.1,
-    "creditRates": {
-     "perCall": 0.1
-    },
-    "rawModel": "[0.1]企杨/gemini-2.5-pro-search",
-    "rawGroup": "gemini",
-    "group": "gemini（哈基米[按次]）"
-   }
-  ],
-  "kimi-k3": [
-   {
-    "mode": "call",
-    "perCall": 0.02,
-    "creditRates": {
-     "perCall": 0.02
-    },
-    "rawModel": "[0.02]怪/Kimi-K3",
-    "rawGroup": "default",
-    "group": "default（二藤宏嵩分组[所有按次模型]）"
-   },
-   {
-    "mode": "call",
-    "perCall": 0.02,
-    "creditRates": {
-     "perCall": 0.02
-    },
-    "rawModel": "[0.02]怪/Kimi-K3",
-    "rawGroup": "国模按次分组",
-    "group": "国模按次分组（国产模型所有按次分组）"
-   }
-  ],
-  "grok-4-2": [
-   {
-    "mode": "call",
-    "perCall": 0.04,
-    "creditRates": {
-     "perCall": 0.04
-    },
-    "rawModel": "[0.04]米/grok-4.2",
-    "rawGroup": "default",
-    "group": "default（二藤宏嵩分组[所有按次模型]）"
-   }
-  ],
-  "gemini-3-1-pro-preview-high": [
-   {
-    "mode": "call",
-    "perCall": 0.03,
-    "creditRates": {
-     "perCall": 0.03
-    },
-    "rawModel": "[0.03]逆哆/gemini-3.1-pro-preview-high",
-    "rawGroup": "default",
-    "group": "default（二藤宏嵩分组[所有按次模型]）"
-   },
-   {
-    "mode": "call",
-    "perCall": 0.03,
-    "creditRates": {
-     "perCall": 0.03
-    },
-    "rawModel": "[0.03]逆哆/gemini-3.1-pro-preview-high",
-    "rawGroup": "gemini",
-    "group": "gemini（哈基米[按次]）"
-   },
-   {
-    "mode": "call",
-    "perCall": 0.05,
-    "creditRates": {
-     "perCall": 0.05
-    },
-    "rawModel": "[0.05]逆冰/gemini-3.1-pro-preview-high",
-    "rawGroup": "default",
-    "group": "default（二藤宏嵩分组[所有按次模型]）"
-   },
-   {
-    "mode": "call",
-    "perCall": 0.05,
-    "creditRates": {
-     "perCall": 0.05
-    },
-    "rawModel": "[0.05]逆冰/gemini-3.1-pro-preview-high",
+    "rawModel": "[0.03]s米/gemini-3.5-flash",
     "rawGroup": "gemini",
     "group": "gemini（哈基米[按次]）"
    }
@@ -3478,150 +3932,48 @@
     "group": "claude（小克[按次]）"
    }
   ],
-  "qwen3-8-max": [
+  "claude-opus-4-8-thinking": [
    {
     "mode": "call",
-    "perCall": 0.06,
+    "perCall": 0.3,
     "creditRates": {
-     "perCall": 0.06
+     "perCall": 0.3
     },
-    "rawModel": "[0.02]怪/Qwen3.8-Max",
+    "rawModel": "[0.3]k月/claude-opus-4.8-thinking",
     "rawGroup": "default",
     "group": "default（二藤宏嵩分组[所有按次模型]）"
    },
    {
     "mode": "call",
-    "perCall": 0.06,
+    "perCall": 0.3,
     "creditRates": {
-     "perCall": 0.06
+     "perCall": 0.3
     },
-    "rawModel": "[0.02]怪/Qwen3.8-Max",
-    "rawGroup": "国模按次分组",
-    "group": "国模按次分组（国产模型所有按次分组）"
-   }
-  ],
-  "deepseek-v3-2": [
-   {
-    "mode": "call",
-    "perCall": 0.01,
-    "creditRates": {
-     "perCall": 0.01
-    },
-    "rawModel": "[0.01]L/deepseek-v3-2",
-    "rawGroup": "default",
-    "group": "default（二藤宏嵩分组[所有按次模型]）"
-   },
-   {
-    "mode": "call",
-    "perCall": 0.01,
-    "creditRates": {
-     "perCall": 0.01
-    },
-    "rawModel": "[0.01]L/deepseek-v3-2",
-    "rawGroup": "国模按次分组",
-    "group": "国模按次分组（国产模型所有按次分组）"
-   }
-  ],
-  "gpt-5-6-sol": [
-   {
-    "mode": "call",
-    "perCall": 0.04,
-    "creditRates": {
-     "perCall": 0.04
-    },
-    "rawModel": "[0.04]k月/gpt-5.6-sol",
-    "rawGroup": "default",
-    "group": "default（二藤宏嵩分组[所有按次模型]）"
-   },
-   {
-    "mode": "call",
-    "perCall": 0.04,
-    "creditRates": {
-     "perCall": 0.04
-    },
-    "rawModel": "[0.04]k月/gpt-5.6-sol",
+    "rawModel": "[0.3]k月/claude-opus-4.8-thinking",
     "rawGroup": "claude",
     "group": "claude（小克[按次]）"
    }
   ],
-  "claude-sonnet-5-5": [
-   {
-    "mode": "token",
-    "input": 0.6,
-    "output": 3,
-    "cacheRead": 0.06,
-    "creditRates": {
-     "input": 0.6,
-     "output": 3,
-     "cacheRead": 0.06
-    },
-    "rawModel": "[潜溪]k按量/claude-sonnet-5-5",
-    "rawGroup": "潜溪kiro按量",
-    "group": "潜溪kiro按量（kiro渠道claude）"
-   },
-   {
-    "mode": "token",
-    "input": 1.8,
-    "output": 9,
-    "cacheRead": 0.18,
-    "creditRates": {
-     "input": 1.8,
-     "output": 9,
-     "cacheRead": 0.18
-    },
-    "rawModel": "[潜溪]k按量/claude-sonnet-5-5",
-    "rawGroup": "潜溪正价kiro",
-    "group": "潜溪正价kiro（正价kiro(智商在线可过鹈鹕测试糖果题)）"
-   },
+  "gpt-5-5": [
    {
     "mode": "call",
-    "perCall": 0.06,
+    "perCall": 0.03,
     "creditRates": {
-     "perCall": 0.06
+     "perCall": 0.03
     },
-    "rawModel": "[0.06]k怪/claude-sonnet-5-5",
+    "rawModel": "[0.03]米/gpt-5.5",
     "rawGroup": "default",
     "group": "default（二藤宏嵩分组[所有按次模型]）"
-   },
-   {
-    "mode": "call",
-    "perCall": 0.06,
-    "creditRates": {
-     "perCall": 0.06
-    },
-    "rawModel": "[0.06]k怪/claude-sonnet-5-5",
-    "rawGroup": "claude",
-    "group": "claude（小克[按次]）"
-   },
-   {
-    "mode": "call",
-    "perCall": 0.08,
-    "creditRates": {
-     "perCall": 0.08
-    },
-    "rawModel": "[0.08]k玊/claude-sonnet-5-5",
-    "rawGroup": "default",
-    "group": "default（二藤宏嵩分组[所有按次模型]）"
-   },
-   {
-    "mode": "call",
-    "perCall": 0.08,
-    "creditRates": {
-     "perCall": 0.08
-    },
-    "rawModel": "[0.08]k玊/claude-sonnet-5-5",
-    "rawGroup": "claude",
-    "group": "claude（小克[按次]）"
    }
   ],
-  "glm-5-1": [
+  "gemini-3-flash-preview": [
    {
     "mode": "call",
     "perCall": 0.02,
     "creditRates": {
      "perCall": 0.02
     },
-    "rawModel": "[0.02]怪/GLM-5.1",
+    "rawModel": "[0.02]s叶/gemini-3-flash-preview",
     "rawGroup": "default",
     "group": "default（二藤宏嵩分组[所有按次模型]）"
    },
@@ -3631,19 +3983,349 @@
     "creditRates": {
      "perCall": 0.02
     },
-    "rawModel": "[0.02]怪/GLM-5.1",
-    "rawGroup": "国模按次分组",
-    "group": "国模按次分组（国产模型所有按次分组）"
+    "rawModel": "[0.02]s米/gemini-3-flash-preview",
+    "rawGroup": "default",
+    "group": "default（二藤宏嵩分组[所有按次模型]）"
    },
    {
     "mode": "call",
-    "perCall": 0.04,
+    "perCall": 0.02,
     "creditRates": {
-     "perCall": 0.04
+     "perCall": 0.02
     },
-    "rawModel": "[0.04]米/glm-5.1",
+    "rawModel": "[0.02]s叶/gemini-3-flash-preview",
+    "rawGroup": "gemini",
+    "group": "gemini（哈基米[按次]）"
+   },
+   {
+    "mode": "call",
+    "perCall": 0.02,
+    "creditRates": {
+     "perCall": 0.02
+    },
+    "rawModel": "[0.02]s米/gemini-3-flash-preview",
+    "rawGroup": "gemini",
+    "group": "gemini（哈基米[按次]）"
+   },
+   {
+    "mode": "call",
+    "perCall": 0.03,
+    "creditRates": {
+     "perCall": 0.03
+    },
+    "rawModel": "[0.03]s米/gemini-3-flash-preview",
     "rawGroup": "default",
     "group": "default（二藤宏嵩分组[所有按次模型]）"
+   },
+   {
+    "mode": "call",
+    "perCall": 0.03,
+    "creditRates": {
+     "perCall": 0.03
+    },
+    "rawModel": "[0.03]s米/gemini-3-flash-preview",
+    "rawGroup": "gemini",
+    "group": "gemini（哈基米[按次]）"
+   }
+  ],
+  "gemini-3-8-flash-low": [
+   {
+    "mode": "call",
+    "perCall": 0.02,
+    "creditRates": {
+     "perCall": 0.02
+    },
+    "rawModel": "[0.02]a哆/gemini-3.8-flash-low",
+    "rawGroup": "default",
+    "group": "default（二藤宏嵩分组[所有按次模型]）"
+   },
+   {
+    "mode": "call",
+    "perCall": 0.02,
+    "creditRates": {
+     "perCall": 0.02
+    },
+    "rawModel": "[0.02]a哆/gemini-3.8-flash-low",
+    "rawGroup": "gemini",
+    "group": "gemini（哈基米[按次]）"
+   }
+  ],
+  "qwen3-7-plus": [
+   {
+    "mode": "call",
+    "perCall": 0.06,
+    "creditRates": {
+     "perCall": 0.06
+    },
+    "rawModel": "[0.02]怪/Qwen3.7-Plus",
+    "rawGroup": "default",
+    "group": "default（二藤宏嵩分组[所有按次模型]）"
+   },
+   {
+    "mode": "call",
+    "perCall": 0.06,
+    "creditRates": {
+     "perCall": 0.06
+    },
+    "rawModel": "[0.02]怪/Qwen3.7-Plus",
+    "rawGroup": "国模按次分组",
+    "group": "国模按次分组（国产模型所有按次分组）"
+   }
+  ],
+  "gemini-2-5-pro": [
+   {
+    "mode": "token",
+    "input": 4.375,
+    "output": 35,
+    "cacheRead": 0.4375,
+    "creditRates": {
+     "input": 4.375,
+     "output": 35,
+     "cacheRead": 0.4375
+    },
+    "tiers": [
+     {
+      "maxTokens": 199999,
+      "input": 4.375,
+      "output": 35,
+      "cacheRead": 0.4375,
+      "creditRates": {
+       "input": 4.375,
+       "output": 35,
+       "cacheRead": 0.4375
+      }
+     },
+     {
+      "maxTokens": null,
+      "input": 8.75,
+      "output": 52.5,
+      "cacheRead": 0.875,
+      "creditRates": {
+       "input": 8.75,
+       "output": 52.5,
+       "cacheRead": 0.875
+      }
+     }
+    ],
+    "rawModel": "[琳]v按量/gemini-2.5-pro",
+    "rawGroup": "琳vertex正向按量分组",
+    "group": "琳vertex正向按量分组（vertex正向满血按量分组）"
+   },
+   {
+    "mode": "call",
+    "perCall": 0.1,
+    "creditRates": {
+     "perCall": 0.1
+    },
+    "rawModel": "[0.1]企杨/gemini-2.5-pro",
+    "rawGroup": "default",
+    "group": "default（二藤宏嵩分组[所有按次模型]）"
+   },
+   {
+    "mode": "call",
+    "perCall": 0.1,
+    "creditRates": {
+     "perCall": 0.1
+    },
+    "rawModel": "[0.1]企杨/gemini-2.5-pro",
+    "rawGroup": "gemini",
+    "group": "gemini（哈基米[按次]）"
+   },
+   {
+    "mode": "call",
+    "perCall": 0.12,
+    "creditRates": {
+     "perCall": 0.12
+    },
+    "rawModel": "[0.12]v新/gemini-2.5-pro",
+    "rawGroup": "default",
+    "group": "default（二藤宏嵩分组[所有按次模型]）"
+   },
+   {
+    "mode": "call",
+    "perCall": 0.12,
+    "creditRates": {
+     "perCall": 0.12
+    },
+    "rawModel": "[0.12]v新/gemini-2.5-pro",
+    "rawGroup": "gemini",
+    "group": "gemini（哈基米[按次]）"
+   }
+  ],
+  "gemini-4-neon-search": [
+   {
+    "mode": "call",
+    "perCall": 0.1,
+    "creditRates": {
+     "perCall": 0.1
+    },
+    "rawModel": "[0.1]自营/gemini-4-neon-search",
+    "rawGroup": "default",
+    "group": "default（二藤宏嵩分组[所有按次模型]）"
+   },
+   {
+    "mode": "call",
+    "perCall": 0.1,
+    "creditRates": {
+     "perCall": 0.1
+    },
+    "rawModel": "[0.1]自营/gemini-4-neon-search",
+    "rawGroup": "gemini",
+    "group": "gemini（哈基米[按次]）"
+   }
+  ],
+  "gemini-3-1-pro-low": [
+   {
+    "mode": "call",
+    "perCall": 0.03,
+    "creditRates": {
+     "perCall": 0.03
+    },
+    "rawModel": "[0.03]逆哆/gemini-3.1-pro-low",
+    "rawGroup": "default",
+    "group": "default（二藤宏嵩分组[所有按次模型]）"
+   },
+   {
+    "mode": "call",
+    "perCall": 0.03,
+    "creditRates": {
+     "perCall": 0.03
+    },
+    "rawModel": "[0.03]逆哆/gemini-3.1-pro-low",
+    "rawGroup": "gemini",
+    "group": "gemini（哈基米[按次]）"
+   }
+  ],
+  "claude-opus-5-thinking": [
+   {
+    "mode": "call",
+    "perCall": 0.3,
+    "creditRates": {
+     "perCall": 0.3
+    },
+    "rawModel": "[0.3]k月/claude-opus-5-thinking",
+    "rawGroup": "default",
+    "group": "default（二藤宏嵩分组[所有按次模型]）"
+   },
+   {
+    "mode": "call",
+    "perCall": 0.3,
+    "creditRates": {
+     "perCall": 0.3
+    },
+    "rawModel": "[0.3]k月/claude-opus-5-thinking",
+    "rawGroup": "claude",
+    "group": "claude（小克[按次]）"
+   }
+  ],
+  "gemini-4-argon-high": [
+   {
+    "mode": "call",
+    "perCall": 0.06,
+    "creditRates": {
+     "perCall": 0.06
+    },
+    "rawModel": "[0.06]逆冰/gemini-4-argon-high",
+    "rawGroup": "default",
+    "group": "default（二藤宏嵩分组[所有按次模型]）"
+   },
+   {
+    "mode": "call",
+    "perCall": 0.06,
+    "creditRates": {
+     "perCall": 0.06
+    },
+    "rawModel": "[0.06]逆冰/gemini-4-argon-high",
+    "rawGroup": "gemini",
+    "group": "gemini（哈基米[按次]）"
+   }
+  ],
+  "claude-sonnet-5-thinking": [
+   {
+    "mode": "call",
+    "perCall": 0.2,
+    "creditRates": {
+     "perCall": 0.2
+    },
+    "rawModel": "[0.2]k月/claude-sonnet-5-thinking",
+    "rawGroup": "default",
+    "group": "default（二藤宏嵩分组[所有按次模型]）"
+   },
+   {
+    "mode": "call",
+    "perCall": 0.2,
+    "creditRates": {
+     "perCall": 0.2
+    },
+    "rawModel": "[0.2]k月/claude-sonnet-5-thinking",
+    "rawGroup": "claude",
+    "group": "claude（小克[按次]）"
+   }
+  ],
+  "grok-4-5": [
+   {
+    "mode": "call",
+    "perCall": 0.02,
+    "creditRates": {
+     "perCall": 0.02
+    },
+    "rawModel": "[0.02]哆/grok-4.5",
+    "rawGroup": "default",
+    "group": "default（二藤宏嵩分组[所有按次模型]）"
+   },
+   {
+    "mode": "call",
+    "perCall": 0.03,
+    "creditRates": {
+     "perCall": 0.03
+    },
+    "rawModel": "[0.03]米/grok-4.5",
+    "rawGroup": "default",
+    "group": "default（二藤宏嵩分组[所有按次模型]）"
+   }
+  ],
+  "claude-haiku-5-5": [
+   {
+    "mode": "call",
+    "perCall": 0.06,
+    "creditRates": {
+     "perCall": 0.06
+    },
+    "rawModel": "[0.02]k怪/claude-haiku-5-5",
+    "rawGroup": "default",
+    "group": "default（二藤宏嵩分组[所有按次模型]）"
+   },
+   {
+    "mode": "call",
+    "perCall": 0.06,
+    "creditRates": {
+     "perCall": 0.06
+    },
+    "rawModel": "[0.02]k怪/claude-haiku-5-5",
+    "rawGroup": "claude",
+    "group": "claude（小克[按次]）"
+   }
+  ],
+  "gemini-3-5-flash-lite": [
+   {
+    "mode": "call",
+    "perCall": 0.005,
+    "creditRates": {
+     "perCall": 0.005
+    },
+    "rawModel": "[0.005]自营/gemini-3.5-flash-lite",
+    "rawGroup": "default",
+    "group": "default（二藤宏嵩分组[所有按次模型]）"
+   },
+   {
+    "mode": "call",
+    "perCall": 0.005,
+    "creditRates": {
+     "perCall": 0.005
+    },
+    "rawModel": "[0.005]自营/gemini-3.5-flash-lite",
+    "rawGroup": "gemini",
+    "group": "gemini（哈基米[按次]）"
    }
   ],
   "glm-5-3": [
@@ -3688,94 +4370,6 @@
     "group": "国模按次分组（国产模型所有按次分组）"
    }
   ],
-  "claude-opus-4-6-thinking": [
-   {
-    "mode": "call",
-    "perCall": 0.3,
-    "creditRates": {
-     "perCall": 0.3
-    },
-    "rawModel": "[0.3]k月/claude-opus-4.6-thinking",
-    "rawGroup": "default",
-    "group": "default（二藤宏嵩分组[所有按次模型]）"
-   },
-   {
-    "mode": "call",
-    "perCall": 0.3,
-    "creditRates": {
-     "perCall": 0.3
-    },
-    "rawModel": "[0.3]k月/claude-opus-4.6-thinking",
-    "rawGroup": "claude",
-    "group": "claude（小克[按次]）"
-   }
-  ],
-  "claude-opus-4-8-thinking": [
-   {
-    "mode": "call",
-    "perCall": 0.3,
-    "creditRates": {
-     "perCall": 0.3
-    },
-    "rawModel": "[0.3]k月/claude-opus-4.8-thinking",
-    "rawGroup": "default",
-    "group": "default（二藤宏嵩分组[所有按次模型]）"
-   },
-   {
-    "mode": "call",
-    "perCall": 0.3,
-    "creditRates": {
-     "perCall": 0.3
-    },
-    "rawModel": "[0.3]k月/claude-opus-4.8-thinking",
-    "rawGroup": "claude",
-    "group": "claude（小克[按次]）"
-   }
-  ],
-  "gemini-3-8-flash-low": [
-   {
-    "mode": "call",
-    "perCall": 0.02,
-    "creditRates": {
-     "perCall": 0.02
-    },
-    "rawModel": "[0.02]a哆/gemini-3.8-flash-low",
-    "rawGroup": "default",
-    "group": "default（二藤宏嵩分组[所有按次模型]）"
-   },
-   {
-    "mode": "call",
-    "perCall": 0.02,
-    "creditRates": {
-     "perCall": 0.02
-    },
-    "rawModel": "[0.02]a哆/gemini-3.8-flash-low",
-    "rawGroup": "gemini",
-    "group": "gemini（哈基米[按次]）"
-   }
-  ],
-  "gemini-3-8-flash-search": [
-   {
-    "mode": "call",
-    "perCall": 0.02,
-    "creditRates": {
-     "perCall": 0.02
-    },
-    "rawModel": "[0.02]自营/gemini-3.8-flash-search",
-    "rawGroup": "default",
-    "group": "default（二藤宏嵩分组[所有按次模型]）"
-   },
-   {
-    "mode": "call",
-    "perCall": 0.02,
-    "creditRates": {
-     "perCall": 0.02
-    },
-    "rawModel": "[0.02]自营/gemini-3.8-flash-search",
-    "rawGroup": "gemini",
-    "group": "gemini（哈基米[按次]）"
-   }
-  ],
   "gemini-3-1-pro-preview-low": [
    {
     "mode": "call",
@@ -3798,306 +4392,14 @@
     "group": "gemini（哈基米[按次]）"
    }
   ],
-  "gemini-4-neon-search": [
-   {
-    "mode": "call",
-    "perCall": 0.1,
-    "creditRates": {
-     "perCall": 0.1
-    },
-    "rawModel": "[0.1]自营/gemini-4-neon-search",
-    "rawGroup": "default",
-    "group": "default（二藤宏嵩分组[所有按次模型]）"
-   },
-   {
-    "mode": "call",
-    "perCall": 0.1,
-    "creditRates": {
-     "perCall": 0.1
-    },
-    "rawModel": "[0.1]自营/gemini-4-neon-search",
-    "rawGroup": "gemini",
-    "group": "gemini（哈基米[按次]）"
-   }
-  ],
-  "claude-opus-4-5-thinking": [
-   {
-    "mode": "call",
-    "perCall": 0.3,
-    "creditRates": {
-     "perCall": 0.3
-    },
-    "rawModel": "[0.3]k月/claude-opus-4.5-thinking",
-    "rawGroup": "default",
-    "group": "default（二藤宏嵩分组[所有按次模型]）"
-   },
-   {
-    "mode": "call",
-    "perCall": 0.3,
-    "creditRates": {
-     "perCall": 0.3
-    },
-    "rawModel": "[0.3]k月/claude-opus-4.5-thinking",
-    "rawGroup": "claude",
-    "group": "claude（小克[按次]）"
-   }
-  ],
-  "claude-opus-5-5": [
-   {
-    "mode": "token",
-    "input": 1.2,
-    "output": 6,
-    "cacheRead": 0.06,
-    "creditRates": {
-     "input": 1.2,
-     "output": 6,
-     "cacheRead": 0.06
-    },
-    "rawModel": "[潜溪]k按量/claude-opus-5-5",
-    "rawGroup": "潜溪kiro按量",
-    "group": "潜溪kiro按量（kiro渠道claude）"
-   },
-   {
-    "mode": "token",
-    "input": 3.6,
-    "output": 18,
-    "cacheRead": 0.18,
-    "creditRates": {
-     "input": 3.6,
-     "output": 18,
-     "cacheRead": 0.18
-    },
-    "rawModel": "[潜溪]k按量/claude-opus-5-5",
-    "rawGroup": "潜溪正价kiro",
-    "group": "潜溪正价kiro（正价kiro(智商在线可过鹈鹕测试糖果题)）"
-   },
-   {
-    "mode": "call",
-    "perCall": 0.09,
-    "creditRates": {
-     "perCall": 0.09
-    },
-    "rawModel": "[0.09]k怪/claude-opus-5-5",
-    "rawGroup": "default",
-    "group": "default（二藤宏嵩分组[所有按次模型]）"
-   },
-   {
-    "mode": "call",
-    "perCall": 0.09,
-    "creditRates": {
-     "perCall": 0.09
-    },
-    "rawModel": "[0.09]k怪/claude-opus-5-5",
-    "rawGroup": "claude",
-    "group": "claude（小克[按次]）"
-   },
-   {
-    "mode": "call",
-    "perCall": 0.1,
-    "creditRates": {
-     "perCall": 0.1
-    },
-    "rawModel": "[0.1]报用鹿/claude-opus-5-5",
-    "rawGroup": "default",
-    "group": "default（二藤宏嵩分组[所有按次模型]）"
-   },
-   {
-    "mode": "call",
-    "perCall": 0.1,
-    "creditRates": {
-     "perCall": 0.1
-    },
-    "rawModel": "[0.1]报用鹿/claude-opus-5-5",
-    "rawGroup": "claude",
-    "group": "claude（小克[按次]）"
-   },
-   {
-    "mode": "call",
-    "perCall": 0.12,
-    "creditRates": {
-     "perCall": 0.12
-    },
-    "rawModel": "[0.12]k玊/claude-opus-5-5",
-    "rawGroup": "default",
-    "group": "default（二藤宏嵩分组[所有按次模型]）"
-   },
-   {
-    "mode": "call",
-    "perCall": 0.12,
-    "creditRates": {
-     "perCall": 0.12
-    },
-    "rawModel": "[0.12]k玊/claude-opus-5-5",
-    "rawGroup": "claude",
-    "group": "claude（小克[按次]）"
-   },
-   {
-    "mode": "call",
-    "perCall": 0.3,
-    "creditRates": {
-     "perCall": 0.3
-    },
-    "rawModel": "[0.3]k月/claude-opus-5-5",
-    "rawGroup": "default",
-    "group": "default（二藤宏嵩分组[所有按次模型]）"
-   },
-   {
-    "mode": "call",
-    "perCall": 0.3,
-    "creditRates": {
-     "perCall": 0.3
-    },
-    "rawModel": "[0.3]k顾/claude-opus-5-5",
-    "rawGroup": "default",
-    "group": "default（二藤宏嵩分组[所有按次模型]）"
-   },
-   {
-    "mode": "call",
-    "perCall": 0.3,
-    "creditRates": {
-     "perCall": 0.3
-    },
-    "rawModel": "[0.3]k月/claude-opus-5-5",
-    "rawGroup": "claude",
-    "group": "claude（小克[按次]）"
-   }
-  ],
-  "deepseek-v4-pro": [
-   {
-    "mode": "call",
-    "perCall": 0.02,
-    "creditRates": {
-     "perCall": 0.02
-    },
-    "rawModel": "[0.02]L/deepseek-v4-pro",
-    "rawGroup": "default",
-    "group": "default（二藤宏嵩分组[所有按次模型]）"
-   },
-   {
-    "mode": "call",
-    "perCall": 0.02,
-    "creditRates": {
-     "perCall": 0.02
-    },
-    "rawModel": "[0.02]怪/deepseek-v4-pro",
-    "rawGroup": "default",
-    "group": "default（二藤宏嵩分组[所有按次模型]）"
-   },
-   {
-    "mode": "call",
-    "perCall": 0.02,
-    "creditRates": {
-     "perCall": 0.02
-    },
-    "rawModel": "[0.02]L/deepseek-v4-pro",
-    "rawGroup": "国模按次分组",
-    "group": "国模按次分组（国产模型所有按次分组）"
-   },
-   {
-    "mode": "call",
-    "perCall": 0.02,
-    "creditRates": {
-     "perCall": 0.02
-    },
-    "rawModel": "[0.02]怪/deepseek-v4-pro",
-    "rawGroup": "国模按次分组",
-    "group": "国模按次分组（国产模型所有按次分组）"
-   }
-  ],
-  "claude-sonnet-5-thinking": [
-   {
-    "mode": "call",
-    "perCall": 0.2,
-    "creditRates": {
-     "perCall": 0.2
-    },
-    "rawModel": "[0.2]k月/claude-sonnet-5-thinking",
-    "rawGroup": "default",
-    "group": "default（二藤宏嵩分组[所有按次模型]）"
-   },
-   {
-    "mode": "call",
-    "perCall": 0.2,
-    "creditRates": {
-     "perCall": 0.2
-    },
-    "rawModel": "[0.2]k月/claude-sonnet-5-thinking",
-    "rawGroup": "claude",
-    "group": "claude（小克[按次]）"
-   }
-  ],
-  "deepseek-v4-1-flash": [
-   {
-    "mode": "call",
-    "perCall": 0.02,
-    "creditRates": {
-     "perCall": 0.02
-    },
-    "rawModel": "[0.02]L/deepseek-v4.1-flash",
-    "rawGroup": "default",
-    "group": "default（二藤宏嵩分组[所有按次模型]）"
-   },
-   {
-    "mode": "call",
-    "perCall": 0.02,
-    "creditRates": {
-     "perCall": 0.02
-    },
-    "rawModel": "[0.02]怪/deepseek-v4.1-flash",
-    "rawGroup": "default",
-    "group": "default（二藤宏嵩分组[所有按次模型]）"
-   },
-   {
-    "mode": "call",
-    "perCall": 0.02,
-    "creditRates": {
-     "perCall": 0.02
-    },
-    "rawModel": "[0.02]L/deepseek-v4.1-flash",
-    "rawGroup": "国模按次分组",
-    "group": "国模按次分组（国产模型所有按次分组）"
-   },
-   {
-    "mode": "call",
-    "perCall": 0.02,
-    "creditRates": {
-     "perCall": 0.02
-    },
-    "rawModel": "[0.02]怪/deepseek-v4.1-flash",
-    "rawGroup": "国模按次分组",
-    "group": "国模按次分组（国产模型所有按次分组）"
-   }
-  ],
-  "qwen3-7-max": [
-   {
-    "mode": "call",
-    "perCall": 0.06,
-    "creditRates": {
-     "perCall": 0.06
-    },
-    "rawModel": "[0.02]怪/Qwen3.7-Max",
-    "rawGroup": "default",
-    "group": "default（二藤宏嵩分组[所有按次模型]）"
-   },
-   {
-    "mode": "call",
-    "perCall": 0.06,
-    "creditRates": {
-     "perCall": 0.06
-    },
-    "rawModel": "[0.02]怪/Qwen3.7-Max",
-    "rawGroup": "国模按次分组",
-    "group": "国模按次分组（国产模型所有按次分组）"
-   }
-  ],
-  "gemini-4-neon-low": [
+  "gemini-4-carbon-low": [
    {
     "mode": "call",
     "perCall": 0.03,
     "creditRates": {
      "perCall": 0.03
     },
-    "rawModel": "[0.03]逆哆/gemini-4-neon-low",
+    "rawModel": "[0.03]逆哆/gemini-4-carbon-low",
     "rawGroup": "default",
     "group": "default（二藤宏嵩分组[所有按次模型]）"
    },
@@ -4107,221 +4409,7 @@
     "creditRates": {
      "perCall": 0.03
     },
-    "rawModel": "[0.03]逆哆/gemini-4-neon-low",
-    "rawGroup": "gemini",
-    "group": "gemini（哈基米[按次]）"
-   }
-  ],
-  "gemini-3-1-pro-low": [
-   {
-    "mode": "call",
-    "perCall": 0.03,
-    "creditRates": {
-     "perCall": 0.03
-    },
-    "rawModel": "[0.03]逆哆/gemini-3.1-pro-low",
-    "rawGroup": "default",
-    "group": "default（二藤宏嵩分组[所有按次模型]）"
-   },
-   {
-    "mode": "call",
-    "perCall": 0.03,
-    "creditRates": {
-     "perCall": 0.03
-    },
-    "rawModel": "[0.03]逆哆/gemini-3.1-pro-low",
-    "rawGroup": "gemini",
-    "group": "gemini（哈基米[按次]）"
-   }
-  ],
-  "gpt-5-5": [
-   {
-    "mode": "call",
-    "perCall": 0.03,
-    "creditRates": {
-     "perCall": 0.03
-    },
-    "rawModel": "[0.03]米/gpt-5.5",
-    "rawGroup": "default",
-    "group": "default（二藤宏嵩分组[所有按次模型]）"
-   }
-  ],
-  "deepseek-v4-flash": [
-   {
-    "mode": "call",
-    "perCall": 0.02,
-    "creditRates": {
-     "perCall": 0.02
-    },
-    "rawModel": "[0.02]L/deepseek-v4-flash",
-    "rawGroup": "default",
-    "group": "default（二藤宏嵩分组[所有按次模型]）"
-   },
-   {
-    "mode": "call",
-    "perCall": 0.02,
-    "creditRates": {
-     "perCall": 0.02
-    },
-    "rawModel": "[0.02]怪/deepseek-v4-flash",
-    "rawGroup": "default",
-    "group": "default（二藤宏嵩分组[所有按次模型]）"
-   },
-   {
-    "mode": "call",
-    "perCall": 0.02,
-    "creditRates": {
-     "perCall": 0.02
-    },
-    "rawModel": "[0.02]L/deepseek-v4-flash",
-    "rawGroup": "国模按次分组",
-    "group": "国模按次分组（国产模型所有按次分组）"
-   },
-   {
-    "mode": "call",
-    "perCall": 0.02,
-    "creditRates": {
-     "perCall": 0.02
-    },
-    "rawModel": "[0.02]怪/deepseek-v4-flash",
-    "rawGroup": "国模按次分组",
-    "group": "国模按次分组（国产模型所有按次分组）"
-   }
-  ],
-  "claude-haiku-5-5": [
-   {
-    "mode": "call",
-    "perCall": 0.06,
-    "creditRates": {
-     "perCall": 0.06
-    },
-    "rawModel": "[0.02]k怪/claude-haiku-5-5",
-    "rawGroup": "default",
-    "group": "default（二藤宏嵩分组[所有按次模型]）"
-   },
-   {
-    "mode": "call",
-    "perCall": 0.06,
-    "creditRates": {
-     "perCall": 0.06
-    },
-    "rawModel": "[0.02]k怪/claude-haiku-5-5",
-    "rawGroup": "claude",
-    "group": "claude（小克[按次]）"
-   }
-  ],
-  "gemini-4-carbon-high": [
-   {
-    "mode": "call",
-    "perCall": 0.06,
-    "creditRates": {
-     "perCall": 0.06
-    },
-    "rawModel": "[0.06]逆冰/gemini-4-carbon-high",
-    "rawGroup": "default",
-    "group": "default（二藤宏嵩分组[所有按次模型]）"
-   },
-   {
-    "mode": "call",
-    "perCall": 0.06,
-    "creditRates": {
-     "perCall": 0.06
-    },
-    "rawModel": "[0.06]逆冰/gemini-4-carbon-high",
-    "rawGroup": "gemini",
-    "group": "gemini（哈基米[按次]）"
-   }
-  ],
-  "claude-fable-5": [
-   {
-    "mode": "token",
-    "input": 3,
-    "output": 15,
-    "cacheRead": 0.3,
-    "creditRates": {
-     "input": 3,
-     "output": 15,
-     "cacheRead": 0.3
-    },
-    "rawModel": "[潜溪]k按量/claude-fable-5",
-    "rawGroup": "潜溪kiro按量",
-    "group": "潜溪kiro按量（kiro渠道claude）"
-   },
-   {
-    "mode": "token",
-    "input": 9,
-    "output": 45,
-    "cacheRead": 0.9,
-    "creditRates": {
-     "input": 9,
-     "output": 45,
-     "cacheRead": 0.9
-    },
-    "rawModel": "[潜溪]k按量/claude-fable-5",
-    "rawGroup": "潜溪正价kiro",
-    "group": "潜溪正价kiro（正价kiro(智商在线可过鹈鹕测试糖果题)）"
-   },
-   {
-    "mode": "call",
-    "perCall": 0.09,
-    "creditRates": {
-     "perCall": 0.09
-    },
-    "rawModel": "[0.09]k怪/claude-fable-5",
-    "rawGroup": "default",
-    "group": "default（二藤宏嵩分组[所有按次模型]）"
-   },
-   {
-    "mode": "call",
-    "perCall": 0.09,
-    "creditRates": {
-     "perCall": 0.09
-    },
-    "rawModel": "[0.09]k怪/claude-fable-5",
-    "rawGroup": "claude",
-    "group": "claude（小克[按次]）"
-   }
-  ],
-  "qwen3-7-plus": [
-   {
-    "mode": "call",
-    "perCall": 0.06,
-    "creditRates": {
-     "perCall": 0.06
-    },
-    "rawModel": "[0.02]怪/Qwen3.7-Plus",
-    "rawGroup": "default",
-    "group": "default（二藤宏嵩分组[所有按次模型]）"
-   },
-   {
-    "mode": "call",
-    "perCall": 0.06,
-    "creditRates": {
-     "perCall": 0.06
-    },
-    "rawModel": "[0.02]怪/Qwen3.7-Plus",
-    "rawGroup": "国模按次分组",
-    "group": "国模按次分组（国产模型所有按次分组）"
-   }
-  ],
-  "gemini-helium": [
-   {
-    "mode": "call",
-    "perCall": 0.02,
-    "creditRates": {
-     "perCall": 0.02
-    },
-    "rawModel": "[0.02]自营/gemini-helium",
-    "rawGroup": "default",
-    "group": "default（二藤宏嵩分组[所有按次模型]）"
-   },
-   {
-    "mode": "call",
-    "perCall": 0.02,
-    "creditRates": {
-     "perCall": 0.02
-    },
-    "rawModel": "[0.02]自营/gemini-helium",
+    "rawModel": "[0.03]逆哆/gemini-4-carbon-low",
     "rawGroup": "gemini",
     "group": "gemini（哈基米[按次]）"
    }
@@ -4348,72 +4436,6 @@
     "group": "gemini（哈基米[按次]）"
    }
   ],
-  "gemini-4-argon-high": [
-   {
-    "mode": "call",
-    "perCall": 0.06,
-    "creditRates": {
-     "perCall": 0.06
-    },
-    "rawModel": "[0.06]逆冰/gemini-4-argon-high",
-    "rawGroup": "default",
-    "group": "default（二藤宏嵩分组[所有按次模型]）"
-   },
-   {
-    "mode": "call",
-    "perCall": 0.06,
-    "creditRates": {
-     "perCall": 0.06
-    },
-    "rawModel": "[0.06]逆冰/gemini-4-argon-high",
-    "rawGroup": "gemini",
-    "group": "gemini（哈基米[按次]）"
-   }
-  ],
-  "kimi-k2-7-code": [
-   {
-    "mode": "call",
-    "perCall": 0.02,
-    "creditRates": {
-     "perCall": 0.02
-    },
-    "rawModel": "[0.02]怪/Kimi-K2.7-Code",
-    "rawGroup": "default",
-    "group": "default（二藤宏嵩分组[所有按次模型]）"
-   },
-   {
-    "mode": "call",
-    "perCall": 0.02,
-    "creditRates": {
-     "perCall": 0.02
-    },
-    "rawModel": "[0.02]怪/Kimi-K2.7-Code",
-    "rawGroup": "国模按次分组",
-    "group": "国模按次分组（国产模型所有按次分组）"
-   }
-  ],
-  "gemini-4-carbon-low": [
-   {
-    "mode": "call",
-    "perCall": 0.03,
-    "creditRates": {
-     "perCall": 0.03
-    },
-    "rawModel": "[0.03]逆哆/gemini-4-carbon-low",
-    "rawGroup": "default",
-    "group": "default（二藤宏嵩分组[所有按次模型]）"
-   },
-   {
-    "mode": "call",
-    "perCall": 0.03,
-    "creditRates": {
-     "perCall": 0.03
-    },
-    "rawModel": "[0.03]逆哆/gemini-4-carbon-low",
-    "rawGroup": "gemini",
-    "group": "gemini（哈基米[按次]）"
-   }
-  ],
   "qwen3-8-flash": [
    {
     "mode": "call",
@@ -4436,46 +4458,24 @@
     "group": "国模按次分组（国产模型所有按次分组）"
    }
   ],
-  "gemini-4-argon-low": [
+  "gemini-4-carbon-high": [
    {
     "mode": "call",
-    "perCall": 0.04,
+    "perCall": 0.06,
     "creditRates": {
-     "perCall": 0.04
+     "perCall": 0.06
     },
-    "rawModel": "[0.04]逆哆/gemini-4-argon-low",
+    "rawModel": "[0.06]逆冰/gemini-4-carbon-high",
     "rawGroup": "default",
     "group": "default（二藤宏嵩分组[所有按次模型]）"
    },
    {
     "mode": "call",
-    "perCall": 0.04,
+    "perCall": 0.06,
     "creditRates": {
-     "perCall": 0.04
+     "perCall": 0.06
     },
-    "rawModel": "[0.04]逆哆/gemini-4-argon-low",
-    "rawGroup": "gemini",
-    "group": "gemini（哈基米[按次]）"
-   }
-  ],
-  "gemini-3-5-flash-lite": [
-   {
-    "mode": "call",
-    "perCall": 0.005,
-    "creditRates": {
-     "perCall": 0.005
-    },
-    "rawModel": "[0.005]自营/gemini-3.5-flash-lite",
-    "rawGroup": "default",
-    "group": "default（二藤宏嵩分组[所有按次模型]）"
-   },
-   {
-    "mode": "call",
-    "perCall": 0.005,
-    "creditRates": {
-     "perCall": 0.005
-    },
-    "rawModel": "[0.005]自营/gemini-3.5-flash-lite",
+    "rawModel": "[0.06]逆冰/gemini-4-carbon-high",
     "rawGroup": "gemini",
     "group": "gemini（哈基米[按次]）"
    }
